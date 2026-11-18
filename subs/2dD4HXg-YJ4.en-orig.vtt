@@ -1,0 +1,4376 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.470 align:start position:0%
+ 
+Okay,<00:00:00.560><c> so</c><00:00:00.880><c> if</c><00:00:01.080><c> you</c><00:00:01.280><c> look</c><00:00:01.520><c> at</c><00:00:01.640><c> the</c><00:00:01.760><c> state</c><00:00:02.200><c> of</c>
+
+00:00:02.470 --> 00:00:02.480 align:start position:0%
+Okay, so if you look at the state of
+ 
+
+00:00:02.480 --> 00:00:04.630 align:start position:0%
+Okay, so if you look at the state of
+open<00:00:02.800><c> models</c><00:00:03.320><c> at</c><00:00:03.440><c> the</c><00:00:03.600><c> top</c><00:00:03.840><c> of</c><00:00:04.000><c> the</c><00:00:04.160><c> Agenty</c>
+
+00:00:04.630 --> 00:00:04.640 align:start position:0%
+open models at the top of the Agenty
+ 
+
+00:00:04.640 --> 00:00:06.710 align:start position:0%
+open models at the top of the Agenty
+coding<00:00:05.120><c> benchmarks</c><00:00:05.760><c> right</c><00:00:05.960><c> now,</c><00:00:06.480><c> they're</c>
+
+00:00:06.710 --> 00:00:06.720 align:start position:0%
+coding benchmarks right now, they're
+ 
+
+00:00:06.720 --> 00:00:08.790 align:start position:0%
+coding benchmarks right now, they're
+pretty<00:00:07.240><c> big.</c><00:00:07.640><c> In</c><00:00:07.800><c> fact,</c><00:00:08.200><c> most</c><00:00:08.480><c> of</c><00:00:08.560><c> them</c><00:00:08.720><c> are</c>
+
+00:00:08.790 --> 00:00:08.800 align:start position:0%
+pretty big. In fact, most of them are
+ 
+
+00:00:08.800 --> 00:00:11.070 align:start position:0%
+pretty big. In fact, most of them are
+kind<00:00:09.040><c> of</c><00:00:09.160><c> huge.</c><00:00:09.960><c> You're</c><00:00:10.080><c> talking</c><00:00:10.280><c> about</c><00:00:10.480><c> 500</c>
+
+00:00:11.070 --> 00:00:11.080 align:start position:0%
+kind of huge. You're talking about 500
+ 
+
+00:00:11.080 --> 00:00:13.390 align:start position:0%
+kind of huge. You're talking about 500
+billion<00:00:11.440><c> parameters,</c><00:00:12.360><c> a</c><00:00:12.440><c> trillion,</c>
+
+00:00:13.390 --> 00:00:13.400 align:start position:0%
+billion parameters, a trillion,
+ 
+
+00:00:13.400 --> 00:00:15.350 align:start position:0%
+billion parameters, a trillion,
+sometimes<00:00:13.800><c> even</c><00:00:14.040><c> multiple</c><00:00:14.480><c> trillions.</c><00:00:15.280><c> Now,</c>
+
+00:00:15.350 --> 00:00:15.360 align:start position:0%
+sometimes even multiple trillions. Now,
+ 
+
+00:00:15.360 --> 00:00:16.710 align:start position:0%
+sometimes even multiple trillions. Now,
+that's<00:00:15.600><c> great</c><00:00:15.920><c> if</c><00:00:16.040><c> you've</c><00:00:16.160><c> got</c><00:00:16.320><c> a</c><00:00:16.400><c> data</c>
+
+00:00:16.710 --> 00:00:16.720 align:start position:0%
+that's great if you've got a data
+ 
+
+00:00:16.720 --> 00:00:17.990 align:start position:0%
+that's great if you've got a data
+center,<00:00:17.160><c> but</c><00:00:17.240><c> it's</c><00:00:17.320><c> not</c><00:00:17.440><c> much</c><00:00:17.640><c> use</c><00:00:17.800><c> if</c><00:00:17.920><c> you're</c>
+
+00:00:17.990 --> 00:00:18.000 align:start position:0%
+center, but it's not much use if you're
+ 
+
+00:00:18.000 --> 00:00:19.670 align:start position:0%
+center, but it's not much use if you're
+trying<00:00:18.200><c> to</c><00:00:18.280><c> run</c><00:00:18.480><c> something</c><00:00:18.880><c> locally</c><00:00:19.320><c> on</c><00:00:19.480><c> your</c>
+
+00:00:19.670 --> 00:00:19.680 align:start position:0%
+trying to run something locally on your
+ 
+
+00:00:19.680 --> 00:00:22.110 align:start position:0%
+trying to run something locally on your
+own<00:00:19.840><c> box.</c><00:00:20.800><c> Well,</c><00:00:21.080><c> yesterday</c><00:00:21.520><c> a</c><00:00:21.560><c> lab</c><00:00:21.880><c> called</c>
+
+00:00:22.110 --> 00:00:22.120 align:start position:0%
+own box. Well, yesterday a lab called
+ 
+
+00:00:22.120 --> 00:00:24.190 align:start position:0%
+own box. Well, yesterday a lab called
+Recursive<00:00:22.800><c> released</c><00:00:23.160><c> a</c><00:00:23.240><c> 65</c><00:00:23.880><c> billion</c>
+
+00:00:24.190 --> 00:00:24.200 align:start position:0%
+Recursive released a 65 billion
+ 
+
+00:00:24.200 --> 00:00:26.590 align:start position:0%
+Recursive released a 65 billion
+parameter<00:00:24.760><c> dense</c><00:00:25.160><c> model</c><00:00:25.800><c> trained</c><00:00:26.360><c> from</c>
+
+00:00:26.590 --> 00:00:26.600 align:start position:0%
+parameter dense model trained from
+ 
+
+00:00:26.600 --> 00:00:29.070 align:start position:0%
+parameter dense model trained from
+scratch<00:00:27.280><c> that</c><00:00:27.480><c> they</c><00:00:27.680><c> say</c><00:00:28.000><c> beats</c><00:00:28.320><c> every</c><00:00:28.640><c> US</c>
+
+00:00:29.070 --> 00:00:29.080 align:start position:0%
+scratch that they say beats every US
+ 
+
+00:00:29.080 --> 00:00:32.190 align:start position:0%
+scratch that they say beats every US
+open<00:00:29.480><c> weight</c><00:00:29.720><c> model</c><00:00:30.160><c> on</c><00:00:30.360><c> Terminal</c><00:00:30.800><c> Bench</c><00:00:31.160><c> 2.1.</c>
+
+00:00:32.190 --> 00:00:32.200 align:start position:0%
+open weight model on Terminal Bench 2.1.
+ 
+
+00:00:32.200 --> 00:00:33.670 align:start position:0%
+open weight model on Terminal Bench 2.1.
+Now,<00:00:32.320><c> I've</c><00:00:32.439><c> actually</c><00:00:32.640><c> got</c><00:00:32.840><c> this</c><00:00:33.080><c> running</c><00:00:33.520><c> on</c>
+
+00:00:33.670 --> 00:00:33.680 align:start position:0%
+Now, I've actually got this running on
+ 
+
+00:00:33.680 --> 00:00:36.190 align:start position:0%
+Now, I've actually got this running on
+the<00:00:33.760><c> ZGX</c><00:00:34.400><c> Fury</c><00:00:34.840><c> in</c><00:00:35.000><c> my</c><00:00:35.160><c> office</c><00:00:35.520><c> at</c><00:00:35.640><c> the</c><00:00:35.720><c> moment</c>
+
+00:00:36.190 --> 00:00:36.200 align:start position:0%
+the ZGX Fury in my office at the moment
+ 
+
+00:00:36.200 --> 00:00:39.110 align:start position:0%
+the ZGX Fury in my office at the moment
+hooked<00:00:36.480><c> up</c><00:00:36.640><c> to</c><00:00:36.760><c> DSH,</c><00:00:37.520><c> the</c><00:00:37.640><c> Deep</c><00:00:37.880><c> Seek</c><00:00:38.160><c> Harness.</c>
+
+00:00:39.110 --> 00:00:39.120 align:start position:0%
+hooked up to DSH, the Deep Seek Harness.
+ 
+
+00:00:39.120 --> 00:00:40.070 align:start position:0%
+hooked up to DSH, the Deep Seek Harness.
+So,<00:00:39.200><c> I'm</c><00:00:39.280><c> actually</c><00:00:39.480><c> going</c><00:00:39.600><c> to</c><00:00:39.640><c> put</c><00:00:39.760><c> it</c><00:00:39.880><c> to</c><00:00:39.960><c> the</c>
+
+00:00:40.070 --> 00:00:40.080 align:start position:0%
+So, I'm actually going to put it to the
+ 
+
+00:00:40.080 --> 00:00:42.390 align:start position:0%
+So, I'm actually going to put it to the
+test<00:00:40.400><c> of</c><00:00:40.560><c> how</c><00:00:40.800><c> well</c><00:00:41.000><c> this</c><00:00:41.240><c> does</c><00:00:41.720><c> for</c><00:00:41.960><c> Agenty</c>
+
+00:00:42.390 --> 00:00:42.400 align:start position:0%
+test of how well this does for Agenty
+ 
+
+00:00:42.400 --> 00:00:44.030 align:start position:0%
+test of how well this does for Agenty
+coding.<00:00:43.200><c> The</c><00:00:43.280><c> other</c><00:00:43.440><c> thing</c><00:00:43.680><c> though</c><00:00:43.840><c> that's</c>
+
+00:00:44.030 --> 00:00:44.040 align:start position:0%
+coding. The other thing though that's
+ 
+
+00:00:44.040 --> 00:00:45.910 align:start position:0%
+coding. The other thing though that's
+really<00:00:44.240><c> interesting</c><00:00:44.680><c> about</c><00:00:44.920><c> this</c><00:00:45.160><c> release</c><00:00:45.800><c> is</c>
+
+00:00:45.910 --> 00:00:45.920 align:start position:0%
+really interesting about this release is
+ 
+
+00:00:45.920 --> 00:00:48.310 align:start position:0%
+really interesting about this release is
+that<00:00:46.040><c> they're</c><00:00:46.200><c> being</c><00:00:46.520><c> very</c><00:00:46.960><c> open</c><00:00:47.640><c> about</c><00:00:48.160><c> some</c>
+
+00:00:48.310 --> 00:00:48.320 align:start position:0%
+that they're being very open about some
+ 
+
+00:00:48.320 --> 00:00:50.750 align:start position:0%
+that they're being very open about some
+of<00:00:48.400><c> the</c><00:00:48.520><c> stats.</c><00:00:49.400><c> So,</c><00:00:49.560><c> the</c><00:00:49.680><c> whole</c><00:00:49.960><c> thing</c><00:00:50.320><c> cost</c>
+
+00:00:50.750 --> 00:00:50.760 align:start position:0%
+of the stats. So, the whole thing cost
+ 
+
+00:00:50.760 --> 00:00:52.870 align:start position:0%
+of the stats. So, the whole thing cost
+32<00:00:51.240><c> million</c><00:00:51.600><c> dollars,</c><00:00:52.320><c> and</c><00:00:52.440><c> they've</c><00:00:52.560><c> actually</c>
+
+00:00:52.870 --> 00:00:52.880 align:start position:0%
+32 million dollars, and they've actually
+ 
+
+00:00:52.880 --> 00:00:55.270 align:start position:0%
+32 million dollars, and they've actually
+told<00:00:53.280><c> us</c><00:00:53.480><c> how</c><00:00:53.800><c> they</c><00:00:54.000><c> actually</c><00:00:54.400><c> did</c><00:00:54.680><c> it.</c><00:00:55.040><c> Okay,</c>
+
+00:00:55.270 --> 00:00:55.280 align:start position:0%
+told us how they actually did it. Okay,
+ 
+
+00:00:55.280 --> 00:00:56.670 align:start position:0%
+told us how they actually did it. Okay,
+so<00:00:55.440><c> who</c><00:00:55.640><c> are</c><00:00:55.760><c> this</c><00:00:55.920><c> group</c><00:00:56.120><c> of</c><00:00:56.200><c> people</c><00:00:56.440><c> because</c>
+
+00:00:56.670 --> 00:00:56.680 align:start position:0%
+so who are this group of people because
+ 
+
+00:00:56.680 --> 00:00:58.830 align:start position:0%
+so who are this group of people because
+I<00:00:56.720><c> haven't</c><00:00:57.040><c> heard</c><00:00:57.280><c> of</c><00:00:57.400><c> them</c><00:00:57.560><c> before.</c><00:00:58.440><c> A</c><00:00:58.480><c> quick</c>
+
+00:00:58.830 --> 00:00:58.840 align:start position:0%
+I haven't heard of them before. A quick
+ 
+
+00:00:58.840 --> 00:01:02.030 align:start position:0%
+I haven't heard of them before. A quick
+note,<00:00:59.280><c> this</c><00:00:59.560><c> is</c><00:00:59.840><c> Recursive</c><00:01:00.880><c> with</c><00:01:01.120><c> an</c><00:01:01.320><c> I,</c><00:01:01.840><c> not</c>
+
+00:01:02.030 --> 00:01:02.040 align:start position:0%
+note, this is Recursive with an I, not
+ 
+
+00:01:02.040 --> 00:01:04.110 align:start position:0%
+note, this is Recursive with an I, not
+to<00:01:02.120><c> be</c><00:01:02.240><c> confused</c><00:01:02.720><c> with</c><00:01:03.000><c> Recursive,</c><00:01:03.800><c> Richard</c>
+
+00:01:04.110 --> 00:01:04.120 align:start position:0%
+to be confused with Recursive, Richard
+ 
+
+00:01:04.120 --> 00:01:05.830 align:start position:0%
+to be confused with Recursive, Richard
+Socher's<00:01:04.519><c> startup,</c><00:01:05.199><c> which</c><00:01:05.400><c> put</c><00:01:05.600><c> out</c><00:01:05.720><c> the</c>
+
+00:01:05.830 --> 00:01:05.840 align:start position:0%
+Socher's startup, which put out the
+ 
+
+00:01:05.840 --> 00:01:07.830 align:start position:0%
+Socher's startup, which put out the
+Flint<00:01:06.160><c> model</c><00:01:06.480><c> recently.</c><00:01:07.040><c> That's</c><00:01:07.320><c> a</c><00:01:07.400><c> totally</c>
+
+00:01:07.830 --> 00:01:07.840 align:start position:0%
+Flint model recently. That's a totally
+ 
+
+00:01:07.840 --> 00:01:10.270 align:start position:0%
+Flint model recently. That's a totally
+different<00:01:08.200><c> company.</c><00:01:09.240><c> So,</c><00:01:09.440><c> Recursive</c><00:01:10.040><c> is</c><00:01:10.200><c> a</c>
+
+00:01:10.270 --> 00:01:10.280 align:start position:0%
+different company. So, Recursive is a
+ 
+
+00:01:10.280 --> 00:01:12.270 align:start position:0%
+different company. So, Recursive is a
+fairly<00:01:10.600><c> new</c><00:01:10.840><c> lab,</c><00:01:11.240><c> and</c><00:01:11.320><c> their</c><00:01:11.440><c> main</c><00:01:11.800><c> business</c>
+
+00:01:12.270 --> 00:01:12.280 align:start position:0%
+fairly new lab, and their main business
+ 
+
+00:01:12.280 --> 00:01:14.470 align:start position:0%
+fairly new lab, and their main business
+isn't<00:01:12.640><c> language</c><00:01:13.040><c> models</c><00:01:13.360><c> as</c><00:01:13.560><c> all,</c><00:01:13.880><c> it's</c><00:01:14.120><c> chip</c>
+
+00:01:14.470 --> 00:01:14.480 align:start position:0%
+isn't language models as all, it's chip
+ 
+
+00:01:14.480 --> 00:01:17.070 align:start position:0%
+isn't language models as all, it's chip
+design.<00:01:15.440><c> The</c><00:01:15.520><c> founders</c><00:01:15.960><c> are</c><00:01:16.040><c> the</c><00:01:16.160><c> team</c><00:01:16.520><c> behind</c>
+
+00:01:17.070 --> 00:01:17.080 align:start position:0%
+design. The founders are the team behind
+ 
+
+00:01:17.080 --> 00:01:19.390 align:start position:0%
+design. The founders are the team behind
+Alpha<00:01:17.440><c> chip</c><00:01:17.840><c> at</c><00:01:18.000><c> Google,</c><00:01:18.680><c> the</c><00:01:18.760><c> reinforcement</c>
+
+00:01:19.390 --> 00:01:19.400 align:start position:0%
+Alpha chip at Google, the reinforcement
+ 
+
+00:01:19.400 --> 00:01:22.110 align:start position:0%
+Alpha chip at Google, the reinforcement
+learning<00:01:19.800><c> research</c><00:01:20.400><c> for</c><00:01:20.600><c> laying</c><00:01:21.040><c> out</c><00:01:21.280><c> chips.</c>
+
+00:01:22.110 --> 00:01:22.120 align:start position:0%
+learning research for laying out chips.
+ 
+
+00:01:22.120 --> 00:01:23.510 align:start position:0%
+learning research for laying out chips.
+And<00:01:22.280><c> the</c><00:01:22.360><c> pitch</c><00:01:22.600><c> for</c><00:01:22.720><c> that</c><00:01:22.920><c> company</c><00:01:23.240><c> is</c><00:01:23.360><c> sort</c>
+
+00:01:23.510 --> 00:01:23.520 align:start position:0%
+And the pitch for that company is sort
+ 
+
+00:01:23.520 --> 00:01:26.310 align:start position:0%
+And the pitch for that company is sort
+of<00:01:23.640><c> closing</c><00:01:24.120><c> the</c><00:01:24.240><c> loop.</c><00:01:24.680><c> Use</c><00:01:25.160><c> AI</c><00:01:25.640><c> to</c><00:01:25.800><c> design</c>
+
+00:01:26.310 --> 00:01:26.320 align:start position:0%
+of closing the loop. Use AI to design
+ 
+
+00:01:26.320 --> 00:01:28.830 align:start position:0%
+of closing the loop. Use AI to design
+better<00:01:26.560><c> chips,</c><00:01:27.360><c> use</c><00:01:27.640><c> better</c><00:01:27.920><c> chips</c><00:01:28.360><c> to</c><00:01:28.480><c> train</c>
+
+00:01:28.830 --> 00:01:28.840 align:start position:0%
+better chips, use better chips to train
+ 
+
+00:01:28.840 --> 00:01:30.950 align:start position:0%
+better chips, use better chips to train
+better<00:01:29.160><c> AI.</c><00:01:29.760><c> Certainly</c><00:01:30.320><c> a</c><00:01:30.400><c> story</c><00:01:30.800><c> we're</c>
+
+00:01:30.950 --> 00:01:30.960 align:start position:0%
+better AI. Certainly a story we're
+ 
+
+00:01:30.960 --> 00:01:32.990 align:start position:0%
+better AI. Certainly a story we're
+hearing<00:01:31.280><c> more</c><00:01:31.480><c> and</c><00:01:31.600><c> more</c><00:01:31.800><c> often</c><00:01:32.200><c> now.</c><00:01:32.760><c> So,</c><00:01:32.880><c> why</c>
+
+00:01:32.990 --> 00:01:33.000 align:start position:0%
+hearing more and more often now. So, why
+ 
+
+00:01:33.000 --> 00:01:35.110 align:start position:0%
+hearing more and more often now. So, why
+would<00:01:33.160><c> a</c><00:01:33.200><c> chip</c><00:01:33.480><c> design</c><00:01:33.920><c> company</c><00:01:34.400><c> pre-train</c><00:01:35.040><c> an</c>
+
+00:01:35.110 --> 00:01:35.120 align:start position:0%
+would a chip design company pre-train an
+ 
+
+00:01:35.120 --> 00:01:37.230 align:start position:0%
+would a chip design company pre-train an
+LLM<00:01:35.480><c> from</c><00:01:35.680><c> scratch?</c><00:01:36.600><c> Well,</c><00:01:36.760><c> the</c><00:01:36.880><c> answer</c><00:01:37.120><c> is</c>
+
+00:01:37.230 --> 00:01:37.240 align:start position:0%
+LLM from scratch? Well, the answer is
+ 
+
+00:01:37.240 --> 00:01:38.990 align:start position:0%
+LLM from scratch? Well, the answer is
+because<00:01:37.520><c> they</c><00:01:37.640><c> needed</c><00:01:38.000><c> one</c><00:01:38.240><c> to</c><00:01:38.400><c> power</c><00:01:38.800><c> their</c>
+
+00:01:38.990 --> 00:01:39.000 align:start position:0%
+because they needed one to power their
+ 
+
+00:01:39.000 --> 00:01:41.150 align:start position:0%
+because they needed one to power their
+chip<00:01:39.280><c> design</c><00:01:39.720><c> platform,</c><00:01:40.600><c> and</c><00:01:40.720><c> they</c><00:01:40.840><c> wanted</c>
+
+00:01:41.150 --> 00:01:41.160 align:start position:0%
+chip design platform, and they wanted
+ 
+
+00:01:41.160 --> 00:01:43.710 align:start position:0%
+chip design platform, and they wanted
+control<00:01:41.840><c> over</c><00:01:42.120><c> the</c><00:01:42.240><c> whole</c><00:01:42.520><c> stack,</c><00:01:43.160><c> the</c><00:01:43.240><c> model,</c>
+
+00:01:43.710 --> 00:01:43.720 align:start position:0%
+control over the whole stack, the model,
+ 
+
+00:01:43.720 --> 00:01:45.310 align:start position:0%
+control over the whole stack, the model,
+the<00:01:43.800><c> training</c><00:01:44.160><c> setup,</c><00:01:44.640><c> the</c><00:01:44.760><c> servings,</c><00:01:45.200><c> the</c>
+
+00:01:45.310 --> 00:01:45.320 align:start position:0%
+the training setup, the servings, the
+ 
+
+00:01:45.320 --> 00:01:47.270 align:start position:0%
+the training setup, the servings, the
+whole<00:01:45.720><c> works</c><00:01:46.080><c> there.</c><00:01:46.680><c> Now,</c><00:01:46.880><c> what</c><00:01:47.040><c> they've</c>
+
+00:01:47.270 --> 00:01:47.280 align:start position:0%
+whole works there. Now, what they've
+ 
+
+00:01:47.280 --> 00:01:49.470 align:start position:0%
+whole works there. Now, what they've
+released<00:01:47.720><c> is</c><00:01:47.840><c> a</c><00:01:47.920><c> general</c><00:01:48.360><c> purpose</c><00:01:48.840><c> version</c><00:01:49.320><c> of</c>
+
+00:01:49.470 --> 00:01:49.480 align:start position:0%
+released is a general purpose version of
+ 
+
+00:01:49.480 --> 00:01:51.630 align:start position:0%
+released is a general purpose version of
+the<00:01:49.600><c> model</c><00:01:50.040><c> that</c><00:01:50.360><c> runs</c><00:01:50.800><c> inside</c><00:01:51.400><c> that</c>
+
+00:01:51.630 --> 00:01:51.640 align:start position:0%
+the model that runs inside that
+ 
+
+00:01:51.640 --> 00:01:53.790 align:start position:0%
+the model that runs inside that
+platform.<00:01:52.360><c> Obviously,</c><00:01:52.680><c> their</c><00:01:52.920><c> fully</c><00:01:53.360><c> decked</c>
+
+00:01:53.790 --> 00:01:53.800 align:start position:0%
+platform. Obviously, their fully decked
+ 
+
+00:01:53.800 --> 00:01:56.110 align:start position:0%
+platform. Obviously, their fully decked
+out<00:01:54.120><c> AI</c><00:01:54.400><c> chip</c><00:01:54.720><c> making</c><00:01:55.120><c> version</c><00:01:55.640><c> is</c><00:01:55.800><c> staying</c>
+
+00:01:56.110 --> 00:01:56.120 align:start position:0%
+out AI chip making version is staying
+ 
+
+00:01:56.120 --> 00:01:58.270 align:start position:0%
+out AI chip making version is staying
+proprietary.<00:01:57.360><c> And</c><00:01:57.520><c> for</c><00:01:57.640><c> me,</c><00:01:57.840><c> I</c><00:01:57.880><c> don't</c><00:01:58.080><c> really</c>
+
+00:01:58.270 --> 00:01:58.280 align:start position:0%
+proprietary. And for me, I don't really
+ 
+
+00:01:58.280 --> 00:01:59.882 align:start position:0%
+proprietary. And for me, I don't really
+mind<00:01:58.680><c> about</c><00:01:58.920><c> that.</c><00:01:59.160><c> That</c><00:01:59.320><c> kind</c><00:01:59.532><c> of</c><00:01:59.612><c> makes</c>
+
+00:01:59.882 --> 00:01:59.892 align:start position:0%
+mind about that. That kind of makes
+ 
+
+00:01:59.892 --> 00:02:01.922 align:start position:0%
+mind about that. That kind of makes
+sense<00:02:00.292><c> with</c><00:02:00.492><c> what</c><00:02:00.692><c> their</c><00:02:00.852><c> company</c><00:02:01.292><c> is</c><00:02:01.492><c> focused</c>
+
+00:02:01.922 --> 00:02:01.932 align:start position:0%
+sense with what their company is focused
+ 
+
+00:02:01.932 --> 00:02:03.402 align:start position:0%
+sense with what their company is focused
+on.<00:02:02.452><c> And</c><00:02:02.572><c> it's</c><00:02:02.692><c> kind</c><00:02:02.852><c> of</c><00:02:02.932><c> cool</c><00:02:03.172><c> that</c><00:02:03.332><c> they</c>
+
+00:02:03.402 --> 00:02:03.412 align:start position:0%
+on. And it's kind of cool that they
+ 
+
+00:02:03.412 --> 00:02:05.002 align:start position:0%
+on. And it's kind of cool that they
+released<00:02:03.812><c> this</c><00:02:04.012><c> model</c><00:02:04.412><c> and</c><00:02:04.772><c> all</c><00:02:04.852><c> the</c>
+
+00:02:05.002 --> 00:02:05.012 align:start position:0%
+released this model and all the
+ 
+
+00:02:05.012 --> 00:02:07.202 align:start position:0%
+released this model and all the
+artifacts<00:02:05.452><c> that</c><00:02:05.572><c> they</c><00:02:05.732><c> actually</c><00:02:06.092><c> have.</c>
+
+00:02:07.202 --> 00:02:07.212 align:start position:0%
+artifacts that they actually have.
+ 
+
+00:02:07.212 --> 00:02:08.722 align:start position:0%
+artifacts that they actually have.
+So,<00:02:07.332><c> clearly</c><00:02:07.732><c> a</c><00:02:07.812><c> chip</c><00:02:08.052><c> design</c><00:02:08.372><c> company</c>
+
+00:02:08.722 --> 00:02:08.732 align:start position:0%
+So, clearly a chip design company
+ 
+
+00:02:08.732 --> 00:02:10.242 align:start position:0%
+So, clearly a chip design company
+putting<00:02:09.092><c> out</c><00:02:09.212><c> a</c><00:02:09.252><c> coding</c><00:02:09.612><c> model</c><00:02:09.892><c> isn't</c>
+
+00:02:10.242 --> 00:02:10.252 align:start position:0%
+putting out a coding model isn't
+ 
+
+00:02:10.252 --> 00:02:12.162 align:start position:0%
+putting out a coding model isn't
+something<00:02:10.572><c> that</c><00:02:10.732><c> we're</c><00:02:10.852><c> seeing</c><00:02:11.212><c> every</c><00:02:11.532><c> week.</c>
+
+00:02:12.162 --> 00:02:12.172 align:start position:0%
+something that we're seeing every week.
+ 
+
+00:02:12.172 --> 00:02:13.722 align:start position:0%
+something that we're seeing every week.
+But,<00:02:12.332><c> when</c><00:02:12.452><c> you</c><00:02:12.532><c> read</c><00:02:12.732><c> their</c><00:02:12.892><c> blog</c><00:02:13.212><c> post,</c><00:02:13.572><c> it's</c>
+
+00:02:13.722 --> 00:02:13.732 align:start position:0%
+But, when you read their blog post, it's
+ 
+
+00:02:13.732 --> 00:02:15.682 align:start position:0%
+But, when you read their blog post, it's
+one<00:02:13.892><c> of</c><00:02:13.932><c> the</c><00:02:14.012><c> more</c><00:02:14.212><c> detailed</c><00:02:14.772><c> write-ups</c><00:02:15.492><c> of</c>
+
+00:02:15.682 --> 00:02:15.692 align:start position:0%
+one of the more detailed write-ups of
+ 
+
+00:02:15.692 --> 00:02:17.362 align:start position:0%
+one of the more detailed write-ups of
+how<00:02:15.932><c> a</c><00:02:16.012><c> model</c><00:02:16.292><c> was</c><00:02:16.412><c> actually</c><00:02:16.732><c> trained</c><00:02:17.252><c> that</c>
+
+00:02:17.362 --> 00:02:17.372 align:start position:0%
+how a model was actually trained that
+ 
+
+00:02:17.372 --> 00:02:19.642 align:start position:0%
+how a model was actually trained that
+we've<00:02:17.572><c> seen</c><00:02:17.972><c> from</c><00:02:18.292><c> any</c><00:02:18.612><c> lab</c><00:02:19.012><c> in</c><00:02:19.212><c> quite</c><00:02:19.572><c> a</c>
+
+00:02:19.642 --> 00:02:19.652 align:start position:0%
+we've seen from any lab in quite a
+ 
+
+00:02:19.652 --> 00:02:21.722 align:start position:0%
+we've seen from any lab in quite a
+while.<00:02:20.372><c> And</c><00:02:20.492><c> that's</c><00:02:20.652><c> a</c><00:02:20.732><c> big</c><00:02:20.972><c> part</c><00:02:21.252><c> of</c><00:02:21.372><c> why</c><00:02:21.652><c> I</c>
+
+00:02:21.722 --> 00:02:21.732 align:start position:0%
+while. And that's a big part of why I
+ 
+
+00:02:21.732 --> 00:02:23.482 align:start position:0%
+while. And that's a big part of why I
+wanted<00:02:22.012><c> to</c><00:02:22.092><c> make</c><00:02:22.292><c> this</c><00:02:22.492><c> video.</c><00:02:23.172><c> All</c><00:02:23.252><c> right,</c><00:02:23.412><c> so</c>
+
+00:02:23.482 --> 00:02:23.492 align:start position:0%
+wanted to make this video. All right, so
+ 
+
+00:02:23.492 --> 00:02:24.842 align:start position:0%
+wanted to make this video. All right, so
+let's<00:02:23.652><c> look</c><00:02:23.772><c> at</c><00:02:23.892><c> what</c><00:02:24.052><c> actually</c><00:02:24.332><c> came</c><00:02:24.652><c> out.</c>
+
+00:02:24.842 --> 00:02:24.852 align:start position:0%
+let's look at what actually came out.
+ 
+
+00:02:24.852 --> 00:02:28.602 align:start position:0%
+let's look at what actually came out.
+So,<00:02:25.012><c> the</c><00:02:25.172><c> model</c><00:02:25.652><c> is</c><00:02:25.932><c> Ripple</c><00:02:26.452><c> 65B</c><00:02:27.572><c> Preview.</c>
+
+00:02:28.602 --> 00:02:28.612 align:start position:0%
+So, the model is Ripple 65B Preview.
+ 
+
+00:02:28.612 --> 00:02:30.842 align:start position:0%
+So, the model is Ripple 65B Preview.
+It's<00:02:28.852><c> a</c><00:02:28.892><c> 65</c><00:02:29.372><c> billion</c><00:02:29.652><c> parameter</c><00:02:30.172><c> dense</c><00:02:30.532><c> model,</c>
+
+00:02:30.842 --> 00:02:30.852 align:start position:0%
+It's a 65 billion parameter dense model,
+ 
+
+00:02:30.852 --> 00:02:33.082 align:start position:0%
+It's a 65 billion parameter dense model,
+so<00:02:31.012><c> not</c><00:02:31.292><c> a</c><00:02:31.332><c> mixture</c><00:02:31.732><c> of</c><00:02:31.892><c> experts.</c><00:02:32.892><c> It's</c>
+
+00:02:33.082 --> 00:02:33.092 align:start position:0%
+so not a mixture of experts. It's
+ 
+
+00:02:33.092 --> 00:02:36.162 align:start position:0%
+so not a mixture of experts. It's
+pre-trained<00:02:33.772><c> on</c><00:02:33.932><c> 12</c><00:02:34.412><c> trillion</c><00:02:34.852><c> tokens</c><00:02:35.932><c> with</c>
+
+00:02:36.162 --> 00:02:36.172 align:start position:0%
+pre-trained on 12 trillion tokens with
+ 
+
+00:02:36.172 --> 00:02:38.242 align:start position:0%
+pre-trained on 12 trillion tokens with
+support<00:02:36.692><c> for</c><00:02:36.852><c> up</c><00:02:37.012><c> to</c><00:02:37.132><c> a</c><00:02:37.172><c> million</c><00:02:37.572><c> tokens</c><00:02:38.012><c> of</c>
+
+00:02:38.242 --> 00:02:38.252 align:start position:0%
+support for up to a million tokens of
+ 
+
+00:02:38.252 --> 00:02:40.162 align:start position:0%
+support for up to a million tokens of
+context.<00:02:39.132><c> And</c><00:02:39.292><c> already</c><00:02:39.692><c> there,</c><00:02:39.892><c> there</c><00:02:40.092><c> are</c><00:02:40.132><c> a</c>
+
+00:02:40.162 --> 00:02:40.172 align:start position:0%
+context. And already there, there are a
+ 
+
+00:02:40.172 --> 00:02:41.282 align:start position:0%
+context. And already there, there are a
+number<00:02:40.452><c> of</c><00:02:40.532><c> things</c><00:02:40.772><c> that</c><00:02:40.892><c> are</c><00:02:40.972><c> really</c>
+
+00:02:41.282 --> 00:02:41.292 align:start position:0%
+number of things that are really
+ 
+
+00:02:41.292 --> 00:02:44.002 align:start position:0%
+number of things that are really
+interesting.<00:02:42.172><c> While</c><00:02:42.372><c> 12</c><00:02:42.812><c> trillion</c><00:02:43.212><c> tokens</c><00:02:43.812><c> is</c>
+
+00:02:44.002 --> 00:02:44.012 align:start position:0%
+interesting. While 12 trillion tokens is
+ 
+
+00:02:44.012 --> 00:02:46.602 align:start position:0%
+interesting. While 12 trillion tokens is
+huge<00:02:44.572><c> by</c><00:02:44.892><c> any</c><00:02:45.212><c> sort</c><00:02:45.412><c> of</c><00:02:45.532><c> standard,</c><00:02:46.452><c> it's</c>
+
+00:02:46.602 --> 00:02:46.612 align:start position:0%
+huge by any sort of standard, it's
+ 
+
+00:02:46.612 --> 00:02:48.642 align:start position:0%
+huge by any sort of standard, it's
+certainly<00:02:46.972><c> a</c><00:02:47.052><c> lot</c><00:02:47.492><c> less</c><00:02:48.172><c> than</c><00:02:48.332><c> what</c><00:02:48.492><c> we're</c>
+
+00:02:48.642 --> 00:02:48.652 align:start position:0%
+certainly a lot less than what we're
+ 
+
+00:02:48.652 --> 00:02:50.642 align:start position:0%
+certainly a lot less than what we're
+seeing<00:02:49.052><c> a</c><00:02:49.132><c> lot</c><00:02:49.292><c> of</c><00:02:49.492><c> other</c><00:02:49.692><c> models</c><00:02:50.252><c> actually</c>
+
+00:02:50.642 --> 00:02:50.652 align:start position:0%
+seeing a lot of other models actually
+ 
+
+00:02:50.652 --> 00:02:52.562 align:start position:0%
+seeing a lot of other models actually
+being<00:02:50.852><c> trained</c><00:02:51.252><c> on.</c><00:02:51.812><c> They've</c><00:02:51.972><c> also</c><00:02:52.212><c> released</c>
+
+00:02:52.562 --> 00:02:52.572 align:start position:0%
+being trained on. They've also released
+ 
+
+00:02:52.572 --> 00:02:54.042 align:start position:0%
+being trained on. They've also released
+the<00:02:52.652><c> instruction</c><00:02:53.212><c> tune</c><00:02:53.452><c> model,</c><00:02:53.732><c> which</c><00:02:53.892><c> is</c>
+
+00:02:54.042 --> 00:02:54.052 align:start position:0%
+the instruction tune model, which is
+ 
+
+00:02:54.052 --> 00:02:56.362 align:start position:0%
+the instruction tune model, which is
+what<00:02:54.212><c> I'm</c><00:02:54.332><c> going</c><00:02:54.452><c> to</c><00:02:54.532><c> be</c><00:02:54.612><c> testing</c><00:02:55.052><c> with</c><00:02:55.252><c> DSH.</c>
+
+00:02:56.362 --> 00:02:56.372 align:start position:0%
+what I'm going to be testing with DSH.
+ 
+
+00:02:56.372 --> 00:02:58.322 align:start position:0%
+what I'm going to be testing with DSH.
+They've<00:02:56.492><c> released</c><00:02:56.772><c> that</c><00:02:57.092><c> in</c><00:02:57.332><c> a</c><00:02:57.492><c> BFloat16</c>
+
+00:02:58.322 --> 00:02:58.332 align:start position:0%
+They've released that in a BFloat16
+ 
+
+00:02:58.332 --> 00:03:01.482 align:start position:0%
+They've released that in a BFloat16
+version,<00:02:59.052><c> an</c><00:02:59.212><c> NBF4</c><00:03:00.212><c> version,</c><00:03:00.932><c> and</c><00:03:01.092><c> a</c><00:03:01.132><c> base</c>
+
+00:03:01.482 --> 00:03:01.492 align:start position:0%
+version, an NBF4 version, and a base
+ 
+
+00:03:01.492 --> 00:03:03.442 align:start position:0%
+version, an NBF4 version, and a base
+model<00:03:01.852><c> as</c><00:03:02.052><c> well</c><00:03:02.412><c> if</c><00:03:02.572><c> you</c><00:03:02.692><c> wanted</c><00:03:02.972><c> to</c><00:03:03.052><c> do</c><00:03:03.212><c> your</c>
+
+00:03:03.442 --> 00:03:03.452 align:start position:0%
+model as well if you wanted to do your
+ 
+
+00:03:03.452 --> 00:03:06.042 align:start position:0%
+model as well if you wanted to do your
+own<00:03:03.692><c> sort</c><00:03:03.892><c> of</c><00:03:04.012><c> fine-tuning</c><00:03:04.852><c> from</c><00:03:05.132><c> scratch.</c>
+
+00:03:06.042 --> 00:03:06.052 align:start position:0%
+own sort of fine-tuning from scratch.
+ 
+
+00:03:06.052 --> 00:03:07.722 align:start position:0%
+own sort of fine-tuning from scratch.
+And<00:03:06.172><c> I</c><00:03:06.212><c> got</c><00:03:06.332><c> to</c><00:03:06.412><c> say</c><00:03:06.572><c> that</c><00:03:06.812><c> that's</c><00:03:07.012><c> pretty</c><00:03:07.252><c> nice</c>
+
+00:03:07.722 --> 00:03:07.732 align:start position:0%
+And I got to say that that's pretty nice
+ 
+
+00:03:07.732 --> 00:03:09.482 align:start position:0%
+And I got to say that that's pretty nice
+because<00:03:07.892><c> a</c><00:03:07.932><c> lot</c><00:03:08.092><c> of</c><00:03:08.172><c> the</c><00:03:08.252><c> labs</c><00:03:08.492><c> are</c><00:03:08.572><c> no</c><00:03:08.772><c> longer</c>
+
+00:03:09.482 --> 00:03:09.492 align:start position:0%
+because a lot of the labs are no longer
+ 
+
+00:03:09.492 --> 00:03:11.442 align:start position:0%
+because a lot of the labs are no longer
+giving<00:03:09.892><c> you</c><00:03:10.012><c> the</c><00:03:10.132><c> base</c><00:03:10.452><c> model.</c><00:03:11.132><c> And</c><00:03:11.252><c> if</c><00:03:11.332><c> you</c>
+
+00:03:11.442 --> 00:03:11.452 align:start position:0%
+giving you the base model. And if you
+ 
+
+00:03:11.452 --> 00:03:12.842 align:start position:0%
+giving you the base model. And if you
+want<00:03:11.692><c> to</c><00:03:11.732><c> do</c><00:03:11.892><c> your</c><00:03:12.052><c> own</c><00:03:12.172><c> post-training,</c>
+
+00:03:12.842 --> 00:03:12.852 align:start position:0%
+want to do your own post-training,
+ 
+
+00:03:12.852 --> 00:03:14.482 align:start position:0%
+want to do your own post-training,
+that's<00:03:13.172><c> really</c><00:03:13.532><c> what</c><00:03:13.772><c> you</c><00:03:13.852><c> kind</c><00:03:14.052><c> of</c><00:03:14.172><c> want</c>
+
+00:03:14.482 --> 00:03:14.492 align:start position:0%
+that's really what you kind of want
+ 
+
+00:03:14.492 --> 00:03:16.722 align:start position:0%
+that's really what you kind of want
+there.<00:03:15.132><c> All</c><00:03:15.212><c> right,</c><00:03:15.452><c> another</c><00:03:15.772><c> cool</c><00:03:15.972><c> thing</c><00:03:16.572><c> is</c>
+
+00:03:16.722 --> 00:03:16.732 align:start position:0%
+there. All right, another cool thing is
+ 
+
+00:03:16.732 --> 00:03:18.562 align:start position:0%
+there. All right, another cool thing is
+it's<00:03:16.892><c> Apache</c><00:03:17.332><c> 2.0.</c><00:03:17.972><c> You</c><00:03:18.132><c> can</c><00:03:18.292><c> use</c><00:03:18.492><c> it</c>
+
+00:03:18.562 --> 00:03:18.572 align:start position:0%
+it's Apache 2.0. You can use it
+ 
+
+00:03:18.572 --> 00:03:20.242 align:start position:0%
+it's Apache 2.0. You can use it
+commercially.<00:03:19.332><c> You</c><00:03:19.452><c> can</c><00:03:19.652><c> fine-tune</c><00:03:20.132><c> it.</c><00:03:20.212><c> You</c>
+
+00:03:20.242 --> 00:03:20.252 align:start position:0%
+commercially. You can fine-tune it. You
+ 
+
+00:03:20.252 --> 00:03:21.922 align:start position:0%
+commercially. You can fine-tune it. You
+can<00:03:20.412><c> pretty</c><00:03:20.652><c> much</c><00:03:20.892><c> do</c><00:03:21.132><c> whatever</c><00:03:21.452><c> you</c><00:03:21.612><c> want</c>
+
+00:03:21.922 --> 00:03:21.932 align:start position:0%
+can pretty much do whatever you want
+ 
+
+00:03:21.932 --> 00:03:24.202 align:start position:0%
+can pretty much do whatever you want
+with<00:03:22.132><c> this</c><00:03:22.652><c> with</c><00:03:22.812><c> no</c><00:03:22.972><c> custom</c><00:03:23.372><c> license</c><00:03:23.852><c> full</c><00:03:24.092><c> of</c>
+
+00:03:24.202 --> 00:03:24.212 align:start position:0%
+with this with no custom license full of
+ 
+
+00:03:24.212 --> 00:03:26.042 align:start position:0%
+with this with no custom license full of
+weird<00:03:24.492><c> restrictions</c><00:03:25.132><c> in</c><00:03:25.292><c> there.</c><00:03:25.852><c> If</c><00:03:25.972><c> you</c>
+
+00:03:26.042 --> 00:03:26.052 align:start position:0%
+weird restrictions in there. If you
+ 
+
+00:03:26.052 --> 00:03:27.082 align:start position:0%
+weird restrictions in there. If you
+don't<00:03:26.172><c> want</c><00:03:26.292><c> to</c><00:03:26.332><c> run</c><00:03:26.492><c> it</c><00:03:26.572><c> yourself,</c><00:03:26.932><c> it's</c>
+
+00:03:27.082 --> 00:03:27.092 align:start position:0%
+don't want to run it yourself, it's
+ 
+
+00:03:27.092 --> 00:03:28.202 align:start position:0%
+don't want to run it yourself, it's
+going<00:03:27.212><c> to</c><00:03:27.252><c> be</c><00:03:27.372><c> on</c><00:03:27.492><c> a</c><00:03:27.572><c> bunch</c><00:03:27.812><c> of</c><00:03:27.892><c> different</c>
+
+00:03:28.202 --> 00:03:28.212 align:start position:0%
+going to be on a bunch of different
+ 
+
+00:03:28.212 --> 00:03:31.242 align:start position:0%
+going to be on a bunch of different
+clouds<00:03:28.892><c> including</c><00:03:29.252><c> Together,</c><00:03:29.932><c> OpenRouter,</c>
+
+00:03:31.242 --> 00:03:31.252 align:start position:0%
+clouds including Together, OpenRouter,
+ 
+
+00:03:31.252 --> 00:03:33.522 align:start position:0%
+clouds including Together, OpenRouter,
+and<00:03:31.332><c> I</c><00:03:31.372><c> think</c><00:03:31.532><c> Fireworks</c><00:03:32.092><c> AI</c><00:03:32.372><c> is</c><00:03:32.492><c> also</c><00:03:32.772><c> coming.</c>
+
+00:03:33.522 --> 00:03:33.532 align:start position:0%
+and I think Fireworks AI is also coming.
+ 
+
+00:03:33.532 --> 00:03:35.762 align:start position:0%
+and I think Fireworks AI is also coming.
+Okay,<00:03:33.852><c> so</c><00:03:34.092><c> back</c><00:03:34.412><c> to</c><00:03:34.532><c> the</c><00:03:34.652><c> headline</c><00:03:35.212><c> numbers.</c>
+
+00:03:35.762 --> 00:03:35.772 align:start position:0%
+Okay, so back to the headline numbers.
+ 
+
+00:03:35.772 --> 00:03:38.522 align:start position:0%
+Okay, so back to the headline numbers.
+Well,<00:03:36.332><c> on</c><00:03:36.492><c> Terminal</c><00:03:36.852><c> Bench</c><00:03:37.172><c> 2.1,</c><00:03:38.292><c> they're</c>
+
+00:03:38.522 --> 00:03:38.532 align:start position:0%
+Well, on Terminal Bench 2.1, they're
+ 
+
+00:03:38.532 --> 00:03:41.042 align:start position:0%
+Well, on Terminal Bench 2.1, they're
+reporting<00:03:39.172><c> 80.52.</c>
+
+00:03:41.042 --> 00:03:41.052 align:start position:0%
+reporting 80.52.
+ 
+
+00:03:41.052 --> 00:03:43.882 align:start position:0%
+reporting 80.52.
+Reflections<00:03:41.932><c> Beam</c><00:03:42.292><c> model,</c><00:03:42.612><c> which</c><00:03:42.772><c> is</c><00:03:42.892><c> a</c><00:03:42.972><c> 500</c>
+
+00:03:43.882 --> 00:03:43.892 align:start position:0%
+Reflections Beam model, which is a 500
+ 
+
+00:03:43.892 --> 00:03:47.602 align:start position:0%
+Reflections Beam model, which is a 500
+billion<00:03:44.252><c> parameter</c><00:03:44.772><c> model,</c><00:03:45.452><c> scored</c><00:03:46.132><c> 80.1.</c>
+
+00:03:47.602 --> 00:03:47.612 align:start position:0%
+billion parameter model, scored 80.1.
+ 
+
+00:03:47.612 --> 00:03:49.762 align:start position:0%
+billion parameter model, scored 80.1.
+The<00:03:47.692><c> Meta</c><00:03:47.932><c> Muse</c><00:03:48.212><c> Spark</c><00:03:48.772><c> Open</c><00:03:49.132><c> model,</c><00:03:49.452><c> which</c><00:03:49.692><c> I</c>
+
+00:03:49.762 --> 00:03:49.772 align:start position:0%
+The Meta Muse Spark Open model, which I
+ 
+
+00:03:49.772 --> 00:03:52.842 align:start position:0%
+The Meta Muse Spark Open model, which I
+did<00:03:49.932><c> a</c><00:03:50.012><c> whole</c><00:03:50.252><c> video</c><00:03:50.652><c> about,</c><00:03:51.412><c> that's</c><00:03:51.772><c> 816</c>
+
+00:03:52.842 --> 00:03:52.852 align:start position:0%
+did a whole video about, that's 816
+ 
+
+00:03:52.852 --> 00:03:54.602 align:start position:0%
+did a whole video about, that's 816
+billion<00:03:53.092><c> parameters</c><00:03:53.692><c> and</c><00:03:53.812><c> that</c><00:03:54.012><c> only</c><00:03:54.252><c> scored</c>
+
+00:03:54.602 --> 00:03:54.612 align:start position:0%
+billion parameters and that only scored
+ 
+
+00:03:54.612 --> 00:03:56.282 align:start position:0%
+billion parameters and that only scored
+76.4.
+
+00:03:56.282 --> 00:03:56.292 align:start position:0%
+76.4.
+ 
+
+00:03:56.292 --> 00:03:57.562 align:start position:0%
+76.4.
+And<00:03:56.412><c> there</c><00:03:56.492><c> are</c><00:03:56.572><c> a</c><00:03:56.612><c> couple</c><00:03:56.852><c> of</c><00:03:56.972><c> others</c><00:03:57.252><c> further</c>
+
+00:03:57.562 --> 00:03:57.572 align:start position:0%
+And there are a couple of others further
+ 
+
+00:03:57.572 --> 00:03:59.282 align:start position:0%
+And there are a couple of others further
+down<00:03:57.812><c> on</c><00:03:57.932><c> that</c><00:03:58.132><c> link</c><00:03:58.492><c> that</c><00:03:58.612><c> come</c><00:03:58.932><c> from</c><00:03:59.092><c> other</c>
+
+00:03:59.282 --> 00:03:59.292 align:start position:0%
+down on that link that come from other
+ 
+
+00:03:59.292 --> 00:04:01.722 align:start position:0%
+down on that link that come from other
+labs<00:03:59.612><c> and</c><00:03:59.772><c> are</c><00:03:59.852><c> huge</c><00:04:00.292><c> models</c><00:04:01.012><c> but</c><00:04:01.172><c> are</c><00:04:01.252><c> scoring</c>
+
+00:04:01.722 --> 00:04:01.732 align:start position:0%
+labs and are huge models but are scoring
+ 
+
+00:04:01.732 --> 00:04:04.844 align:start position:0%
+labs and are huge models but are scoring
+less<00:04:02.052><c> than</c><00:04:02.254><c> this.</c><00:04:03.014><c> So,</c><00:04:03.174><c> a</c><00:04:03.214><c> 65B</c><00:04:03.974><c> model</c><00:04:04.414><c> edging</c>
+
+00:04:04.844 --> 00:04:04.854 align:start position:0%
+less than this. So, a 65B model edging
+ 
+
+00:04:04.854 --> 00:04:06.884 align:start position:0%
+less than this. So, a 65B model edging
+out<00:04:04.974><c> a</c><00:04:05.054><c> 500B</c><00:04:05.774><c> model,</c><00:04:06.174><c> that's</c><00:04:06.414><c> going</c><00:04:06.534><c> to</c><00:04:06.614><c> get</c><00:04:06.774><c> my</c>
+
+00:04:06.884 --> 00:04:06.894 align:start position:0%
+out a 500B model, that's going to get my
+ 
+
+00:04:06.894 --> 00:04:09.084 align:start position:0%
+out a 500B model, that's going to get my
+attention<00:04:07.494><c> pretty</c><00:04:07.734><c> much</c><00:04:08.334><c> every</c><00:04:08.654><c> day</c><00:04:08.894><c> of</c><00:04:08.974><c> the</c>
+
+00:04:09.084 --> 00:04:09.094 align:start position:0%
+attention pretty much every day of the
+ 
+
+00:04:09.094 --> 00:04:10.884 align:start position:0%
+attention pretty much every day of the
+week.<00:04:09.814><c> But,</c><00:04:09.974><c> here's</c><00:04:10.174><c> the</c><00:04:10.294><c> thing,</c><00:04:10.694><c> and</c><00:04:10.814><c> you</c>
+
+00:04:10.884 --> 00:04:10.894 align:start position:0%
+week. But, here's the thing, and you
+ 
+
+00:04:10.894 --> 00:04:12.604 align:start position:0%
+week. But, here's the thing, and you
+have<00:04:11.014><c> to</c><00:04:11.134><c> read</c><00:04:11.294><c> the</c><00:04:11.374><c> claim</c><00:04:11.654><c> carefully.</c><00:04:12.414><c> It's</c><00:04:12.574><c> a</c>
+
+00:04:12.604 --> 00:04:12.614 align:start position:0%
+have to read the claim carefully. It's a
+ 
+
+00:04:12.614 --> 00:04:14.884 align:start position:0%
+have to read the claim carefully. It's a
+US<00:04:13.014><c> open</c><00:04:13.374><c> weight</c><00:04:13.654><c> state-of-the-art.</c><00:04:14.774><c> And</c>
+
+00:04:14.884 --> 00:04:14.894 align:start position:0%
+US open weight state-of-the-art. And
+ 
+
+00:04:14.894 --> 00:04:16.564 align:start position:0%
+US open weight state-of-the-art. And
+that<00:04:15.014><c> qualifier</c><00:04:15.574><c> there</c><00:04:15.854><c> is</c><00:04:15.974><c> doing</c><00:04:16.214><c> a</c><00:04:16.254><c> lot</c><00:04:16.454><c> of</c>
+
+00:04:16.564 --> 00:04:16.574 align:start position:0%
+that qualifier there is doing a lot of
+ 
+
+00:04:16.574 --> 00:04:18.564 align:start position:0%
+that qualifier there is doing a lot of
+work.<00:04:17.414><c> But,</c><00:04:17.534><c> before</c><00:04:17.814><c> I</c><00:04:17.894><c> get</c><00:04:18.054><c> into</c><00:04:18.254><c> that,</c><00:04:18.454><c> one</c>
+
+00:04:18.564 --> 00:04:18.574 align:start position:0%
+work. But, before I get into that, one
+ 
+
+00:04:18.574 --> 00:04:20.124 align:start position:0%
+work. But, before I get into that, one
+of<00:04:18.654><c> the</c><00:04:18.694><c> things</c><00:04:18.934><c> I</c><00:04:18.974><c> want</c><00:04:19.134><c> to</c><00:04:19.254><c> ask</c><00:04:19.494><c> from</c><00:04:19.694><c> you</c><00:04:19.894><c> is</c>
+
+00:04:20.124 --> 00:04:20.134 align:start position:0%
+of the things I want to ask from you is
+ 
+
+00:04:20.134 --> 00:04:21.564 align:start position:0%
+of the things I want to ask from you is
+that<00:04:20.414><c> my</c><00:04:20.574><c> editors</c><00:04:20.894><c> pointed</c><00:04:21.214><c> out</c><00:04:21.374><c> that</c><00:04:21.494><c> the</c>
+
+00:04:21.564 --> 00:04:21.574 align:start position:0%
+that my editors pointed out that the
+ 
+
+00:04:21.574 --> 00:04:23.604 align:start position:0%
+that my editors pointed out that the
+majority<00:04:22.054><c> of</c><00:04:22.174><c> people</c><00:04:22.454><c> watching</c><00:04:22.814><c> our</c><00:04:22.934><c> videos</c>
+
+00:04:23.604 --> 00:04:23.614 align:start position:0%
+majority of people watching our videos
+ 
+
+00:04:23.614 --> 00:04:25.964 align:start position:0%
+majority of people watching our videos
+are<00:04:23.774><c> not</c><00:04:24.134><c> subscribed.</c><00:04:25.294><c> And</c><00:04:25.414><c> nowadays</c><00:04:25.814><c> with</c>
+
+00:04:25.964 --> 00:04:25.974 align:start position:0%
+are not subscribed. And nowadays with
+ 
+
+00:04:25.974 --> 00:04:27.564 align:start position:0%
+are not subscribed. And nowadays with
+YouTube's<00:04:26.374><c> algorithm,</c><00:04:27.094><c> it</c><00:04:27.254><c> really</c><00:04:27.454><c> is</c>
+
+00:04:27.564 --> 00:04:27.574 align:start position:0%
+YouTube's algorithm, it really is
+ 
+
+00:04:27.574 --> 00:04:29.284 align:start position:0%
+YouTube's algorithm, it really is
+basically<00:04:28.054><c> a</c><00:04:28.134><c> game</c><00:04:28.374><c> of</c><00:04:28.494><c> luck</c><00:04:28.854><c> if</c><00:04:29.054><c> you're</c><00:04:29.174><c> going</c>
+
+00:04:29.284 --> 00:04:29.294 align:start position:0%
+basically a game of luck if you're going
+ 
+
+00:04:29.294 --> 00:04:31.044 align:start position:0%
+basically a game of luck if you're going
+to<00:04:29.374><c> see</c><00:04:29.574><c> the</c><00:04:29.694><c> next</c><00:04:30.134><c> videos</c><00:04:30.254><c> we</c><00:04:30.374><c> make</c><00:04:30.694><c> if</c><00:04:30.934><c> you're</c>
+
+00:04:31.044 --> 00:04:31.054 align:start position:0%
+to see the next videos we make if you're
+ 
+
+00:04:31.054 --> 00:04:32.964 align:start position:0%
+to see the next videos we make if you're
+not<00:04:31.254><c> already</c><00:04:31.494><c> subscribed</c><00:04:32.014><c> to</c><00:04:32.094><c> the</c><00:04:32.214><c> channel.</c>
+
+00:04:32.964 --> 00:04:32.974 align:start position:0%
+not already subscribed to the channel.
+ 
+
+00:04:32.974 --> 00:04:34.564 align:start position:0%
+not already subscribed to the channel.
+So,<00:04:33.134><c> as</c><00:04:33.254><c> much</c><00:04:33.494><c> as</c><00:04:33.614><c> I</c><00:04:33.654><c> hate</c><00:04:33.894><c> to</c><00:04:33.974><c> do</c><00:04:34.094><c> the</c><00:04:34.174><c> YouTube</c>
+
+00:04:34.564 --> 00:04:34.574 align:start position:0%
+So, as much as I hate to do the YouTube
+ 
+
+00:04:34.574 --> 00:04:36.484 align:start position:0%
+So, as much as I hate to do the YouTube
+thing,<00:04:34.814><c> if</c><00:04:34.934><c> you</c><00:04:35.014><c> find</c><00:04:35.254><c> the</c><00:04:35.334><c> videos</c><00:04:35.774><c> useful,</c>
+
+00:04:36.484 --> 00:04:36.494 align:start position:0%
+thing, if you find the videos useful,
+ 
+
+00:04:36.494 --> 00:04:38.484 align:start position:0%
+thing, if you find the videos useful,
+please<00:04:36.774><c> click</c><00:04:37.014><c> like</c><00:04:37.254><c> and</c><00:04:37.374><c> subscribe</c><00:04:38.214><c> so</c><00:04:38.374><c> the</c>
+
+00:04:38.484 --> 00:04:38.494 align:start position:0%
+please click like and subscribe so the
+ 
+
+00:04:38.494 --> 00:04:40.284 align:start position:0%
+please click like and subscribe so the
+videos<00:04:38.894><c> actually</c><00:04:39.254><c> get</c><00:04:39.454><c> in</c><00:04:39.574><c> front</c><00:04:39.894><c> of</c><00:04:40.014><c> a</c><00:04:40.054><c> lot</c>
+
+00:04:40.284 --> 00:04:40.294 align:start position:0%
+videos actually get in front of a lot
+ 
+
+00:04:40.294 --> 00:04:41.964 align:start position:0%
+videos actually get in front of a lot
+more<00:04:40.454><c> people,</c><00:04:40.934><c> and</c><00:04:41.094><c> that</c><00:04:41.214><c> hopefully</c><00:04:41.574><c> you</c><00:04:41.774><c> see</c>
+
+00:04:41.964 --> 00:04:41.974 align:start position:0%
+more people, and that hopefully you see
+ 
+
+00:04:41.974 --> 00:04:43.724 align:start position:0%
+more people, and that hopefully you see
+them<00:04:42.134><c> as</c><00:04:42.294><c> they</c><00:04:42.454><c> come</c><00:04:42.734><c> out.</c><00:04:43.254><c> All</c><00:04:43.334><c> right,</c><00:04:43.534><c> so</c>
+
+00:04:43.724 --> 00:04:43.734 align:start position:0%
+them as they come out. All right, so
+ 
+
+00:04:43.734 --> 00:04:45.604 align:start position:0%
+them as they come out. All right, so
+back<00:04:43.974><c> to</c><00:04:44.054><c> that</c><00:04:44.254><c> qualifier.</c><00:04:44.814><c> So,</c><00:04:45.014><c> let's</c><00:04:45.294><c> put</c><00:04:45.494><c> it</c>
+
+00:04:45.604 --> 00:04:45.614 align:start position:0%
+back to that qualifier. So, let's put it
+ 
+
+00:04:45.614 --> 00:04:47.404 align:start position:0%
+back to that qualifier. So, let's put it
+in<00:04:45.774><c> perspective.</c><00:04:46.494><c> If</c><00:04:46.734><c> you</c><00:04:46.934><c> read</c><00:04:47.294><c> the</c>
+
+00:04:47.404 --> 00:04:47.414 align:start position:0%
+in perspective. If you read the
+ 
+
+00:04:47.414 --> 00:04:49.204 align:start position:0%
+in perspective. If you read the
+announcement,<00:04:48.454><c> you</c><00:04:48.614><c> think</c><00:04:48.854><c> that</c><00:04:48.974><c> this</c><00:04:49.094><c> is</c>
+
+00:04:49.204 --> 00:04:49.214 align:start position:0%
+announcement, you think that this is
+ 
+
+00:04:49.214 --> 00:04:51.524 align:start position:0%
+announcement, you think that this is
+almost<00:04:49.654><c> the</c><00:04:49.734><c> best</c><00:04:50.094><c> open</c><00:04:50.494><c> coding</c><00:04:50.934><c> model</c><00:04:51.294><c> out</c>
+
+00:04:51.524 --> 00:04:51.534 align:start position:0%
+almost the best open coding model out
+ 
+
+00:04:51.534 --> 00:04:53.204 align:start position:0%
+almost the best open coding model out
+there,<00:04:51.814><c> and</c><00:04:51.934><c> it's</c><00:04:52.134><c> not,</c><00:04:52.614><c> right?</c><00:04:52.934><c> If</c><00:04:53.054><c> you</c><00:04:53.094><c> look</c>
+
+00:04:53.204 --> 00:04:53.214 align:start position:0%
+there, and it's not, right? If you look
+ 
+
+00:04:53.214 --> 00:04:54.804 align:start position:0%
+there, and it's not, right? If you look
+at<00:04:53.294><c> the</c><00:04:53.374><c> Chinese</c><00:04:53.894><c> open</c><00:04:54.174><c> models,</c><00:04:54.654><c> and</c><00:04:54.734><c> the</c>
+
+00:04:54.804 --> 00:04:54.814 align:start position:0%
+at the Chinese open models, and the
+ 
+
+00:04:54.814 --> 00:04:56.524 align:start position:0%
+at the Chinese open models, and the
+numbers<00:04:55.094><c> are</c><00:04:55.174><c> quite</c><00:04:55.454><c> a</c><00:04:55.534><c> bit</c><00:04:55.734><c> higher</c><00:04:56.014><c> there.</c>
+
+00:04:56.524 --> 00:04:56.534 align:start position:0%
+numbers are quite a bit higher there.
+ 
+
+00:04:56.534 --> 00:04:59.164 align:start position:0%
+numbers are quite a bit higher there.
+You've<00:04:56.654><c> got</c><00:04:56.854><c> DeepSeek</c><00:04:57.414><c> Flash</c><00:04:57.774><c> 4.1,</c><00:04:58.854><c> which</c><00:04:59.014><c> is</c>
+
+00:04:59.164 --> 00:04:59.174 align:start position:0%
+You've got DeepSeek Flash 4.1, which is
+ 
+
+00:04:59.174 --> 00:05:02.604 align:start position:0%
+You've got DeepSeek Flash 4.1, which is
+reporting<00:05:00.014><c> 90.6</c><00:05:01.014><c> on</c><00:05:01.214><c> the</c><00:05:01.294><c> same</c><00:05:01.614><c> benchmark.</c>
+
+00:05:02.604 --> 00:05:02.614 align:start position:0%
+reporting 90.6 on the same benchmark.
+ 
+
+00:05:02.614 --> 00:05:06.004 align:start position:0%
+reporting 90.6 on the same benchmark.
+You've<00:05:02.734><c> got</c><00:05:02.934><c> Xiaomi's</c><00:05:03.374><c> MiMA</c><00:05:03.854><c> 2.6</c><00:05:04.734><c> Pro</c><00:05:05.374><c> report</c>
+
+00:05:06.004 --> 00:05:06.014 align:start position:0%
+You've got Xiaomi's MiMA 2.6 Pro report
+ 
+
+00:05:06.014 --> 00:05:10.484 align:start position:0%
+You've got Xiaomi's MiMA 2.6 Pro report
+at<00:05:06.214><c> 89.9,</c><00:05:07.494><c> and</c><00:05:07.694><c> Kimiko</c><00:05:08.174><c> 3</c><00:05:08.654><c> and</c><00:05:09.014><c> GLM</c><00:05:09.494><c> 5.3</c><00:05:10.374><c> are</c>
+
+00:05:10.484 --> 00:05:10.494 align:start position:0%
+at 89.9, and Kimiko 3 and GLM 5.3 are
+ 
+
+00:05:10.494 --> 00:05:13.044 align:start position:0%
+at 89.9, and Kimiko 3 and GLM 5.3 are
+both<00:05:10.854><c> around</c><00:05:11.334><c> 88.</c><00:05:12.414><c> In</c><00:05:12.494><c> fact,</c><00:05:12.694><c> I</c><00:05:12.734><c> think</c><00:05:12.934><c> there</c>
+
+00:05:13.044 --> 00:05:13.054 align:start position:0%
+both around 88. In fact, I think there
+ 
+
+00:05:13.054 --> 00:05:15.204 align:start position:0%
+both around 88. In fact, I think there
+are<00:05:13.174><c> roughly</c><00:05:13.534><c> around</c><00:05:13.894><c> 10</c><00:05:14.374><c> Chinese</c><00:05:14.934><c> open</c>
+
+00:05:15.204 --> 00:05:15.214 align:start position:0%
+are roughly around 10 Chinese open
+ 
+
+00:05:15.214 --> 00:05:18.364 align:start position:0%
+are roughly around 10 Chinese open
+models<00:05:16.054><c> sitting</c><00:05:16.454><c> at</c><00:05:16.614><c> least</c><00:05:16.934><c> 5</c><00:05:17.414><c> to</c><00:05:17.574><c> 10</c><00:05:17.894><c> points</c>
+
+00:05:18.364 --> 00:05:18.374 align:start position:0%
+models sitting at least 5 to 10 points
+ 
+
+00:05:18.374 --> 00:05:20.524 align:start position:0%
+models sitting at least 5 to 10 points
+above<00:05:18.934><c> Ripple.</c><00:05:19.574><c> Now,</c><00:05:19.734><c> some</c><00:05:19.894><c> people</c><00:05:20.134><c> might</c><00:05:20.374><c> say</c>
+
+00:05:20.524 --> 00:05:20.534 align:start position:0%
+above Ripple. Now, some people might say
+ 
+
+00:05:20.534 --> 00:05:21.844 align:start position:0%
+above Ripple. Now, some people might say
+that<00:05:20.694><c> some</c><00:05:20.854><c> of</c><00:05:20.894><c> those</c><00:05:21.094><c> models</c><00:05:21.414><c> are</c><00:05:21.534><c> actually</c>
+
+00:05:21.844 --> 00:05:21.854 align:start position:0%
+that some of those models are actually
+ 
+
+00:05:21.854 --> 00:05:24.164 align:start position:0%
+that some of those models are actually
+benchmarking<00:05:22.574><c> stuff</c><00:05:23.014><c> like</c><00:05:23.254><c> that.</c><00:05:23.694><c> That</c><00:05:23.934><c> may</c>
+
+00:05:24.164 --> 00:05:24.174 align:start position:0%
+benchmarking stuff like that. That may
+ 
+
+00:05:24.174 --> 00:05:26.044 align:start position:0%
+benchmarking stuff like that. That may
+be<00:05:24.334><c> the</c><00:05:24.454><c> case.</c><00:05:25.254><c> And</c><00:05:25.414><c> one</c><00:05:25.534><c> of</c><00:05:25.614><c> the</c><00:05:25.654><c> things</c><00:05:25.894><c> that</c>
+
+00:05:26.044 --> 00:05:26.054 align:start position:0%
+be the case. And one of the things that
+ 
+
+00:05:26.054 --> 00:05:27.724 align:start position:0%
+be the case. And one of the things that
+interests<00:05:26.414><c> me</c><00:05:26.534><c> the</c><00:05:26.654><c> most</c><00:05:26.934><c> about</c><00:05:27.214><c> this</c><00:05:27.414><c> model</c>
+
+00:05:27.724 --> 00:05:27.734 align:start position:0%
+interests me the most about this model
+ 
+
+00:05:27.734 --> 00:05:30.364 align:start position:0%
+interests me the most about this model
+is<00:05:27.974><c> one,</c><00:05:28.294><c> it</c><00:05:28.454><c> is</c><00:05:28.614><c> a</c><00:05:28.694><c> very</c><00:05:28.934><c> big</c><00:05:29.174><c> dense</c><00:05:29.574><c> model,</c>
+
+00:05:30.364 --> 00:05:30.374 align:start position:0%
+is one, it is a very big dense model,
+ 
+
+00:05:30.374 --> 00:05:32.324 align:start position:0%
+is one, it is a very big dense model,
+and<00:05:30.574><c> two,</c><00:05:30.854><c> that</c><00:05:31.014><c> it</c><00:05:31.134><c> kind</c><00:05:31.374><c> of</c><00:05:31.574><c> wasn't</c><00:05:32.054><c> made</c>
+
+00:05:32.324 --> 00:05:32.334 align:start position:0%
+and two, that it kind of wasn't made
+ 
+
+00:05:32.334 --> 00:05:35.044 align:start position:0%
+and two, that it kind of wasn't made
+specifically<00:05:33.174><c> just</c><00:05:33.654><c> for</c><00:05:33.934><c> agentic</c><00:05:34.454><c> coding.</c><00:05:34.934><c> It</c>
+
+00:05:35.044 --> 00:05:35.054 align:start position:0%
+specifically just for agentic coding. It
+ 
+
+00:05:35.054 --> 00:05:37.524 align:start position:0%
+specifically just for agentic coding. It
+was<00:05:35.214><c> made</c><00:05:35.534><c> specifically</c><00:05:36.494><c> for</c><00:05:36.734><c> another</c><00:05:37.214><c> use</c>
+
+00:05:37.524 --> 00:05:37.534 align:start position:0%
+was made specifically for another use
+ 
+
+00:05:37.534 --> 00:05:40.364 align:start position:0%
+was made specifically for another use
+case<00:05:38.214><c> and</c><00:05:38.414><c> just</c><00:05:38.654><c> being</c><00:05:38.934><c> repurposed</c><00:05:39.534><c> for</c><00:05:39.654><c> this.</c>
+
+00:05:40.364 --> 00:05:40.374 align:start position:0%
+case and just being repurposed for this.
+ 
+
+00:05:40.374 --> 00:05:42.484 align:start position:0%
+case and just being repurposed for this.
+So,<00:05:40.614><c> while</c><00:05:40.934><c> there</c><00:05:41.134><c> are</c><00:05:41.214><c> mostly</c><00:05:41.734><c> big</c><00:05:42.094><c> mixture</c>
+
+00:05:42.484 --> 00:05:42.494 align:start position:0%
+So, while there are mostly big mixture
+ 
+
+00:05:42.494 --> 00:05:44.444 align:start position:0%
+So, while there are mostly big mixture
+of<00:05:42.614><c> experts</c><00:05:43.174><c> models</c><00:05:43.534><c> out</c><00:05:43.774><c> there</c><00:05:44.094><c> like</c>
+
+00:05:44.444 --> 00:05:44.454 align:start position:0%
+of experts models out there like
+ 
+
+00:05:44.454 --> 00:05:48.324 align:start position:0%
+of experts models out there like
+DeepSeek<00:05:45.054><c> V4.1</c><00:05:45.894><c> Flash,</c><00:05:46.734><c> which</c><00:05:46.894><c> is</c><00:05:46.934><c> around</c><00:05:47.214><c> 763</c>
+
+00:05:48.324 --> 00:05:48.334 align:start position:0%
+DeepSeek V4.1 Flash, which is around 763
+ 
+
+00:05:48.334 --> 00:05:50.564 align:start position:0%
+DeepSeek V4.1 Flash, which is around 763
+billion<00:05:48.654><c> total</c><00:05:48.934><c> parameters,</c><00:05:50.014><c> the</c><00:05:50.134><c> fairer</c>
+
+00:05:50.564 --> 00:05:50.574 align:start position:0%
+billion total parameters, the fairer
+ 
+
+00:05:50.574 --> 00:05:53.284 align:start position:0%
+billion total parameters, the fairer
+comparison<00:05:51.374><c> for</c><00:05:51.694><c> Ripple,</c><00:05:52.174><c> I</c><00:05:52.254><c> think,</c><00:05:52.974><c> is</c><00:05:53.174><c> the</c>
+
+00:05:53.284 --> 00:05:53.294 align:start position:0%
+comparison for Ripple, I think, is the
+ 
+
+00:05:53.294 --> 00:05:55.164 align:start position:0%
+comparison for Ripple, I think, is the
+closest<00:05:53.934><c> dense</c><00:05:54.294><c> model.</c><00:05:54.734><c> And</c><00:05:54.854><c> that</c><00:05:54.934><c> would</c><00:05:55.054><c> be</c>
+
+00:05:55.164 --> 00:05:55.174 align:start position:0%
+closest dense model. And that would be
+ 
+
+00:05:55.174 --> 00:05:57.324 align:start position:0%
+closest dense model. And that would be
+Qwen<00:05:55.494><c> 3.827B,</c>
+
+00:05:57.324 --> 00:05:57.334 align:start position:0%
+Qwen 3.827B,
+ 
+
+00:05:57.334 --> 00:05:59.589 align:start position:0%
+Qwen 3.827B,
+also<00:05:57.654><c> Apache</c><00:05:58.054><c> 2.0.</c><00:05:59.094><c> If</c><00:05:59.214><c> you've</c><00:05:59.334><c> watched</c><00:05:59.574><c> the</c>
+
+00:05:59.589 --> 00:05:59.599 align:start position:0%
+also Apache 2.0. If you've watched the
+ 
+
+00:05:59.599 --> 00:06:00.484 align:start position:0%
+also Apache 2.0. If you've watched the
+[clears throat]<00:05:59.654><c> channel,</c><00:06:00.174><c> you</c><00:06:00.174><c> know</c><00:06:00.374><c> that</c>
+
+00:06:00.484 --> 00:06:00.494 align:start position:0%
+[clears throat] channel, you know that
+ 
+
+00:06:00.494 --> 00:06:02.404 align:start position:0%
+[clears throat] channel, you know that
+I'm<00:06:00.614><c> a</c><00:06:00.694><c> big</c><00:06:00.894><c> fan</c><00:06:01.134><c> of</c><00:06:01.214><c> that</c><00:06:01.414><c> model.</c><00:06:02.134><c> And</c><00:06:02.254><c> that's</c>
+
+00:06:02.404 --> 00:06:02.414 align:start position:0%
+I'm a big fan of that model. And that's
+ 
+
+00:06:02.414 --> 00:06:04.964 align:start position:0%
+I'm a big fan of that model. And that's
+scoring<00:06:02.894><c> at</c><00:06:03.054><c> 73.</c><00:06:04.054><c> So,</c><00:06:04.214><c> Ripple</c><00:06:04.494><c> is</c><00:06:04.574><c> a</c><00:06:04.614><c> bit</c><00:06:04.774><c> over</c>
+
+00:06:04.964 --> 00:06:04.974 align:start position:0%
+scoring at 73. So, Ripple is a bit over
+ 
+
+00:06:04.974 --> 00:06:07.285 align:start position:0%
+scoring at 73. So, Ripple is a bit over
+twice<00:06:05.495><c> the</c><00:06:05.615><c> size</c><00:06:05.895><c> of</c><00:06:06.015><c> that,</c><00:06:06.255><c> but</c><00:06:06.455><c> it</c><00:06:06.615><c> is</c><00:06:06.855><c> 7</c><00:06:07.175><c> and</c>
+
+00:06:07.285 --> 00:06:07.295 align:start position:0%
+twice the size of that, but it is 7 and
+ 
+
+00:06:07.295 --> 00:06:10.365 align:start position:0%
+twice the size of that, but it is 7 and
+1/2<00:06:07.735><c> points</c><00:06:08.175><c> better</c><00:06:08.815><c> on</c><00:06:09.135><c> the</c><00:06:09.255><c> terminal</c><00:06:09.695><c> bench.</c>
+
+00:06:10.365 --> 00:06:10.375 align:start position:0%
+1/2 points better on the terminal bench.
+ 
+
+00:06:10.375 --> 00:06:12.085 align:start position:0%
+1/2 points better on the terminal bench.
+The<00:06:10.495><c> other</c><00:06:10.615><c> thing</c><00:06:10.775><c> to</c><00:06:10.895><c> keep</c><00:06:11.055><c> in</c><00:06:11.175><c> mind</c><00:06:11.495><c> here</c><00:06:11.815><c> is</c>
+
+00:06:12.085 --> 00:06:12.095 align:start position:0%
+The other thing to keep in mind here is
+ 
+
+00:06:12.095 --> 00:06:14.245 align:start position:0%
+The other thing to keep in mind here is
+that<00:06:12.415><c> almost</c><00:06:12.935><c> all</c><00:06:13.175><c> of</c><00:06:13.295><c> these</c><00:06:13.575><c> numbers</c><00:06:14.095><c> that</c>
+
+00:06:14.245 --> 00:06:14.255 align:start position:0%
+that almost all of these numbers that
+ 
+
+00:06:14.255 --> 00:06:16.685 align:start position:0%
+that almost all of these numbers that
+Ripple's<00:06:14.615><c> included</c><00:06:15.415><c> are</c><00:06:15.575><c> self-reported</c>
+
+00:06:16.685 --> 00:06:16.695 align:start position:0%
+Ripple's included are self-reported
+ 
+
+00:06:16.695 --> 00:06:19.085 align:start position:0%
+Ripple's included are self-reported
+using<00:06:17.135><c> different</c><00:06:17.535><c> harnesses.</c><00:06:18.495><c> When</c><00:06:18.695><c> Valves</c>
+
+00:06:19.085 --> 00:06:19.095 align:start position:0%
+using different harnesses. When Valves
+ 
+
+00:06:19.095 --> 00:06:21.285 align:start position:0%
+using different harnesses. When Valves
+ran<00:06:19.335><c> Terminal</c><00:06:19.695><c> Bench</c><00:06:19.935><c> 2.1</c><00:06:20.455><c> independently,</c>
+
+00:06:21.285 --> 00:06:21.295 align:start position:0%
+ran Terminal Bench 2.1 independently,
+ 
+
+00:06:21.295 --> 00:06:25.645 align:start position:0%
+ran Terminal Bench 2.1 independently,
+models<00:06:21.815><c> like</c><00:06:22.095><c> MiMo</c><00:06:22.415><c> 2.6</c><00:06:23.015><c> Pro,</c><00:06:23.855><c> Qwen</c><00:06:24.175><c> 3.8</c><00:06:24.855><c> Max,</c>
+
+00:06:25.645 --> 00:06:25.655 align:start position:0%
+models like MiMo 2.6 Pro, Qwen 3.8 Max,
+ 
+
+00:06:25.655 --> 00:06:28.765 align:start position:0%
+models like MiMo 2.6 Pro, Qwen 3.8 Max,
+came<00:06:26.015><c> back</c><00:06:26.455><c> actually</c><00:06:26.815><c> in</c><00:06:26.935><c> the</c><00:06:27.055><c> high</c><00:06:27.335><c> 60s,</c><00:06:28.415><c> well</c>
+
+00:06:28.765 --> 00:06:28.775 align:start position:0%
+came back actually in the high 60s, well
+ 
+
+00:06:28.775 --> 00:06:31.645 align:start position:0%
+came back actually in the high 60s, well
+below<00:06:29.415><c> what</c><00:06:29.735><c> other</c><00:06:29.975><c> vendors</c><00:06:30.495><c> had</c><00:06:30.735><c> reported.</c>
+
+00:06:31.645 --> 00:06:31.655 align:start position:0%
+below what other vendors had reported.
+ 
+
+00:06:31.655 --> 00:06:32.965 align:start position:0%
+below what other vendors had reported.
+So,<00:06:31.735><c> if</c><00:06:31.855><c> you</c><00:06:31.935><c> saw</c><00:06:32.095><c> the</c><00:06:32.215><c> video</c><00:06:32.455><c> I</c><00:06:32.535><c> made</c><00:06:32.735><c> about</c>
+
+00:06:32.965 --> 00:06:32.975 align:start position:0%
+So, if you saw the video I made about
+ 
+
+00:06:32.975 --> 00:06:34.645 align:start position:0%
+So, if you saw the video I made about
+the<00:06:33.055><c> DeepSeek</c><00:06:33.495><c> harness</c><00:06:33.895><c> there,</c><00:06:34.455><c> you</c><00:06:34.575><c> would</c>
+
+00:06:34.645 --> 00:06:34.655 align:start position:0%
+the DeepSeek harness there, you would
+ 
+
+00:06:34.655 --> 00:06:36.165 align:start position:0%
+the DeepSeek harness there, you would
+have<00:06:34.775><c> heard</c><00:06:34.855><c> my</c><00:06:35.015><c> comments</c><00:06:35.415><c> talking</c><00:06:35.695><c> about</c><00:06:35.975><c> how</c>
+
+00:06:36.165 --> 00:06:36.175 align:start position:0%
+have heard my comments talking about how
+ 
+
+00:06:36.175 --> 00:06:38.445 align:start position:0%
+have heard my comments talking about how
+everything<00:06:36.655><c> is</c><00:06:36.855><c> moving</c><00:06:37.455><c> towards</c><00:06:37.855><c> harnesses</c>
+
+00:06:38.445 --> 00:06:38.455 align:start position:0%
+everything is moving towards harnesses
+ 
+
+00:06:38.455 --> 00:06:40.405 align:start position:0%
+everything is moving towards harnesses
+for<00:06:38.575><c> getting</c><00:06:38.815><c> the</c><00:06:38.935><c> top</c><00:06:39.175><c> benchmarks,</c><00:06:39.815><c> not</c><00:06:40.175><c> just</c>
+
+00:06:40.405 --> 00:06:40.415 align:start position:0%
+for getting the top benchmarks, not just
+ 
+
+00:06:40.415 --> 00:06:42.125 align:start position:0%
+for getting the top benchmarks, not just
+the<00:06:40.535><c> model.</c><00:06:41.255><c> So,</c><00:06:41.415><c> generally,</c><00:06:41.735><c> the</c><00:06:41.855><c> thing</c><00:06:42.055><c> I</c>
+
+00:06:42.125 --> 00:06:42.135 align:start position:0%
+the model. So, generally, the thing I
+ 
+
+00:06:42.135 --> 00:06:43.765 align:start position:0%
+the model. So, generally, the thing I
+would<00:06:42.335><c> say</c><00:06:42.495><c> here</c><00:06:42.855><c> is</c><00:06:43.015><c> that</c><00:06:43.255><c> perhaps</c><00:06:43.535><c> this</c>
+
+00:06:43.765 --> 00:06:43.775 align:start position:0%
+would say here is that perhaps this
+ 
+
+00:06:43.775 --> 00:06:46.325 align:start position:0%
+would say here is that perhaps this
+isn't<00:06:44.175><c> the</c><00:06:44.255><c> best</c><00:06:44.615><c> model,</c><00:06:45.215><c> but</c><00:06:45.455><c> what</c><00:06:45.655><c> it</c><00:06:45.815><c> is</c><00:06:46.135><c> is</c>
+
+00:06:46.325 --> 00:06:46.335 align:start position:0%
+isn't the best model, but what it is is
+ 
+
+00:06:46.335 --> 00:06:48.805 align:start position:0%
+isn't the best model, but what it is is
+the<00:06:46.455><c> strongest</c><00:06:47.055><c> small</c><00:06:47.455><c> dense</c><00:06:47.815><c> model</c><00:06:48.535><c> from</c><00:06:48.775><c> a</c>
+
+00:06:48.805 --> 00:06:48.815 align:start position:0%
+the strongest small dense model from a
+ 
+
+00:06:48.815 --> 00:06:51.525 align:start position:0%
+the strongest small dense model from a
+US<00:06:49.175><c> lab</c><00:06:49.415><c> with</c><00:06:49.655><c> open</c><00:06:50.055><c> weights,</c><00:06:50.535><c> a</c><00:06:50.655><c> base</c><00:06:51.055><c> model,</c>
+
+00:06:51.525 --> 00:06:51.535 align:start position:0%
+US lab with open weights, a base model,
+ 
+
+00:06:51.535 --> 00:06:54.485 align:start position:0%
+US lab with open weights, a base model,
+a<00:06:51.615><c> published</c><00:06:52.215><c> recipe,</c><00:06:53.175><c> and</c><00:06:53.495><c> something</c><00:06:54.255><c> that's</c>
+
+00:06:54.485 --> 00:06:54.495 align:start position:0%
+a published recipe, and something that's
+ 
+
+00:06:54.495 --> 00:06:56.485 align:start position:0%
+a published recipe, and something that's
+very<00:06:54.775><c> competitive</c><00:06:55.455><c> with</c><00:06:55.655><c> the</c><00:06:55.775><c> Chinese</c><00:06:56.175><c> models</c>
+
+00:06:56.485 --> 00:06:56.495 align:start position:0%
+very competitive with the Chinese models
+ 
+
+00:06:56.495 --> 00:06:58.285 align:start position:0%
+very competitive with the Chinese models
+that<00:06:56.655><c> are</c><00:06:56.775><c> already</c><00:06:57.175><c> out</c><00:06:57.455><c> there.</c><00:06:58.015><c> So,</c><00:06:58.175><c> if</c>
+
+00:06:58.285 --> 00:06:58.295 align:start position:0%
+that are already out there. So, if
+ 
+
+00:06:58.295 --> 00:06:59.885 align:start position:0%
+that are already out there. So, if
+you're<00:06:58.455><c> in</c><00:06:58.575><c> the</c><00:06:58.655><c> market</c><00:06:59.215><c> for</c><00:06:59.375><c> any</c><00:06:59.575><c> of</c><00:06:59.655><c> those</c>
+
+00:06:59.885 --> 00:06:59.895 align:start position:0%
+you're in the market for any of those
+ 
+
+00:06:59.895 --> 00:07:01.685 align:start position:0%
+you're in the market for any of those
+things,<00:07:00.335><c> this</c><00:07:00.495><c> is</c><00:07:00.655><c> definitely</c><00:07:01.135><c> a</c><00:07:01.215><c> model</c><00:07:01.535><c> that</c>
+
+00:07:01.685 --> 00:07:01.695 align:start position:0%
+things, this is definitely a model that
+ 
+
+00:07:01.695 --> 00:07:03.485 align:start position:0%
+things, this is definitely a model that
+you've<00:07:01.815><c> got</c><00:07:01.935><c> to</c><00:07:02.055><c> check</c><00:07:02.375><c> out.</c><00:07:03.015><c> All</c><00:07:03.055><c> right.</c><00:07:03.295><c> So,</c>
+
+00:07:03.485 --> 00:07:03.495 align:start position:0%
+you've got to check out. All right. So,
+ 
+
+00:07:03.495 --> 00:07:05.605 align:start position:0%
+you've got to check out. All right. So,
+how<00:07:03.735><c> did</c><00:07:03.895><c> they</c><00:07:04.015><c> actually</c><00:07:04.375><c> do</c><00:07:04.615><c> this</c><00:07:04.855><c> for</c><00:07:05.055><c> $32</c>
+
+00:07:05.605 --> 00:07:05.615 align:start position:0%
+how did they actually do this for $32
+ 
+
+00:07:05.615 --> 00:07:06.485 align:start position:0%
+how did they actually do this for $32
+million?
+
+00:07:06.485 --> 00:07:06.495 align:start position:0%
+million?
+ 
+
+00:07:06.495 --> 00:07:07.805 align:start position:0%
+million?
+Well,<00:07:06.695><c> one</c><00:07:06.855><c> of</c><00:07:06.895><c> the</c><00:07:06.975><c> things</c><00:07:07.255><c> that</c><00:07:07.375><c> I</c><00:07:07.495><c> really</c>
+
+00:07:07.805 --> 00:07:07.815 align:start position:0%
+Well, one of the things that I really
+ 
+
+00:07:07.815 --> 00:07:10.125 align:start position:0%
+Well, one of the things that I really
+like<00:07:08.215><c> here</c><00:07:08.575><c> is</c><00:07:08.775><c> that</c><00:07:08.975><c> they're</c><00:07:09.175><c> clear</c><00:07:09.855><c> that</c><00:07:10.015><c> the</c>
+
+00:07:10.125 --> 00:07:10.135 align:start position:0%
+like here is that they're clear that the
+ 
+
+00:07:10.135 --> 00:07:13.685 align:start position:0%
+like here is that they're clear that the
+$32<00:07:10.575><c> million</c><00:07:11.375><c> is</c><00:07:11.575><c> the</c><00:07:11.695><c> full</c><00:07:12.095><c> R&amp;D</c><00:07:12.655><c> cost,</c><00:07:13.335><c> not</c>
+
+00:07:13.685 --> 00:07:13.695 align:start position:0%
+$32 million is the full R&amp;D cost, not
+ 
+
+00:07:13.695 --> 00:07:16.085 align:start position:0%
+$32 million is the full R&amp;D cost, not
+just<00:07:13.975><c> the</c><00:07:14.095><c> final</c><00:07:14.495><c> training</c><00:07:15.015><c> run.</c><00:07:15.615><c> So,</c><00:07:15.895><c> while</c>
+
+00:07:16.085 --> 00:07:16.095 align:start position:0%
+just the final training run. So, while
+ 
+
+00:07:16.095 --> 00:07:17.485 align:start position:0%
+just the final training run. So, while
+we've<00:07:16.255><c> seen</c><00:07:16.495><c> some</c><00:07:16.695><c> really</c><00:07:16.895><c> good</c><00:07:17.135><c> figures</c>
+
+00:07:17.485 --> 00:07:17.495 align:start position:0%
+we've seen some really good figures
+ 
+
+00:07:17.495 --> 00:07:19.965 align:start position:0%
+we've seen some really good figures
+recently<00:07:17.935><c> from</c><00:07:18.135><c> things</c><00:07:18.375><c> like</c><00:07:18.575><c> MiMo</c><00:07:18.855><c> 2.6</c>
+
+00:07:19.965 --> 00:07:19.975 align:start position:0%
+recently from things like MiMo 2.6
+ 
+
+00:07:19.975 --> 00:07:22.525 align:start position:0%
+recently from things like MiMo 2.6
+talking<00:07:20.215><c> about</c><00:07:20.495><c> $2.6</c><00:07:21.135><c> million</c><00:07:21.855><c> for</c><00:07:21.975><c> the</c><00:07:22.175><c> RL</c>
+
+00:07:22.525 --> 00:07:22.535 align:start position:0%
+talking about $2.6 million for the RL
+ 
+
+00:07:22.535 --> 00:07:24.205 align:start position:0%
+talking about $2.6 million for the RL
+training<00:07:22.975><c> run</c><00:07:23.335><c> and</c><00:07:23.535><c> from</c><00:07:23.695><c> perhaps</c><00:07:23.975><c> some</c><00:07:24.175><c> of</c>
+
+00:07:24.205 --> 00:07:24.215 align:start position:0%
+training run and from perhaps some of
+ 
+
+00:07:24.215 --> 00:07:26.365 align:start position:0%
+training run and from perhaps some of
+the<00:07:24.375><c> other</c><00:07:24.575><c> labs,</c><00:07:25.455><c> this</c><00:07:25.815><c> actually</c><00:07:26.215><c> is</c>
+
+00:07:26.365 --> 00:07:26.375 align:start position:0%
+the other labs, this actually is
+ 
+
+00:07:26.375 --> 00:07:29.125 align:start position:0%
+the other labs, this actually is
+covering<00:07:27.055><c> all</c><00:07:27.335><c> the</c><00:07:27.495><c> experiments,</c><00:07:28.615><c> the</c><00:07:28.735><c> data</c>
+
+00:07:29.125 --> 00:07:29.135 align:start position:0%
+covering all the experiments, the data
+ 
+
+00:07:29.135 --> 00:07:32.045 align:start position:0%
+covering all the experiments, the data
+work,<00:07:29.575><c> the</c><00:07:29.775><c> evals,</c><00:07:30.735><c> the</c><00:07:30.855><c> post-training,</c><00:07:31.775><c> all</c>
+
+00:07:32.045 --> 00:07:32.055 align:start position:0%
+work, the evals, the post-training, all
+ 
+
+00:07:32.055 --> 00:07:33.805 align:start position:0%
+work, the evals, the post-training, all
+of<00:07:32.215><c> it.</c><00:07:32.855><c> And</c><00:07:32.935><c> it's</c><00:07:33.055><c> interesting</c><00:07:33.495><c> that</c><00:07:33.615><c> they</c>
+
+00:07:33.805 --> 00:07:33.815 align:start position:0%
+of it. And it's interesting that they
+ 
+
+00:07:33.815 --> 00:07:36.245 align:start position:0%
+of it. And it's interesting that they
+estimate<00:07:34.455><c> it's</c><00:07:34.615><c> about</c><00:07:34.935><c> a</c><00:07:35.015><c> tenth</c><00:07:35.695><c> of</c><00:07:35.935><c> what</c><00:07:36.135><c> the</c>
+
+00:07:36.245 --> 00:07:36.255 align:start position:0%
+estimate it's about a tenth of what the
+ 
+
+00:07:36.255 --> 00:07:39.165 align:start position:0%
+estimate it's about a tenth of what the
+previous<00:07:37.015><c> open</c><00:07:37.415><c> weight</c><00:07:37.775><c> leader</c><00:07:38.135><c> cost.</c><00:07:39.095><c> Now,</c>
+
+00:07:39.165 --> 00:07:39.175 align:start position:0%
+previous open weight leader cost. Now,
+ 
+
+00:07:39.175 --> 00:07:41.285 align:start position:0%
+previous open weight leader cost. Now,
+that's<00:07:39.535><c> their</c><00:07:39.855><c> estimate</c><00:07:40.375><c> based</c><00:07:40.695><c> on</c><00:07:40.815><c> reported</c>
+
+00:07:41.285 --> 00:07:41.295 align:start position:0%
+that's their estimate based on reported
+ 
+
+00:07:41.295 --> 00:07:43.165 align:start position:0%
+that's their estimate based on reported
+compute<00:07:41.775><c> deals.</c><00:07:42.495><c> So,</c><00:07:42.655><c> you</c><00:07:42.735><c> could</c><00:07:42.895><c> take</c><00:07:43.095><c> it</c>
+
+00:07:43.165 --> 00:07:43.175 align:start position:0%
+compute deals. So, you could take it
+ 
+
+00:07:43.175 --> 00:07:44.725 align:start position:0%
+compute deals. So, you could take it
+with<00:07:43.335><c> a</c><00:07:43.375><c> grain</c><00:07:43.575><c> of</c><00:07:43.695><c> salt,</c><00:07:44.135><c> but</c><00:07:44.255><c> I</c><00:07:44.295><c> got</c><00:07:44.415><c> to</c><00:07:44.495><c> say</c>
+
+00:07:44.725 --> 00:07:44.735 align:start position:0%
+with a grain of salt, but I got to say
+ 
+
+00:07:44.735 --> 00:07:46.805 align:start position:0%
+with a grain of salt, but I got to say
+it<00:07:44.935><c> does</c><00:07:45.215><c> ring</c><00:07:45.455><c> very</c><00:07:45.695><c> true</c><00:07:46.055><c> to</c><00:07:46.215><c> other</c><00:07:46.495><c> things</c>
+
+00:07:46.805 --> 00:07:46.815 align:start position:0%
+it does ring very true to other things
+ 
+
+00:07:46.815 --> 00:07:48.445 align:start position:0%
+it does ring very true to other things
+that<00:07:46.975><c> I've</c><00:07:47.095><c> heard</c><00:07:47.375><c> as</c><00:07:47.535><c> well.</c><00:07:48.095><c> Anyway,</c><00:07:48.295><c> there</c>
+
+00:07:48.445 --> 00:07:48.455 align:start position:0%
+that I've heard as well. Anyway, there
+ 
+
+00:07:48.455 --> 00:07:50.245 align:start position:0%
+that I've heard as well. Anyway, there
+are<00:07:48.495><c> three</c><00:07:48.735><c> things</c><00:07:49.055><c> that</c><00:07:49.175><c> stand</c><00:07:49.535><c> out</c><00:07:49.655><c> here.</c>
+
+00:07:50.245 --> 00:07:50.255 align:start position:0%
+are three things that stand out here.
+ 
+
+00:07:50.255 --> 00:07:52.405 align:start position:0%
+are three things that stand out here.
+The<00:07:50.375><c> first</c><00:07:50.855><c> is</c><00:07:51.055><c> that</c><00:07:51.255><c> they</c><00:07:51.415><c> went</c><00:07:51.695><c> for</c><00:07:51.855><c> dense,</c>
+
+00:07:52.405 --> 00:07:52.415 align:start position:0%
+The first is that they went for dense,
+ 
+
+00:07:52.415 --> 00:07:54.805 align:start position:0%
+The first is that they went for dense,
+not<00:07:52.815><c> a</c><00:07:52.855><c> mixture</c><00:07:53.175><c> of</c><00:07:53.295><c> experts.</c><00:07:54.415><c> Pretty</c><00:07:54.575><c> much</c>
+
+00:07:54.805 --> 00:07:54.815 align:start position:0%
+not a mixture of experts. Pretty much
+ 
+
+00:07:54.815 --> 00:07:56.845 align:start position:0%
+not a mixture of experts. Pretty much
+every<00:07:55.175><c> other</c><00:07:55.415><c> lab</c><00:07:55.735><c> lately</c><00:07:56.095><c> has</c><00:07:56.335><c> been</c><00:07:56.495><c> going</c>
+
+00:07:56.845 --> 00:07:56.855 align:start position:0%
+every other lab lately has been going
+ 
+
+00:07:56.855 --> 00:07:59.685 align:start position:0%
+every other lab lately has been going
+for<00:07:56.975><c> the</c><00:07:57.135><c> MoE</c><00:07:57.655><c> models.</c><00:07:58.495><c> Ripple's</c><00:07:58.935><c> argument</c><00:07:59.535><c> is</c>
+
+00:07:59.685 --> 00:07:59.695 align:start position:0%
+for the MoE models. Ripple's argument is
+ 
+
+00:07:59.695 --> 00:08:01.805 align:start position:0%
+for the MoE models. Ripple's argument is
+that<00:07:59.855><c> a</c><00:07:59.935><c> dense</c><00:08:00.375><c> is</c><00:08:00.575><c> just</c><00:08:00.775><c> simpler</c><00:08:01.175><c> to</c><00:08:01.295><c> train</c>
+
+00:08:01.805 --> 00:08:01.815 align:start position:0%
+that a dense is just simpler to train
+ 
+
+00:08:01.815 --> 00:08:04.085 align:start position:0%
+that a dense is just simpler to train
+and<00:08:02.015><c> simpler</c><00:08:02.415><c> to</c><00:08:02.655><c> serve.</c><00:08:03.615><c> They</c><00:08:03.735><c> reported</c>
+
+00:08:04.085 --> 00:08:04.095 align:start position:0%
+and simpler to serve. They reported
+ 
+
+00:08:04.095 --> 00:08:06.525 align:start position:0%
+and simpler to serve. They reported
+around<00:08:04.335><c> 40%</c><00:08:05.055><c> MFU</c><00:08:05.575><c> through</c><00:08:05.815><c> pre-training</c><00:08:06.415><c> and</c>
+
+00:08:06.525 --> 00:08:06.535 align:start position:0%
+around 40% MFU through pre-training and
+ 
+
+00:08:06.535 --> 00:08:08.407 align:start position:0%
+around 40% MFU through pre-training and
+post-training.<00:08:07.575><c> And</c><00:08:07.695><c> it's</c><00:08:07.897><c> interesting</c><00:08:08.297><c> that</c>
+
+00:08:08.407 --> 00:08:08.417 align:start position:0%
+post-training. And it's interesting that
+ 
+
+00:08:08.417 --> 00:08:10.847 align:start position:0%
+post-training. And it's interesting that
+they<00:08:08.577><c> didn't</c><00:08:08.937><c> go</c><00:08:09.137><c> for</c><00:08:09.337><c> any</c><00:08:09.497><c> custom</c><00:08:09.977><c> kernels</c><00:08:10.697><c> or</c>
+
+00:08:10.847 --> 00:08:10.857 align:start position:0%
+they didn't go for any custom kernels or
+ 
+
+00:08:10.857 --> 00:08:13.367 align:start position:0%
+they didn't go for any custom kernels or
+quantization<00:08:11.737><c> in</c><00:08:11.857><c> here.</c><00:08:12.497><c> For</c><00:08:12.657><c> a</c><00:08:12.697><c> small</c><00:08:12.977><c> team,</c>
+
+00:08:13.367 --> 00:08:13.377 align:start position:0%
+quantization in here. For a small team,
+ 
+
+00:08:13.377 --> 00:08:15.967 align:start position:0%
+quantization in here. For a small team,
+all<00:08:13.617><c> of</c><00:08:13.737><c> that</c><00:08:13.977><c> makes</c><00:08:14.217><c> a</c><00:08:14.297><c> lot</c><00:08:14.497><c> of</c><00:08:14.617><c> sense.</c><00:08:15.377><c> MOEs</c>
+
+00:08:15.967 --> 00:08:15.977 align:start position:0%
+all of that makes a lot of sense. MOEs
+ 
+
+00:08:15.977 --> 00:08:17.527 align:start position:0%
+all of that makes a lot of sense. MOEs
+can<00:08:16.137><c> give</c><00:08:16.337><c> you</c><00:08:16.457><c> cheaper</c><00:08:16.857><c> inference</c><00:08:17.377><c> per</c>
+
+00:08:17.527 --> 00:08:17.537 align:start position:0%
+can give you cheaper inference per
+ 
+
+00:08:17.537 --> 00:08:20.007 align:start position:0%
+can give you cheaper inference per
+token,<00:08:18.537><c> but</c><00:08:18.657><c> you</c><00:08:18.777><c> often</c><00:08:19.017><c> pay</c><00:08:19.337><c> for</c><00:08:19.577><c> it</c><00:08:19.737><c> in</c><00:08:19.897><c> the</c>
+
+00:08:20.007 --> 00:08:20.017 align:start position:0%
+token, but you often pay for it in the
+ 
+
+00:08:20.017 --> 00:08:22.207 align:start position:0%
+token, but you often pay for it in the
+infrastructure<00:08:20.857><c> and</c><00:08:21.017><c> complexity</c><00:08:22.057><c> of</c>
+
+00:08:22.207 --> 00:08:22.217 align:start position:0%
+infrastructure and complexity of
+ 
+
+00:08:22.217 --> 00:08:23.687 align:start position:0%
+infrastructure and complexity of
+actually<00:08:22.457><c> having</c><00:08:22.657><c> to</c><00:08:22.817><c> have</c><00:08:23.177><c> all</c><00:08:23.337><c> of</c><00:08:23.417><c> those</c>
+
+00:08:23.687 --> 00:08:23.697 align:start position:0%
+actually having to have all of those
+ 
+
+00:08:23.697 --> 00:08:26.807 align:start position:0%
+actually having to have all of those
+experts<00:08:24.417><c> and</c><00:08:24.657><c> their</c><00:08:24.897><c> weights</c><00:08:25.617><c> in</c><00:08:25.897><c> memory</c><00:08:26.577><c> when</c>
+
+00:08:26.807 --> 00:08:26.817 align:start position:0%
+experts and their weights in memory when
+ 
+
+00:08:26.817 --> 00:08:28.447 align:start position:0%
+experts and their weights in memory when
+you're<00:08:26.977><c> actually</c><00:08:27.337><c> serving</c><00:08:27.737><c> it.</c><00:08:28.137><c> And</c><00:08:28.217><c> it</c><00:08:28.297><c> seems</c>
+
+00:08:28.447 --> 00:08:28.457 align:start position:0%
+you're actually serving it. And it seems
+ 
+
+00:08:28.457 --> 00:08:29.927 align:start position:0%
+you're actually serving it. And it seems
+that<00:08:28.577><c> Ripple</c><00:08:28.817><c> just</c><00:08:28.977><c> decided</c><00:08:29.377><c> that</c><00:08:29.577><c> wasn't</c>
+
+00:08:29.927 --> 00:08:29.937 align:start position:0%
+that Ripple just decided that wasn't
+ 
+
+00:08:29.937 --> 00:08:32.327 align:start position:0%
+that Ripple just decided that wasn't
+worth<00:08:30.177><c> it.</c><00:08:30.777><c> So,</c><00:08:30.937><c> the</c><00:08:31.097><c> architecture</c><00:08:31.577><c> itself</c><00:08:32.017><c> is</c>
+
+00:08:32.327 --> 00:08:32.337 align:start position:0%
+worth it. So, the architecture itself is
+ 
+
+00:08:32.337 --> 00:08:35.047 align:start position:0%
+worth it. So, the architecture itself is
+thin<00:08:32.617><c> and</c><00:08:32.817><c> deep.</c><00:08:33.137><c> It's</c><00:08:33.337><c> got</c><00:08:33.657><c> 80</c><00:08:34.097><c> layers,</c><00:08:34.857><c> which</c>
+
+00:08:35.047 --> 00:08:35.057 align:start position:0%
+thin and deep. It's got 80 layers, which
+ 
+
+00:08:35.057 --> 00:08:36.607 align:start position:0%
+thin and deep. It's got 80 layers, which
+is<00:08:35.137><c> kind</c><00:08:35.337><c> of</c><00:08:35.457><c> interesting</c><00:08:35.937><c> there.</c><00:08:36.417><c> They're</c>
+
+00:08:36.607 --> 00:08:36.617 align:start position:0%
+is kind of interesting there. They're
+ 
+
+00:08:36.617 --> 00:08:38.727 align:start position:0%
+is kind of interesting there. They're
+actually<00:08:36.977><c> using</c><00:08:37.337><c> more</c><00:08:37.617><c> attention</c><00:08:38.137><c> heads</c><00:08:38.537><c> than</c>
+
+00:08:38.727 --> 00:08:38.737 align:start position:0%
+actually using more attention heads than
+ 
+
+00:08:38.737 --> 00:08:41.087 align:start position:0%
+actually using more attention heads than
+you<00:08:38.857><c> would</c><00:08:39.097><c> normally</c><00:08:39.537><c> see.</c><00:08:40.417><c> And</c><00:08:40.537><c> to</c><00:08:40.617><c> make</c><00:08:40.897><c> up</c>
+
+00:08:41.087 --> 00:08:41.097 align:start position:0%
+you would normally see. And to make up
+ 
+
+00:08:41.097 --> 00:08:43.447 align:start position:0%
+you would normally see. And to make up
+for<00:08:41.257><c> that,</c><00:08:41.577><c> they</c><00:08:41.737><c> use</c><00:08:42.097><c> more</c><00:08:42.377><c> sliding</c><00:08:43.057><c> window</c>
+
+00:08:43.447 --> 00:08:43.457 align:start position:0%
+for that, they use more sliding window
+ 
+
+00:08:43.457 --> 00:08:45.687 align:start position:0%
+for that, they use more sliding window
+attention<00:08:43.977><c> layers</c><00:08:44.697><c> with</c><00:08:44.857><c> a</c><00:08:44.897><c> smaller</c><00:08:45.257><c> model</c>
+
+00:08:45.687 --> 00:08:45.697 align:start position:0%
+attention layers with a smaller model
+ 
+
+00:08:45.697 --> 00:08:48.167 align:start position:0%
+attention layers with a smaller model
+and<00:08:45.897><c> fewer</c><00:08:46.217><c> global</c><00:08:46.577><c> parameters.</c><00:08:47.617><c> And</c><00:08:47.777><c> I</c><00:08:47.857><c> can't</c>
+
+00:08:48.167 --> 00:08:48.177 align:start position:0%
+and fewer global parameters. And I can't
+ 
+
+00:08:48.177 --> 00:08:50.527 align:start position:0%
+and fewer global parameters. And I can't
+help<00:08:48.417><c> but</c><00:08:48.657><c> wonder,</c><00:08:49.377><c> is</c><00:08:49.577><c> this</c><00:08:49.777><c> a</c><00:08:49.817><c> decision</c><00:08:50.417><c> that</c>
+
+00:08:50.527 --> 00:08:50.537 align:start position:0%
+help but wonder, is this a decision that
+ 
+
+00:08:50.537 --> 00:08:53.367 align:start position:0%
+help but wonder, is this a decision that
+they<00:08:50.737><c> made</c><00:08:51.737><c> based</c><00:08:52.177><c> on</c><00:08:52.337><c> gossip</c><00:08:52.897><c> that</c><00:08:53.097><c> they've</c>
+
+00:08:53.367 --> 00:08:53.377 align:start position:0%
+they made based on gossip that they've
+ 
+
+00:08:53.377 --> 00:08:55.447 align:start position:0%
+they made based on gossip that they've
+learned<00:08:53.697><c> from</c><00:08:53.897><c> friends</c><00:08:54.857><c> working</c><00:08:55.217><c> on</c><00:08:55.337><c> the</c>
+
+00:08:55.447 --> 00:08:55.457 align:start position:0%
+learned from friends working on the
+ 
+
+00:08:55.457 --> 00:08:57.207 align:start position:0%
+learned from friends working on the
+Gemini<00:08:55.857><c> team,</c><00:08:56.297><c> perhaps</c><00:08:56.577><c> working</c><00:08:56.857><c> on</c><00:08:56.977><c> some</c><00:08:57.137><c> of</c>
+
+00:08:57.207 --> 00:08:57.217 align:start position:0%
+Gemini team, perhaps working on some of
+ 
+
+00:08:57.217 --> 00:08:59.447 align:start position:0%
+Gemini team, perhaps working on some of
+the<00:08:57.337><c> other</c><00:08:57.497><c> Frontier</c><00:08:57.937><c> Labs</c><00:08:58.297><c> as</c><00:08:58.457><c> well.</c><00:08:59.137><c> On</c><00:08:59.257><c> top</c>
+
+00:08:59.447 --> 00:08:59.457 align:start position:0%
+the other Frontier Labs as well. On top
+ 
+
+00:08:59.457 --> 00:09:01.367 align:start position:0%
+the other Frontier Labs as well. On top
+of<00:08:59.497><c> those</c><00:08:59.777><c> details,</c><00:09:00.297><c> there's</c><00:09:00.497><c> also</c><00:09:00.777><c> a</c><00:09:00.857><c> handful</c>
+
+00:09:01.367 --> 00:09:01.377 align:start position:0%
+of those details, there's also a handful
+ 
+
+00:09:01.377 --> 00:09:03.167 align:start position:0%
+of those details, there's also a handful
+of<00:09:01.537><c> recent</c><00:09:01.937><c> tricks</c><00:09:02.217><c> that</c><00:09:02.337><c> they</c><00:09:02.537><c> put</c><00:09:02.777><c> in</c><00:09:02.897><c> there.</c>
+
+00:09:03.167 --> 00:09:03.177 align:start position:0%
+of recent tricks that they put in there.
+ 
+
+00:09:03.177 --> 00:09:05.127 align:start position:0%
+of recent tricks that they put in there.
+So,<00:09:03.297><c> they've</c><00:09:03.457><c> got</c><00:09:03.657><c> gated</c><00:09:04.017><c> attention,</c><00:09:04.977><c> they've</c>
+
+00:09:05.127 --> 00:09:05.137 align:start position:0%
+So, they've got gated attention, they've
+ 
+
+00:09:05.137 --> 00:09:07.087 align:start position:0%
+So, they've got gated attention, they've
+got<00:09:05.297><c> no</c><00:09:05.497><c> positional</c><00:09:06.057><c> encoding</c><00:09:06.537><c> on</c><00:09:06.657><c> global</c>
+
+00:09:07.087 --> 00:09:07.097 align:start position:0%
+got no positional encoding on global
+ 
+
+00:09:07.097 --> 00:09:09.167 align:start position:0%
+got no positional encoding on global
+layers,<00:09:07.977><c> and</c><00:09:08.097><c> none</c><00:09:08.217><c> of</c><00:09:08.297><c> these</c><00:09:08.577><c> are</c><00:09:08.657><c> new</c><00:09:08.977><c> on</c>
+
+00:09:09.167 --> 00:09:09.177 align:start position:0%
+layers, and none of these are new on
+ 
+
+00:09:09.177 --> 00:09:10.967 align:start position:0%
+layers, and none of these are new on
+their<00:09:09.457><c> own.</c><00:09:09.897><c> The</c><00:09:10.017><c> interesting</c><00:09:10.457><c> bit</c><00:09:10.657><c> I</c><00:09:10.697><c> think</c>
+
+00:09:10.967 --> 00:09:10.977 align:start position:0%
+their own. The interesting bit I think
+ 
+
+00:09:10.977 --> 00:09:13.247 align:start position:0%
+their own. The interesting bit I think
+is<00:09:11.177><c> really</c><00:09:11.497><c> how</c><00:09:11.817><c> they</c><00:09:12.017><c> chose</c><00:09:12.457><c> them,</c><00:09:13.057><c> which</c>
+
+00:09:13.247 --> 00:09:13.257 align:start position:0%
+is really how they chose them, which
+ 
+
+00:09:13.257 --> 00:09:14.607 align:start position:0%
+is really how they chose them, which
+brings<00:09:13.497><c> me</c><00:09:13.617><c> to</c><00:09:13.737><c> the</c><00:09:13.857><c> second</c><00:09:14.217><c> thing</c><00:09:14.457><c> that</c>
+
+00:09:14.607 --> 00:09:14.617 align:start position:0%
+brings me to the second thing that
+ 
+
+00:09:14.617 --> 00:09:17.407 align:start position:0%
+brings me to the second thing that
+stands<00:09:15.017><c> out</c><00:09:15.297><c> here.</c><00:09:16.057><c> And</c><00:09:16.177><c> that's</c><00:09:16.417><c> laddering.</c>
+
+00:09:17.407 --> 00:09:17.417 align:start position:0%
+stands out here. And that's laddering.
+ 
+
+00:09:17.417 --> 00:09:19.527 align:start position:0%
+stands out here. And that's laddering.
+They<00:09:17.577><c> started</c><00:09:17.817><c> from</c><00:09:17.977><c> the</c><00:09:18.137><c> OLMo</c><00:09:18.497><c> 3</c><00:09:19.137><c> model</c>
+
+00:09:19.527 --> 00:09:19.537 align:start position:0%
+They started from the OLMo 3 model
+ 
+
+00:09:19.537 --> 00:09:22.127 align:start position:0%
+They started from the OLMo 3 model
+ladder<00:09:20.017><c> from</c><00:09:20.297><c> AI2,</c><00:09:21.337><c> which</c><00:09:21.537><c> up</c><00:09:21.657><c> until</c><00:09:21.897><c> about</c><00:09:22.057><c> a</c>
+
+00:09:22.127 --> 00:09:22.137 align:start position:0%
+ladder from AI2, which up until about a
+ 
+
+00:09:22.137 --> 00:09:24.047 align:start position:0%
+ladder from AI2, which up until about a
+year<00:09:22.377><c> ago</c><00:09:22.657><c> were</c><00:09:22.777><c> the</c><00:09:22.897><c> only</c><00:09:23.257><c> ones</c><00:09:23.537><c> that</c><00:09:23.777><c> really</c>
+
+00:09:24.047 --> 00:09:24.057 align:start position:0%
+year ago were the only ones that really
+ 
+
+00:09:24.057 --> 00:09:27.327 align:start position:0%
+year ago were the only ones that really
+sort<00:09:24.217><c> of</c><00:09:24.337><c> published</c><00:09:25.257><c> full</c><00:09:25.897><c> open</c><00:09:26.857><c> model</c>
+
+00:09:27.327 --> 00:09:27.337 align:start position:0%
+sort of published full open model
+ 
+
+00:09:27.337 --> 00:09:31.327 align:start position:0%
+sort of published full open model
+weights,<00:09:28.297><c> training</c><00:09:28.817><c> data</c><00:09:29.137><c> sets,</c><00:09:29.817><c> recipes</c><00:09:31.097><c> of</c>
+
+00:09:31.327 --> 00:09:31.337 align:start position:0%
+weights, training data sets, recipes of
+ 
+
+00:09:31.337 --> 00:09:32.687 align:start position:0%
+weights, training data sets, recipes of
+how<00:09:31.617><c> they</c><00:09:31.777><c> were</c><00:09:31.937><c> actually</c><00:09:32.217><c> building</c><00:09:32.577><c> their</c>
+
+00:09:32.687 --> 00:09:32.697 align:start position:0%
+how they were actually building their
+ 
+
+00:09:32.697 --> 00:09:34.327 align:start position:0%
+how they were actually building their
+models.<00:09:33.337><c> But</c><00:09:33.457><c> because</c><00:09:33.777><c> of</c><00:09:33.817><c> their</c><00:09:33.977><c> funding,</c>
+
+00:09:34.327 --> 00:09:34.337 align:start position:0%
+models. But because of their funding,
+ 
+
+00:09:34.337 --> 00:09:35.687 align:start position:0%
+models. But because of their funding,
+most<00:09:34.617><c> of</c><00:09:34.657><c> the</c><00:09:34.777><c> time</c><00:09:35.057><c> their</c><00:09:35.257><c> models</c><00:09:35.577><c> were</c>
+
+00:09:35.687 --> 00:09:35.697 align:start position:0%
+most of the time their models were
+ 
+
+00:09:35.697 --> 00:09:37.847 align:start position:0%
+most of the time their models were
+actually<00:09:35.977><c> very</c><00:09:36.257><c> small.</c><00:09:37.137><c> Now,</c><00:09:37.417><c> you</c><00:09:37.537><c> can</c><00:09:37.697><c> kind</c>
+
+00:09:37.847 --> 00:09:37.857 align:start position:0%
+actually very small. Now, you can kind
+ 
+
+00:09:37.857 --> 00:09:39.767 align:start position:0%
+actually very small. Now, you can kind
+of<00:09:37.937><c> think</c><00:09:38.137><c> of</c><00:09:38.217><c> this</c><00:09:38.457><c> ladder</c><00:09:38.937><c> as</c><00:09:39.097><c> a</c><00:09:39.137><c> series</c><00:09:39.617><c> of</c>
+
+00:09:39.767 --> 00:09:39.777 align:start position:0%
+of think of this ladder as a series of
+ 
+
+00:09:39.777 --> 00:09:43.047 align:start position:0%
+of think of this ladder as a series of
+small<00:09:40.177><c> models</c><00:09:41.017><c> at</c><00:09:41.257><c> increasing</c><00:09:41.857><c> sizes.</c><00:09:42.897><c> So,</c>
+
+00:09:43.047 --> 00:09:43.057 align:start position:0%
+small models at increasing sizes. So,
+ 
+
+00:09:43.057 --> 00:09:45.647 align:start position:0%
+small models at increasing sizes. So,
+you<00:09:43.217><c> can</c><00:09:43.377><c> test</c><00:09:43.737><c> a</c><00:09:43.817><c> change</c><00:09:44.257><c> cheaply</c><00:09:45.137><c> and</c><00:09:45.337><c> see</c>
+
+00:09:45.647 --> 00:09:45.657 align:start position:0%
+you can test a change cheaply and see
+ 
+
+00:09:45.657 --> 00:09:47.767 align:start position:0%
+you can test a change cheaply and see
+where<00:09:45.937><c> it</c><00:09:46.097><c> holds</c><00:09:46.417><c> up</c><00:09:46.617><c> to</c><00:09:46.737><c> scale.</c><00:09:47.537><c> So,</c><00:09:47.657><c> they</c>
+
+00:09:47.767 --> 00:09:47.777 align:start position:0%
+where it holds up to scale. So, they
+ 
+
+00:09:47.777 --> 00:09:49.927 align:start position:0%
+where it holds up to scale. So, they
+tested<00:09:48.177><c> changes</c><00:09:48.697><c> one</c><00:09:48.937><c> at</c><00:09:49.057><c> a</c><00:09:49.137><c> time.</c><00:09:49.617><c> Some</c>
+
+00:09:49.927 --> 00:09:49.937 align:start position:0%
+tested changes one at a time. Some
+ 
+
+00:09:49.937 --> 00:09:52.087 align:start position:0%
+tested changes one at a time. Some
+worked,<00:09:50.337><c> some</c><00:09:50.617><c> didn't.</c><00:09:51.417><c> They</c><00:09:51.577><c> tried</c><00:09:51.977><c> some</c>
+
+00:09:52.087 --> 00:09:52.097 align:start position:0%
+worked, some didn't. They tried some
+ 
+
+00:09:52.097 --> 00:09:53.487 align:start position:0%
+worked, some didn't. They tried some
+variants<00:09:52.457><c> of</c><00:09:52.577><c> things</c><00:09:52.897><c> like</c><00:09:53.137><c> hyper</c>
+
+00:09:53.487 --> 00:09:53.497 align:start position:0%
+variants of things like hyper
+ 
+
+00:09:53.497 --> 00:09:55.247 align:start position:0%
+variants of things like hyper
+connections<00:09:54.137><c> that</c><00:09:54.337><c> looked</c><00:09:54.577><c> really</c><00:09:54.857><c> good</c><00:09:55.097><c> at</c><00:09:55.217><c> a</c>
+
+00:09:55.247 --> 00:09:55.257 align:start position:0%
+connections that looked really good at a
+ 
+
+00:09:55.257 --> 00:09:57.407 align:start position:0%
+connections that looked really good at a
+small<00:09:55.617><c> scale,</c><00:09:56.097><c> but</c><00:09:56.297><c> really</c><00:09:56.457><c> did</c><00:09:56.657><c> nothing</c><00:09:57.057><c> at</c><00:09:57.217><c> 4</c>
+
+00:09:57.407 --> 00:09:57.417 align:start position:0%
+small scale, but really did nothing at 4
+ 
+
+00:09:57.417 --> 00:09:59.447 align:start position:0%
+small scale, but really did nothing at 4
+billion<00:09:57.737><c> parameters</c><00:09:58.337><c> or</c><00:09:58.457><c> above,</c><00:09:59.177><c> so</c><00:09:59.297><c> they</c>
+
+00:09:59.447 --> 00:09:59.457 align:start position:0%
+billion parameters or above, so they
+ 
+
+00:09:59.457 --> 00:10:01.567 align:start position:0%
+billion parameters or above, so they
+dropped<00:09:59.937><c> it.</c><00:10:00.457><c> And</c><00:10:00.577><c> I</c><00:10:00.617><c> got</c><00:10:00.737><c> to</c><00:10:00.817><c> say,</c><00:10:01.297><c> this</c><00:10:01.497><c> is</c>
+
+00:10:01.567 --> 00:10:01.577 align:start position:0%
+dropped it. And I got to say, this is
+ 
+
+00:10:01.577 --> 00:10:03.047 align:start position:0%
+dropped it. And I got to say, this is
+something<00:10:01.857><c> that's</c><00:10:02.097><c> really</c><00:10:02.337><c> cool</c><00:10:02.617><c> because</c><00:10:02.937><c> you</c>
+
+00:10:03.047 --> 00:10:03.057 align:start position:0%
+something that's really cool because you
+ 
+
+00:10:03.057 --> 00:10:05.447 align:start position:0%
+something that's really cool because you
+don't<00:10:03.457><c> actually</c><00:10:03.817><c> see</c><00:10:04.137><c> labs</c><00:10:04.617><c> publishing</c><00:10:05.257><c> these</c>
+
+00:10:05.447 --> 00:10:05.457 align:start position:0%
+don't actually see labs publishing these
+ 
+
+00:10:05.457 --> 00:10:07.567 align:start position:0%
+don't actually see labs publishing these
+kind<00:10:05.697><c> of</c><00:10:05.777><c> things</c><00:10:06.057><c> that</c><00:10:06.297><c> often.</c><00:10:07.137><c> To</c><00:10:07.217><c> give</c><00:10:07.417><c> you</c><00:10:07.537><c> a</c>
+
+00:10:07.567 --> 00:10:07.577 align:start position:0%
+kind of things that often. To give you a
+ 
+
+00:10:07.577 --> 00:10:09.367 align:start position:0%
+kind of things that often. To give you a
+little<00:10:07.817><c> sidebar</c><00:10:08.417><c> example,</c><00:10:08.897><c> if</c><00:10:09.017><c> you</c><00:10:09.097><c> go</c><00:10:09.257><c> and</c>
+
+00:10:09.367 --> 00:10:09.377 align:start position:0%
+little sidebar example, if you go and
+ 
+
+00:10:09.377 --> 00:10:11.528 align:start position:0%
+little sidebar example, if you go and
+look<00:10:09.618><c> at</c><00:10:09.698><c> the</c><00:10:09.898><c> architecture</c><00:10:10.658><c> on</c><00:10:10.858><c> the</c><00:10:10.978><c> small</c>
+
+00:10:11.528 --> 00:10:11.538 align:start position:0%
+look at the architecture on the small
+ 
+
+00:10:11.538 --> 00:10:13.968 align:start position:0%
+look at the architecture on the small
+Gemma<00:10:11.898><c> models</c><00:10:12.738><c> versus</c><00:10:13.218><c> the</c><00:10:13.338><c> bigger</c><00:10:13.698><c> Gemma</c>
+
+00:10:13.968 --> 00:10:13.978 align:start position:0%
+Gemma models versus the bigger Gemma
+ 
+
+00:10:13.978 --> 00:10:15.968 align:start position:0%
+Gemma models versus the bigger Gemma
+models,<00:10:14.538><c> you</c><00:10:14.698><c> will</c><00:10:14.818><c> see</c><00:10:15.178><c> they</c><00:10:15.418><c> are</c><00:10:15.498><c> different</c>
+
+00:10:15.968 --> 00:10:15.978 align:start position:0%
+models, you will see they are different
+ 
+
+00:10:15.978 --> 00:10:18.368 align:start position:0%
+models, you will see they are different
+architectures.<00:10:17.338><c> And</c><00:10:17.418><c> the</c><00:10:17.498><c> reason</c><00:10:17.778><c> is</c><00:10:17.978><c> because</c>
+
+00:10:18.368 --> 00:10:18.378 align:start position:0%
+architectures. And the reason is because
+ 
+
+00:10:18.378 --> 00:10:20.488 align:start position:0%
+architectures. And the reason is because
+what<00:10:18.618><c> often</c><00:10:18.978><c> works</c><00:10:19.258><c> at</c><00:10:19.378><c> a</c><00:10:19.458><c> small</c><00:10:19.898><c> level</c>
+
+00:10:20.488 --> 00:10:20.498 align:start position:0%
+what often works at a small level
+ 
+
+00:10:20.498 --> 00:10:22.608 align:start position:0%
+what often works at a small level
+doesn't<00:10:20.858><c> work</c><00:10:21.098><c> when</c><00:10:21.218><c> you</c><00:10:21.298><c> go</c><00:10:21.498><c> up</c><00:10:21.658><c> to</c><00:10:21.818><c> a</c><00:10:21.898><c> 12B,</c>
+
+00:10:22.608 --> 00:10:22.618 align:start position:0%
+doesn't work when you go up to a 12B,
+ 
+
+00:10:22.618 --> 00:10:26.488 align:start position:0%
+doesn't work when you go up to a 12B,
+26B,<00:10:23.658><c> 31B</c><00:10:24.858><c> size</c><00:10:25.258><c> of</c><00:10:25.378><c> a</c><00:10:25.418><c> model.</c><00:10:26.218><c> The</c><00:10:26.298><c> third</c>
+
+00:10:26.488 --> 00:10:26.498 align:start position:0%
+26B, 31B size of a model. The third
+ 
+
+00:10:26.498 --> 00:10:27.648 align:start position:0%
+26B, 31B size of a model. The third
+thing<00:10:26.658><c> that</c><00:10:26.778><c> I</c><00:10:26.818><c> found</c><00:10:27.018><c> really</c><00:10:27.178><c> interesting</c><00:10:27.538><c> in</c>
+
+00:10:27.648 --> 00:10:27.658 align:start position:0%
+thing that I found really interesting in
+ 
+
+00:10:27.658 --> 00:10:29.408 align:start position:0%
+thing that I found really interesting in
+here<00:10:27.938><c> is</c><00:10:28.138><c> their</c><00:10:28.298><c> post</c><00:10:28.658><c> trainings.</c><00:10:29.178><c> So</c><00:10:29.298><c> they</c>
+
+00:10:29.408 --> 00:10:29.418 align:start position:0%
+here is their post trainings. So they
+ 
+
+00:10:29.418 --> 00:10:31.568 align:start position:0%
+here is their post trainings. So they
+didn't<00:10:29.778><c> buy</c><00:10:30.138><c> any</c><00:10:30.378><c> post</c><00:10:30.698><c> training</c><00:10:31.018><c> data.</c><00:10:31.378><c> They</c>
+
+00:10:31.568 --> 00:10:31.578 align:start position:0%
+didn't buy any post training data. They
+ 
+
+00:10:31.578 --> 00:10:33.968 align:start position:0%
+didn't buy any post training data. They
+built<00:10:31.938><c> their</c><00:10:32.138><c> own</c><00:10:32.338><c> synthetic</c><00:10:32.898><c> data</c><00:10:33.218><c> pipelines</c>
+
+00:10:33.968 --> 00:10:33.978 align:start position:0%
+built their own synthetic data pipelines
+ 
+
+00:10:33.978 --> 00:10:36.088 align:start position:0%
+built their own synthetic data pipelines
+and<00:10:34.098><c> environments.</c><00:10:35.178><c> And</c><00:10:35.298><c> they</c><00:10:35.378><c> kept</c><00:10:35.738><c> adding</c>
+
+00:10:36.088 --> 00:10:36.098 align:start position:0%
+and environments. And they kept adding
+ 
+
+00:10:36.098 --> 00:10:39.368 align:start position:0%
+and environments. And they kept adding
+harder<00:10:36.578><c> RL</c><00:10:37.058><c> tasks</c><00:10:37.778><c> as</c><00:10:37.898><c> the</c><00:10:37.978><c> model</c><00:10:38.338><c> improved.</c>
+
+00:10:39.368 --> 00:10:39.378 align:start position:0%
+harder RL tasks as the model improved.
+ 
+
+00:10:39.378 --> 00:10:42.488 align:start position:0%
+harder RL tasks as the model improved.
+And<00:10:39.498><c> they</c><00:10:39.618><c> got</c><00:10:39.858><c> that</c><00:10:40.098><c> to</c><00:10:40.218><c> the</c><00:10:40.378><c> 80.5</c><00:10:41.418><c> with</c><00:10:41.658><c> 1.4</c>
+
+00:10:42.488 --> 00:10:42.498 align:start position:0%
+And they got that to the 80.5 with 1.4
+ 
+
+00:10:42.498 --> 00:10:44.808 align:start position:0%
+And they got that to the 80.5 with 1.4
+million<00:10:43.018><c> RL</c><00:10:43.538><c> rollouts.</c><00:10:44.578><c> And</c><00:10:44.698><c> it's</c>
+
+00:10:44.808 --> 00:10:44.818 align:start position:0%
+million RL rollouts. And it's
+ 
+
+00:10:44.818 --> 00:10:46.208 align:start position:0%
+million RL rollouts. And it's
+interesting<00:10:45.218><c> that</c><00:10:45.338><c> they</c><00:10:45.498><c> comment</c><00:10:45.938><c> that</c><00:10:46.098><c> that</c>
+
+00:10:46.208 --> 00:10:46.218 align:start position:0%
+interesting that they comment that that
+ 
+
+00:10:46.218 --> 00:10:49.368 align:start position:0%
+interesting that they comment that that
+was<00:10:46.378><c> probably</c><00:10:46.658><c> around</c><00:10:47.018><c> 70</c><00:10:47.658><c> times</c><00:10:48.178><c> fewer</c><00:10:49.058><c> than</c>
+
+00:10:49.368 --> 00:10:49.378 align:start position:0%
+was probably around 70 times fewer than
+ 
+
+00:10:49.378 --> 00:10:52.088 align:start position:0%
+was probably around 70 times fewer than
+Beam<00:10:49.898><c> used.</c><00:10:50.818><c> So</c><00:10:50.938><c> I</c><00:10:50.978><c> think</c><00:10:51.178><c> the</c><00:10:51.298><c> story</c><00:10:51.818><c> here</c>
+
+00:10:52.088 --> 00:10:52.098 align:start position:0%
+Beam used. So I think the story here
+ 
+
+00:10:52.098 --> 00:10:54.608 align:start position:0%
+Beam used. So I think the story here
+isn't<00:10:52.538><c> some</c><00:10:52.778><c> secret</c><00:10:53.258><c> new</c><00:10:53.538><c> architecture.</c><00:10:54.378><c> It's</c>
+
+00:10:54.608 --> 00:10:54.618 align:start position:0%
+isn't some secret new architecture. It's
+ 
+
+00:10:54.618 --> 00:10:58.008 align:start position:0%
+isn't some secret new architecture. It's
+a<00:10:54.658><c> lot</c><00:10:55.018><c> of</c><00:10:55.178><c> careful</c><00:10:55.738><c> small-scale</c><00:10:56.658><c> experiments</c>
+
+00:10:58.008 --> 00:10:58.018 align:start position:0%
+a lot of careful small-scale experiments
+ 
+
+00:10:58.018 --> 00:11:00.728 align:start position:0%
+a lot of careful small-scale experiments
+on<00:10:58.378><c> only</c><00:10:58.778><c> scaling</c><00:10:59.298><c> up</c><00:10:59.458><c> things</c><00:10:59.898><c> that</c><00:11:00.218><c> actually</c>
+
+00:11:00.728 --> 00:11:00.738 align:start position:0%
+on only scaling up things that actually
+ 
+
+00:11:00.738 --> 00:11:02.848 align:start position:0%
+on only scaling up things that actually
+held<00:11:01.218><c> up.</c><00:11:01.898><c> And</c><00:11:02.018><c> they've</c><00:11:02.378><c> A</c><00:11:02.418><c> cool</c><00:11:02.578><c> thing</c><00:11:02.738><c> is</c>
+
+00:11:02.848 --> 00:11:02.858 align:start position:0%
+held up. And they've A cool thing is
+ 
+
+00:11:02.858 --> 00:11:04.128 align:start position:0%
+held up. And they've A cool thing is
+that<00:11:02.978><c> they've</c><00:11:03.138><c> been</c><00:11:03.378><c> upfront</c><00:11:03.898><c> in</c><00:11:04.018><c> that</c>
+
+00:11:04.128 --> 00:11:04.138 align:start position:0%
+that they've been upfront in that
+ 
+
+00:11:04.138 --> 00:11:06.208 align:start position:0%
+that they've been upfront in that
+they've<00:11:04.298><c> been</c><00:11:04.498><c> building</c><00:11:05.018><c> on</c><00:11:05.338><c> the</c><00:11:05.458><c> work</c><00:11:05.938><c> from</c>
+
+00:11:06.208 --> 00:11:06.218 align:start position:0%
+they've been building on the work from
+ 
+
+00:11:06.218 --> 00:11:09.248 align:start position:0%
+they've been building on the work from
+organizations<00:11:07.058><c> like</c><00:11:07.418><c> AI2,</c><00:11:08.178><c> Prime</c><00:11:08.538><c> Intellect,</c>
+
+00:11:09.248 --> 00:11:09.258 align:start position:0%
+organizations like AI2, Prime Intellect,
+ 
+
+00:11:09.258 --> 00:11:12.208 align:start position:0%
+organizations like AI2, Prime Intellect,
+Nvidia,<00:11:10.058><c> and</c><00:11:10.378><c> others</c><00:11:10.858><c> to</c><00:11:10.978><c> do</c><00:11:11.258><c> it.</c><00:11:11.818><c> And</c><00:11:11.938><c> I</c><00:11:11.978><c> think</c>
+
+00:11:12.208 --> 00:11:12.218 align:start position:0%
+Nvidia, and others to do it. And I think
+ 
+
+00:11:12.218 --> 00:11:13.808 align:start position:0%
+Nvidia, and others to do it. And I think
+this<00:11:12.418><c> is</c><00:11:12.578><c> one</c><00:11:12.738><c> of</c><00:11:12.818><c> the</c><00:11:12.938><c> biggest</c><00:11:13.298><c> challenges</c>
+
+00:11:13.808 --> 00:11:13.818 align:start position:0%
+this is one of the biggest challenges
+ 
+
+00:11:13.818 --> 00:11:15.768 align:start position:0%
+this is one of the biggest challenges
+that<00:11:13.978><c> we're</c><00:11:14.138><c> seeing</c><00:11:14.538><c> at</c><00:11:14.658><c> the</c><00:11:14.738><c> moment</c><00:11:15.338><c> as</c><00:11:15.658><c> the</c>
+
+00:11:15.768 --> 00:11:15.778 align:start position:0%
+that we're seeing at the moment as the
+ 
+
+00:11:15.778 --> 00:11:18.328 align:start position:0%
+that we're seeing at the moment as the
+sort<00:11:15.978><c> of</c><00:11:16.138><c> big</c><00:11:16.618><c> frontier</c><00:11:17.338><c> proprietary</c><00:11:18.018><c> model</c>
+
+00:11:18.328 --> 00:11:18.338 align:start position:0%
+sort of big frontier proprietary model
+ 
+
+00:11:18.338 --> 00:11:21.728 align:start position:0%
+sort of big frontier proprietary model
+labs<00:11:19.338><c> stay</c><00:11:19.858><c> fully</c><00:11:20.178><c> closed,</c><00:11:20.858><c> don't</c><00:11:21.338><c> publish</c>
+
+00:11:21.728 --> 00:11:21.738 align:start position:0%
+labs stay fully closed, don't publish
+ 
+
+00:11:21.738 --> 00:11:24.168 align:start position:0%
+labs stay fully closed, don't publish
+any<00:11:21.938><c> research,</c><00:11:23.018><c> don't</c><00:11:23.258><c> really</c><00:11:23.418><c> give</c><00:11:23.698><c> back</c>
+
+00:11:24.168 --> 00:11:24.178 align:start position:0%
+any research, don't really give back
+ 
+
+00:11:24.178 --> 00:11:26.928 align:start position:0%
+any research, don't really give back
+anything<00:11:25.058><c> beyond</c><00:11:25.538><c> just</c><00:11:25.978><c> at</c><00:11:26.138><c> best</c><00:11:26.418><c> an</c><00:11:26.618><c> open</c>
+
+00:11:26.928 --> 00:11:26.938 align:start position:0%
+anything beyond just at best an open
+ 
+
+00:11:26.938 --> 00:11:28.568 align:start position:0%
+anything beyond just at best an open
+weights<00:11:27.218><c> model</c><00:11:27.658><c> which</c><00:11:27.898><c> they</c><00:11:28.018><c> don't</c><00:11:28.258><c> tell</c><00:11:28.458><c> you</c>
+
+00:11:28.568 --> 00:11:28.578 align:start position:0%
+weights model which they don't tell you
+ 
+
+00:11:28.578 --> 00:11:30.808 align:start position:0%
+weights model which they don't tell you
+how<00:11:28.778><c> it</c><00:11:28.858><c> was</c><00:11:29.018><c> actually</c><00:11:29.378><c> trained,</c><00:11:29.778><c> etc.</c><00:11:30.618><c> Makes</c>
+
+00:11:30.808 --> 00:11:30.818 align:start position:0%
+how it was actually trained, etc. Makes
+ 
+
+00:11:30.818 --> 00:11:32.848 align:start position:0%
+how it was actually trained, etc. Makes
+it<00:11:30.938><c> really</c><00:11:31.138><c> hard</c><00:11:31.618><c> for</c><00:11:31.898><c> academia</c><00:11:32.578><c> and</c><00:11:32.738><c> for</c>
+
+00:11:32.848 --> 00:11:32.858 align:start position:0%
+it really hard for academia and for
+ 
+
+00:11:32.858 --> 00:11:35.768 align:start position:0%
+it really hard for academia and for
+startups<00:11:33.818><c> to</c><00:11:33.978><c> find</c><00:11:34.498><c> ways</c><00:11:34.778><c> to</c><00:11:34.938><c> actually</c><00:11:35.298><c> make</c>
+
+00:11:35.768 --> 00:11:35.778 align:start position:0%
+startups to find ways to actually make
+ 
+
+00:11:35.778 --> 00:11:38.248 align:start position:0%
+startups to find ways to actually make
+better<00:11:36.098><c> models</c><00:11:37.178><c> and</c><00:11:37.338><c> improve</c><00:11:37.818><c> the</c><00:11:37.938><c> whole</c>
+
+00:11:38.248 --> 00:11:38.258 align:start position:0%
+better models and improve the whole
+ 
+
+00:11:38.258 --> 00:11:40.408 align:start position:0%
+better models and improve the whole
+ecosystem<00:11:38.978><c> as</c><00:11:39.138><c> a</c><00:11:39.218><c> whole.</c><00:11:39.978><c> All</c><00:11:40.018><c> right,</c><00:11:40.178><c> so</c><00:11:40.298><c> they</c>
+
+00:11:40.408 --> 00:11:40.418 align:start position:0%
+ecosystem as a whole. All right, so they
+ 
+
+00:11:40.418 --> 00:11:41.928 align:start position:0%
+ecosystem as a whole. All right, so they
+claim<00:11:40.698><c> that</c><00:11:40.818><c> this</c><00:11:40.938><c> can</c><00:11:41.098><c> basically</c><00:11:41.458><c> run</c><00:11:41.738><c> on</c><00:11:41.858><c> a</c>
+
+00:11:41.928 --> 00:11:41.938 align:start position:0%
+claim that this can basically run on a
+ 
+
+00:11:41.938 --> 00:11:43.608 align:start position:0%
+claim that this can basically run on a
+bunch<00:11:42.218><c> of</c><00:11:42.298><c> different</c><00:11:42.658><c> hardware</c><00:11:43.138><c> out</c><00:11:43.338><c> there.</c>
+
+00:11:43.608 --> 00:11:43.618 align:start position:0%
+bunch of different hardware out there.
+ 
+
+00:11:43.618 --> 00:11:44.888 align:start position:0%
+bunch of different hardware out there.
+I'm<00:11:43.778><c> sure</c><00:11:43.898><c> we're</c><00:11:44.018><c> going</c><00:11:44.138><c> to</c><00:11:44.218><c> see</c><00:11:44.378><c> a</c><00:11:44.458><c> bunch</c><00:11:44.778><c> of</c>
+
+00:11:44.888 --> 00:11:44.898 align:start position:0%
+I'm sure we're going to see a bunch of
+ 
+
+00:11:44.898 --> 00:11:46.688 align:start position:0%
+I'm sure we're going to see a bunch of
+different<00:11:45.258><c> quantizations</c><00:11:46.098><c> and</c><00:11:46.258><c> stuff</c><00:11:46.498><c> like</c>
+
+00:11:46.688 --> 00:11:46.698 align:start position:0%
+different quantizations and stuff like
+ 
+
+00:11:46.698 --> 00:11:48.368 align:start position:0%
+different quantizations and stuff like
+that.<00:11:47.298><c> Today</c><00:11:47.498><c> I'm</c><00:11:47.578><c> going</c><00:11:47.698><c> to</c><00:11:47.778><c> be</c><00:11:47.898><c> running</c><00:11:48.258><c> the</c>
+
+00:11:48.368 --> 00:11:48.378 align:start position:0%
+that. Today I'm going to be running the
+ 
+
+00:11:48.378 --> 00:11:52.008 align:start position:0%
+that. Today I'm going to be running the
+NVFP4<00:11:49.378><c> version</c><00:11:50.138><c> on</c><00:11:50.378><c> the</c><00:11:50.498><c> ZGX</c><00:11:51.138><c> Fury,</c><00:11:51.698><c> which</c><00:11:51.898><c> is</c>
+
+00:11:52.008 --> 00:11:52.018 align:start position:0%
+NVFP4 version on the ZGX Fury, which is
+ 
+
+00:11:52.018 --> 00:11:54.328 align:start position:0%
+NVFP4 version on the ZGX Fury, which is
+a<00:11:52.058><c> DGX</c><00:11:52.578><c> Station.</c><00:11:53.538><c> I</c><00:11:53.578><c> should</c><00:11:53.778><c> stress</c><00:11:54.058><c> that</c><00:11:54.178><c> this</c>
+
+00:11:54.328 --> 00:11:54.338 align:start position:0%
+a DGX Station. I should stress that this
+ 
+
+00:11:54.338 --> 00:11:56.128 align:start position:0%
+a DGX Station. I should stress that this
+video<00:11:54.618><c> is</c><00:11:54.738><c> not</c><00:11:54.898><c> sponsored</c><00:11:55.298><c> by</c><00:11:55.458><c> them</c><00:11:55.778><c> or</c><00:11:55.898><c> by</c>
+
+00:11:56.128 --> 00:11:56.138 align:start position:0%
+video is not sponsored by them or by
+ 
+
+00:11:56.138 --> 00:11:57.968 align:start position:0%
+video is not sponsored by them or by
+anyone.<00:11:56.978><c> I</c><00:11:57.058><c> just</c><00:11:57.218><c> feel</c><00:11:57.338><c> like</c><00:11:57.538><c> while</c><00:11:57.698><c> I've</c><00:11:57.818><c> got</c>
+
+00:11:57.968 --> 00:11:57.978 align:start position:0%
+anyone. I just feel like while I've got
+ 
+
+00:11:57.978 --> 00:11:59.648 align:start position:0%
+anyone. I just feel like while I've got
+this<00:11:58.138><c> machine</c><00:11:58.418><c> on</c><00:11:58.578><c> loan,</c><00:11:59.058><c> I</c><00:11:59.138><c> want</c><00:11:59.298><c> to</c><00:11:59.378><c> put</c><00:11:59.538><c> it</c>
+
+00:11:59.648 --> 00:11:59.658 align:start position:0%
+this machine on loan, I want to put it
+ 
+
+00:11:59.658 --> 00:12:01.648 align:start position:0%
+this machine on loan, I want to put it
+through<00:11:59.818><c> its</c><00:11:59.978><c> paces</c><00:12:00.538><c> for</c><00:12:00.698><c> as</c><00:12:00.818><c> many</c><00:12:01.058><c> models</c><00:12:01.498><c> as</c>
+
+00:12:01.648 --> 00:12:01.658 align:start position:0%
+through its paces for as many models as
+ 
+
+00:12:01.658 --> 00:12:03.368 align:start position:0%
+through its paces for as many models as
+possible.<00:12:02.578><c> Let's</c><00:12:02.738><c> jump</c><00:12:02.898><c> in</c><00:12:02.978><c> and</c><00:12:03.058><c> have</c><00:12:03.178><c> a</c><00:12:03.218><c> look</c>
+
+00:12:03.368 --> 00:12:03.378 align:start position:0%
+possible. Let's jump in and have a look
+ 
+
+00:12:03.378 --> 00:12:05.128 align:start position:0%
+possible. Let's jump in and have a look
+at<00:12:03.458><c> both</c><00:12:03.658><c> the</c><00:12:03.738><c> model</c><00:12:04.298><c> and</c><00:12:04.538><c> actually</c><00:12:04.778><c> using</c><00:12:05.058><c> it</c>
+
+00:12:05.128 --> 00:12:05.138 align:start position:0%
+at both the model and actually using it
+ 
+
+00:12:05.138 --> 00:12:07.368 align:start position:0%
+at both the model and actually using it
+with<00:12:05.298><c> the</c><00:12:05.378><c> Deep</c><00:12:05.578><c> Seek</c><00:12:05.778><c> harness.</c><00:12:06.858><c> Okay,</c><00:12:07.138><c> so</c>
+
+00:12:07.368 --> 00:12:07.378 align:start position:0%
+with the Deep Seek harness. Okay, so
+ 
+
+00:12:07.378 --> 00:12:09.648 align:start position:0%
+with the Deep Seek harness. Okay, so
+jumping<00:12:07.858><c> into</c><00:12:08.218><c> the</c><00:12:08.338><c> demo</c><00:12:08.738><c> here.</c><00:12:09.378><c> I've</c><00:12:09.498><c> already</c>
+
+00:12:09.648 --> 00:12:09.658 align:start position:0%
+jumping into the demo here. I've already
+ 
+
+00:12:09.658 --> 00:12:12.488 align:start position:0%
+jumping into the demo here. I've already
+come<00:12:09.818><c> through</c><00:12:10.098><c> and</c><00:12:10.338><c> run</c><00:12:10.578><c> the</c><00:12:10.738><c> agentic</c><00:12:11.339><c> pro</c>
+
+00:12:12.488 --> 00:12:12.498 align:start position:0%
+come through and run the agentic pro
+ 
+
+00:12:12.498 --> 00:12:14.809 align:start position:0%
+come through and run the agentic pro
+and<00:12:12.618><c> stuff</c><00:12:12.899><c> like</c><00:12:13.019><c> that.</c><00:12:13.579><c> All</c><00:12:13.819><c> of</c><00:12:13.939><c> that</c><00:12:14.259><c> works</c>
+
+00:12:14.809 --> 00:12:14.819 align:start position:0%
+and stuff like that. All of that works
+ 
+
+00:12:14.819 --> 00:12:17.249 align:start position:0%
+and stuff like that. All of that works
+as<00:12:15.059><c> long</c><00:12:15.339><c> as</c><00:12:15.459><c> the</c><00:12:15.579><c> model</c><00:12:15.899><c> is</c><00:12:16.059><c> configured</c><00:12:16.739><c> right</c>
+
+00:12:17.249 --> 00:12:17.259 align:start position:0%
+as long as the model is configured right
+ 
+
+00:12:17.259 --> 00:12:19.169 align:start position:0%
+as long as the model is configured right
+and<00:12:17.419><c> as</c><00:12:17.579><c> long</c><00:12:17.779><c> as</c><00:12:18.019><c> the</c><00:12:18.139><c> serving</c><00:12:18.659><c> setup</c><00:12:19.059><c> is</c>
+
+00:12:19.169 --> 00:12:19.179 align:start position:0%
+and as long as the serving setup is
+ 
+
+00:12:19.179 --> 00:12:21.049 align:start position:0%
+and as long as the serving setup is
+configured<00:12:19.739><c> right.</c><00:12:20.259><c> So,</c><00:12:20.499><c> initially</c><00:12:20.859><c> I</c><00:12:20.899><c> had</c>
+
+00:12:21.049 --> 00:12:21.059 align:start position:0%
+configured right. So, initially I had
+ 
+
+00:12:21.059 --> 00:12:23.489 align:start position:0%
+configured right. So, initially I had
+some<00:12:21.259><c> issues</c><00:12:21.619><c> with</c><00:12:21.819><c> SG</c><00:12:22.139><c> Lang.</c><00:12:22.499><c> Once</c><00:12:23.099><c> that</c><00:12:23.259><c> was</c>
+
+00:12:23.489 --> 00:12:23.499 align:start position:0%
+some issues with SG Lang. Once that was
+ 
+
+00:12:23.499 --> 00:12:25.129 align:start position:0%
+some issues with SG Lang. Once that was
+fixed,<00:12:23.899><c> everything</c><00:12:24.339><c> was</c><00:12:24.539><c> working</c><00:12:24.899><c> really</c>
+
+00:12:25.129 --> 00:12:25.139 align:start position:0%
+fixed, everything was working really
+ 
+
+00:12:25.139 --> 00:12:27.289 align:start position:0%
+fixed, everything was working really
+fine<00:12:25.499><c> in</c><00:12:25.619><c> here.</c><00:12:26.179><c> So,</c><00:12:26.299><c> the</c><00:12:26.379><c> complicated</c><00:12:26.979><c> ones</c>
+
+00:12:27.289 --> 00:12:27.299 align:start position:0%
+fine in here. So, the complicated ones
+ 
+
+00:12:27.299 --> 00:12:30.089 align:start position:0%
+fine in here. So, the complicated ones
+work<00:12:27.939><c> and</c><00:12:28.059><c> not</c><00:12:28.219><c> surprisingly</c><00:12:28.859><c> all</c><00:12:29.139><c> of</c><00:12:29.379><c> the</c>
+
+00:12:30.089 --> 00:12:30.099 align:start position:0%
+work and not surprisingly all of the
+ 
+
+00:12:30.099 --> 00:12:32.609 align:start position:0%
+work and not surprisingly all of the
+easier<00:12:30.539><c> ones</c><00:12:30.979><c> work</c><00:12:31.299><c> in</c><00:12:31.459><c> here</c><00:12:31.819><c> as</c><00:12:32.019><c> well.</c><00:12:32.419><c> And</c>
+
+00:12:32.609 --> 00:12:32.619 align:start position:0%
+easier ones work in here as well. And
+ 
+
+00:12:32.619 --> 00:12:34.569 align:start position:0%
+easier ones work in here as well. And
+they're<00:12:32.979><c> coming</c><00:12:33.259><c> through</c><00:12:33.499><c> very</c><00:12:33.819><c> quickly,</c>
+
+00:12:34.569 --> 00:12:34.579 align:start position:0%
+they're coming through very quickly,
+ 
+
+00:12:34.579 --> 00:12:37.009 align:start position:0%
+they're coming through very quickly,
+which<00:12:34.779><c> is</c><00:12:34.899><c> really</c><00:12:35.139><c> cool.</c><00:12:35.699><c> Yeah,</c><00:12:36.019><c> so</c><00:12:36.619><c> that's</c><00:12:36.939><c> a</c>
+
+00:12:37.009 --> 00:12:37.019 align:start position:0%
+which is really cool. Yeah, so that's a
+ 
+
+00:12:37.019 --> 00:12:39.249 align:start position:0%
+which is really cool. Yeah, so that's a
+full<00:12:37.339><c> pass</c><00:12:37.939><c> on</c><00:12:38.419><c> all</c><00:12:38.539><c> the</c><00:12:38.619><c> different</c><00:12:39.059><c> tool</c>
+
+00:12:39.249 --> 00:12:39.259 align:start position:0%
+full pass on all the different tool
+ 
+
+00:12:39.259 --> 00:12:41.249 align:start position:0%
+full pass on all the different tool
+calling,<00:12:39.979><c> all</c><00:12:40.099><c> the</c><00:12:40.219><c> different</c><00:12:40.699><c> resistance</c><00:12:41.139><c> to</c>
+
+00:12:41.249 --> 00:12:41.259 align:start position:0%
+calling, all the different resistance to
+ 
+
+00:12:41.259 --> 00:12:43.649 align:start position:0%
+calling, all the different resistance to
+prompt<00:12:41.939><c> and</c><00:12:42.219><c> tool</c><00:12:42.499><c> baiting</c><00:12:43.019><c> and</c><00:12:43.139><c> things</c><00:12:43.379><c> like</c>
+
+00:12:43.649 --> 00:12:43.659 align:start position:0%
+prompt and tool baiting and things like
+ 
+
+00:12:43.659 --> 00:12:45.449 align:start position:0%
+prompt and tool baiting and things like
+that<00:12:43.939><c> in</c><00:12:44.059><c> there</c><00:12:44.259><c> as</c><00:12:44.419><c> well.</c><00:12:45.059><c> If</c><00:12:45.179><c> you</c><00:12:45.219><c> come</c><00:12:45.339><c> up</c>
+
+00:12:45.449 --> 00:12:45.459 align:start position:0%
+that in there as well. If you come up
+ 
+
+00:12:45.459 --> 00:12:47.849 align:start position:0%
+that in there as well. If you come up
+here<00:12:45.579><c> and</c><00:12:45.659><c> just</c><00:12:45.939><c> run</c><00:12:46.299><c> the</c><00:12:47.099><c> test</c><00:12:47.419><c> for</c><00:12:47.539><c> writing</c><00:12:47.819><c> a</c>
+
+00:12:47.849 --> 00:12:47.859 align:start position:0%
+here and just run the test for writing a
+ 
+
+00:12:47.859 --> 00:12:49.623 align:start position:0%
+here and just run the test for writing a
+long<00:12:48.179><c> essay</c><00:12:48.579><c> in</c><00:12:48.739><c> here,</c><00:12:49.299><c> I</c><00:12:49.339><c> think</c><00:12:49.539><c> this</c>
+
+00:12:49.623 --> 00:12:49.633 align:start position:0%
+long essay in here, I think this
+ 
+
+00:12:49.633 --> 00:12:50.729 align:start position:0%
+long essay in here, I think this
+[laughter]<00:12:49.739><c> is</c><00:12:49.899><c> one</c><00:12:50.059><c> of</c><00:12:50.179><c> the</c><00:12:50.259><c> things</c><00:12:50.539><c> that</c><00:12:50.699><c> I</c>
+
+00:12:50.729 --> 00:12:50.739 align:start position:0%
+[laughter] is one of the things that I
+ 
+
+00:12:50.739 --> 00:12:52.769 align:start position:0%
+[laughter] is one of the things that I
+find<00:12:51.179><c> interesting</c><00:12:51.699><c> about</c><00:12:52.019><c> this</c><00:12:52.219><c> model</c><00:12:52.579><c> in</c>
+
+00:12:52.769 --> 00:12:52.779 align:start position:0%
+find interesting about this model in
+ 
+
+00:12:52.779 --> 00:12:56.489 align:start position:0%
+find interesting about this model in
+general<00:12:53.859><c> is</c><00:12:54.179><c> that</c><00:12:54.459><c> because</c><00:12:55.059><c> it</c><00:12:55.299><c> seems</c><00:12:55.819><c> to</c><00:12:55.979><c> be</c>
+
+00:12:56.489 --> 00:12:56.499 align:start position:0%
+general is that because it seems to be
+ 
+
+00:12:56.499 --> 00:12:59.169 align:start position:0%
+general is that because it seems to be
+pre-trained<00:12:57.419><c> on</c><00:12:57.939><c> different</c><00:12:58.419><c> data</c><00:12:59.019><c> and</c>
+
+00:12:59.169 --> 00:12:59.179 align:start position:0%
+pre-trained on different data and
+ 
+
+00:12:59.179 --> 00:13:01.169 align:start position:0%
+pre-trained on different data and
+perhaps<00:12:59.459><c> not</c><00:12:59.819><c> just</c><00:13:00.099><c> trained</c><00:13:00.579><c> on</c><00:13:00.779><c> the</c><00:13:00.859><c> same</c>
+
+00:13:01.169 --> 00:13:01.179 align:start position:0%
+perhaps not just trained on the same
+ 
+
+00:13:01.179 --> 00:13:03.689 align:start position:0%
+perhaps not just trained on the same
+stack<00:13:01.579><c> that</c><00:13:01.779><c> everyone</c><00:13:02.139><c> else</c><00:13:02.339><c> has</c><00:13:02.539><c> gone</c><00:13:02.939><c> for,</c>
+
+00:13:03.689 --> 00:13:03.699 align:start position:0%
+stack that everyone else has gone for,
+ 
+
+00:13:03.699 --> 00:13:06.449 align:start position:0%
+stack that everyone else has gone for,
+it<00:13:03.939><c> definitely</c><00:13:04.459><c> has</c><00:13:04.779><c> its</c><00:13:05.019><c> own</c><00:13:05.299><c> feel</c><00:13:05.739><c> to</c><00:13:05.979><c> it</c>
+
+00:13:06.449 --> 00:13:06.459 align:start position:0%
+it definitely has its own feel to it
+ 
+
+00:13:06.459 --> 00:13:08.409 align:start position:0%
+it definitely has its own feel to it
+more<00:13:06.939><c> than,</c><00:13:07.579><c> you</c><00:13:07.659><c> know,</c><00:13:07.779><c> some</c><00:13:07.979><c> of</c><00:13:08.059><c> the</c><00:13:08.219><c> other</c>
+
+00:13:08.409 --> 00:13:08.419 align:start position:0%
+more than, you know, some of the other
+ 
+
+00:13:08.419 --> 00:13:10.929 align:start position:0%
+more than, you know, some of the other
+ones.<00:13:09.099><c> So,</c><00:13:09.659><c> both</c><00:13:09.779><c> for</c><00:13:09.899><c> generating</c><00:13:10.539><c> things</c>
+
+00:13:10.929 --> 00:13:10.939 align:start position:0%
+ones. So, both for generating things
+ 
+
+00:13:10.939 --> 00:13:14.289 align:start position:0%
+ones. So, both for generating things
+like<00:13:11.419><c> new</c><00:13:11.979><c> essays</c><00:13:12.419><c> and</c><00:13:12.499><c> stuff</c><00:13:12.819><c> out</c><00:13:13.499><c> or</c><00:13:13.899><c> as</c><00:13:14.059><c> in</c>
+
+00:13:14.289 --> 00:13:14.299 align:start position:0%
+like new essays and stuff out or as in
+ 
+
+00:13:14.299 --> 00:13:16.849 align:start position:0%
+like new essays and stuff out or as in
+this<00:13:14.579><c> case</c><00:13:15.339><c> where</c><00:13:15.699><c> it's</c><00:13:15.979><c> actually</c><00:13:16.579><c> going</c>
+
+00:13:16.849 --> 00:13:16.859 align:start position:0%
+this case where it's actually going
+ 
+
+00:13:16.859 --> 00:13:19.369 align:start position:0%
+this case where it's actually going
+through<00:13:17.219><c> and</c><00:13:17.379><c> critiquing</c><00:13:18.179><c> an</c><00:13:18.379><c> essay</c><00:13:18.819><c> out</c><00:13:19.139><c> that</c>
+
+00:13:19.369 --> 00:13:19.379 align:start position:0%
+through and critiquing an essay out that
+ 
+
+00:13:19.379 --> 00:13:21.889 align:start position:0%
+through and critiquing an essay out that
+it<00:13:19.579><c> generated</c><00:13:20.219><c> itself.</c><00:13:21.179><c> The</c><00:13:21.299><c> Chinese</c><00:13:21.659><c> models</c>
+
+00:13:21.889 --> 00:13:21.899 align:start position:0%
+it generated itself. The Chinese models
+ 
+
+00:13:21.899 --> 00:13:24.009 align:start position:0%
+it generated itself. The Chinese models
+will<00:13:22.059><c> often</c><00:13:22.419><c> generate</c><00:13:23.059><c> out</c><00:13:23.339><c> a</c><00:13:23.419><c> really</c><00:13:23.659><c> nice</c>
+
+00:13:24.009 --> 00:13:24.019 align:start position:0%
+will often generate out a really nice
+ 
+
+00:13:24.019 --> 00:13:25.929 align:start position:0%
+will often generate out a really nice
+essay<00:13:24.619><c> and</c><00:13:24.739><c> then</c><00:13:24.859><c> you</c><00:13:24.979><c> get</c><00:13:25.139><c> it</c><00:13:25.219><c> to</c><00:13:25.339><c> fact-check</c>
+
+00:13:25.929 --> 00:13:25.939 align:start position:0%
+essay and then you get it to fact-check
+ 
+
+00:13:25.939 --> 00:13:27.689 align:start position:0%
+essay and then you get it to fact-check
+that<00:13:26.179><c> essay</c><00:13:26.899><c> and</c><00:13:26.979><c> it</c><00:13:27.059><c> will</c><00:13:27.179><c> claim</c><00:13:27.419><c> that</c><00:13:27.579><c> there</c>
+
+00:13:27.689 --> 00:13:27.699 align:start position:0%
+that essay and it will claim that there
+ 
+
+00:13:27.699 --> 00:13:29.929 align:start position:0%
+that essay and it will claim that there
+were<00:13:27.819><c> lots</c><00:13:28.139><c> and</c><00:13:28.259><c> lots</c><00:13:28.459><c> of</c><00:13:28.659><c> errors</c><00:13:29.099><c> in</c><00:13:29.339><c> there.</c>
+
+00:13:29.929 --> 00:13:29.939 align:start position:0%
+were lots and lots of errors in there.
+ 
+
+00:13:29.939 --> 00:13:32.289 align:start position:0%
+were lots and lots of errors in there.
+This<00:13:30.099><c> one</c><00:13:30.299><c> finds</c><00:13:30.619><c> a</c><00:13:30.699><c> few</c><00:13:31.219><c> errors</c><00:13:31.659><c> in</c><00:13:31.819><c> its</c><00:13:32.019><c> own</c>
+
+00:13:32.289 --> 00:13:32.299 align:start position:0%
+This one finds a few errors in its own
+ 
+
+00:13:32.299 --> 00:13:35.369 align:start position:0%
+This one finds a few errors in its own
+output,<00:13:33.259><c> but</c><00:13:33.419><c> it</c><00:13:33.539><c> definitely</c><00:13:34.059><c> seems</c><00:13:34.619><c> more</c><00:13:35.259><c> to</c>
+
+00:13:35.369 --> 00:13:35.379 align:start position:0%
+output, but it definitely seems more to
+ 
+
+00:13:35.379 --> 00:13:37.849 align:start position:0%
+output, but it definitely seems more to
+the<00:13:35.499><c> point.</c><00:13:36.219><c> Now,</c><00:13:36.419><c> to</c><00:13:36.579><c> get</c><00:13:36.859><c> there,</c><00:13:37.139><c> it</c><00:13:37.339><c> did</c><00:13:37.619><c> use</c>
+
+00:13:37.849 --> 00:13:37.859 align:start position:0%
+the point. Now, to get there, it did use
+ 
+
+00:13:37.859 --> 00:13:40.209 align:start position:0%
+the point. Now, to get there, it did use
+10,000<00:13:38.539><c> tokens</c><00:13:38.979><c> of</c><00:13:39.099><c> thinking,</c><00:13:40.019><c> you</c><00:13:40.139><c> know,</c>
+
+00:13:40.209 --> 00:13:40.219 align:start position:0%
+10,000 tokens of thinking, you know,
+ 
+
+00:13:40.219 --> 00:13:41.969 align:start position:0%
+10,000 tokens of thinking, you know,
+going<00:13:40.539><c> through</c><00:13:40.899><c> there.</c><00:13:41.659><c> So,</c><00:13:41.819><c> that's</c>
+
+00:13:41.969 --> 00:13:41.979 align:start position:0%
+going through there. So, that's
+ 
+
+00:13:41.979 --> 00:13:43.009 align:start position:0%
+going through there. So, that's
+something<00:13:42.219><c> you</c><00:13:42.299><c> definitely</c><00:13:42.579><c> want</c><00:13:42.699><c> to</c><00:13:42.779><c> take</c>
+
+00:13:43.009 --> 00:13:43.019 align:start position:0%
+something you definitely want to take
+ 
+
+00:13:43.019 --> 00:13:45.009 align:start position:0%
+something you definitely want to take
+into<00:13:43.259><c> account</c><00:13:43.699><c> as</c><00:13:43.899><c> well.</c><00:13:44.539><c> If</c><00:13:44.699><c> we</c><00:13:44.819><c> look</c><00:13:44.939><c> at</c>
+
+00:13:45.009 --> 00:13:45.019 align:start position:0%
+into account as well. If we look at
+ 
+
+00:13:45.019 --> 00:13:48.009 align:start position:0%
+into account as well. If we look at
+things<00:13:45.339><c> like</c><00:13:45.699><c> the</c><00:13:45.939><c> standard</c><00:13:46.539><c> rag</c><00:13:46.899><c> tests</c><00:13:47.819><c> in</c>
+
+00:13:48.009 --> 00:13:48.019 align:start position:0%
+things like the standard rag tests in
+ 
+
+00:13:48.019 --> 00:13:50.409 align:start position:0%
+things like the standard rag tests in
+here,<00:13:48.779><c> again,</c><00:13:49.379><c> it</c><00:13:49.539><c> likes</c><00:13:49.779><c> to</c><00:13:49.899><c> use</c><00:13:50.059><c> a</c><00:13:50.139><c> decent</c>
+
+00:13:50.409 --> 00:13:50.419 align:start position:0%
+here, again, it likes to use a decent
+ 
+
+00:13:50.419 --> 00:13:52.129 align:start position:0%
+here, again, it likes to use a decent
+amount<00:13:50.619><c> of</c><00:13:50.699><c> thinking,</c><00:13:51.339><c> not</c><00:13:51.499><c> a</c><00:13:51.579><c> huge</c><00:13:51.819><c> amount</c>
+
+00:13:52.129 --> 00:13:52.139 align:start position:0%
+amount of thinking, not a huge amount
+ 
+
+00:13:52.139 --> 00:13:54.649 align:start position:0%
+amount of thinking, not a huge amount
+here<00:13:52.379><c> though,</c><00:13:52.979><c> but</c><00:13:53.179><c> the</c><00:13:53.339><c> answers</c><00:13:53.899><c> out</c><00:13:54.379><c> are</c>
+
+00:13:54.649 --> 00:13:54.659 align:start position:0%
+here though, but the answers out are
+ 
+
+00:13:54.659 --> 00:13:57.169 align:start position:0%
+here though, but the answers out are
+very<00:13:55.019><c> succinct</c><00:13:55.739><c> and</c><00:13:55.939><c> to</c><00:13:56.059><c> the</c><00:13:56.179><c> point.</c><00:13:56.979><c> In</c><00:13:57.059><c> this</c>
+
+00:13:57.169 --> 00:13:57.179 align:start position:0%
+very succinct and to the point. In this
+ 
+
+00:13:57.179 --> 00:13:58.809 align:start position:0%
+very succinct and to the point. In this
+case,<00:13:57.339><c> we've</c><00:13:57.539><c> got</c><00:13:57.819><c> 1,700</c><00:13:58.419><c> tokens</c><00:13:58.739><c> of</c>
+
+00:13:58.809 --> 00:13:58.819 align:start position:0%
+case, we've got 1,700 tokens of
+ 
+
+00:13:58.819 --> 00:14:00.929 align:start position:0%
+case, we've got 1,700 tokens of
+thinking,<00:13:59.619><c> but</c><00:13:59.779><c> our</c><00:13:59.899><c> output</c><00:14:00.259><c> is</c><00:14:00.419><c> very</c><00:14:00.699><c> sort</c><00:14:00.859><c> of</c>
+
+00:14:00.929 --> 00:14:00.939 align:start position:0%
+thinking, but our output is very sort of
+ 
+
+00:14:00.939 --> 00:14:03.249 align:start position:0%
+thinking, but our output is very sort of
+clear.<00:14:01.779><c> Again,</c><00:14:02.099><c> for</c><00:14:02.219><c> things</c><00:14:02.539><c> like</c><00:14:02.739><c> the</c><00:14:02.859><c> logic</c>
+
+00:14:03.249 --> 00:14:03.259 align:start position:0%
+clear. Again, for things like the logic
+ 
+
+00:14:03.259 --> 00:14:05.009 align:start position:0%
+clear. Again, for things like the logic
+puzzles<00:14:03.699><c> and</c><00:14:03.819><c> stuff</c><00:14:04.059><c> like</c><00:14:04.259><c> that.</c><00:14:04.779><c> The</c><00:14:04.859><c> one</c>
+
+00:14:05.009 --> 00:14:05.019 align:start position:0%
+puzzles and stuff like that. The one
+ 
+
+00:14:05.019 --> 00:14:06.889 align:start position:0%
+puzzles and stuff like that. The one
+that<00:14:05.139><c> I</c><00:14:05.179><c> find</c><00:14:05.459><c> really</c><00:14:05.659><c> kind</c><00:14:05.819><c> of</c><00:14:05.939><c> interesting</c>
+
+00:14:06.889 --> 00:14:06.899 align:start position:0%
+that I find really kind of interesting
+ 
+
+00:14:06.899 --> 00:14:10.969 align:start position:0%
+that I find really kind of interesting
+is<00:14:07.099><c> if</c><00:14:07.259><c> we</c><00:14:07.419><c> look</c><00:14:07.619><c> at</c><00:14:07.739><c> the</c><00:14:07.979><c> SVG</c><00:14:08.699><c> tests.</c><00:14:09.939><c> So,</c><00:14:10.699><c> all</c>
+
+00:14:10.969 --> 00:14:10.979 align:start position:0%
+is if we look at the SVG tests. So, all
+ 
+
+00:14:10.979 --> 00:14:13.929 align:start position:0%
+is if we look at the SVG tests. So, all
+the<00:14:11.259><c> kind</c><00:14:11.499><c> of</c><00:14:11.579><c> Chinese</c><00:14:12.179><c> models</c><00:14:13.259><c> and</c><00:14:13.499><c> a</c><00:14:13.579><c> lot</c><00:14:13.859><c> of</c>
+
+00:14:13.929 --> 00:14:13.939 align:start position:0%
+the kind of Chinese models and a lot of
+ 
+
+00:14:13.939 --> 00:14:16.651 align:start position:0%
+the kind of Chinese models and a lot of
+the<00:14:14.019><c> models</c><00:14:14.501><c> nowadays</c><00:14:15.341><c> seem</c><00:14:15.621><c> to</c><00:14:15.741><c> produce</c><00:14:16.301><c> very</c>
+
+00:14:16.651 --> 00:14:16.661 align:start position:0%
+the models nowadays seem to produce very
+ 
+
+00:14:16.661 --> 00:14:19.891 align:start position:0%
+the models nowadays seem to produce very
+similar<00:14:17.301><c> SVGs</c><00:14:18.581><c> of</c><00:14:18.941><c> the</c><00:14:19.061><c> sort</c><00:14:19.261><c> of</c><00:14:19.341><c> pelican</c><00:14:19.741><c> on</c><00:14:19.861><c> a</c>
+
+00:14:19.891 --> 00:14:19.901 align:start position:0%
+similar SVGs of the sort of pelican on a
+ 
+
+00:14:19.901 --> 00:14:22.251 align:start position:0%
+similar SVGs of the sort of pelican on a
+bicycle<00:14:20.861><c> or</c><00:14:21.021><c> like</c><00:14:21.301><c> when</c><00:14:21.421><c> I</c><00:14:21.461><c> do</c><00:14:21.621><c> the</c><00:14:21.741><c> red</c><00:14:21.901><c> dragon</c>
+
+00:14:22.251 --> 00:14:22.261 align:start position:0%
+bicycle or like when I do the red dragon
+ 
+
+00:14:22.261 --> 00:14:25.211 align:start position:0%
+bicycle or like when I do the red dragon
+on<00:14:22.381><c> a</c><00:14:22.421><c> bicycle,</c><00:14:22.981><c> etc.</c><00:14:23.901><c> And</c><00:14:24.541><c> that</c><00:14:24.741><c> really</c><00:14:24.941><c> makes</c>
+
+00:14:25.211 --> 00:14:25.221 align:start position:0%
+on a bicycle, etc. And that really makes
+ 
+
+00:14:25.221 --> 00:14:28.331 align:start position:0%
+on a bicycle, etc. And that really makes
+me<00:14:25.341><c> suspicious</c><00:14:26.261><c> of</c><00:14:26.581><c> like</c><00:14:26.901><c> are</c><00:14:27.101><c> they</c><00:14:27.781><c> actually</c>
+
+00:14:28.331 --> 00:14:28.341 align:start position:0%
+me suspicious of like are they actually
+ 
+
+00:14:28.341 --> 00:14:30.131 align:start position:0%
+me suspicious of like are they actually
+just<00:14:28.621><c> being</c><00:14:28.861><c> distilled</c><00:14:29.581><c> for</c><00:14:29.701><c> doing</c><00:14:29.941><c> these</c>
+
+00:14:30.131 --> 00:14:30.141 align:start position:0%
+just being distilled for doing these
+ 
+
+00:14:30.141 --> 00:14:32.051 align:start position:0%
+just being distilled for doing these
+kind<00:14:30.341><c> of</c><00:14:30.421><c> tasks</c><00:14:30.981><c> or</c><00:14:31.381><c> what</c><00:14:31.541><c> sort</c><00:14:31.661><c> of</c><00:14:31.741><c> training</c>
+
+00:14:32.051 --> 00:14:32.061 align:start position:0%
+kind of tasks or what sort of training
+ 
+
+00:14:32.061 --> 00:14:33.891 align:start position:0%
+kind of tasks or what sort of training
+data<00:14:32.381><c> are</c><00:14:32.461><c> people</c><00:14:32.781><c> using</c><00:14:33.181><c> for</c><00:14:33.301><c> these</c><00:14:33.541><c> kind</c><00:14:33.821><c> of</c>
+
+00:14:33.891 --> 00:14:33.901 align:start position:0%
+data are people using for these kind of
+ 
+
+00:14:33.901 --> 00:14:36.531 align:start position:0%
+data are people using for these kind of
+tasks?<00:14:34.781><c> One</c><00:14:34.981><c> of</c><00:14:35.061><c> the</c><00:14:35.141><c> things</c><00:14:35.461><c> here</c><00:14:36.301><c> that</c><00:14:36.461><c> I</c>
+
+00:14:36.531 --> 00:14:36.541 align:start position:0%
+tasks? One of the things here that I
+ 
+
+00:14:36.541 --> 00:14:38.411 align:start position:0%
+tasks? One of the things here that I
+find<00:14:37.021><c> and</c><00:14:37.141><c> I've</c><00:14:37.301><c> done</c><00:14:37.541><c> this</c><00:14:37.701><c> about</c><00:14:37.981><c> four,</c><00:14:38.141><c> five</c>
+
+00:14:38.411 --> 00:14:38.421 align:start position:0%
+find and I've done this about four, five
+ 
+
+00:14:38.421 --> 00:14:42.451 align:start position:0%
+find and I've done this about four, five
+times<00:14:38.941><c> now</c><00:14:39.621><c> is</c><00:14:39.941><c> that</c><00:14:40.101><c> it</c><00:14:40.301><c> really</c><00:14:40.701><c> does</c><00:14:41.621><c> produce</c>
+
+00:14:42.451 --> 00:14:42.461 align:start position:0%
+times now is that it really does produce
+ 
+
+00:14:42.461 --> 00:14:44.851 align:start position:0%
+times now is that it really does produce
+out<00:14:43.261><c> different</c><00:14:43.981><c> looks.</c><00:14:44.421><c> I</c><00:14:44.501><c> won't</c><00:14:44.661><c> say</c><00:14:44.741><c> that</c>
+
+00:14:44.851 --> 00:14:44.861 align:start position:0%
+out different looks. I won't say that
+ 
+
+00:14:44.861 --> 00:14:46.731 align:start position:0%
+out different looks. I won't say that
+they're<00:14:45.021><c> better.</c><00:14:45.581><c> Some</c><00:14:45.821><c> of</c><00:14:45.941><c> them</c><00:14:46.261><c> are</c><00:14:46.381><c> not</c>
+
+00:14:46.731 --> 00:14:46.741 align:start position:0%
+they're better. Some of them are not
+ 
+
+00:14:46.741 --> 00:14:49.091 align:start position:0%
+they're better. Some of them are not
+necessarily<00:14:47.421><c> better,</c><00:14:48.261><c> but</c><00:14:48.421><c> I</c><00:14:48.501><c> do</c><00:14:48.701><c> find</c><00:14:48.981><c> that</c>
+
+00:14:49.091 --> 00:14:49.101 align:start position:0%
+necessarily better, but I do find that
+ 
+
+00:14:49.101 --> 00:14:51.091 align:start position:0%
+necessarily better, but I do find that
+the<00:14:49.261><c> look</c><00:14:49.621><c> to</c><00:14:49.821><c> them</c><00:14:50.141><c> are</c><00:14:50.261><c> very</c><00:14:50.621><c> sort</c><00:14:50.861><c> of</c>
+
+00:14:51.091 --> 00:14:51.101 align:start position:0%
+the look to them are very sort of
+ 
+
+00:14:51.101 --> 00:14:54.211 align:start position:0%
+the look to them are very sort of
+original<00:14:52.141><c> as</c><00:14:52.421><c> opposed</c><00:14:53.021><c> to</c><00:14:53.501><c> what</c><00:14:53.701><c> we've</c><00:14:53.861><c> seen</c>
+
+00:14:54.211 --> 00:14:54.221 align:start position:0%
+original as opposed to what we've seen
+ 
+
+00:14:54.221 --> 00:14:56.531 align:start position:0%
+original as opposed to what we've seen
+for<00:14:54.581><c> a</c><00:14:54.621><c> lot</c><00:14:54.781><c> of</c><00:14:54.901><c> the</c><00:14:55.061><c> other</c><00:14:55.261><c> models.</c><00:14:56.101><c> Okay,</c><00:14:56.341><c> so</c>
+
+00:14:56.531 --> 00:14:56.541 align:start position:0%
+for a lot of the other models. Okay, so
+ 
+
+00:14:56.541 --> 00:14:58.491 align:start position:0%
+for a lot of the other models. Okay, so
+finally<00:14:56.981><c> it's</c><00:14:57.261><c> done</c><00:14:57.861><c> and</c><00:14:57.981><c> if</c><00:14:58.101><c> we</c><00:14:58.221><c> come</c><00:14:58.381><c> and</c>
+
+00:14:58.491 --> 00:14:58.501 align:start position:0%
+finally it's done and if we come and
+ 
+
+00:14:58.501 --> 00:15:00.651 align:start position:0%
+finally it's done and if we come and
+look<00:14:58.741><c> at</c><00:14:58.861><c> it,</c><00:14:59.221><c> we</c><00:14:59.341><c> can</c><00:14:59.581><c> see</c><00:14:59.861><c> that</c><00:15:00.101><c> the</c><00:15:00.221><c> look</c><00:15:00.501><c> of</c>
+
+00:15:00.651 --> 00:15:00.661 align:start position:0%
+look at it, we can see that the look of
+ 
+
+00:15:00.661 --> 00:15:03.531 align:start position:0%
+look at it, we can see that the look of
+this<00:15:00.901><c> one</c><00:15:01.301><c> is</c><00:15:01.621><c> very</c><00:15:02.021><c> different.</c><00:15:02.981><c> And</c><00:15:03.341><c> when</c>
+
+00:15:03.531 --> 00:15:03.541 align:start position:0%
+this one is very different. And when
+ 
+
+00:15:03.541 --> 00:15:05.531 align:start position:0%
+this one is very different. And when
+I've<00:15:03.781><c> rendered</c><00:15:04.181><c> them</c><00:15:04.501><c> out,</c><00:15:05.381><c> they're</c>
+
+00:15:05.531 --> 00:15:05.541 align:start position:0%
+I've rendered them out, they're
+ 
+
+00:15:05.541 --> 00:15:07.371 align:start position:0%
+I've rendered them out, they're
+definitely<00:15:05.941><c> not</c><00:15:06.301><c> as</c><00:15:06.581><c> good</c><00:15:06.861><c> as</c><00:15:06.981><c> some</c><00:15:07.181><c> of</c><00:15:07.301><c> the</c>
+
+00:15:07.371 --> 00:15:07.381 align:start position:0%
+definitely not as good as some of the
+ 
+
+00:15:07.381 --> 00:15:09.331 align:start position:0%
+definitely not as good as some of the
+Chinese<00:15:07.821><c> models</c><00:15:08.341><c> for</c><00:15:08.541><c> this.</c><00:15:08.781><c> My</c><00:15:08.941><c> guess</c><00:15:09.221><c> is</c>
+
+00:15:09.331 --> 00:15:09.341 align:start position:0%
+Chinese models for this. My guess is
+ 
+
+00:15:09.341 --> 00:15:10.931 align:start position:0%
+Chinese models for this. My guess is
+that<00:15:09.501><c> this</c><00:15:09.701><c> is</c><00:15:09.821><c> not</c><00:15:10.061><c> something</c><00:15:10.501><c> that</c><00:15:10.661><c> they've</c>
+
+00:15:10.931 --> 00:15:10.941 align:start position:0%
+that this is not something that they've
+ 
+
+00:15:10.941 --> 00:15:13.651 align:start position:0%
+that this is not something that they've
+prioritized<00:15:11.861><c> for</c><00:15:12.221><c> really</c><00:15:12.581><c> at</c><00:15:12.861><c> all</c><00:15:13.101><c> in</c><00:15:13.221><c> here.</c>
+
+00:15:13.651 --> 00:15:13.661 align:start position:0%
+prioritized for really at all in here.
+ 
+
+00:15:13.661 --> 00:15:15.171 align:start position:0%
+prioritized for really at all in here.
+The<00:15:14.141><c> thing</c><00:15:14.261><c> I</c><00:15:14.301><c> find</c><00:15:14.501><c> really</c><00:15:14.661><c> interesting</c>
+
+00:15:15.171 --> 00:15:15.181 align:start position:0%
+The thing I find really interesting
+ 
+
+00:15:15.181 --> 00:15:17.691 align:start position:0%
+The thing I find really interesting
+though<00:15:15.741><c> is</c><00:15:15.941><c> sometimes</c><00:15:16.581><c> we</c><00:15:16.781><c> get</c><00:15:17.101><c> like</c><00:15:17.341><c> almost</c><00:15:17.661><c> a</c>
+
+00:15:17.691 --> 00:15:17.701 align:start position:0%
+though is sometimes we get like almost a
+ 
+
+00:15:17.701 --> 00:15:20.611 align:start position:0%
+though is sometimes we get like almost a
+monochrome<00:15:18.981><c> version</c><00:15:19.461><c> of</c><00:15:19.581><c> the</c><00:15:19.661><c> picture.</c><00:15:20.461><c> They</c>
+
+00:15:20.611 --> 00:15:20.621 align:start position:0%
+monochrome version of the picture. They
+ 
+
+00:15:20.621 --> 00:15:23.491 align:start position:0%
+monochrome version of the picture. They
+just<00:15:20.941><c> have</c><00:15:21.101><c> a</c><00:15:21.181><c> very</c><00:15:21.541><c> different</c><00:15:22.061><c> style</c><00:15:23.301><c> than</c>
+
+00:15:23.491 --> 00:15:23.501 align:start position:0%
+just have a very different style than
+ 
+
+00:15:23.501 --> 00:15:25.931 align:start position:0%
+just have a very different style than
+what<00:15:23.621><c> you</c><00:15:23.741><c> see</c><00:15:24.101><c> in</c><00:15:24.261><c> the</c><00:15:24.421><c> other</c><00:15:24.621><c> models,</c><00:15:25.061><c> etc.</c>
+
+00:15:25.931 --> 00:15:25.941 align:start position:0%
+what you see in the other models, etc.
+ 
+
+00:15:25.941 --> 00:15:28.451 align:start position:0%
+what you see in the other models, etc.
+Okay,<00:15:26.221><c> if</c><00:15:26.381><c> we</c><00:15:26.541><c> give</c><00:15:26.781><c> it</c><00:15:26.941><c> a</c><00:15:27.021><c> design</c><00:15:27.621><c> task</c><00:15:28.181><c> like</c>
+
+00:15:28.451 --> 00:15:28.461 align:start position:0%
+Okay, if we give it a design task like
+ 
+
+00:15:28.461 --> 00:15:31.491 align:start position:0%
+Okay, if we give it a design task like
+the<00:15:28.901><c> Dario's</c><00:15:29.821><c> wellness</c><00:15:30.381><c> retreat,</c><00:15:31.181><c> we</c><00:15:31.261><c> can</c><00:15:31.381><c> see</c>
+
+00:15:31.491 --> 00:15:31.501 align:start position:0%
+the Dario's wellness retreat, we can see
+ 
+
+00:15:31.501 --> 00:15:33.011 align:start position:0%
+the Dario's wellness retreat, we can see
+that<00:15:31.701><c> actually</c><00:15:31.941><c> does</c><00:15:32.101><c> an</c><00:15:32.261><c> okay</c><00:15:32.581><c> job.</c><00:15:32.981><c> I</c>
+
+00:15:33.011 --> 00:15:33.021 align:start position:0%
+that actually does an okay job. I
+ 
+
+00:15:33.021 --> 00:15:35.171 align:start position:0%
+that actually does an okay job. I
+wouldn't<00:15:33.261><c> say</c><00:15:33.381><c> it's</c><00:15:33.541><c> going</c><00:15:33.661><c> to</c><00:15:33.781><c> win</c><00:15:34.181><c> awards</c>
+
+00:15:35.171 --> 00:15:35.181 align:start position:0%
+wouldn't say it's going to win awards
+ 
+
+00:15:35.181 --> 00:15:38.291 align:start position:0%
+wouldn't say it's going to win awards
+here<00:15:35.661><c> for</c><00:15:36.021><c> design,</c><00:15:37.141><c> but</c><00:15:37.261><c> compared</c><00:15:37.701><c> to</c><00:15:37.981><c> a</c><00:15:38.061><c> lot</c>
+
+00:15:38.291 --> 00:15:38.301 align:start position:0%
+here for design, but compared to a lot
+ 
+
+00:15:38.301 --> 00:15:40.651 align:start position:0%
+here for design, but compared to a lot
+of<00:15:38.421><c> the</c><00:15:38.621><c> other</c><00:15:39.301><c> things</c><00:15:39.661><c> out</c><00:15:39.941><c> there,</c><00:15:40.261><c> this</c><00:15:40.501><c> is</c>
+
+00:15:40.651 --> 00:15:40.661 align:start position:0%
+of the other things out there, this is
+ 
+
+00:15:40.661 --> 00:15:42.211 align:start position:0%
+of the other things out there, this is
+doing,<00:15:41.141><c> you</c><00:15:41.261><c> know,</c><00:15:41.381><c> pretty</c><00:15:41.661><c> good</c><00:15:41.901><c> at</c><00:15:42.021><c> being</c>
+
+00:15:42.211 --> 00:15:42.221 align:start position:0%
+doing, you know, pretty good at being
+ 
+
+00:15:42.221 --> 00:15:43.771 align:start position:0%
+doing, you know, pretty good at being
+able<00:15:42.381><c> to</c><00:15:42.461><c> have</c><00:15:42.621><c> all</c><00:15:42.741><c> the</c><00:15:42.901><c> elements</c><00:15:43.421><c> and</c><00:15:43.541><c> stuff</c>
+
+00:15:43.771 --> 00:15:43.781 align:start position:0%
+able to have all the elements and stuff
+ 
+
+00:15:43.781 --> 00:15:46.251 align:start position:0%
+able to have all the elements and stuff
+in<00:15:44.021><c> here.</c><00:15:44.901><c> The</c><00:15:45.061><c> thing</c><00:15:45.221><c> I</c><00:15:45.301><c> strongly</c><00:15:45.661><c> suspect</c>
+
+00:15:46.251 --> 00:15:46.261 align:start position:0%
+in here. The thing I strongly suspect
+ 
+
+00:15:46.261 --> 00:15:48.171 align:start position:0%
+in here. The thing I strongly suspect
+with<00:15:46.541><c> this</c><00:15:46.941><c> is</c><00:15:47.221><c> that</c><00:15:47.381><c> it</c><00:15:47.461><c> just</c><00:15:47.701><c> was</c><00:15:47.861><c> never</c>
+
+00:15:48.171 --> 00:15:48.181 align:start position:0%
+with this is that it just was never
+ 
+
+00:15:48.181 --> 00:15:50.131 align:start position:0%
+with this is that it just was never
+actually<00:15:48.501><c> built</c><00:15:48.941><c> for</c><00:15:49.101><c> doing</c><00:15:49.461><c> this</c><00:15:49.661><c> kind</c><00:15:50.021><c> of</c>
+
+00:15:50.131 --> 00:15:50.141 align:start position:0%
+actually built for doing this kind of
+ 
+
+00:15:50.141 --> 00:15:52.491 align:start position:0%
+actually built for doing this kind of
+task.<00:15:50.861><c> We</c><00:15:51.141><c> look</c><00:15:51.341><c> at</c><00:15:51.421><c> the</c><00:15:51.501><c> thinking,</c><00:15:52.101><c> we've</c><00:15:52.261><c> got</c>
+
+00:15:52.491 --> 00:15:52.501 align:start position:0%
+task. We look at the thinking, we've got
+ 
+
+00:15:52.501 --> 00:15:55.571 align:start position:0%
+task. We look at the thinking, we've got
+good<00:15:52.701><c> clear</c><00:15:52.981><c> thinking</c><00:15:53.461><c> in</c><00:15:53.701><c> there</c><00:15:54.301><c> for</c><00:15:54.501><c> design,</c>
+
+00:15:55.571 --> 00:15:55.581 align:start position:0%
+good clear thinking in there for design,
+ 
+
+00:15:55.581 --> 00:15:57.091 align:start position:0%
+good clear thinking in there for design,
+for<00:15:55.741><c> doing</c><00:15:55.981><c> things</c><00:15:56.181><c> like</c><00:15:56.341><c> the</c><00:15:56.461><c> colors</c><00:15:56.981><c> and</c>
+
+00:15:57.091 --> 00:15:57.101 align:start position:0%
+for doing things like the colors and
+ 
+
+00:15:57.101 --> 00:15:59.371 align:start position:0%
+for doing things like the colors and
+managing,<00:15:57.661><c> you</c><00:15:57.741><c> know,</c><00:15:57.861><c> all</c><00:15:58.101><c> of</c><00:15:58.221><c> that.</c><00:15:59.021><c> But</c><00:15:59.221><c> my</c>
+
+00:15:59.371 --> 00:15:59.381 align:start position:0%
+managing, you know, all of that. But my
+ 
+
+00:15:59.381 --> 00:16:01.171 align:start position:0%
+managing, you know, all of that. But my
+guess<00:15:59.661><c> is</c><00:15:59.821><c> that</c><00:15:59.981><c> if</c><00:16:00.141><c> you</c><00:16:00.261><c> wanted</c><00:16:00.621><c> to</c><00:16:00.741><c> use</c><00:16:00.981><c> this</c>
+
+00:16:01.171 --> 00:16:01.181 align:start position:0%
+guess is that if you wanted to use this
+ 
+
+00:16:01.181 --> 00:16:03.331 align:start position:0%
+guess is that if you wanted to use this
+model<00:16:01.461><c> for</c><00:16:01.781><c> this</c><00:16:02.021><c> kind</c><00:16:02.261><c> of</c><00:16:02.381><c> task,</c><00:16:03.221><c> you</c>
+
+00:16:03.331 --> 00:16:03.341 align:start position:0%
+model for this kind of task, you
+ 
+
+00:16:03.341 --> 00:16:04.931 align:start position:0%
+model for this kind of task, you
+probably<00:16:03.701><c> want</c><00:16:03.861><c> to</c><00:16:03.981><c> do</c><00:16:04.301><c> either</c><00:16:04.581><c> some</c><00:16:04.741><c> more</c>
+
+00:16:04.931 --> 00:16:04.941 align:start position:0%
+probably want to do either some more
+ 
+
+00:16:04.941 --> 00:16:07.611 align:start position:0%
+probably want to do either some more
+continual<00:16:05.501><c> pre-training</c><00:16:06.701><c> or</c><00:16:06.941><c> certainly</c><00:16:07.541><c> a</c>
+
+00:16:07.611 --> 00:16:07.621 align:start position:0%
+continual pre-training or certainly a
+ 
+
+00:16:07.621 --> 00:16:10.811 align:start position:0%
+continual pre-training or certainly a
+bunch<00:16:07.941><c> of</c><00:16:08.141><c> SFT</c><00:16:09.221><c> for</c><00:16:09.661><c> the</c><00:16:09.781><c> design</c><00:16:10.261><c> kinds</c><00:16:10.701><c> of</c>
+
+00:16:10.811 --> 00:16:10.821 align:start position:0%
+bunch of SFT for the design kinds of
+ 
+
+00:16:10.821 --> 00:16:13.051 align:start position:0%
+bunch of SFT for the design kinds of
+tasks<00:16:11.381><c> in</c><00:16:11.501><c> here.</c><00:16:12.141><c> I</c><00:16:12.341><c> let's</c><00:16:12.581><c> tell</c><00:16:12.741><c> me</c><00:16:12.821><c> to</c><00:16:12.901><c> use</c>
+
+00:16:13.051 --> 00:16:13.061 align:start position:0%
+tasks in here. I let's tell me to use
+ 
+
+00:16:13.061 --> 00:16:14.651 align:start position:0%
+tasks in here. I let's tell me to use
+Deep<00:16:13.261><c> Seek</c><00:16:13.501><c> Harness</c><00:16:13.861><c> and</c><00:16:14.021><c> try</c><00:16:14.261><c> it</c><00:16:14.381><c> out</c><00:16:14.541><c> for</c>
+
+00:16:14.651 --> 00:16:14.661 align:start position:0%
+Deep Seek Harness and try it out for
+ 
+
+00:16:14.661 --> 00:16:17.051 align:start position:0%
+Deep Seek Harness and try it out for
+different<00:16:14.981><c> agentic</c><00:16:15.461><c> tasks.</c><00:16:16.301><c> Okay,</c><00:16:16.621><c> to</c><00:16:16.821><c> set</c>
+
+00:16:17.051 --> 00:16:17.061 align:start position:0%
+different agentic tasks. Okay, to set
+ 
+
+00:16:17.061 --> 00:16:20.212 align:start position:0%
+different agentic tasks. Okay, to set
+this<00:16:17.381><c> up</c><00:16:17.781><c> with</c><00:16:18.261><c> Deep</c><00:16:18.622><c> seek</c><00:16:18.982><c> harness,</c><00:16:19.982><c> we</c><00:16:20.102><c> can</c>
+
+00:16:20.212 --> 00:16:20.222 align:start position:0%
+this up with Deep seek harness, we can
+ 
+
+00:16:20.222 --> 00:16:21.732 align:start position:0%
+this up with Deep seek harness, we can
+basically<00:16:20.502><c> just</c><00:16:20.622><c> come</c><00:16:20.782><c> in</c><00:16:20.982><c> and</c><00:16:21.262><c> set</c><00:16:21.462><c> up</c><00:16:21.622><c> the</c>
+
+00:16:21.732 --> 00:16:21.742 align:start position:0%
+basically just come in and set up the
+ 
+
+00:16:21.742 --> 00:16:24.812 align:start position:0%
+basically just come in and set up the
+model.<00:16:22.582><c> I've</c><00:16:22.702><c> got</c><00:16:22.822><c> a</c><00:16:22.982><c> custom</c><00:16:23.502><c> model</c><00:16:23.742><c> in</c><00:16:23.862><c> here.</c>
+
+00:16:24.812 --> 00:16:24.822 align:start position:0%
+model. I've got a custom model in here.
+ 
+
+00:16:24.822 --> 00:16:27.292 align:start position:0%
+model. I've got a custom model in here.
+So,<00:16:25.342><c> this</c><00:16:25.582><c> is</c><00:16:25.742><c> where</c><00:16:26.182><c> I</c><00:16:26.342><c> basically</c><00:16:26.782><c> just</c>
+
+00:16:27.292 --> 00:16:27.302 align:start position:0%
+So, this is where I basically just
+ 
+
+00:16:27.302 --> 00:16:30.332 align:start position:0%
+So, this is where I basically just
+defined<00:16:27.822><c> it.</c><00:16:28.502><c> I've</c><00:16:28.662><c> passed</c><00:16:29.062><c> in</c><00:16:29.142><c> a</c><00:16:29.222><c> base</c><00:16:29.542><c> URL.</c><00:16:30.262><c> I</c>
+
+00:16:30.332 --> 00:16:30.342 align:start position:0%
+defined it. I've passed in a base URL. I
+ 
+
+00:16:30.342 --> 00:16:32.252 align:start position:0%
+defined it. I've passed in a base URL. I
+can<00:16:30.502><c> basically</c><00:16:30.862><c> just</c><00:16:31.262><c> fetch</c><00:16:31.622><c> the</c><00:16:31.742><c> available</c>
+
+00:16:32.252 --> 00:16:32.262 align:start position:0%
+can basically just fetch the available
+ 
+
+00:16:32.262 --> 00:16:34.892 align:start position:0%
+can basically just fetch the available
+models<00:16:32.742><c> there,</c><00:16:33.462><c> and</c><00:16:33.582><c> then</c><00:16:33.702><c> it</c><00:16:33.822><c> will</c><00:16:33.942><c> show</c><00:16:34.302><c> up.</c>
+
+00:16:34.892 --> 00:16:34.902 align:start position:0%
+models there, and then it will show up.
+ 
+
+00:16:34.902 --> 00:16:36.532 align:start position:0%
+models there, and then it will show up.
+And<00:16:35.022><c> then</c><00:16:35.102><c> if</c><00:16:35.222><c> I</c><00:16:35.262><c> want</c><00:16:35.422><c> to</c><00:16:35.502><c> use</c><00:16:35.702><c> it</c><00:16:35.902><c> in</c><00:16:36.102><c> here,</c>
+
+00:16:36.532 --> 00:16:36.542 align:start position:0%
+And then if I want to use it in here,
+ 
+
+00:16:36.542 --> 00:16:38.372 align:start position:0%
+And then if I want to use it in here,
+you<00:16:36.702><c> can</c><00:16:36.942><c> see</c><00:16:37.422><c> that</c><00:16:37.622><c> I</c><00:16:37.662><c> can</c><00:16:37.822><c> basically</c><00:16:38.182><c> just</c>
+
+00:16:38.372 --> 00:16:38.382 align:start position:0%
+you can see that I can basically just
+ 
+
+00:16:38.382 --> 00:16:41.572 align:start position:0%
+you can see that I can basically just
+kick<00:16:38.662><c> off</c><00:16:39.302><c> a</c><00:16:39.982><c> sort</c><00:16:40.222><c> of</c><00:16:40.302><c> standard</c><00:16:40.742><c> job.</c><00:16:41.422><c> And</c>
+
+00:16:41.572 --> 00:16:41.582 align:start position:0%
+kick off a sort of standard job. And
+ 
+
+00:16:41.582 --> 00:16:43.292 align:start position:0%
+kick off a sort of standard job. And
+you'll<00:16:41.702><c> notice</c><00:16:42.062><c> here</c><00:16:42.382><c> that</c><00:16:42.622><c> okay,</c><00:16:42.942><c> while</c><00:16:43.182><c> I'm</c>
+
+00:16:43.292 --> 00:16:43.302 align:start position:0%
+you'll notice here that okay, while I'm
+ 
+
+00:16:43.302 --> 00:16:45.532 align:start position:0%
+you'll notice here that okay, while I'm
+getting<00:16:43.502><c> pretty</c><00:16:43.702><c> good</c><00:16:44.182><c> token</c><00:16:44.502><c> speed</c><00:16:45.302><c> going</c>
+
+00:16:45.532 --> 00:16:45.542 align:start position:0%
+getting pretty good token speed going
+ 
+
+00:16:45.542 --> 00:16:48.292 align:start position:0%
+getting pretty good token speed going
+through<00:16:45.862><c> this,</c><00:16:46.422><c> and</c><00:16:46.582><c> I've</c><00:16:46.702><c> got</c><00:16:47.022><c> multiple</c><00:16:48.062><c> ones</c>
+
+00:16:48.292 --> 00:16:48.302 align:start position:0%
+through this, and I've got multiple ones
+ 
+
+00:16:48.302 --> 00:16:50.452 align:start position:0%
+through this, and I've got multiple ones
+going<00:16:48.622><c> on</c><00:16:48.822><c> at</c><00:16:48.902><c> the</c><00:16:48.982><c> same</c><00:16:49.262><c> time</c><00:16:49.982><c> as</c><00:16:50.182><c> we</c><00:16:50.302><c> go</c>
+
+00:16:50.452 --> 00:16:50.462 align:start position:0%
+going on at the same time as we go
+ 
+
+00:16:50.462 --> 00:16:52.052 align:start position:0%
+going on at the same time as we go
+through.<00:16:51.142><c> You</c><00:16:51.222><c> can</c><00:16:51.342><c> see</c><00:16:51.422><c> I'm</c><00:16:51.542><c> using</c><00:16:51.822><c> quite</c><00:16:52.022><c> a</c>
+
+00:16:52.052 --> 00:16:52.062 align:start position:0%
+through. You can see I'm using quite a
+ 
+
+00:16:52.062 --> 00:16:54.212 align:start position:0%
+through. You can see I'm using quite a
+bit<00:16:52.222><c> of</c><00:16:52.302><c> tokens,</c><00:16:53.022><c> and</c><00:16:53.142><c> also</c><00:16:53.502><c> I've</c><00:16:53.742><c> got</c><00:16:54.102><c> the</c>
+
+00:16:54.212 --> 00:16:54.222 align:start position:0%
+bit of tokens, and also I've got the
+ 
+
+00:16:54.222 --> 00:16:57.372 align:start position:0%
+bit of tokens, and also I've got the
+cash<00:16:54.702><c> set</c><00:16:54.982><c> up</c><00:16:55.262><c> here.</c><00:16:56.142><c> So,</c><00:16:56.702><c> that</c><00:16:56.862><c> I</c><00:16:56.902><c> can</c><00:16:57.102><c> see</c>
+
+00:16:57.372 --> 00:16:57.382 align:start position:0%
+cash set up here. So, that I can see
+ 
+
+00:16:57.382 --> 00:17:00.012 align:start position:0%
+cash set up here. So, that I can see
+currently<00:16:57.902><c> I've</c><00:16:58.182><c> got</c><00:16:58.542><c> the</c><00:16:59.342><c> context</c><00:16:59.742><c> window</c>
+
+00:17:00.012 --> 00:17:00.022 align:start position:0%
+currently I've got the context window
+ 
+
+00:17:00.022 --> 00:17:03.212 align:start position:0%
+currently I've got the context window
+set<00:17:00.382><c> to</c><00:17:00.502><c> I</c><00:17:00.582><c> think</c><00:17:01.182><c> 256k,</c><00:17:02.542><c> but</c><00:17:02.742><c> I</c><00:17:02.782><c> could</c><00:17:02.982><c> make</c>
+
+00:17:03.212 --> 00:17:03.222 align:start position:0%
+set to I think 256k, but I could make
+ 
+
+00:17:03.222 --> 00:17:05.492 align:start position:0%
+set to I think 256k, but I could make
+that<00:17:03.422><c> bigger</c><00:17:03.742><c> if</c><00:17:03.902><c> I</c><00:17:03.982><c> wanted</c><00:17:04.262><c> to.</c><00:17:04.902><c> But</c><00:17:05.182><c> here,</c>
+
+00:17:05.492 --> 00:17:05.502 align:start position:0%
+that bigger if I wanted to. But here,
+ 
+
+00:17:05.502 --> 00:17:07.292 align:start position:0%
+that bigger if I wanted to. But here,
+this<00:17:05.742><c> is</c><00:17:05.942><c> basically</c><00:17:06.342><c> showing</c><00:17:06.622><c> me</c><00:17:06.742><c> the</c><00:17:06.862><c> cash</c>
+
+00:17:07.292 --> 00:17:07.302 align:start position:0%
+this is basically showing me the cash
+ 
+
+00:17:07.302 --> 00:17:09.292 align:start position:0%
+this is basically showing me the cash
+hit<00:17:07.822><c> in</c><00:17:08.022><c> here.</c><00:17:08.542><c> And</c><00:17:08.622><c> I</c><00:17:08.702><c> can</c><00:17:08.822><c> have</c><00:17:08.942><c> it</c><00:17:09.062><c> doing</c>
+
+00:17:09.292 --> 00:17:09.302 align:start position:0%
+hit in here. And I can have it doing
+ 
+
+00:17:09.302 --> 00:17:11.412 align:start position:0%
+hit in here. And I can have it doing
+multiple<00:17:09.702><c> projects</c><00:17:10.262><c> at</c><00:17:10.382><c> the</c><00:17:10.462><c> same</c><00:17:10.742><c> time</c><00:17:11.142><c> just</c>
+
+00:17:11.412 --> 00:17:11.422 align:start position:0%
+multiple projects at the same time just
+ 
+
+00:17:11.422 --> 00:17:13.692 align:start position:0%
+multiple projects at the same time just
+like<00:17:11.702><c> I</c><00:17:11.782><c> would</c><00:17:12.222><c> with</c><00:17:12.502><c> TT</c><00:17:12.862><c> code</c><00:17:13.302><c> or</c><00:17:13.382><c> something</c>
+
+00:17:13.692 --> 00:17:13.702 align:start position:0%
+like I would with TT code or something
+ 
+
+00:17:13.702 --> 00:17:16.052 align:start position:0%
+like I would with TT code or something
+else<00:17:13.942><c> like</c><00:17:14.262><c> that.</c><00:17:15.142><c> Now,</c><00:17:15.382><c> if</c><00:17:15.502><c> we</c><00:17:15.622><c> come</c><00:17:15.782><c> in</c><00:17:15.902><c> and</c>
+
+00:17:16.052 --> 00:17:16.062 align:start position:0%
+else like that. Now, if we come in and
+ 
+
+00:17:16.062 --> 00:17:18.132 align:start position:0%
+else like that. Now, if we come in and
+look<00:17:16.262><c> at</c><00:17:16.382><c> some</c><00:17:16.542><c> of</c><00:17:16.622><c> these,</c><00:17:17.342><c> so</c><00:17:17.622><c> this</c><00:17:17.822><c> was</c><00:17:18.022><c> one</c>
+
+00:17:18.132 --> 00:17:18.142 align:start position:0%
+look at some of these, so this was one
+ 
+
+00:17:18.142 --> 00:17:20.652 align:start position:0%
+look at some of these, so this was one
+of<00:17:18.222><c> the</c><00:17:18.302><c> standard</c><00:17:18.742><c> prompts</c><00:17:19.302><c> from</c><00:17:19.662><c> deep</c><00:17:19.942><c> seek</c>
+
+00:17:20.652 --> 00:17:20.662 align:start position:0%
+of the standard prompts from deep seek
+ 
+
+00:17:20.662 --> 00:17:22.772 align:start position:0%
+of the standard prompts from deep seek
+to<00:17:20.782><c> basically</c><00:17:21.262><c> just</c><00:17:21.542><c> get</c><00:17:21.702><c> it</c><00:17:21.862><c> to</c><00:17:21.982><c> do,</c><00:17:22.702><c> you</c>
+
+00:17:22.772 --> 00:17:22.782 align:start position:0%
+to basically just get it to do, you
+ 
+
+00:17:22.782 --> 00:17:24.452 align:start position:0%
+to basically just get it to do, you
+know,<00:17:23.022><c> things</c><00:17:23.342><c> like</c><00:17:23.542><c> the</c><00:17:23.622><c> Eiffel</c><00:17:23.942><c> Tower</c><00:17:24.382><c> and</c>
+
+00:17:24.452 --> 00:17:24.462 align:start position:0%
+know, things like the Eiffel Tower and
+ 
+
+00:17:24.462 --> 00:17:27.452 align:start position:0%
+know, things like the Eiffel Tower and
+stuff<00:17:24.702><c> like</c><00:17:24.862><c> that.</c><00:17:25.622><c> Not</c><00:17:26.102><c> the</c><00:17:26.342><c> best</c><00:17:27.222><c> sort</c><00:17:27.382><c> of</c>
+
+00:17:27.452 --> 00:17:27.462 align:start position:0%
+stuff like that. Not the best sort of
+ 
+
+00:17:27.462 --> 00:17:29.572 align:start position:0%
+stuff like that. Not the best sort of
+things<00:17:27.902><c> out</c><00:17:28.102><c> of</c><00:17:28.182><c> here,</c><00:17:28.822><c> which</c><00:17:28.982><c> is</c><00:17:29.102><c> probably</c>
+
+00:17:29.572 --> 00:17:29.582 align:start position:0%
+things out of here, which is probably
+ 
+
+00:17:29.582 --> 00:17:31.532 align:start position:0%
+things out of here, which is probably
+more<00:17:29.902><c> telling</c><00:17:30.302><c> about</c><00:17:30.702><c> that</c><00:17:30.822><c> this</c><00:17:31.062><c> model</c><00:17:31.382><c> is</c>
+
+00:17:31.532 --> 00:17:31.542 align:start position:0%
+more telling about that this model is
+ 
+
+00:17:31.542 --> 00:17:34.372 align:start position:0%
+more telling about that this model is
+not<00:17:31.782><c> necessarily</c><00:17:32.262><c> being</c><00:17:33.062><c> sort</c><00:17:33.262><c> of</c><00:17:33.382><c> RL'd</c><00:17:34.062><c> for</c>
+
+00:17:34.372 --> 00:17:34.382 align:start position:0%
+not necessarily being sort of RL'd for
+ 
+
+00:17:34.382 --> 00:17:36.852 align:start position:0%
+not necessarily being sort of RL'd for
+this<00:17:34.622><c> kind</c><00:17:34.902><c> of</c><00:17:34.982><c> task.</c><00:17:36.022><c> You</c><00:17:36.102><c> know,</c><00:17:36.262><c> the</c><00:17:36.662><c> new</c>
+
+00:17:36.852 --> 00:17:36.862 align:start position:0%
+this kind of task. You know, the new
+ 
+
+00:17:36.862 --> 00:17:38.572 align:start position:0%
+this kind of task. You know, the new
+models<00:17:37.222><c> that</c><00:17:37.342><c> are</c><00:17:37.422><c> being</c><00:17:37.662><c> RL'd</c><00:17:38.102><c> for</c><00:17:38.342><c> sort</c><00:17:38.502><c> of</c>
+
+00:17:38.572 --> 00:17:38.582 align:start position:0%
+models that are being RL'd for sort of
+ 
+
+00:17:38.582 --> 00:17:41.612 align:start position:0%
+models that are being RL'd for sort of
+blender<00:17:39.062><c> more</c><00:17:39.582><c> for</c><00:17:39.942><c> sort</c><00:17:40.102><c> of</c><00:17:40.222><c> three</c><00:17:40.942><c> JS</c><00:17:41.422><c> kind</c>
+
+00:17:41.612 --> 00:17:41.622 align:start position:0%
+blender more for sort of three JS kind
+ 
+
+00:17:41.622 --> 00:17:43.212 align:start position:0%
+blender more for sort of three JS kind
+of<00:17:41.702><c> tasks</c><00:17:42.062><c> and</c><00:17:42.182><c> stuff</c><00:17:42.342><c> like</c><00:17:42.502><c> that</c><00:17:43.022><c> have</c><00:17:43.182><c> a</c>
+
+00:17:43.212 --> 00:17:43.222 align:start position:0%
+of tasks and stuff like that have a
+ 
+
+00:17:43.222 --> 00:17:45.052 align:start position:0%
+of tasks and stuff like that have a
+better<00:17:43.462><c> sense</c><00:17:43.782><c> of</c><00:17:43.942><c> this</c><00:17:44.182><c> kind</c><00:17:44.382><c> of</c><00:17:44.462><c> thing.</c><00:17:44.942><c> We</c>
+
+00:17:45.052 --> 00:17:45.062 align:start position:0%
+better sense of this kind of thing. We
+ 
+
+00:17:45.062 --> 00:17:47.012 align:start position:0%
+better sense of this kind of thing. We
+can<00:17:45.262><c> see</c><00:17:45.462><c> with</c><00:17:45.702><c> some</c><00:17:45.862><c> of</c><00:17:45.942><c> these</c><00:17:46.462><c> that,</c><00:17:46.942><c> you</c>
+
+00:17:47.012 --> 00:17:47.022 align:start position:0%
+can see with some of these that, you
+ 
+
+00:17:47.022 --> 00:17:48.652 align:start position:0%
+can see with some of these that, you
+know,<00:17:47.142><c> okay,</c><00:17:47.422><c> we're</c><00:17:47.582><c> getting</c><00:17:48.022><c> very</c><00:17:48.302><c> sort</c><00:17:48.502><c> of</c>
+
+00:17:48.652 --> 00:17:48.662 align:start position:0%
+know, okay, we're getting very sort of
+ 
+
+00:17:48.662 --> 00:17:51.972 align:start position:0%
+know, okay, we're getting very sort of
+basic<00:17:49.622><c> renders</c><00:17:50.222><c> in</c><00:17:50.462><c> here.</c><00:17:51.222><c> But</c><00:17:51.462><c> sure</c><00:17:51.622><c> enough,</c>
+
+00:17:51.972 --> 00:17:51.982 align:start position:0%
+basic renders in here. But sure enough,
+ 
+
+00:17:51.982 --> 00:17:54.732 align:start position:0%
+basic renders in here. But sure enough,
+it<00:17:52.182><c> will</c><00:17:52.302><c> keep</c><00:17:52.662><c> going</c><00:17:53.382><c> and</c><00:17:53.622><c> grind</c><00:17:54.022><c> away</c><00:17:54.462><c> on</c>
+
+00:17:54.732 --> 00:17:54.742 align:start position:0%
+it will keep going and grind away on
+ 
+
+00:17:54.742 --> 00:17:57.132 align:start position:0%
+it will keep going and grind away on
+these<00:17:54.982><c> tasks.</c><00:17:56.022><c> And</c><00:17:56.142><c> you</c><00:17:56.222><c> can</c><00:17:56.342><c> see</c><00:17:56.502><c> things</c><00:17:56.782><c> like</c>
+
+00:17:57.132 --> 00:17:57.142 align:start position:0%
+these tasks. And you can see things like
+ 
+
+00:17:57.142 --> 00:17:59.772 align:start position:0%
+these tasks. And you can see things like
+making<00:17:57.662><c> different</c><00:17:58.142><c> sort</c><00:17:58.382><c> of</c><00:17:58.582><c> sidebar</c><00:17:59.262><c> plugins</c>
+
+00:17:59.772 --> 00:17:59.782 align:start position:0%
+making different sort of sidebar plugins
+ 
+
+00:17:59.782 --> 00:18:01.812 align:start position:0%
+making different sort of sidebar plugins
+and<00:17:59.862><c> stuff</c><00:18:00.062><c> like</c><00:18:00.222><c> that</c><00:18:00.782><c> is</c><00:18:00.942><c> going</c><00:18:01.222><c> on.</c><00:18:01.582><c> I'm</c>
+
+00:18:01.812 --> 00:18:01.822 align:start position:0%
+and stuff like that is going on. I'm
+ 
+
+00:18:01.822 --> 00:18:03.812 align:start position:0%
+and stuff like that is going on. I'm
+burning<00:18:02.222><c> sort</c><00:18:02.382><c> of</c><00:18:02.702><c> millions</c><00:18:03.102><c> of</c><00:18:03.222><c> tokens</c><00:18:03.622><c> going</c>
+
+00:18:03.812 --> 00:18:03.822 align:start position:0%
+burning sort of millions of tokens going
+ 
+
+00:18:03.822 --> 00:18:06.332 align:start position:0%
+burning sort of millions of tokens going
+through<00:18:04.142><c> this,</c><00:18:04.822><c> but</c><00:18:05.222><c> there</c><00:18:05.702><c> actually</c><00:18:06.062><c> that's</c>
+
+00:18:06.332 --> 00:18:06.342 align:start position:0%
+through this, but there actually that's
+ 
+
+00:18:06.342 --> 00:18:08.532 align:start position:0%
+through this, but there actually that's
+including<00:18:06.782><c> the</c><00:18:06.862><c> cash</c><00:18:07.222><c> hit</c><00:18:07.462><c> there.</c><00:18:08.022><c> So,</c><00:18:08.422><c> the</c>
+
+00:18:08.532 --> 00:18:08.542 align:start position:0%
+including the cash hit there. So, the
+ 
+
+00:18:08.542 --> 00:18:10.452 align:start position:0%
+including the cash hit there. So, the
+cash<00:18:08.822><c> hit,</c><00:18:09.102><c> the</c><00:18:09.222><c> highest</c><00:18:09.662><c> I</c><00:18:09.742><c> think</c><00:18:09.982><c> I've</c><00:18:10.102><c> seen</c>
+
+00:18:10.452 --> 00:18:10.462 align:start position:0%
+cash hit, the highest I think I've seen
+ 
+
+00:18:10.462 --> 00:18:13.412 align:start position:0%
+cash hit, the highest I think I've seen
+it<00:18:10.662><c> is</c><00:18:10.822><c> sort</c><00:18:10.982><c> of</c><00:18:11.142><c> high</c><00:18:11.422><c> 70s.</c><00:18:12.622><c> So,</c><00:18:12.902><c> it</c><00:18:13.062><c> does</c><00:18:13.262><c> seem</c>
+
+00:18:13.412 --> 00:18:13.422 align:start position:0%
+it is sort of high 70s. So, it does seem
+ 
+
+00:18:13.422 --> 00:18:15.052 align:start position:0%
+it is sort of high 70s. So, it does seem
+to<00:18:13.542><c> really</c><00:18:13.742><c> help</c><00:18:14.102><c> when</c><00:18:14.262><c> you</c><00:18:14.342><c> can</c><00:18:14.582><c> configure</c>
+
+00:18:15.052 --> 00:18:15.062 align:start position:0%
+to really help when you can configure
+ 
+
+00:18:15.062 --> 00:18:17.292 align:start position:0%
+to really help when you can configure
+that.<00:18:15.782><c> To</c><00:18:15.902><c> actually</c><00:18:16.142><c> set</c><00:18:16.382><c> that</c><00:18:16.542><c> up,</c><00:18:16.902><c> I'm</c><00:18:17.062><c> using</c>
+
+00:18:17.292 --> 00:18:17.302 align:start position:0%
+that. To actually set that up, I'm using
+ 
+
+00:18:17.302 --> 00:18:19.612 align:start position:0%
+that. To actually set that up, I'm using
+SG<00:18:17.582><c> Lang</c><00:18:17.942><c> for</c><00:18:18.062><c> doing</c><00:18:18.302><c> the</c><00:18:18.382><c> serving</c><00:18:18.782><c> here.</c><00:18:19.502><c> And</c>
+
+00:18:19.612 --> 00:18:19.622 align:start position:0%
+SG Lang for doing the serving here. And
+ 
+
+00:18:19.622 --> 00:18:21.373 align:start position:0%
+SG Lang for doing the serving here. And
+that<00:18:19.782><c> allows</c><00:18:20.102><c> me</c><00:18:20.303><c> to</c><00:18:20.463><c> configure</c><00:18:21.103><c> all</c><00:18:21.263><c> the</c>
+
+00:18:21.373 --> 00:18:21.383 align:start position:0%
+that allows me to configure all the
+ 
+
+00:18:21.383 --> 00:18:24.253 align:start position:0%
+that allows me to configure all the
+different<00:18:21.823><c> elements</c><00:18:22.503><c> of</c><00:18:22.783><c> the</c><00:18:22.903><c> model</c><00:18:23.743><c> in</c><00:18:23.943><c> here</c>
+
+00:18:24.253 --> 00:18:24.263 align:start position:0%
+different elements of the model in here
+ 
+
+00:18:24.263 --> 00:18:25.813 align:start position:0%
+different elements of the model in here
+to<00:18:24.423><c> basically</c><00:18:24.903><c> try</c><00:18:25.063><c> and</c><00:18:25.183><c> get</c><00:18:25.423><c> the</c><00:18:25.503><c> best</c>
+
+00:18:25.813 --> 00:18:25.823 align:start position:0%
+to basically try and get the best
+ 
+
+00:18:25.823 --> 00:18:27.973 align:start position:0%
+to basically try and get the best
+results<00:18:26.303><c> out.</c><00:18:26.863><c> For</c><00:18:26.983><c> using</c><00:18:27.263><c> it</c><00:18:27.383><c> with</c><00:18:27.583><c> Deep</c><00:18:27.783><c> Seek</c>
+
+00:18:27.973 --> 00:18:27.983 align:start position:0%
+results out. For using it with Deep Seek
+ 
+
+00:18:27.983 --> 00:18:29.653 align:start position:0%
+results out. For using it with Deep Seek
+Harness<00:18:28.343><c> at</c><00:18:28.423><c> the</c><00:18:28.503><c> moment,</c><00:18:29.303><c> you</c><00:18:29.383><c> want</c><00:18:29.503><c> to</c><00:18:29.543><c> make</c>
+
+00:18:29.653 --> 00:18:29.663 align:start position:0%
+Harness at the moment, you want to make
+ 
+
+00:18:29.663 --> 00:18:31.573 align:start position:0%
+Harness at the moment, you want to make
+sure<00:18:29.863><c> that</c><00:18:30.023><c> you</c><00:18:30.143><c> do</c><00:18:30.383><c> configure</c><00:18:31.103><c> it</c><00:18:31.343><c> to</c>
+
+00:18:31.573 --> 00:18:31.583 align:start position:0%
+sure that you do configure it to
+ 
+
+00:18:31.583 --> 00:18:33.813 align:start position:0%
+sure that you do configure it to
+actually<00:18:31.983><c> support</c><00:18:32.623><c> the</c><00:18:32.783><c> tool</c><00:18:33.063><c> calls</c><00:18:33.463><c> properly</c>
+
+00:18:33.813 --> 00:18:33.823 align:start position:0%
+actually support the tool calls properly
+ 
+
+00:18:33.823 --> 00:18:35.293 align:start position:0%
+actually support the tool calls properly
+and<00:18:33.943><c> stuff</c><00:18:34.183><c> like</c><00:18:34.343><c> that.</c><00:18:34.663><c> Otherwise,</c><00:18:35.143><c> you'll</c>
+
+00:18:35.293 --> 00:18:35.303 align:start position:0%
+and stuff like that. Otherwise, you'll
+ 
+
+00:18:35.303 --> 00:18:37.253 align:start position:0%
+and stuff like that. Otherwise, you'll
+find<00:18:35.583><c> it</c><00:18:35.703><c> doing</c><00:18:36.343><c> a</c><00:18:36.423><c> bunch</c><00:18:36.703><c> of</c><00:18:36.823><c> different</c>
+
+00:18:37.253 --> 00:18:37.263 align:start position:0%
+find it doing a bunch of different
+ 
+
+00:18:37.263 --> 00:18:39.213 align:start position:0%
+find it doing a bunch of different
+strange<00:18:37.703><c> things</c><00:18:38.103><c> in</c><00:18:38.223><c> here.</c>
+
+00:18:39.213 --> 00:18:39.223 align:start position:0%
+strange things in here.
+ 
+
+00:18:39.223 --> 00:18:40.453 align:start position:0%
+strange things in here.
+But,<00:18:39.423><c> running</c><00:18:39.663><c> it</c><00:18:39.783><c> like</c><00:18:39.943><c> this</c><00:18:40.143><c> has</c><00:18:40.343><c> no</c>
+
+00:18:40.453 --> 00:18:40.463 align:start position:0%
+But, running it like this has no
+ 
+
+00:18:40.463 --> 00:18:42.493 align:start position:0%
+But, running it like this has no
+problems<00:18:40.823><c> of</c><00:18:40.983><c> doing</c><00:18:41.423><c> background</c><00:18:41.903><c> jobs,</c><00:18:42.383><c> of</c>
+
+00:18:42.493 --> 00:18:42.503 align:start position:0%
+problems of doing background jobs, of
+ 
+
+00:18:42.503 --> 00:18:43.773 align:start position:0%
+problems of doing background jobs, of
+doing,<00:18:42.823><c> you</c><00:18:42.863><c> know,</c><00:18:42.943><c> different</c><00:18:43.263><c> things</c><00:18:43.543><c> like</c>
+
+00:18:43.773 --> 00:18:43.783 align:start position:0%
+doing, you know, different things like
+ 
+
+00:18:43.783 --> 00:18:45.733 align:start position:0%
+doing, you know, different things like
+this.<00:18:44.223><c> And</c><00:18:44.303><c> don't</c><00:18:44.423><c> forget,</c><00:18:44.623><c> this</c><00:18:44.823><c> is</c><00:18:44.983><c> 100%</c>
+
+00:18:45.733 --> 00:18:45.743 align:start position:0%
+this. And don't forget, this is 100%
+ 
+
+00:18:45.743 --> 00:18:47.613 align:start position:0%
+this. And don't forget, this is 100%
+local<00:18:46.183><c> in</c><00:18:46.343><c> here.</c><00:18:46.823><c> We</c><00:18:46.983><c> can</c><00:18:47.143><c> see</c><00:18:47.303><c> that</c><00:18:47.463><c> it's</c>
+
+00:18:47.613 --> 00:18:47.623 align:start position:0%
+local in here. We can see that it's
+ 
+
+00:18:47.623 --> 00:18:49.413 align:start position:0%
+local in here. We can see that it's
+basically<00:18:48.343><c> doing</c><00:18:48.543><c> the</c><00:18:48.623><c> thinking</c><00:18:48.943><c> as</c><00:18:49.103><c> it</c><00:18:49.183><c> goes</c>
+
+00:18:49.413 --> 00:18:49.423 align:start position:0%
+basically doing the thinking as it goes
+ 
+
+00:18:49.423 --> 00:18:51.213 align:start position:0%
+basically doing the thinking as it goes
+through.<00:18:49.943><c> It</c><00:18:50.063><c> could</c><00:18:50.263><c> certainly</c><00:18:50.623><c> be</c><00:18:50.783><c> a</c><00:18:50.823><c> decent</c>
+
+00:18:51.213 --> 00:18:51.223 align:start position:0%
+through. It could certainly be a decent
+ 
+
+00:18:51.223 --> 00:18:53.533 align:start position:0%
+through. It could certainly be a decent
+model<00:18:51.663><c> for</c><00:18:52.263><c> working</c><00:18:52.663><c> with</c><00:18:52.863><c> this</c><00:18:53.063><c> kind</c><00:18:53.423><c> of</c>
+
+00:18:53.533 --> 00:18:53.543 align:start position:0%
+model for working with this kind of
+ 
+
+00:18:53.543 --> 00:18:56.773 align:start position:0%
+model for working with this kind of
+thing.<00:18:54.223><c> Okay,</c><00:18:54.543><c> so</c><00:18:54.943><c> Ripple</c><00:18:55.303><c> 65B,</c><00:18:56.503><c> maybe</c><00:18:56.703><c> it's</c>
+
+00:18:56.773 --> 00:18:56.783 align:start position:0%
+thing. Okay, so Ripple 65B, maybe it's
+ 
+
+00:18:56.783 --> 00:18:58.813 align:start position:0%
+thing. Okay, so Ripple 65B, maybe it's
+not<00:18:56.983><c> the</c><00:18:57.063><c> best</c><00:18:57.503><c> open</c><00:18:57.903><c> coding</c><00:18:58.303><c> model</c><00:18:58.623><c> out</c>
+
+00:18:58.813 --> 00:18:58.823 align:start position:0%
+not the best open coding model out
+ 
+
+00:18:58.823 --> 00:18:59.933 align:start position:0%
+not the best open coding model out
+there.<00:18:58.983><c> Perhaps</c><00:18:59.223><c> there</c><00:18:59.343><c> are</c><00:18:59.423><c> some</c><00:18:59.623><c> huge</c>
+
+00:18:59.933 --> 00:18:59.943 align:start position:0%
+there. Perhaps there are some huge
+ 
+
+00:18:59.943 --> 00:19:01.373 align:start position:0%
+there. Perhaps there are some huge
+models<00:19:00.303><c> out</c><00:19:00.463><c> there</c><00:19:00.623><c> that</c><00:19:00.783><c> are</c><00:19:00.863><c> going</c><00:19:00.983><c> to</c><00:19:01.103><c> beat</c>
+
+00:19:01.373 --> 00:19:01.383 align:start position:0%
+models out there that are going to beat
+ 
+
+00:19:01.383 --> 00:19:04.533 align:start position:0%
+models out there that are going to beat
+it.<00:19:01.983><c> But,</c><00:19:02.543><c> at</c><00:19:02.823><c> 65</c><00:19:03.423><c> billion</c><00:19:03.703><c> parameters</c><00:19:04.383><c> and</c>
+
+00:19:04.533 --> 00:19:04.543 align:start position:0%
+it. But, at 65 billion parameters and
+ 
+
+00:19:04.543 --> 00:19:07.613 align:start position:0%
+it. But, at 65 billion parameters and
+being<00:19:04.743><c> a</c><00:19:04.783><c> dense</c><00:19:05.103><c> model</c><00:19:05.583><c> that's</c><00:19:05.983><c> Apache</c><00:19:06.423><c> 2.0</c>
+
+00:19:07.613 --> 00:19:07.623 align:start position:0%
+being a dense model that's Apache 2.0
+ 
+
+00:19:07.623 --> 00:19:10.093 align:start position:0%
+being a dense model that's Apache 2.0
+with<00:19:07.783><c> the</c><00:19:07.903><c> base</c><00:19:08.183><c> model</c><00:19:08.463><c> available,</c><00:19:09.623><c> a</c><00:19:09.703><c> really</c>
+
+00:19:10.093 --> 00:19:10.103 align:start position:0%
+with the base model available, a really
+ 
+
+00:19:10.103 --> 00:19:12.053 align:start position:0%
+with the base model available, a really
+useful<00:19:10.543><c> write-up</c><00:19:11.183><c> that</c><00:19:11.343><c> shows</c><00:19:11.583><c> how</c><00:19:11.783><c> it</c><00:19:11.863><c> was</c>
+
+00:19:12.053 --> 00:19:12.063 align:start position:0%
+useful write-up that shows how it was
+ 
+
+00:19:12.063 --> 00:19:14.413 align:start position:0%
+useful write-up that shows how it was
+made,<00:19:12.623><c> this</c><00:19:12.863><c> really</c><00:19:13.143><c> is</c><00:19:13.303><c> a</c><00:19:13.383><c> big</c><00:19:13.663><c> deal</c><00:19:14.103><c> from</c><00:19:14.343><c> a</c>
+
+00:19:14.413 --> 00:19:14.423 align:start position:0%
+made, this really is a big deal from a
+ 
+
+00:19:14.423 --> 00:19:17.093 align:start position:0%
+made, this really is a big deal from a
+company<00:19:15.143><c> that</c><00:19:15.543><c> whole</c><00:19:15.863><c> goal</c><00:19:16.383><c> is</c><00:19:16.543><c> not</c><00:19:16.783><c> about</c>
+
+00:19:17.093 --> 00:19:17.103 align:start position:0%
+company that whole goal is not about
+ 
+
+00:19:17.103 --> 00:19:20.133 align:start position:0%
+company that whole goal is not about
+training<00:19:17.543><c> open</c><00:19:17.863><c> LLMs</c><00:19:18.583><c> for</c><00:19:18.783><c> people</c><00:19:19.143><c> to</c><00:19:19.343><c> use.</c>
+
+00:19:20.133 --> 00:19:20.143 align:start position:0%
+training open LLMs for people to use.
+ 
+
+00:19:20.143 --> 00:19:21.853 align:start position:0%
+training open LLMs for people to use.
+So,<00:19:20.263><c> I'm</c><00:19:20.303><c> going</c><00:19:20.423><c> to</c><00:19:20.503><c> say</c><00:19:20.623><c> a</c><00:19:20.663><c> lot</c><00:19:20.903><c> of</c><00:19:21.023><c> respect</c><00:19:21.583><c> to</c>
+
+00:19:21.853 --> 00:19:21.863 align:start position:0%
+So, I'm going to say a lot of respect to
+ 
+
+00:19:21.863 --> 00:19:24.413 align:start position:0%
+So, I'm going to say a lot of respect to
+Recursive<00:19:22.623><c> for</c><00:19:23.023><c> actually</c><00:19:23.383><c> making</c><00:19:23.823><c> this</c><00:19:24.023><c> model</c>
+
+00:19:24.413 --> 00:19:24.423 align:start position:0%
+Recursive for actually making this model
+ 
+
+00:19:24.423 --> 00:19:26.773 align:start position:0%
+Recursive for actually making this model
+open,<00:19:25.303><c> for</c><00:19:25.423><c> being</c><00:19:25.623><c> so</c><00:19:25.903><c> open</c><00:19:26.183><c> about</c><00:19:26.503><c> what</c><00:19:26.663><c> they</c>
+
+00:19:26.773 --> 00:19:26.783 align:start position:0%
+open, for being so open about what they
+ 
+
+00:19:26.783 --> 00:19:28.773 align:start position:0%
+open, for being so open about what they
+actually<00:19:27.103><c> did</c><00:19:27.423><c> here,</c><00:19:28.223><c> and</c><00:19:28.383><c> for</c><00:19:28.463><c> giving</c><00:19:28.663><c> us</c><00:19:28.743><c> a</c>
+
+00:19:28.773 --> 00:19:28.783 align:start position:0%
+actually did here, and for giving us a
+ 
+
+00:19:28.783 --> 00:19:30.453 align:start position:0%
+actually did here, and for giving us a
+really<00:19:29.063><c> good</c><00:19:29.303><c> license</c><00:19:29.743><c> to</c><00:19:29.823><c> be</c><00:19:29.943><c> able</c><00:19:30.063><c> to</c><00:19:30.183><c> use</c>
+
+00:19:30.453 --> 00:19:30.463 align:start position:0%
+really good license to be able to use
+ 
+
+00:19:30.463 --> 00:19:33.613 align:start position:0%
+really good license to be able to use
+it.<00:19:31.023><c> Also,</c><00:19:31.503><c> don't</c><00:19:31.823><c> forget</c><00:19:32.503><c> that</c><00:19:32.863><c> this</c><00:19:33.183><c> is</c><00:19:33.503><c> the</c>
+
+00:19:33.613 --> 00:19:33.623 align:start position:0%
+it. Also, don't forget that this is the
+ 
+
+00:19:33.623 --> 00:19:35.773 align:start position:0%
+it. Also, don't forget that this is the
+preview<00:19:34.183><c> release.</c><00:19:34.743><c> So,</c><00:19:35.183><c> they</c><00:19:35.343><c> say</c><00:19:35.623><c> that</c>
+
+00:19:35.773 --> 00:19:35.783 align:start position:0%
+preview release. So, they say that
+ 
+
+00:19:35.783 --> 00:19:39.133 align:start position:0%
+preview release. So, they say that
+they're<00:19:35.983><c> scaling</c><00:19:36.663><c> toward</c><00:19:37.183><c> the</c><00:19:37.263><c> frontier,</c><00:19:38.423><c> so</c>
+
+00:19:39.133 --> 00:19:39.143 align:start position:0%
+they're scaling toward the frontier, so
+ 
+
+00:19:39.143 --> 00:19:40.493 align:start position:0%
+they're scaling toward the frontier, so
+we<00:19:39.223><c> may</c><00:19:39.383><c> even</c><00:19:39.583><c> see</c><00:19:39.743><c> something</c><00:19:40.063><c> that's</c><00:19:40.223><c> a</c><00:19:40.303><c> lot</c>
+
+00:19:40.493 --> 00:19:40.503 align:start position:0%
+we may even see something that's a lot
+ 
+
+00:19:40.503 --> 00:19:42.293 align:start position:0%
+we may even see something that's a lot
+better<00:19:40.783><c> from</c><00:19:41.023><c> them</c><00:19:41.303><c> over</c><00:19:41.583><c> the</c><00:19:41.663><c> next</c><00:19:41.903><c> couple</c><00:19:42.183><c> of</c>
+
+00:19:42.293 --> 00:19:42.303 align:start position:0%
+better from them over the next couple of
+ 
+
+00:19:42.303 --> 00:19:44.333 align:start position:0%
+better from them over the next couple of
+months.<00:19:43.103><c> As</c><00:19:43.263><c> always,</c><00:19:43.583><c> I've</c><00:19:43.703><c> put</c><00:19:43.863><c> the</c><00:19:43.983><c> links</c><00:19:44.263><c> to</c>
+
+00:19:44.333 --> 00:19:44.343 align:start position:0%
+months. As always, I've put the links to
+ 
+
+00:19:44.343 --> 00:19:45.893 align:start position:0%
+months. As always, I've put the links to
+the<00:19:44.463><c> blog</c><00:19:44.743><c> post</c><00:19:45.223><c> and</c><00:19:45.343><c> the</c><00:19:45.423><c> Hugging</c><00:19:45.663><c> Face</c>
+
+00:19:45.893 --> 00:19:45.903 align:start position:0%
+the blog post and the Hugging Face
+ 
+
+00:19:45.903 --> 00:19:47.813 align:start position:0%
+the blog post and the Hugging Face
+models<00:19:46.263><c> in</c><00:19:46.383><c> the</c><00:19:46.463><c> description.</c><00:19:47.543><c> Let</c><00:19:47.663><c> me</c><00:19:47.703><c> know</c>
+
+00:19:47.813 --> 00:19:47.823 align:start position:0%
+models in the description. Let me know
+ 
+
+00:19:47.823 --> 00:19:49.253 align:start position:0%
+models in the description. Let me know
+in<00:19:47.943><c> the</c><00:19:48.023><c> comments</c><00:19:48.383><c> what</c><00:19:48.583><c> you</c><00:19:48.783><c> think,</c><00:19:49.063><c> what</c>
+
+00:19:49.253 --> 00:19:49.263 align:start position:0%
+in the comments what you think, what
+ 
+
+00:19:49.263 --> 00:19:51.453 align:start position:0%
+in the comments what you think, what
+you're<00:19:49.823><c> interested</c><00:19:50.143><c> to</c><00:19:50.263><c> try</c><00:19:50.383><c> this</c><00:19:50.623><c> model</c><00:19:51.063><c> out</c>
+
+00:19:51.453 --> 00:19:51.463 align:start position:0%
+you're interested to try this model out
+ 
+
+00:19:51.463 --> 00:19:53.373 align:start position:0%
+you're interested to try this model out
+on.<00:19:52.143><c> If</c><00:19:52.223><c> you</c><00:19:52.303><c> do</c><00:19:52.423><c> try</c><00:19:52.623><c> it,</c><00:19:52.783><c> let</c><00:19:52.903><c> me</c><00:19:52.983><c> know</c><00:19:53.103><c> how</c><00:19:53.263><c> it</c>
+
+00:19:53.373 --> 00:19:53.383 align:start position:0%
+on. If you do try it, let me know how it
+ 
+
+00:19:53.383 --> 00:19:55.653 align:start position:0%
+on. If you do try it, let me know how it
+actually<00:19:53.703><c> stacks</c><00:19:54.103><c> up</c><00:19:54.303><c> for</c><00:19:54.543><c> you.</c><00:19:55.063><c> Anyway,</c><00:19:55.343><c> as</c>
+
+00:19:55.653 --> 00:19:55.663 align:start position:0%
+actually stacks up for you. Anyway, as
+ 
+
+00:19:55.663 --> 00:19:57.253 align:start position:0%
+actually stacks up for you. Anyway, as
+always,<00:19:56.063><c> if</c><00:19:56.183><c> you</c><00:19:56.263><c> found</c><00:19:56.463><c> the</c><00:19:56.503><c> video</c><00:19:56.783><c> useful,</c>
+
+00:19:57.253 --> 00:19:57.263 align:start position:0%
+always, if you found the video useful,
+ 
+
+00:19:57.263 --> 00:19:59.053 align:start position:0%
+always, if you found the video useful,
+please<00:19:57.543><c> click</c><00:19:57.783><c> like</c><00:19:57.983><c> and</c><00:19:58.103><c> subscribe,</c><00:19:58.743><c> and</c><00:19:58.943><c> I</c>
+
+00:19:59.053 --> 00:19:59.063 align:start position:0%
+please click like and subscribe, and I
+ 
+
+00:19:59.063 --> 00:20:00.653 align:start position:0%
+please click like and subscribe, and I
+will<00:19:59.183><c> talk</c><00:19:59.343><c> to</c><00:19:59.423><c> you</c><00:19:59.463><c> in</c><00:19:59.543><c> the</c><00:19:59.583><c> next</c><00:19:59.783><c> video.</c><00:20:00.463><c> Bye</c>
+
+00:20:00.653 --> 00:20:00.663 align:start position:0%
+will talk to you in the next video. Bye
+ 
+
+00:20:00.663 --> 00:20:03.223 align:start position:0%
+will talk to you in the next video. Bye
+for<00:20:00.783><c> now.</c>
+

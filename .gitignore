@@ -1,0 +1,8 @@
+# 运行时队列，每次处理完会清空
+pending.tsv
+
+# yt-dlp 中途中断留下的半成品
+*.part
+
+__pycache__/
+.DS_Store

@@ -1,0 +1,2824 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.080 --> 00:00:01.829 align:start position:0%
+ 
+I've<00:00:00.400><c> been</c><00:00:00.480><c> experimenting</c><00:00:00.960><c> a</c><00:00:01.120><c> lot</c><00:00:01.280><c> with</c><00:00:01.439><c> Kim</c>
+
+00:00:01.829 --> 00:00:01.839 align:start position:0%
+I've been experimenting a lot with Kim
+ 
+
+00:00:01.839 --> 00:00:05.030 align:start position:0%
+I've been experimenting a lot with Kim
+K3<00:00:02.240><c> GB</c><00:00:02.639><c> 5.6</c><00:00:03.200><c> sol</c><00:00:03.919><c> fable</c><00:00:04.240><c> 5.</c><00:00:04.560><c> These</c><00:00:04.720><c> are</c><00:00:04.799><c> the</c>
+
+00:00:05.030 --> 00:00:05.040 align:start position:0%
+K3 GB 5.6 sol fable 5. These are the
+ 
+
+00:00:05.040 --> 00:00:06.950 align:start position:0%
+K3 GB 5.6 sol fable 5. These are the
+best<00:00:05.359><c> models</c><00:00:05.680><c> that</c><00:00:05.839><c> we</c><00:00:06.000><c> have</c><00:00:06.080><c> got</c><00:00:06.319><c> in</c><00:00:06.480><c> its</c><00:00:06.720><c> own</c>
+
+00:00:06.950 --> 00:00:06.960 align:start position:0%
+best models that we have got in its own
+ 
+
+00:00:06.960 --> 00:00:09.350 align:start position:0%
+best models that we have got in its own
+class.<00:00:07.600><c> Kim</c><00:00:07.919><c> K3</c><00:00:08.320><c> the</c><00:00:08.480><c> best</c><00:00:08.639><c> open</c><00:00:08.880><c> weights</c><00:00:09.200><c> and</c>
+
+00:00:09.350 --> 00:00:09.360 align:start position:0%
+class. Kim K3 the best open weights and
+ 
+
+00:00:09.360 --> 00:00:12.230 align:start position:0%
+class. Kim K3 the best open weights and
+sol<00:00:09.760><c> 5.6</c><00:00:10.320><c> the</c><00:00:10.559><c> best</c><00:00:10.639><c> from</c><00:00:10.880><c> open</c><00:00:11.120><c> AAI.</c><00:00:11.440><c> Fable</c><00:00:11.840><c> 5</c>
+
+00:00:12.230 --> 00:00:12.240 align:start position:0%
+sol 5.6 the best from open AAI. Fable 5
+ 
+
+00:00:12.240 --> 00:00:13.589 align:start position:0%
+sol 5.6 the best from open AAI. Fable 5
+probably<00:00:12.559><c> I</c><00:00:12.800><c> believe</c><00:00:13.040><c> the</c><00:00:13.200><c> best</c><00:00:13.360><c> coding</c>
+
+00:00:13.589 --> 00:00:13.599 align:start position:0%
+probably I believe the best coding
+ 
+
+00:00:13.599 --> 00:00:15.430 align:start position:0%
+probably I believe the best coding
+model.<00:00:14.000><c> But</c><00:00:14.080><c> we</c><00:00:14.160><c> have</c><00:00:14.320><c> got</c><00:00:14.400><c> a</c><00:00:14.639><c> lot</c><00:00:14.799><c> of</c><00:00:14.880><c> hype</c><00:00:15.200><c> for</c>
+
+00:00:15.430 --> 00:00:15.440 align:start position:0%
+model. But we have got a lot of hype for
+ 
+
+00:00:15.440 --> 00:00:17.830 align:start position:0%
+model. But we have got a lot of hype for
+Kim<00:00:15.839><c> K3.</c><00:00:16.480><c> So</c><00:00:16.560><c> I</c><00:00:16.720><c> wanted</c><00:00:16.880><c> to</c><00:00:17.119><c> see</c><00:00:17.279><c> if</c><00:00:17.440><c> it</c><00:00:17.600><c> can</c>
+
+00:00:17.830 --> 00:00:17.840 align:start position:0%
+Kim K3. So I wanted to see if it can
+ 
+
+00:00:17.840 --> 00:00:20.150 align:start position:0%
+Kim K3. So I wanted to see if it can
+create<00:00:18.160><c> the</c><00:00:18.400><c> Odyssey.</c><00:00:18.960><c> So</c><00:00:19.279><c> ideally</c><00:00:19.760><c> if</c><00:00:20.000><c> the</c>
+
+00:00:20.150 --> 00:00:20.160 align:start position:0%
+create the Odyssey. So ideally if the
+ 
+
+00:00:20.160 --> 00:00:22.230 align:start position:0%
+create the Odyssey. So ideally if the
+model<00:00:20.400><c> has</c><00:00:20.560><c> got</c><00:00:20.720><c> good</c><00:00:20.960><c> coding</c><00:00:21.279><c> capability,</c><00:00:22.080><c> it</c>
+
+00:00:22.230 --> 00:00:22.240 align:start position:0%
+model has got good coding capability, it
+ 
+
+00:00:22.240 --> 00:00:23.750 align:start position:0%
+model has got good coding capability, it
+has<00:00:22.480><c> got</c><00:00:22.640><c> good</c><00:00:22.880><c> understanding</c><00:00:23.279><c> of</c><00:00:23.439><c> what</c><00:00:23.600><c> the</c>
+
+00:00:23.750 --> 00:00:23.760 align:start position:0%
+has got good understanding of what the
+ 
+
+00:00:23.760 --> 00:00:26.150 align:start position:0%
+has got good understanding of what the
+Odyssey<00:00:24.240><c> is,</c><00:00:24.880><c> it</c><00:00:25.119><c> should</c><00:00:25.359><c> be</c><00:00:25.519><c> able</c><00:00:25.760><c> to</c><00:00:25.920><c> create</c>
+
+00:00:26.150 --> 00:00:26.160 align:start position:0%
+Odyssey is, it should be able to create
+ 
+
+00:00:26.160 --> 00:00:27.670 align:start position:0%
+Odyssey is, it should be able to create
+the<00:00:26.320><c> game.</c><00:00:26.720><c> What</c><00:00:26.880><c> we</c><00:00:26.960><c> are</c><00:00:27.039><c> trying</c><00:00:27.199><c> to</c><00:00:27.359><c> see</c><00:00:27.519><c> here</c>
+
+00:00:27.670 --> 00:00:27.680 align:start position:0%
+the game. What we are trying to see here
+ 
+
+00:00:27.680 --> 00:00:30.630 align:start position:0%
+the game. What we are trying to see here
+is<00:00:27.840><c> that</c><00:00:28.400><c> can</c><00:00:28.640><c> it</c><00:00:28.880><c> aesthetically</c><00:00:29.840><c> please</c><00:00:30.160><c> us</c>
+
+00:00:30.630 --> 00:00:30.640 align:start position:0%
+is that can it aesthetically please us
+ 
+
+00:00:30.640 --> 00:00:32.630 align:start position:0%
+is that can it aesthetically please us
+and<00:00:31.359><c> aesthetically</c><00:00:31.920><c> pleasing</c><00:00:32.320><c> somebody</c>
+
+00:00:32.630 --> 00:00:32.640 align:start position:0%
+and aesthetically pleasing somebody
+ 
+
+00:00:32.640 --> 00:00:35.030 align:start position:0%
+and aesthetically pleasing somebody
+means<00:00:32.960><c> like</c><00:00:33.520><c> lot</c><00:00:33.760><c> of</c><00:00:33.920><c> different</c><00:00:34.160><c> things.</c><00:00:34.719><c> So</c><00:00:34.880><c> I</c>
+
+00:00:35.030 --> 00:00:35.040 align:start position:0%
+means like lot of different things. So I
+ 
+
+00:00:35.040 --> 00:00:36.630 align:start position:0%
+means like lot of different things. So I
+want<00:00:35.120><c> to</c><00:00:35.280><c> bring</c><00:00:35.440><c> you</c><00:00:35.680><c> into</c><00:00:36.000><c> that</c><00:00:36.239><c> experience</c>
+
+00:00:36.630 --> 00:00:36.640 align:start position:0%
+want to bring you into that experience
+ 
+
+00:00:36.640 --> 00:00:38.869 align:start position:0%
+want to bring you into that experience
+to<00:00:36.960><c> understand</c><00:00:37.600><c> what</c><00:00:37.920><c> is</c><00:00:38.160><c> the</c><00:00:38.320><c> version</c><00:00:38.640><c> that</c>
+
+00:00:38.869 --> 00:00:38.879 align:start position:0%
+to understand what is the version that
+ 
+
+00:00:38.879 --> 00:00:42.150 align:start position:0%
+to understand what is the version that
+you<00:00:39.120><c> like</c><00:00:39.360><c> the</c><00:00:39.600><c> most</c><00:00:40.320><c> and</c><00:00:41.120><c> you</c><00:00:41.680><c> if</c><00:00:41.920><c> you're</c><00:00:42.079><c> a</c>
+
+00:00:42.150 --> 00:00:42.160 align:start position:0%
+you like the most and you if you're a
+ 
+
+00:00:42.160 --> 00:00:44.630 align:start position:0%
+you like the most and you if you're a
+Kimmy<00:00:42.640><c> fan</c><00:00:42.960><c> you</c><00:00:43.280><c> might</c><00:00:43.680><c> have</c><00:00:43.920><c> some</c><00:00:44.239><c> sort</c><00:00:44.399><c> of</c>
+
+00:00:44.630 --> 00:00:44.640 align:start position:0%
+Kimmy fan you might have some sort of
+ 
+
+00:00:44.640 --> 00:00:46.229 align:start position:0%
+Kimmy fan you might have some sort of
+different<00:00:44.960><c> opinion</c><00:00:45.360><c> here.</c><00:00:45.680><c> So</c><00:00:45.840><c> I'm</c><00:00:46.000><c> going</c><00:00:46.079><c> to</c>
+
+00:00:46.229 --> 00:00:46.239 align:start position:0%
+different opinion here. So I'm going to
+ 
+
+00:00:46.239 --> 00:00:47.510 align:start position:0%
+different opinion here. So I'm going to
+take<00:00:46.320><c> you</c><00:00:46.480><c> through</c><00:00:46.719><c> the</c><00:00:46.879><c> three</c><00:00:47.200><c> different</c>
+
+00:00:47.510 --> 00:00:47.520 align:start position:0%
+take you through the three different
+ 
+
+00:00:47.520 --> 00:00:50.470 align:start position:0%
+take you through the three different
+versions<00:00:47.920><c> of</c><00:00:48.160><c> the</c><00:00:48.399><c> Odyssey</c><00:00:49.039><c> Kimik</c><00:00:49.680><c> 3</c><00:00:49.920><c> and</c><00:00:50.160><c> then</c>
+
+00:00:50.470 --> 00:00:50.480 align:start position:0%
+versions of the Odyssey Kimik 3 and then
+ 
+
+00:00:50.480 --> 00:00:54.630 align:start position:0%
+versions of the Odyssey Kimik 3 and then
+GPT<00:00:51.039><c> 5.6</c><00:00:51.680><c> Saul</c><00:00:52.320><c> and</c><00:00:52.480><c> then</c><00:00:52.879><c> Claude</c><00:00:53.360><c> Fable</c><00:00:53.840><c> 5.</c><00:00:54.399><c> So</c>
+
+00:00:54.630 --> 00:00:54.640 align:start position:0%
+GPT 5.6 Saul and then Claude Fable 5. So
+ 
+
+00:00:54.640 --> 00:00:56.549 align:start position:0%
+GPT 5.6 Saul and then Claude Fable 5. So
+these<00:00:54.879><c> are</c><00:00:54.960><c> the</c><00:00:55.120><c> three</c><00:00:55.280><c> ones.</c><00:00:55.920><c> One</c><00:00:56.239><c> thing</c><00:00:56.320><c> I</c>
+
+00:00:56.549 --> 00:00:56.559 align:start position:0%
+these are the three ones. One thing I
+ 
+
+00:00:56.559 --> 00:00:59.029 align:start position:0%
+these are the three ones. One thing I
+would<00:00:56.719><c> say</c><00:00:57.039><c> right</c><00:00:57.360><c> off</c><00:00:57.520><c> the</c><00:00:57.760><c> bat</c><00:00:58.000><c> is</c><00:00:58.640><c> I</c><00:00:58.879><c> think</c>
+
+00:00:59.029 --> 00:00:59.039 align:start position:0%
+would say right off the bat is I think
+ 
+
+00:00:59.039 --> 00:01:01.270 align:start position:0%
+would say right off the bat is I think
+all<00:00:59.280><c> these</c><00:00:59.600><c> models</c><00:01:00.000><c> did</c><00:01:00.160><c> a</c><00:01:00.399><c> tremendously</c><00:01:01.039><c> good</c>
+
+00:01:01.270 --> 00:01:01.280 align:start position:0%
+all these models did a tremendously good
+ 
+
+00:01:01.280 --> 00:01:03.270 align:start position:0%
+all these models did a tremendously good
+job.<00:01:01.600><c> I</c><00:01:01.760><c> mean</c><00:01:01.920><c> the</c><00:01:02.160><c> fact</c><00:01:02.320><c> that</c><00:01:02.559><c> I'm</c><00:01:02.800><c> not</c><00:01:02.960><c> a</c><00:01:03.120><c> game</c>
+
+00:01:03.270 --> 00:01:03.280 align:start position:0%
+job. I mean the fact that I'm not a game
+ 
+
+00:01:03.280 --> 00:01:05.270 align:start position:0%
+job. I mean the fact that I'm not a game
+designer.<00:01:03.760><c> I</c><00:01:03.840><c> don't</c><00:01:03.920><c> know</c><00:01:04.080><c> 3.js.</c><00:01:05.040><c> I</c><00:01:05.199><c> don't</c>
+
+00:01:05.270 --> 00:01:05.280 align:start position:0%
+designer. I don't know 3.js. I don't
+ 
+
+00:01:05.280 --> 00:01:07.109 align:start position:0%
+designer. I don't know 3.js. I don't
+know<00:01:05.439><c> how</c><00:01:05.600><c> to</c><00:01:05.760><c> bring</c><00:01:05.920><c> in</c><00:01:06.159><c> 3D</c><00:01:06.479><c> characters.</c><00:01:06.880><c> I</c>
+
+00:01:07.109 --> 00:01:07.119 align:start position:0%
+know how to bring in 3D characters. I
+ 
+
+00:01:07.119 --> 00:01:08.789 align:start position:0%
+know how to bring in 3D characters. I
+don't<00:01:07.200><c> know</c><00:01:07.280><c> how</c><00:01:07.439><c> to</c><00:01:07.600><c> write</c><00:01:07.840><c> JavaScript.</c><00:01:08.560><c> I</c>
+
+00:01:08.789 --> 00:01:08.799 align:start position:0%
+don't know how to write JavaScript. I
+ 
+
+00:01:08.799 --> 00:01:10.630 align:start position:0%
+don't know how to write JavaScript. I
+don't<00:01:08.880><c> have</c><00:01:09.040><c> any</c><00:01:09.280><c> front-end</c><00:01:09.760><c> skill.</c><00:01:10.240><c> And</c><00:01:10.320><c> the</c>
+
+00:01:10.630 --> 00:01:10.640 align:start position:0%
+don't have any front-end skill. And the
+ 
+
+00:01:10.640 --> 00:01:13.350 align:start position:0%
+don't have any front-end skill. And the
+fact<00:01:10.799><c> that</c><00:01:11.119><c> with</c><00:01:11.520><c> a</c><00:01:11.760><c> prompt</c><00:01:12.640><c> with</c><00:01:12.880><c> a</c><00:01:13.040><c> single</c>
+
+00:01:13.350 --> 00:01:13.360 align:start position:0%
+fact that with a prompt with a single
+ 
+
+00:01:13.360 --> 00:01:16.230 align:start position:0%
+fact that with a prompt with a single
+prompt<00:01:13.840><c> if</c><00:01:14.159><c> I</c><00:01:14.960><c> like</c><00:01:15.280><c> probably</c><00:01:15.520><c> the</c><00:01:15.840><c> dumbest</c>
+
+00:01:16.230 --> 00:01:16.240 align:start position:0%
+prompt if I like probably the dumbest
+ 
+
+00:01:16.240 --> 00:01:17.830 align:start position:0%
+prompt if I like probably the dumbest
+game<00:01:16.479><c> designer</c><00:01:16.799><c> that</c><00:01:17.040><c> you</c><00:01:17.200><c> will</c><00:01:17.280><c> find</c><00:01:17.439><c> on</c><00:01:17.680><c> the</c>
+
+00:01:17.830 --> 00:01:17.840 align:start position:0%
+game designer that you will find on the
+ 
+
+00:01:17.840 --> 00:01:19.910 align:start position:0%
+game designer that you will find on the
+planet<00:01:18.159><c> can</c><00:01:18.400><c> design</c><00:01:18.720><c> something</c><00:01:19.040><c> like</c><00:01:19.200><c> this.</c>
+
+00:01:19.910 --> 00:01:19.920 align:start position:0%
+planet can design something like this.
+ 
+
+00:01:19.920 --> 00:01:21.910 align:start position:0%
+planet can design something like this.
+Imagine<00:01:20.320><c> putting</c><00:01:20.560><c> this</c><00:01:20.799><c> kind</c><00:01:20.960><c> of</c><00:01:21.040><c> a</c><00:01:21.280><c> tool</c><00:01:21.680><c> in</c>
+
+00:01:21.910 --> 00:01:21.920 align:start position:0%
+Imagine putting this kind of a tool in
+ 
+
+00:01:21.920 --> 00:01:23.830 align:start position:0%
+Imagine putting this kind of a tool in
+the<00:01:22.159><c> hands</c><00:01:22.320><c> of</c><00:01:22.560><c> somebody</c><00:01:22.799><c> who's</c><00:01:23.200><c> creative,</c>
+
+00:01:23.830 --> 00:01:23.840 align:start position:0%
+the hands of somebody who's creative,
+ 
+
+00:01:23.840 --> 00:01:26.070 align:start position:0%
+the hands of somebody who's creative,
+who's<00:01:24.080><c> got</c><00:01:24.240><c> gaming</c><00:01:24.640><c> sense.</c><00:01:25.119><c> I</c><00:01:25.439><c> think</c><00:01:25.680><c> it's</c>
+
+00:01:26.070 --> 00:01:26.080 align:start position:0%
+who's got gaming sense. I think it's
+ 
+
+00:01:26.080 --> 00:01:27.910 align:start position:0%
+who's got gaming sense. I think it's
+it's<00:01:26.479><c> quite</c><00:01:26.720><c> amazing</c><00:01:27.040><c> like</c><00:01:27.280><c> the</c><00:01:27.439><c> fact</c><00:01:27.600><c> that</c>
+
+00:01:27.910 --> 00:01:27.920 align:start position:0%
+it's quite amazing like the fact that
+ 
+
+00:01:27.920 --> 00:01:30.230 align:start position:0%
+it's quite amazing like the fact that
+this<00:01:28.240><c> can</c><00:01:28.479><c> happen</c><00:01:28.720><c> in</c><00:01:28.880><c> this</c><00:01:29.119><c> current</c><00:01:29.360><c> world</c><00:01:29.920><c> is</c>
+
+00:01:30.230 --> 00:01:30.240 align:start position:0%
+this can happen in this current world is
+ 
+
+00:01:30.240 --> 00:01:33.030 align:start position:0%
+this can happen in this current world is
+mind-blowing.<00:01:31.520><c> But</c><00:01:31.680><c> having</c><00:01:32.000><c> said</c><00:01:32.159><c> that,</c><00:01:32.799><c> this</c>
+
+00:01:33.030 --> 00:01:33.040 align:start position:0%
+mind-blowing. But having said that, this
+ 
+
+00:01:33.040 --> 00:01:35.830 align:start position:0%
+mind-blowing. But having said that, this
+is<00:01:33.280><c> what</c><00:01:33.600><c> Kimmy</c><00:01:34.159><c> did.</c><00:01:34.479><c> So</c><00:01:34.720><c> the</c><00:01:34.960><c> page</c><00:01:35.200><c> is</c><00:01:35.600><c> the</c>
+
+00:01:35.830 --> 00:01:35.840 align:start position:0%
+is what Kimmy did. So the page is the
+ 
+
+00:01:35.840 --> 00:01:37.429 align:start position:0%
+is what Kimmy did. So the page is the
+odyssey.page.
+
+00:01:37.429 --> 00:01:37.439 align:start position:0%
+odyssey.page.
+ 
+
+00:01:37.439 --> 00:01:39.429 align:start position:0%
+odyssey.page.
+And<00:01:37.600><c> you</c><00:01:37.759><c> can</c><00:01:37.840><c> see</c><00:01:38.000><c> here</c><00:01:38.240><c> you</c><00:01:38.479><c> can</c><00:01:38.640><c> like</c><00:01:39.040><c> sale</c>
+
+00:01:39.429 --> 00:01:39.439 align:start position:0%
+And you can see here you can like sale
+ 
+
+00:01:39.439 --> 00:01:41.429 align:start position:0%
+And you can see here you can like sale
+and<00:01:39.680><c> you</c><00:01:39.920><c> might</c><00:01:40.079><c> be</c><00:01:40.159><c> also</c><00:01:40.400><c> hearing</c><00:01:40.640><c> the</c><00:01:40.799><c> audio.</c>
+
+00:01:41.429 --> 00:01:41.439 align:start position:0%
+and you might be also hearing the audio.
+ 
+
+00:01:41.439 --> 00:01:43.510 align:start position:0%
+and you might be also hearing the audio.
+So<00:01:41.600><c> you</c><00:01:41.759><c> have</c><00:01:41.920><c> got</c><00:01:42.079><c> like</c><00:01:42.320><c> six</c><00:01:42.640><c> chapters.</c><00:01:43.119><c> I</c><00:01:43.360><c> did</c>
+
+00:01:43.510 --> 00:01:43.520 align:start position:0%
+So you have got like six chapters. I did
+ 
+
+00:01:43.520 --> 00:01:45.190 align:start position:0%
+So you have got like six chapters. I did
+not<00:01:43.759><c> specifically</c><00:01:44.320><c> ask</c><00:01:44.560><c> her</c><00:01:44.720><c> to</c><00:01:44.880><c> create</c><00:01:45.040><c> the</c>
+
+00:01:45.190 --> 00:01:45.200 align:start position:0%
+not specifically ask her to create the
+ 
+
+00:01:45.200 --> 00:01:47.910 align:start position:0%
+not specifically ask her to create the
+chapters.<00:01:45.920><c> I</c><00:01:46.159><c> just</c><00:01:46.320><c> said</c><00:01:47.360><c> just</c><00:01:47.600><c> make</c><00:01:47.759><c> an</c>
+
+00:01:47.910 --> 00:01:47.920 align:start position:0%
+chapters. I just said just make an
+ 
+
+00:01:47.920 --> 00:01:50.550 align:start position:0%
+chapters. I just said just make an
+Odyssey<00:01:48.320><c> for</c><00:01:48.479><c> me.</c><00:01:48.720><c> Okay.</c><00:01:49.280><c> Um,</c><00:01:49.600><c> I</c><00:01:49.840><c> said</c><00:01:50.000><c> put</c><00:01:50.240><c> 3D</c>
+
+00:01:50.550 --> 00:01:50.560 align:start position:0%
+Odyssey for me. Okay. Um, I said put 3D
+ 
+
+00:01:50.560 --> 00:01:53.109 align:start position:0%
+Odyssey for me. Okay. Um, I said put 3D
+characters<00:01:50.960><c> like</c><00:01:51.200><c> Odyssey</c><00:01:52.079><c> and</c><00:01:52.399><c> I</c><00:01:52.640><c> said</c><00:01:52.880><c> put</c>
+
+00:01:53.109 --> 00:01:53.119 align:start position:0%
+characters like Odyssey and I said put
+ 
+
+00:01:53.119 --> 00:01:55.510 align:start position:0%
+characters like Odyssey and I said put
+NPCs<00:01:54.000><c> and</c><00:01:54.240><c> then</c><00:01:54.399><c> make</c><00:01:54.560><c> it</c><00:01:54.720><c> closely</c><00:01:55.119><c> aligned</c>
+
+00:01:55.510 --> 00:01:55.520 align:start position:0%
+NPCs and then make it closely aligned
+ 
+
+00:01:55.520 --> 00:01:57.190 align:start position:0%
+NPCs and then make it closely aligned
+with<00:01:55.680><c> story</c><00:01:55.920><c> line.</c><00:01:56.240><c> This</c><00:01:56.399><c> is</c><00:01:56.479><c> like</c><00:01:56.640><c> the</c><00:01:56.960><c> entire</c>
+
+00:01:57.190 --> 00:01:57.200 align:start position:0%
+with story line. This is like the entire
+ 
+
+00:01:57.200 --> 00:01:59.510 align:start position:0%
+with story line. This is like the entire
+amount<00:01:57.439><c> of</c><00:01:57.600><c> information</c><00:01:57.920><c> that</c><00:01:58.159><c> I</c><00:01:58.320><c> gave</c><00:01:58.479><c> it</c><00:01:59.040><c> and</c>
+
+00:01:59.510 --> 00:01:59.520 align:start position:0%
+amount of information that I gave it and
+ 
+
+00:01:59.520 --> 00:02:01.429 align:start position:0%
+amount of information that I gave it and
+uh<00:01:59.840><c> this</c><00:02:00.079><c> is</c><00:02:00.240><c> like</c><00:02:00.399><c> the</c><00:02:00.640><c> first</c><00:02:00.799><c> chapter.</c><00:02:01.200><c> We're</c>
+
+00:02:01.429 --> 00:02:01.439 align:start position:0%
+uh this is like the first chapter. We're
+ 
+
+00:02:01.439 --> 00:02:02.870 align:start position:0%
+uh this is like the first chapter. We're
+going<00:02:01.520><c> to</c><00:02:01.680><c> play</c><00:02:01.840><c> the</c><00:02:02.000><c> game</c><00:02:02.159><c> and</c><00:02:02.320><c> then</c><00:02:02.560><c> see</c><00:02:02.640><c> how</c>
+
+00:02:02.870 --> 00:02:02.880 align:start position:0%
+going to play the game and then see how
+ 
+
+00:02:02.880 --> 00:02:04.789 align:start position:0%
+going to play the game and then see how
+it<00:02:03.119><c> looks.</c><00:02:03.600><c> So</c><00:02:03.759><c> at</c><00:02:04.000><c> the</c><00:02:04.079><c> end</c><00:02:04.159><c> of</c><00:02:04.240><c> the</c><00:02:04.399><c> video</c><00:02:04.640><c> you</c>
+
+00:02:04.789 --> 00:02:04.799 align:start position:0%
+it looks. So at the end of the video you
+ 
+
+00:02:04.799 --> 00:02:05.910 align:start position:0%
+it looks. So at the end of the video you
+can<00:02:04.880><c> let</c><00:02:05.040><c> me</c><00:02:05.119><c> know</c><00:02:05.200><c> in</c><00:02:05.360><c> the</c><00:02:05.439><c> comment</c><00:02:05.680><c> section</c>
+
+00:02:05.910 --> 00:02:05.920 align:start position:0%
+can let me know in the comment section
+ 
+
+00:02:05.920 --> 00:02:07.350 align:start position:0%
+can let me know in the comment section
+which<00:02:06.079><c> one</c><00:02:06.240><c> do</c><00:02:06.399><c> you</c><00:02:06.560><c> like</c><00:02:06.799><c> and</c><00:02:06.960><c> then</c><00:02:07.119><c> I</c><00:02:07.280><c> can</c>
+
+00:02:07.350 --> 00:02:07.360 align:start position:0%
+which one do you like and then I can
+ 
+
+00:02:07.360 --> 00:02:09.350 align:start position:0%
+which one do you like and then I can
+also<00:02:07.520><c> let</c><00:02:07.680><c> you</c><00:02:07.840><c> know</c><00:02:07.920><c> which</c><00:02:08.080><c> one</c><00:02:08.239><c> I</c><00:02:08.479><c> like.</c><00:02:08.959><c> So</c>
+
+00:02:09.350 --> 00:02:09.360 align:start position:0%
+also let you know which one I like. So
+ 
+
+00:02:09.360 --> 00:02:12.229 align:start position:0%
+also let you know which one I like. So
+let's<00:02:09.679><c> go</c><00:02:09.840><c> with</c><00:02:10.080><c> Kimmy</c><00:02:10.640><c> K3.</c><00:02:11.360><c> So</c><00:02:11.520><c> it</c><00:02:11.680><c> says</c><00:02:12.000><c> to</c>
+
+00:02:12.229 --> 00:02:12.239 align:start position:0%
+let's go with Kimmy K3. So it says to
+ 
+
+00:02:12.239 --> 00:02:15.670 align:start position:0%
+let's go with Kimmy K3. So it says to
+face<00:02:12.480><c> the</c><00:02:12.640><c> cyclops</c><00:02:13.599><c> resist</c><00:02:14.000><c> the</c><00:02:14.080><c> sirens</c><00:02:14.959><c> brave</c>
+
+00:02:15.670 --> 00:02:15.680 align:start position:0%
+face the cyclops resist the sirens brave
+ 
+
+00:02:15.680 --> 00:02:17.990 align:start position:0%
+face the cyclops resist the sirens brave
+Sla<00:02:16.400><c> Sila</c><00:02:16.800><c> I</c><00:02:16.959><c> think</c><00:02:17.040><c> that's</c><00:02:17.200><c> how</c><00:02:17.280><c> you</c><00:02:17.440><c> read</c><00:02:17.599><c> it.</c>
+
+00:02:17.990 --> 00:02:18.000 align:start position:0%
+Sla Sila I think that's how you read it.
+ 
+
+00:02:18.000 --> 00:02:20.710 align:start position:0%
+Sla Sila I think that's how you read it.
+Caribbe<00:02:18.560><c> Caribis</c><00:02:19.440><c> and</c><00:02:19.680><c> return</c><00:02:19.920><c> to</c><00:02:20.080><c> Ithaca.</c>
+
+00:02:20.710 --> 00:02:20.720 align:start position:0%
+Caribbe Caribis and return to Ithaca.
+ 
+
+00:02:20.720 --> 00:02:23.750 align:start position:0%
+Caribbe Caribis and return to Ithaca.
+Okay.<00:02:21.440><c> And</c><00:02:21.840><c> uh</c><00:02:22.000><c> I</c><00:02:22.239><c> don't</c><00:02:22.720><c> I</c><00:02:22.959><c> I</c><00:02:23.280><c> don't</c><00:02:23.360><c> know</c><00:02:23.440><c> if</c><00:02:23.599><c> I</c>
+
+00:02:23.750 --> 00:02:23.760 align:start position:0%
+Okay. And uh I don't I I don't know if I
+ 
+
+00:02:23.760 --> 00:02:26.470 align:start position:0%
+Okay. And uh I don't I I don't know if I
+had<00:02:24.160><c> the</c><00:02:24.319><c> Odyssey</c><00:02:24.959><c> when</c><00:02:25.120><c> I</c><00:02:25.360><c> studied</c><00:02:25.760><c> English.</c>
+
+00:02:26.470 --> 00:02:26.480 align:start position:0%
+had the Odyssey when I studied English.
+ 
+
+00:02:26.480 --> 00:02:28.150 align:start position:0%
+had the Odyssey when I studied English.
+No<00:02:26.720><c> idea.</c><00:02:26.959><c> I</c><00:02:27.120><c> don't</c><00:02:27.280><c> I</c><00:02:27.520><c> don't</c><00:02:27.599><c> remember</c><00:02:27.920><c> like</c>
+
+00:02:28.150 --> 00:02:28.160 align:start position:0%
+No idea. I don't I don't remember like
+ 
+
+00:02:28.160 --> 00:02:30.070 align:start position:0%
+No idea. I don't I don't remember like
+honestly<00:02:28.640><c> like</c><00:02:29.040><c> I</c><00:02:29.280><c> don't</c><00:02:29.440><c> remember</c><00:02:29.680><c> like</c><00:02:29.920><c> what</c>
+
+00:02:30.070 --> 00:02:30.080 align:start position:0%
+honestly like I don't remember like what
+ 
+
+00:02:30.080 --> 00:02:32.550 align:start position:0%
+honestly like I don't remember like what
+I<00:02:30.160><c> studied</c><00:02:30.400><c> in</c><00:02:30.640><c> English.</c><00:02:31.360><c> So</c><00:02:31.599><c> chapter</c><00:02:32.000><c> one</c><00:02:32.239><c> the</c>
+
+00:02:32.550 --> 00:02:32.560 align:start position:0%
+I studied in English. So chapter one the
+ 
+
+00:02:32.560 --> 00:02:35.509 align:start position:0%
+I studied in English. So chapter one the
+lotus<00:02:32.879><c> eaters.</c><00:02:33.360><c> So</c><00:02:33.519><c> you</c><00:02:33.760><c> begin</c><00:02:34.959><c> you've</c><00:02:35.280><c> got</c>
+
+00:02:35.509 --> 00:02:35.519 align:start position:0%
+lotus eaters. So you begin you've got
+ 
+
+00:02:35.519 --> 00:02:37.910 align:start position:0%
+lotus eaters. So you begin you've got
+this<00:02:35.760><c> is</c><00:02:35.920><c> the</c><00:02:36.160><c> board.</c><00:02:36.879><c> It</c><00:02:37.200><c> is</c><00:02:37.360><c> telling</c><00:02:37.599><c> us</c><00:02:37.760><c> to</c>
+
+00:02:37.910 --> 00:02:37.920 align:start position:0%
+this is the board. It is telling us to
+ 
+
+00:02:37.920 --> 00:02:40.550 align:start position:0%
+this is the board. It is telling us to
+assume<00:02:38.160><c> that</c><00:02:38.319><c> this</c><00:02:38.480><c> is</c><00:02:38.640><c> Odicius.</c><00:02:39.760><c> You</c><00:02:40.000><c> go</c><00:02:40.319><c> you</c>
+
+00:02:40.550 --> 00:02:40.560 align:start position:0%
+assume that this is Odicius. You go you
+ 
+
+00:02:40.560 --> 00:02:43.350 align:start position:0%
+assume that this is Odicius. You go you
+have<00:02:40.720><c> to</c><00:02:40.959><c> find</c><00:02:42.160><c> few</c><00:02:42.560><c> what</c><00:02:42.800><c> they</c><00:02:42.959><c> call</c><00:02:43.120><c> as</c>
+
+00:02:43.350 --> 00:02:43.360 align:start position:0%
+have to find few what they call as
+ 
+
+00:02:43.360 --> 00:02:46.710 align:start position:0%
+have to find few what they call as
+castaway<00:02:44.239><c> like</c><00:02:44.480><c> this</c><00:02:44.720><c> one.</c><00:02:45.760><c> And</c><00:02:45.920><c> I</c><00:02:46.160><c> can</c><00:02:46.319><c> click</c>
+
+00:02:46.710 --> 00:02:46.720 align:start position:0%
+castaway like this one. And I can click
+ 
+
+00:02:46.720 --> 00:02:50.229 align:start position:0%
+castaway like this one. And I can click
+to<00:02:47.440><c> point</c><00:02:47.680><c> the</c><00:02:47.920><c> arrow</c><00:02:48.319><c> at.</c><00:02:49.440><c> Let's</c><00:02:49.680><c> go</c><00:02:49.840><c> capture</c>
+
+00:02:50.229 --> 00:02:50.239 align:start position:0%
+to point the arrow at. Let's go capture
+ 
+
+00:02:50.239 --> 00:02:51.910 align:start position:0%
+to point the arrow at. Let's go capture
+it.
+
+00:02:51.910 --> 00:02:51.920 align:start position:0%
+it.
+ 
+
+00:02:51.920 --> 00:02:53.589 align:start position:0%
+it.
+We're<00:02:52.000><c> in</c><00:02:52.239><c> no</c><00:02:52.400><c> rush.</c><00:02:52.879><c> Okay.</c><00:02:53.120><c> So,</c><00:02:53.280><c> if</c><00:02:53.440><c> you</c>
+
+00:02:53.589 --> 00:02:53.599 align:start position:0%
+We're in no rush. Okay. So, if you
+ 
+
+00:02:53.599 --> 00:02:54.869 align:start position:0%
+We're in no rush. Okay. So, if you
+capture<00:02:53.920><c> six</c><00:02:54.080><c> of</c><00:02:54.239><c> this,</c><00:02:54.480><c> there</c><00:02:54.640><c> will</c><00:02:54.720><c> be</c><00:02:54.800><c> a</c>
+
+00:02:54.869 --> 00:02:54.879 align:start position:0%
+capture six of this, there will be a
+ 
+
+00:02:54.879 --> 00:02:56.869 align:start position:0%
+capture six of this, there will be a
+beacon<00:02:55.200><c> that</c><00:02:55.440><c> shows</c><00:02:55.680><c> up.</c><00:02:56.319><c> Just</c><00:02:56.480><c> go</c><00:02:56.640><c> to</c><00:02:56.720><c> the</c>
+
+00:02:56.869 --> 00:02:56.879 align:start position:0%
+beacon that shows up. Just go to the
+ 
+
+00:02:56.879 --> 00:02:58.390 align:start position:0%
+beacon that shows up. Just go to the
+beacon.<00:02:57.280><c> Then</c><00:02:57.519><c> you</c><00:02:57.760><c> can</c><00:02:57.840><c> select</c><00:02:58.080><c> the</c><00:02:58.239><c> next</c>
+
+00:02:58.390 --> 00:02:58.400 align:start position:0%
+beacon. Then you can select the next
+ 
+
+00:02:58.400 --> 00:03:00.309 align:start position:0%
+beacon. Then you can select the next
+one.<00:02:58.640><c> I'm</c><00:02:58.720><c> going</c><00:02:58.879><c> to</c><00:02:59.360><c> refresh</c><00:02:59.680><c> this</c><00:02:59.920><c> so</c><00:03:00.080><c> that</c>
+
+00:03:00.309 --> 00:03:00.319 align:start position:0%
+one. I'm going to refresh this so that
+ 
+
+00:03:00.319 --> 00:03:02.710 align:start position:0%
+one. I'm going to refresh this so that
+you<00:03:00.480><c> can</c><00:03:00.560><c> see</c><00:03:00.800><c> every</c><00:03:01.120><c> chapter.</c><00:03:01.920><c> Chapter</c><00:03:02.400><c> two,</c>
+
+00:03:02.710 --> 00:03:02.720 align:start position:0%
+you can see every chapter. Chapter two,
+ 
+
+00:03:02.720 --> 00:03:08.229 align:start position:0%
+you can see every chapter. Chapter two,
+the<00:03:02.959><c> Cyclops</c><00:03:03.519><c> Cave.</c>
+
+00:03:08.229 --> 00:03:08.239 align:start position:0%
+ 
+ 
+
+00:03:08.239 --> 00:03:10.710 align:start position:0%
+ 
+I<00:03:08.480><c> I</c><00:03:08.800><c> must</c><00:03:08.959><c> say</c><00:03:09.200><c> that</c><00:03:09.519><c> the</c><00:03:09.840><c> left</c><00:03:10.080><c> and</c><00:03:10.319><c> right</c><00:03:10.480><c> are</c>
+
+00:03:10.710 --> 00:03:10.720 align:start position:0%
+I I must say that the left and right are
+ 
+
+00:03:10.720 --> 00:03:13.190 align:start position:0%
+I I must say that the left and right are
+kind<00:03:10.879><c> of</c><00:03:11.040><c> swapped</c><00:03:11.440><c> here.</c><00:03:12.319><c> I'm</c><00:03:12.560><c> going</c><00:03:12.879><c> I'm</c>
+
+00:03:13.190 --> 00:03:13.200 align:start position:0%
+kind of swapped here. I'm going I'm
+ 
+
+00:03:13.200 --> 00:03:15.830 align:start position:0%
+kind of swapped here. I'm going I'm
+pressing<00:03:13.599><c> right</c><00:03:13.840><c> here.</c><00:03:14.159><c> It's</c><00:03:14.400><c> going</c><00:03:14.560><c> left.</c>
+
+00:03:15.830 --> 00:03:15.840 align:start position:0%
+pressing right here. It's going left.
+ 
+
+00:03:15.840 --> 00:03:17.190 align:start position:0%
+pressing right here. It's going left.
+And<00:03:16.000><c> it's</c><00:03:16.159><c> also</c><00:03:16.400><c> giving</c><00:03:16.560><c> me</c><00:03:16.720><c> instructions.</c>
+
+00:03:17.190 --> 00:03:17.200 align:start position:0%
+And it's also giving me instructions.
+ 
+
+00:03:17.200 --> 00:03:18.710 align:start position:0%
+And it's also giving me instructions.
+You<00:03:17.360><c> can</c><00:03:17.440><c> see</c><00:03:17.599><c> that</c><00:03:17.840><c> there's</c><00:03:18.080><c> sound.</c><00:03:18.400><c> There</c><00:03:18.560><c> is</c>
+
+00:03:18.710 --> 00:03:18.720 align:start position:0%
+You can see that there's sound. There is
+ 
+
+00:03:18.720 --> 00:03:20.949 align:start position:0%
+You can see that there's sound. There is
+pause.<00:03:19.440><c> It</c><00:03:19.680><c> says</c><00:03:19.920><c> when</c><00:03:20.080><c> the</c><00:03:20.239><c> eye</c><00:03:20.400><c> is</c><00:03:20.560><c> open,</c><00:03:20.800><c> I</c>
+
+00:03:20.949 --> 00:03:20.959 align:start position:0%
+pause. It says when the eye is open, I
+ 
+
+00:03:20.959 --> 00:03:22.630 align:start position:0%
+pause. It says when the eye is open, I
+have<00:03:21.040><c> to</c><00:03:21.200><c> freeze.</c><00:03:21.760><c> When</c><00:03:21.920><c> the</c><00:03:22.080><c> eyes</c><00:03:22.319><c> shut,</c><00:03:22.480><c> I</c>
+
+00:03:22.630 --> 00:03:22.640 align:start position:0%
+have to freeze. When the eyes shut, I
+ 
+
+00:03:22.640 --> 00:03:24.949 align:start position:0%
+have to freeze. When the eyes shut, I
+have<00:03:22.720><c> to</c><00:03:22.879><c> move.</c>
+
+00:03:24.949 --> 00:03:24.959 align:start position:0%
+have to move.
+ 
+
+00:03:24.959 --> 00:03:28.149 align:start position:0%
+have to move.
+Okay.<00:03:25.440><c> So,</c><00:03:25.599><c> this</c><00:03:25.840><c> is</c><00:03:26.000><c> the</c><00:03:26.159><c> second</c><00:03:26.480><c> one.</c><00:03:27.920><c> And</c>
+
+00:03:28.149 --> 00:03:28.159 align:start position:0%
+Okay. So, this is the second one. And
+ 
+
+00:03:28.159 --> 00:03:30.390 align:start position:0%
+Okay. So, this is the second one. And
+the<00:03:28.319><c> third</c><00:03:28.560><c> one.</c><00:03:29.599><c> Also,</c><00:03:29.840><c> if</c><00:03:30.000><c> you</c><00:03:30.159><c> know</c><00:03:30.239><c> the</c>
+
+00:03:30.390 --> 00:03:30.400 align:start position:0%
+the third one. Also, if you know the
+ 
+
+00:03:30.400 --> 00:03:31.350 align:start position:0%
+the third one. Also, if you know the
+story,<00:03:30.640><c> let</c><00:03:30.799><c> me</c><00:03:30.879><c> know</c><00:03:30.959><c> in</c><00:03:31.040><c> the</c><00:03:31.200><c> comment</c>
+
+00:03:31.350 --> 00:03:31.360 align:start position:0%
+story, let me know in the comment
+ 
+
+00:03:31.360 --> 00:03:33.270 align:start position:0%
+story, let me know in the comment
+section.<00:03:31.760><c> It'll</c><00:03:32.000><c> be</c><00:03:32.159><c> very</c><00:03:32.400><c> helpful.</c><00:03:33.040><c> So,</c>
+
+00:03:33.270 --> 00:03:33.280 align:start position:0%
+section. It'll be very helpful. So,
+ 
+
+00:03:33.280 --> 00:03:37.990 align:start position:0%
+section. It'll be very helpful. So,
+there<00:03:33.440><c> is</c><00:03:33.840><c> this</c><00:03:34.080><c> is</c><00:03:34.319><c> some</c><00:03:34.879><c> the</c><00:03:35.200><c> giant</c><00:03:35.599><c> wrath.</c>
+
+00:03:37.990 --> 00:03:38.000 align:start position:0%
+there is this is some the giant wrath.
+ 
+
+00:03:38.000 --> 00:03:40.630 align:start position:0%
+there is this is some the giant wrath.
+Okay.<00:03:38.480><c> I</c><00:03:38.720><c> think</c><00:03:38.799><c> we're</c><00:03:39.040><c> going</c><00:03:39.360><c> pretty</c><00:03:39.760><c> good.</c>
+
+00:03:40.630 --> 00:03:40.640 align:start position:0%
+Okay. I think we're going pretty good.
+ 
+
+00:03:40.640 --> 00:03:43.830 align:start position:0%
+Okay. I think we're going pretty good.
+Not<00:03:40.879><c> been</c><00:03:41.680><c> affected.</c>
+
+00:03:43.830 --> 00:03:43.840 align:start position:0%
+Not been affected.
+ 
+
+00:03:43.840 --> 00:03:45.190 align:start position:0%
+Not been affected.
+I'll<00:03:44.080><c> also</c><00:03:44.400><c> probably</c><00:03:44.640><c> tell</c><00:03:44.720><c> you</c><00:03:44.879><c> how</c><00:03:45.040><c> much</c>
+
+00:03:45.190 --> 00:03:45.200 align:start position:0%
+I'll also probably tell you how much
+ 
+
+00:03:45.200 --> 00:03:47.350 align:start position:0%
+I'll also probably tell you how much
+time<00:03:45.519><c> all</c><00:03:45.760><c> these</c><00:03:46.000><c> things</c><00:03:46.159><c> took.</c><00:03:46.640><c> I</c><00:03:46.879><c> think</c><00:03:46.959><c> Kim</c>
+
+00:03:47.350 --> 00:03:47.360 align:start position:0%
+time all these things took. I think Kim
+ 
+
+00:03:47.360 --> 00:03:49.509 align:start position:0%
+time all these things took. I think Kim
+K3<00:03:47.760><c> took</c><00:03:48.000><c> about</c><00:03:48.239><c> like</c><00:03:48.640><c> more</c><00:03:48.959><c> than</c><00:03:49.120><c> half</c><00:03:49.280><c> an</c>
+
+00:03:49.509 --> 00:03:49.519 align:start position:0%
+K3 took about like more than half an
+ 
+
+00:03:49.519 --> 00:03:52.070 align:start position:0%
+K3 took about like more than half an
+hour.<00:03:49.680><c> I</c><00:03:49.920><c> guess</c><00:03:50.480><c> I</c><00:03:50.640><c> would</c><00:03:50.720><c> say</c><00:03:50.879><c> Kim</c><00:03:51.280><c> K3</c><00:03:51.840><c> right</c>
+
+00:03:52.070 --> 00:03:52.080 align:start position:0%
+hour. I guess I would say Kim K3 right
+ 
+
+00:03:52.080 --> 00:03:53.509 align:start position:0%
+hour. I guess I would say Kim K3 right
+now<00:03:52.239><c> at</c><00:03:52.480><c> this</c><00:03:52.640><c> particular</c><00:03:52.879><c> point</c><00:03:53.120><c> the</c><00:03:53.280><c> max</c>
+
+00:03:53.509 --> 00:03:53.519 align:start position:0%
+now at this particular point the max
+ 
+
+00:03:53.519 --> 00:03:55.509 align:start position:0%
+now at this particular point the max
+model<00:03:53.840><c> is</c><00:03:54.000><c> very</c><00:03:54.239><c> slow.</c><00:03:54.560><c> It's</c><00:03:54.799><c> very</c><00:03:55.040><c> token</c>
+
+00:03:55.509 --> 00:03:55.519 align:start position:0%
+model is very slow. It's very token
+ 
+
+00:03:55.519 --> 00:03:58.309 align:start position:0%
+model is very slow. It's very token
+hungry<00:03:56.159><c> hungry.</c><00:03:57.120><c> It</c><00:03:57.360><c> invokes</c><00:03:57.840><c> a</c><00:03:58.080><c> lot</c><00:03:58.159><c> of</c>
+
+00:03:58.309 --> 00:03:58.319 align:start position:0%
+hungry hungry. It invokes a lot of
+ 
+
+00:03:58.319 --> 00:04:00.390 align:start position:0%
+hungry hungry. It invokes a lot of
+tools.<00:03:58.799><c> Um</c><00:03:59.040><c> so</c><00:03:59.280><c> yeah.</c><00:03:59.519><c> So</c><00:03:59.760><c> this</c><00:03:59.920><c> is</c><00:04:00.000><c> the</c><00:04:00.159><c> third</c>
+
+00:04:00.390 --> 00:04:00.400 align:start position:0%
+tools. Um so yeah. So this is the third
+ 
+
+00:04:00.400 --> 00:04:02.229 align:start position:0%
+tools. Um so yeah. So this is the third
+one
+
+00:04:02.229 --> 00:04:02.239 align:start position:0%
+one
+ 
+
+00:04:02.239 --> 00:04:06.789 align:start position:0%
+one
+and<00:04:02.480><c> the</c><00:04:02.720><c> fourth</c><00:04:03.599><c> the</c><00:04:03.840><c> sirens.</c>
+
+00:04:06.789 --> 00:04:06.799 align:start position:0%
+and the fourth the sirens.
+ 
+
+00:04:06.799 --> 00:04:09.190 align:start position:0%
+and the fourth the sirens.
+If<00:04:07.040><c> you</c><00:04:07.280><c> go</c><00:04:07.599><c> I</c><00:04:07.840><c> think</c><00:04:07.920><c> you'll</c><00:04:08.480><c> see</c><00:04:08.640><c> something.</c>
+
+00:04:09.190 --> 00:04:09.200 align:start position:0%
+If you go I think you'll see something.
+ 
+
+00:04:09.200 --> 00:04:10.949 align:start position:0%
+If you go I think you'll see something.
+I<00:04:09.360><c> mean</c><00:04:09.439><c> the</c><00:04:09.599><c> boat</c><00:04:09.840><c> movement</c><00:04:10.159><c> is</c><00:04:10.239><c> a</c><00:04:10.480><c> bit</c><00:04:10.640><c> slow.</c>
+
+00:04:10.949 --> 00:04:10.959 align:start position:0%
+I mean the boat movement is a bit slow.
+ 
+
+00:04:10.959 --> 00:04:12.309 align:start position:0%
+I mean the boat movement is a bit slow.
+Uh<00:04:11.200><c> maybe</c><00:04:11.360><c> they're</c><00:04:11.599><c> not</c><00:04:11.760><c> expecting</c><00:04:12.000><c> that.</c><00:04:12.159><c> I'm</c>
+
+00:04:12.309 --> 00:04:12.319 align:start position:0%
+Uh maybe they're not expecting that. I'm
+ 
+
+00:04:12.319 --> 00:04:13.910 align:start position:0%
+Uh maybe they're not expecting that. I'm
+going<00:04:12.480><c> to</c><00:04:12.560><c> make</c><00:04:12.640><c> a</c><00:04:12.799><c> video</c><00:04:12.959><c> out</c><00:04:13.120><c> of</c><00:04:13.200><c> it.</c><00:04:13.519><c> Um,</c>
+
+00:04:13.910 --> 00:04:13.920 align:start position:0%
+going to make a video out of it. Um,
+ 
+
+00:04:13.920 --> 00:04:15.910 align:start position:0%
+going to make a video out of it. Um,
+they're<00:04:14.239><c> just</c><00:04:14.400><c> thinking</c><00:04:14.640><c> that</c><00:04:14.879><c> people</c><00:04:15.120><c> will</c>
+
+00:04:15.910 --> 00:04:15.920 align:start position:0%
+they're just thinking that people will
+ 
+
+00:04:15.920 --> 00:04:18.629 align:start position:0%
+they're just thinking that people will
+play<00:04:16.160><c> it</c><00:04:16.320><c> for</c><00:04:16.560><c> fun.</c><00:04:17.759><c> So,</c><00:04:18.000><c> you</c><00:04:18.160><c> can</c><00:04:18.239><c> see</c><00:04:18.400><c> at</c><00:04:18.560><c> the</c>
+
+00:04:18.629 --> 00:04:18.639 align:start position:0%
+play it for fun. So, you can see at the
+ 
+
+00:04:18.639 --> 00:04:20.629 align:start position:0%
+play it for fun. So, you can see at the
+top<00:04:18.799><c> there</c><00:04:18.959><c> is</c><00:04:19.040><c> a</c><00:04:19.199><c> beacon</c><00:04:19.519><c> that</c><00:04:19.840><c> tells</c><00:04:20.160><c> us</c><00:04:20.400><c> how</c>
+
+00:04:20.629 --> 00:04:20.639 align:start position:0%
+top there is a beacon that tells us how
+ 
+
+00:04:20.639 --> 00:04:23.590 align:start position:0%
+top there is a beacon that tells us how
+to<00:04:20.959><c> where</c><00:04:21.280><c> to</c><00:04:21.440><c> go.</c><00:04:22.800><c> Cool.</c><00:04:23.120><c> I</c><00:04:23.360><c> think</c><00:04:23.440><c> we're</c>
+
+00:04:23.590 --> 00:04:23.600 align:start position:0%
+to where to go. Cool. I think we're
+ 
+
+00:04:23.600 --> 00:04:27.270 align:start position:0%
+to where to go. Cool. I think we're
+doing<00:04:23.840><c> cool.</c><00:04:24.720><c> Hey,</c><00:04:24.960><c> sirens.</c><00:04:26.000><c> Siren</c><00:04:26.800><c> like</c><00:04:27.040><c> a</c>
+
+00:04:27.270 --> 00:04:27.280 align:start position:0%
+doing cool. Hey, sirens. Siren like a
+ 
+
+00:04:27.280 --> 00:04:29.830 align:start position:0%
+doing cool. Hey, sirens. Siren like a
+song.<00:04:27.680><c> It</c><00:04:27.840><c> says</c><00:04:28.479><c> resist</c><00:04:28.800><c> the</c><00:04:28.960><c> siren</c><00:04:29.360><c> song</c><00:04:29.600><c> and</c>
+
+00:04:29.830 --> 00:04:29.840 align:start position:0%
+song. It says resist the siren song and
+ 
+
+00:04:29.840 --> 00:04:32.950 align:start position:0%
+song. It says resist the siren song and
+pass<00:04:30.080><c> the</c><00:04:30.320><c> straight</c><00:04:30.560><c> to</c><00:04:30.720><c> the</c><00:04:30.800><c> beacon.</c>
+
+00:04:32.950 --> 00:04:32.960 align:start position:0%
+pass the straight to the beacon.
+ 
+
+00:04:32.960 --> 00:04:37.030 align:start position:0%
+pass the straight to the beacon.
+Okay.<00:04:33.759><c> Oh,</c><00:04:34.080><c> now</c><00:04:34.240><c> I</c><00:04:34.479><c> couldn't</c><00:04:34.800><c> move.</c><00:04:35.520><c> Oh.</c>
+
+00:04:37.030 --> 00:04:37.040 align:start position:0%
+Okay. Oh, now I couldn't move. Oh.
+ 
+
+00:04:37.040 --> 00:04:41.030 align:start position:0%
+Okay. Oh, now I couldn't move. Oh.
+Oh,<00:04:37.520><c> cool.</c><00:04:38.560><c> Maybe</c><00:04:38.800><c> that's</c><00:04:40.240><c> then</c><00:04:40.400><c> we</c><00:04:40.560><c> have</c><00:04:40.720><c> got</c>
+
+00:04:41.030 --> 00:04:41.040 align:start position:0%
+Oh, cool. Maybe that's then we have got
+ 
+
+00:04:41.040 --> 00:04:44.150 align:start position:0%
+Oh, cool. Maybe that's then we have got
+five
+
+00:04:44.150 --> 00:04:44.160 align:start position:0%
+ 
+ 
+
+00:04:44.160 --> 00:04:47.909 align:start position:0%
+ 
+some<00:04:45.360><c> flur</c><00:04:45.759><c> in</c><00:04:45.919><c> the</c><00:04:46.080><c> night.</c><00:04:47.199><c> There's</c><00:04:47.440><c> a</c><00:04:47.520><c> beacon</c>
+
+00:04:47.909 --> 00:04:47.919 align:start position:0%
+some flur in the night. There's a beacon
+ 
+
+00:04:47.919 --> 00:04:50.310 align:start position:0%
+some flur in the night. There's a beacon
+which<00:04:48.240><c> says</c><00:04:48.800><c> and</c><00:04:49.040><c> then</c><00:04:49.199><c> the</c><00:04:49.360><c> last</c><00:04:49.520><c> one.</c><00:04:49.919><c> So</c><00:04:50.080><c> you</c>
+
+00:04:50.310 --> 00:04:50.320 align:start position:0%
+which says and then the last one. So you
+ 
+
+00:04:50.320 --> 00:04:51.909 align:start position:0%
+which says and then the last one. So you
+can<00:04:50.479><c> begin.</c><00:04:50.800><c> It</c><00:04:50.960><c> says</c><00:04:51.120><c> sail</c><00:04:51.360><c> into</c><00:04:51.520><c> the</c><00:04:51.680><c> harbor</c>
+
+00:04:51.909 --> 00:04:51.919 align:start position:0%
+can begin. It says sail into the harbor
+ 
+
+00:04:51.919 --> 00:04:54.710 align:start position:0%
+can begin. It says sail into the harbor
+of<00:04:52.080><c> Ithaca.</c><00:04:53.120><c> I</c><00:04:53.280><c> have</c><00:04:53.440><c> to</c><00:04:53.520><c> go</c><00:04:53.680><c> to</c><00:04:53.840><c> the</c><00:04:53.919><c> beacon.</c><00:04:54.400><c> I</c>
+
+00:04:54.710 --> 00:04:54.720 align:start position:0%
+of Ithaca. I have to go to the beacon. I
+ 
+
+00:04:54.720 --> 00:04:56.230 align:start position:0%
+of Ithaca. I have to go to the beacon. I
+probably<00:04:55.040><c> want</c><00:04:55.199><c> to</c><00:04:55.360><c> just</c><00:04:55.520><c> show</c><00:04:55.680><c> this</c><00:04:55.919><c> because</c>
+
+00:04:56.230 --> 00:04:56.240 align:start position:0%
+probably want to just show this because
+ 
+
+00:04:56.240 --> 00:04:57.990 align:start position:0%
+probably want to just show this because
+I<00:04:56.479><c> played</c><00:04:56.720><c> this</c><00:04:56.880><c> already.</c><00:04:57.280><c> There</c><00:04:57.440><c> is</c><00:04:57.520><c> a</c><00:04:57.759><c> scene</c>
+
+00:04:57.990 --> 00:04:58.000 align:start position:0%
+I played this already. There is a scene
+ 
+
+00:04:58.000 --> 00:05:00.390 align:start position:0%
+I played this already. There is a scene
+once<00:04:58.240><c> you</c><00:04:58.400><c> go</c><00:04:58.479><c> to</c><00:04:58.560><c> the</c><00:04:58.720><c> beacon.</c><00:04:59.680><c> Then</c><00:04:59.919><c> you</c><00:05:00.160><c> I</c>
+
+00:05:00.390 --> 00:05:00.400 align:start position:0%
+once you go to the beacon. Then you I
+ 
+
+00:05:00.400 --> 00:05:03.189 align:start position:0%
+once you go to the beacon. Then you I
+think<00:05:00.560><c> go</c><00:05:00.880><c> into</c><00:05:01.280><c> Ithaca</c><00:05:02.000><c> and</c><00:05:02.240><c> then</c><00:05:02.479><c> from</c><00:05:02.720><c> there</c>
+
+00:05:03.189 --> 00:05:03.199 align:start position:0%
+think go into Ithaca and then from there
+ 
+
+00:05:03.199 --> 00:05:05.990 align:start position:0%
+think go into Ithaca and then from there
+you<00:05:03.440><c> have</c><00:05:03.600><c> to</c><00:05:04.080><c> basically</c><00:05:05.199><c> attack</c><00:05:05.520><c> a</c><00:05:05.680><c> bunch</c><00:05:05.840><c> of</c>
+
+00:05:05.990 --> 00:05:06.000 align:start position:0%
+you have to basically attack a bunch of
+ 
+
+00:05:06.000 --> 00:05:09.510 align:start position:0%
+you have to basically attack a bunch of
+shooters<00:05:06.639><c> and</c><00:05:07.199><c> um</c><00:05:07.680><c> the</c><00:05:07.919><c> game</c><00:05:08.080><c> ends.</c><00:05:09.039><c> So</c><00:05:09.280><c> I'm</c>
+
+00:05:09.510 --> 00:05:09.520 align:start position:0%
+shooters and um the game ends. So I'm
+ 
+
+00:05:09.520 --> 00:05:11.590 align:start position:0%
+shooters and um the game ends. So I'm
+trying<00:05:09.680><c> to</c><00:05:09.919><c> go</c><00:05:10.240><c> sail</c><00:05:10.560><c> as</c><00:05:10.880><c> fast</c><00:05:11.039><c> as</c><00:05:11.280><c> possible</c>
+
+00:05:11.590 --> 00:05:11.600 align:start position:0%
+trying to go sail as fast as possible
+ 
+
+00:05:11.600 --> 00:05:13.830 align:start position:0%
+trying to go sail as fast as possible
+but<00:05:11.840><c> this</c><00:05:12.000><c> is</c><00:05:12.160><c> like</c><00:05:12.320><c> the</c><00:05:12.479><c> full</c><00:05:12.720><c> speed.</c><00:05:13.360><c> As</c><00:05:13.600><c> I'm</c>
+
+00:05:13.830 --> 00:05:13.840 align:start position:0%
+but this is like the full speed. As I'm
+ 
+
+00:05:13.840 --> 00:05:16.950 align:start position:0%
+but this is like the full speed. As I'm
+speaking<00:05:14.320><c> my</c><00:05:14.800><c> left</c><00:05:15.039><c> hand's</c><00:05:15.840><c> middle</c><00:05:16.160><c> finger</c><00:05:16.720><c> is</c>
+
+00:05:16.950 --> 00:05:16.960 align:start position:0%
+speaking my left hand's middle finger is
+ 
+
+00:05:16.960 --> 00:05:19.909 align:start position:0%
+speaking my left hand's middle finger is
+on<00:05:17.120><c> the</c><00:05:17.280><c> up</c><00:05:17.520><c> arrow</c><00:05:18.240><c> and</c><00:05:18.560><c> I'm</c><00:05:18.880><c> just</c><00:05:19.039><c> like</c><00:05:19.440><c> zoop</c>
+
+00:05:19.909 --> 00:05:19.919 align:start position:0%
+on the up arrow and I'm just like zoop
+ 
+
+00:05:19.919 --> 00:05:21.909 align:start position:0%
+on the up arrow and I'm just like zoop
+going<00:05:20.240><c> straight</c>
+
+00:05:21.909 --> 00:05:21.919 align:start position:0%
+going straight
+ 
+
+00:05:21.919 --> 00:05:23.749 align:start position:0%
+going straight
+straight.
+
+00:05:23.749 --> 00:05:23.759 align:start position:0%
+straight.
+ 
+
+00:05:23.759 --> 00:05:25.270 align:start position:0%
+straight.
+Could<00:05:23.919><c> you</c><00:05:24.080><c> see</c><00:05:24.160><c> us?</c><00:05:24.400><c> Could</c><00:05:24.639><c> you</c><00:05:24.720><c> be</c><00:05:24.880><c> faster</c>
+
+00:05:25.270 --> 00:05:25.280 align:start position:0%
+Could you see us? Could you be faster
+ 
+
+00:05:25.280 --> 00:05:27.990 align:start position:0%
+Could you see us? Could you be faster
+please?<00:05:25.520><c> Please</c><00:05:25.520><c> please.</c>
+
+00:05:27.990 --> 00:05:28.000 align:start position:0%
+please? Please please.
+ 
+
+00:05:28.000 --> 00:05:30.469 align:start position:0%
+please? Please please.
+You<00:05:28.160><c> might</c><00:05:28.400><c> say</c><00:05:28.479><c> that</c><00:05:28.720><c> Kim</c><00:05:29.120><c> designed,</c><00:05:29.759><c> but</c><00:05:30.240><c> um</c>
+
+00:05:30.469 --> 00:05:30.479 align:start position:0%
+You might say that Kim designed, but um
+ 
+
+00:05:30.479 --> 00:05:32.790 align:start position:0%
+You might say that Kim designed, but um
+yeah,<00:05:31.039><c> I</c><00:05:31.360><c> think</c><00:05:31.600><c> it's</c><00:05:31.840><c> a</c><00:05:32.080><c> pretty</c><00:05:32.240><c> good</c><00:05:32.400><c> game</c><00:05:32.639><c> to</c>
+
+00:05:32.790 --> 00:05:32.800 align:start position:0%
+yeah, I think it's a pretty good game to
+ 
+
+00:05:32.800 --> 00:05:34.950 align:start position:0%
+yeah, I think it's a pretty good game to
+be<00:05:32.960><c> honest.</c><00:05:33.199><c> Like</c><00:05:33.440><c> if</c>
+
+00:05:34.950 --> 00:05:34.960 align:start position:0%
+be honest. Like if
+ 
+
+00:05:34.960 --> 00:05:49.189 align:start position:0%
+be honest. Like if
+Yeah.<00:05:35.280><c> So</c><00:05:35.440><c> I</c><00:05:35.440><c> have</c><00:05:35.600><c> to</c>
+
+00:05:49.189 --> 00:05:49.199 align:start position:0%
+ 
+ 
+
+00:05:49.199 --> 00:05:51.590 align:start position:0%
+ 
+Okay,<00:05:49.520><c> so</c><00:05:49.840><c> I've</c><00:05:50.080><c> saved</c><00:05:50.479><c> 12</c><00:05:50.800><c> crew</c><00:05:51.120><c> members.</c>
+
+00:05:51.590 --> 00:05:51.600 align:start position:0%
+Okay, so I've saved 12 crew members.
+ 
+
+00:05:51.600 --> 00:05:54.469 align:start position:0%
+Okay, so I've saved 12 crew members.
+Hull<00:05:51.919><c> intact</c><00:05:52.320><c> is</c><00:05:52.560><c> 100%</c><00:05:53.280><c> wise</c><00:05:53.759><c> time</c><00:05:54.000><c> like</c><00:05:54.240><c> 1</c>
+
+00:05:54.469 --> 00:05:54.479 align:start position:0%
+Hull intact is 100% wise time like 1
+ 
+
+00:05:54.479 --> 00:05:57.670 align:start position:0%
+Hull intact is 100% wise time like 1
+minute.<00:05:55.840><c> Home</c><00:05:56.160><c> at</c><00:05:56.320><c> last.</c><00:05:56.720><c> So</c><00:05:56.880><c> the</c><00:05:57.039><c> Odicius</c><00:05:57.520><c> of</c>
+
+00:05:57.670 --> 00:05:57.680 align:start position:0%
+minute. Home at last. So the Odicius of
+ 
+
+00:05:57.680 --> 00:05:59.350 align:start position:0%
+minute. Home at last. So the Odicius of
+many<00:05:57.840><c> consoles</c><00:05:58.240><c> came</c><00:05:58.479><c> home</c><00:05:58.639><c> at</c><00:05:58.800><c> last</c><00:05:59.120><c> was</c>
+
+00:05:59.350 --> 00:05:59.360 align:start position:0%
+many consoles came home at last was
+ 
+
+00:05:59.360 --> 00:06:02.310 align:start position:0%
+many consoles came home at last was
+known<00:05:59.680><c> and</c><00:06:00.400><c> Penelopey</c><00:06:01.120><c> wept</c><00:06:01.520><c> and</c><00:06:01.680><c> the</c><00:06:01.919><c> gods</c>
+
+00:06:02.310 --> 00:06:02.320 align:start position:0%
+known and Penelopey wept and the gods
+ 
+
+00:06:02.320 --> 00:06:05.270 align:start position:0%
+known and Penelopey wept and the gods
+rejoiced.<00:06:02.960><c> So</c><00:06:03.199><c> this</c><00:06:03.360><c> is</c><00:06:03.520><c> what</c><00:06:03.840><c> Kim</c><00:06:04.240><c> K3</c><00:06:04.960><c> built</c>
+
+00:06:05.270 --> 00:06:05.280 align:start position:0%
+rejoiced. So this is what Kim K3 built
+ 
+
+00:06:05.280 --> 00:06:09.189 align:start position:0%
+rejoiced. So this is what Kim K3 built
+for<00:06:05.440><c> us.</c><00:06:06.639><c> Now</c><00:06:07.039><c> I'd</c><00:06:07.280><c> like</c><00:06:07.440><c> to</c><00:06:07.759><c> show</c><00:06:08.000><c> you</c><00:06:08.240><c> quickly</c>
+
+00:06:09.189 --> 00:06:09.199 align:start position:0%
+for us. Now I'd like to show you quickly
+ 
+
+00:06:09.199 --> 00:06:13.029 align:start position:0%
+for us. Now I'd like to show you quickly
+what<00:06:09.600><c> Open</c><00:06:09.919><c> A</c><00:06:10.240><c> did.</c><00:06:10.960><c> So</c><00:06:11.199><c> you</c><00:06:11.360><c> can</c><00:06:11.520><c> see</c>
+
+00:06:13.029 --> 00:06:13.039 align:start position:0%
+what Open A did. So you can see
+ 
+
+00:06:13.039 --> 00:06:14.710 align:start position:0%
+what Open A did. So you can see
+the<00:06:13.360><c> thing</c><00:06:13.440><c> that</c><00:06:13.680><c> I</c><00:06:13.840><c> absolutely</c><00:06:14.240><c> hated</c><00:06:14.560><c> about</c>
+
+00:06:14.710 --> 00:06:14.720 align:start position:0%
+the thing that I absolutely hated about
+ 
+
+00:06:14.720 --> 00:06:16.710 align:start position:0%
+the thing that I absolutely hated about
+OpenA<00:06:15.199><c> is</c><00:06:15.360><c> like</c><00:06:15.600><c> I</c><00:06:15.759><c> told</c><00:06:15.919><c> Open</c><00:06:16.160><c> A</c><00:06:16.400><c> like</c><00:06:16.560><c> you</c><00:06:16.639><c> can</c>
+
+00:06:16.710 --> 00:06:16.720 align:start position:0%
+OpenA is like I told Open A like you can
+ 
+
+00:06:16.720 --> 00:06:18.390 align:start position:0%
+OpenA is like I told Open A like you can
+see<00:06:16.800><c> the</c><00:06:16.960><c> prompt.</c><00:06:17.440><c> Make</c><00:06:17.600><c> a</c><00:06:17.759><c> fully</c><00:06:18.000><c> functional</c>
+
+00:06:18.390 --> 00:06:18.400 align:start position:0%
+see the prompt. Make a fully functional
+ 
+
+00:06:18.400 --> 00:06:20.070 align:start position:0%
+see the prompt. Make a fully functional
+3D<00:06:18.720><c> game</c><00:06:18.880><c> based</c><00:06:19.120><c> around</c><00:06:19.199><c> the</c><00:06:19.360><c> Odyssey.</c><00:06:19.919><c> Make</c>
+
+00:06:20.070 --> 00:06:20.080 align:start position:0%
+3D game based around the Odyssey. Make
+ 
+
+00:06:20.080 --> 00:06:22.790 align:start position:0%
+3D game based around the Odyssey. Make
+sure<00:06:20.160><c> to</c><00:06:20.319><c> add</c><00:06:20.560><c> ODCS</c><00:06:21.199><c> realistic</c><00:06:21.600><c> NPCs</c><00:06:22.560><c> and</c>
+
+00:06:22.790 --> 00:06:22.800 align:start position:0%
+sure to add ODCS realistic NPCs and
+ 
+
+00:06:22.800 --> 00:06:24.710 align:start position:0%
+sure to add ODCS realistic NPCs and
+alignment<00:06:23.280><c> with</c><00:06:23.440><c> stories.</c><00:06:24.080><c> And</c><00:06:24.240><c> it</c><00:06:24.479><c> did</c>
+
+00:06:24.710 --> 00:06:24.720 align:start position:0%
+alignment with stories. And it did
+ 
+
+00:06:24.720 --> 00:06:27.029 align:start position:0%
+alignment with stories. And it did
+everything<00:06:24.960><c> very</c><00:06:25.280><c> good.</c><00:06:26.160><c> At</c><00:06:26.400><c> some</c><00:06:26.639><c> point</c><00:06:26.800><c> it</c>
+
+00:06:27.029 --> 00:06:27.039 align:start position:0%
+everything very good. At some point it
+ 
+
+00:06:27.039 --> 00:06:29.749 align:start position:0%
+everything very good. At some point it
+decided<00:06:27.360><c> that</c><00:06:27.520><c> it</c><00:06:27.759><c> has</c><00:06:27.919><c> to</c><00:06:28.080><c> deploy.</c><00:06:29.199><c> Bro,</c><00:06:29.600><c> you</c>
+
+00:06:29.749 --> 00:06:29.759 align:start position:0%
+decided that it has to deploy. Bro, you
+ 
+
+00:06:29.759 --> 00:06:32.390 align:start position:0%
+decided that it has to deploy. Bro, you
+have<00:06:29.919><c> to</c><00:06:30.160><c> ask</c><00:06:30.400><c> me.</c><00:06:31.280><c> The</c><00:06:31.520><c> private</c><00:06:31.919><c> release</c><00:06:32.160><c> is</c>
+
+00:06:32.390 --> 00:06:32.400 align:start position:0%
+have to ask me. The private release is
+ 
+
+00:06:32.400 --> 00:06:33.749 align:start position:0%
+have to ask me. The private release is
+still<00:06:32.560><c> finishing</c><00:06:32.800><c> its</c><00:06:33.039><c> final</c><00:06:33.280><c> step.</c><00:06:33.520><c> The</c><00:06:33.680><c> game</c>
+
+00:06:33.749 --> 00:06:33.759 align:start position:0%
+still finishing its final step. The game
+ 
+
+00:06:33.759 --> 00:06:35.270 align:start position:0%
+still finishing its final step. The game
+itself<00:06:34.080><c> is</c><00:06:34.240><c> complete</c><00:06:34.400><c> and</c><00:06:34.639><c> validated.</c><00:06:35.039><c> I'm</c>
+
+00:06:35.270 --> 00:06:35.280 align:start position:0%
+itself is complete and validated. I'm
+ 
+
+00:06:35.280 --> 00:06:36.790 align:start position:0%
+itself is complete and validated. I'm
+keeping<00:06:35.440><c> the</c><00:06:35.600><c> task</c><00:06:35.840><c> open</c><00:06:36.080><c> until</c><00:06:36.319><c> the</c><00:06:36.479><c> playable</c>
+
+00:06:36.790 --> 00:06:36.800 align:start position:0%
+keeping the task open until the playable
+ 
+
+00:06:36.800 --> 00:06:39.189 align:start position:0%
+keeping the task open until the playable
+production<00:06:37.120><c> link</c><00:06:37.360><c> is</c><00:06:37.520><c> confirmed.</c><00:06:38.000><c> Okay,</c><00:06:38.880><c> I'm</c>
+
+00:06:39.189 --> 00:06:39.199 align:start position:0%
+production link is confirmed. Okay, I'm
+ 
+
+00:06:39.199 --> 00:06:42.309 align:start position:0%
+production link is confirmed. Okay, I'm
+publishing<00:06:39.600><c> this</c><00:06:39.840><c> privately.</c><00:06:40.400><c> Bro,</c><00:06:40.800><c> why?</c><00:06:42.080><c> I</c>
+
+00:06:42.309 --> 00:06:42.319 align:start position:0%
+publishing this privately. Bro, why? I
+ 
+
+00:06:42.319 --> 00:06:44.070 align:start position:0%
+publishing this privately. Bro, why? I
+didn't<00:06:42.479><c> I</c><00:06:42.800><c> didn't</c><00:06:42.960><c> ask</c><00:06:43.199><c> you</c><00:06:43.360><c> to</c><00:06:43.440><c> publish</c><00:06:43.759><c> it.</c><00:06:43.919><c> I</c>
+
+00:06:44.070 --> 00:06:44.080 align:start position:0%
+didn't I didn't ask you to publish it. I
+ 
+
+00:06:44.080 --> 00:06:46.230 align:start position:0%
+didn't I didn't ask you to publish it. I
+mean,<00:06:44.240><c> bro,</c><00:06:44.560><c> just</c><00:06:45.280><c> do</c><00:06:45.520><c> what</c><00:06:45.680><c> I</c><00:06:45.840><c> want.</c><00:06:46.000><c> Like,</c>
+
+00:06:46.230 --> 00:06:46.240 align:start position:0%
+mean, bro, just do what I want. Like,
+ 
+
+00:06:46.240 --> 00:06:48.710 align:start position:0%
+mean, bro, just do what I want. Like,
+not<00:06:46.479><c> Okay,</c><00:06:46.960><c> cool.</c><00:06:47.280><c> Maybe</c><00:06:47.440><c> like</c><00:06:47.600><c> you</c><00:06:47.759><c> had</c><00:06:48.000><c> got</c>
+
+00:06:48.710 --> 00:06:48.720 align:start position:0%
+not Okay, cool. Maybe like you had got
+ 
+
+00:06:48.720 --> 00:06:50.469 align:start position:0%
+not Okay, cool. Maybe like you had got
+some<00:06:48.960><c> genuine</c><00:06:49.440><c> concern</c><00:06:49.759><c> that</c><00:06:50.080><c> I</c><00:06:50.240><c> want</c><00:06:50.319><c> to</c>
+
+00:06:50.469 --> 00:06:50.479 align:start position:0%
+some genuine concern that I want to
+ 
+
+00:06:50.479 --> 00:06:52.710 align:start position:0%
+some genuine concern that I want to
+share<00:06:50.720><c> ODCS</c><00:06:51.759><c> or</c><00:06:51.919><c> the</c><00:06:52.080><c> game</c><00:06:52.319><c> with</c><00:06:52.479><c> my</c>
+
+00:06:52.710 --> 00:06:52.720 align:start position:0%
+share ODCS or the game with my
+ 
+
+00:06:52.720 --> 00:06:54.230 align:start position:0%
+share ODCS or the game with my
+subscribers.<00:06:53.360><c> Okay,</c><00:06:53.600><c> you</c><00:06:53.759><c> want</c><00:06:53.840><c> to</c><00:06:53.919><c> publish</c>
+
+00:06:54.230 --> 00:06:54.240 align:start position:0%
+subscribers. Okay, you want to publish
+ 
+
+00:06:54.240 --> 00:06:57.510 align:start position:0%
+subscribers. Okay, you want to publish
+it?<00:06:55.360><c> I</c><00:06:55.759><c> ran</c><00:06:56.000><c> it</c><00:06:56.160><c> in</c><00:06:56.319><c> full</c><00:06:56.479><c> access</c><00:06:56.800><c> mode.</c><00:06:57.120><c> Um,</c><00:06:57.280><c> in</c>
+
+00:06:57.510 --> 00:06:57.520 align:start position:0%
+it? I ran it in full access mode. Um, in
+ 
+
+00:06:57.520 --> 00:06:59.270 align:start position:0%
+it? I ran it in full access mode. Um, in
+its<00:06:57.680><c> defense,</c><00:06:58.000><c> you</c><00:06:58.160><c> can</c><00:06:58.240><c> say</c><00:06:58.400><c> that</c><00:06:58.560><c> it</c><00:06:58.880><c> just</c>
+
+00:06:59.270 --> 00:06:59.280 align:start position:0%
+its defense, you can say that it just
+ 
+
+00:06:59.280 --> 00:07:01.589 align:start position:0%
+its defense, you can say that it just
+decided<00:06:59.759><c> that</c><00:07:00.000><c> it's</c><00:07:00.319><c> good</c><00:07:00.560><c> to</c><00:07:00.720><c> go.</c><00:07:01.280><c> But</c><00:07:01.440><c> then</c>
+
+00:07:01.589 --> 00:07:01.599 align:start position:0%
+decided that it's good to go. But then
+ 
+
+00:07:01.599 --> 00:07:03.990 align:start position:0%
+decided that it's good to go. But then
+there's<00:07:01.919><c> like</c><00:07:02.080><c> the</c><00:07:02.319><c> login</c><00:07:02.720><c> I</c><00:07:02.880><c> have</c><00:07:02.960><c> to</c><00:07:03.120><c> do.</c>
+
+00:07:03.990 --> 00:07:04.000 align:start position:0%
+there's like the login I have to do.
+ 
+
+00:07:04.000 --> 00:07:06.070 align:start position:0%
+there's like the login I have to do.
+Honestly,<00:07:04.639><c> um,</c><00:07:04.800><c> I</c><00:07:04.960><c> didn't</c><00:07:05.120><c> like</c><00:07:05.280><c> this</c><00:07:05.440><c> one.</c>
+
+00:07:06.070 --> 00:07:06.080 align:start position:0%
+Honestly, um, I didn't like this one.
+ 
+
+00:07:06.080 --> 00:07:07.749 align:start position:0%
+Honestly, um, I didn't like this one.
+But<00:07:06.240><c> let's</c><00:07:06.479><c> see</c><00:07:06.560><c> how</c><00:07:06.800><c> the</c><00:07:07.120><c> game</c><00:07:07.360><c> is</c><00:07:07.520><c> going</c><00:07:07.599><c> to</c>
+
+00:07:07.749 --> 00:07:07.759 align:start position:0%
+But let's see how the game is going to
+ 
+
+00:07:07.759 --> 00:07:09.029 align:start position:0%
+But let's see how the game is going to
+turn<00:07:07.919><c> out</c><00:07:08.080><c> to</c><00:07:08.160><c> be.</c><00:07:08.319><c> Like</c><00:07:08.479><c> this</c><00:07:08.639><c> is</c><00:07:08.800><c> this</c><00:07:08.960><c> is</c>
+
+00:07:09.029 --> 00:07:09.039 align:start position:0%
+turn out to be. Like this is this is
+ 
+
+00:07:09.039 --> 00:07:11.189 align:start position:0%
+turn out to be. Like this is this is
+honestly<00:07:09.440><c> the</c><00:07:09.680><c> first</c><00:07:09.919><c> time</c><00:07:10.560><c> I'm</c><00:07:10.880><c> seeing</c><00:07:11.039><c> this</c>
+
+00:07:11.189 --> 00:07:11.199 align:start position:0%
+honestly the first time I'm seeing this
+ 
+
+00:07:11.199 --> 00:07:12.710 align:start position:0%
+honestly the first time I'm seeing this
+game.<00:07:11.360><c> Kim</c><00:07:11.759><c> K3</c><00:07:12.000><c> is</c><00:07:12.160><c> the</c><00:07:12.240><c> only</c><00:07:12.400><c> thing</c><00:07:12.479><c> that</c><00:07:12.560><c> I</c>
+
+00:07:12.710 --> 00:07:12.720 align:start position:0%
+game. Kim K3 is the only thing that I
+ 
+
+00:07:12.720 --> 00:07:13.830 align:start position:0%
+game. Kim K3 is the only thing that I
+played.<00:07:12.960><c> Everything</c><00:07:13.199><c> else</c><00:07:13.360><c> is</c><00:07:13.520><c> going</c><00:07:13.599><c> to</c><00:07:13.680><c> be</c>
+
+00:07:13.830 --> 00:07:13.840 align:start position:0%
+played. Everything else is going to be
+ 
+
+00:07:13.840 --> 00:07:16.150 align:start position:0%
+played. Everything else is going to be
+surprise<00:07:14.160><c> for</c><00:07:14.400><c> me</c><00:07:15.039><c> as</c><00:07:15.280><c> much</c><00:07:15.440><c> as</c><00:07:15.680><c> it</c><00:07:15.840><c> is</c><00:07:16.000><c> for</c>
+
+00:07:16.150 --> 00:07:16.160 align:start position:0%
+surprise for me as much as it is for
+ 
+
+00:07:16.160 --> 00:07:18.950 align:start position:0%
+surprise for me as much as it is for
+you.<00:07:16.560><c> So</c><00:07:17.599><c> if</c><00:07:17.840><c> you</c><00:07:18.000><c> see,</c><00:07:18.160><c> I'm</c><00:07:18.400><c> giving</c><00:07:18.639><c> some</c><00:07:18.800><c> sort</c>
+
+00:07:18.950 --> 00:07:18.960 align:start position:0%
+you. So if you see, I'm giving some sort
+ 
+
+00:07:18.960 --> 00:07:20.790 align:start position:0%
+you. So if you see, I'm giving some sort
+of<00:07:19.120><c> reaction.</c><00:07:19.520><c> I'm</c><00:07:19.680><c> not</c><00:07:19.919><c> manufacturing</c><00:07:20.560><c> it.</c>
+
+00:07:20.790 --> 00:07:20.800 align:start position:0%
+of reaction. I'm not manufacturing it.
+ 
+
+00:07:20.800 --> 00:07:23.830 align:start position:0%
+of reaction. I'm not manufacturing it.
+It's<00:07:21.599><c> just</c><00:07:21.840><c> like</c><00:07:22.319><c> the</c><00:07:22.479><c> reaction.</c><00:07:23.360><c> You</c><00:07:23.599><c> already</c>
+
+00:07:23.830 --> 00:07:23.840 align:start position:0%
+It's just like the reaction. You already
+ 
+
+00:07:23.840 --> 00:07:27.029 align:start position:0%
+It's just like the reaction. You already
+see<00:07:24.080><c> a</c><00:07:24.319><c> 3D</c><00:07:24.800><c> journey</c><00:07:25.199><c> home.</c><00:07:25.599><c> I</c><00:07:25.840><c> would</c><00:07:26.000><c> say</c><00:07:26.560><c> GPD</c>
+
+00:07:27.029 --> 00:07:27.039 align:start position:0%
+see a 3D journey home. I would say GPD
+ 
+
+00:07:27.039 --> 00:07:29.670 align:start position:0%
+see a 3D journey home. I would say GPD
+5.6<00:07:27.599><c> Shall</c><00:07:28.160><c> I</c><00:07:28.400><c> think</c><00:07:28.479><c> I</c><00:07:28.720><c> was</c><00:07:28.800><c> using</c><00:07:28.960><c> it</c><00:07:29.120><c> in</c><00:07:29.280><c> high</c>
+
+00:07:29.670 --> 00:07:29.680 align:start position:0%
+5.6 Shall I think I was using it in high
+ 
+
+00:07:29.680 --> 00:07:31.670 align:start position:0%
+5.6 Shall I think I was using it in high
+is<00:07:29.840><c> the</c><00:07:30.160><c> fastest</c><00:07:30.560><c> one</c><00:07:30.800><c> like</c><00:07:30.960><c> of</c><00:07:31.280><c> all</c><00:07:31.440><c> the</c>
+
+00:07:31.670 --> 00:07:31.680 align:start position:0%
+is the fastest one like of all the
+ 
+
+00:07:31.680 --> 00:07:33.670 align:start position:0%
+is the fastest one like of all the
+three.<00:07:32.240><c> This</c><00:07:32.400><c> was</c><00:07:32.560><c> the</c><00:07:32.720><c> fastest</c><00:07:33.039><c> one.</c><00:07:33.440><c> 10</c>
+
+00:07:33.670 --> 00:07:33.680 align:start position:0%
+three. This was the fastest one. 10
+ 
+
+00:07:33.680 --> 00:07:35.350 align:start position:0%
+three. This was the fastest one. 10
+years<00:07:33.840><c> at</c><00:07:34.000><c> war,</c><00:07:34.240><c> 10</c><00:07:34.400><c> years</c><00:07:34.639><c> wandering</c><00:07:35.120><c> guide</c>
+
+00:07:35.350 --> 00:07:35.360 align:start position:0%
+years at war, 10 years wandering guide
+ 
+
+00:07:35.360 --> 00:07:36.790 align:start position:0%
+years at war, 10 years wandering guide
+Odicius<00:07:35.919><c> through</c><00:07:36.160><c> monsters,</c><00:07:36.560><c> God's</c>
+
+00:07:36.790 --> 00:07:36.800 align:start position:0%
+Odicius through monsters, God's
+ 
+
+00:07:36.800 --> 00:07:38.870 align:start position:0%
+Odicius through monsters, God's
+temptation<00:07:37.199><c> are</c><00:07:37.360><c> the</c><00:07:37.440><c> choices</c><00:07:37.840><c> that</c><00:07:38.479><c> decide</c>
+
+00:07:38.870 --> 00:07:38.880 align:start position:0%
+temptation are the choices that decide
+ 
+
+00:07:38.880 --> 00:07:41.350 align:start position:0%
+temptation are the choices that decide
+what<00:07:39.039><c> kind</c><00:07:39.199><c> of</c><00:07:39.360><c> man</c><00:07:39.599><c> returns</c><00:07:40.000><c> home.</c><00:07:40.479><c> Okay.</c>
+
+00:07:41.350 --> 00:07:41.360 align:start position:0%
+what kind of man returns home. Okay.
+ 
+
+00:07:41.360 --> 00:07:43.990 align:start position:0%
+what kind of man returns home. Okay.
+Okay.<00:07:41.680><c> The</c><00:07:42.000><c> character</c><00:07:42.400><c> looks</c><00:07:42.639><c> good.</c><00:07:43.599><c> So</c><00:07:43.840><c> this</c>
+
+00:07:43.990 --> 00:07:44.000 align:start position:0%
+Okay. The character looks good. So this
+ 
+
+00:07:44.000 --> 00:07:47.350 align:start position:0%
+Okay. The character looks good. So this
+is<00:07:44.400><c> Mr.</c><00:07:44.800><c> Odicius.</c><00:07:45.840><c> This</c><00:07:46.080><c> is</c><00:07:46.160><c> Cyclops.</c><00:07:46.880><c> Sure.</c>
+
+00:07:47.350 --> 00:07:47.360 align:start position:0%
+is Mr. Odicius. This is Cyclops. Sure.
+ 
+
+00:07:47.360 --> 00:07:50.790 align:start position:0%
+is Mr. Odicius. This is Cyclops. Sure.
+What<00:07:47.520><c> am</c><00:07:47.680><c> I</c><00:07:47.840><c> supposed</c><00:07:48.000><c> to</c><00:07:48.240><c> do?</c>
+
+00:07:50.790 --> 00:07:50.800 align:start position:0%
+What am I supposed to do?
+ 
+
+00:07:50.800 --> 00:07:55.350 align:start position:0%
+What am I supposed to do?
+Have<00:07:50.960><c> to</c><00:07:51.120><c> drag</c><00:07:51.520><c> the</c><00:07:51.680><c> C.</c><00:07:51.919><c> Okay.</c><00:07:52.240><c> If</c><00:07:52.400><c> I</c><00:07:52.560><c> scroll.</c>
+
+00:07:55.350 --> 00:07:55.360 align:start position:0%
+Have to drag the C. Okay. If I scroll.
+ 
+
+00:07:55.360 --> 00:07:58.150 align:start position:0%
+Have to drag the C. Okay. If I scroll.
+Cool.<00:07:55.919><c> Um,</c><00:07:56.319><c> what</c><00:07:56.560><c> am</c><00:07:56.720><c> I</c><00:07:56.879><c> supposed</c><00:07:57.039><c> to</c><00:07:57.199><c> do?</c>
+
+00:07:58.150 --> 00:07:58.160 align:start position:0%
+Cool. Um, what am I supposed to do?
+ 
+
+00:07:58.160 --> 00:08:02.309 align:start position:0%
+Cool. Um, what am I supposed to do?
+Move,<00:07:58.639><c> strike,</c><00:07:59.120><c> shift,</c><00:07:59.599><c> dodge.</c>
+
+00:08:02.309 --> 00:08:02.319 align:start position:0%
+Move, strike, shift, dodge.
+ 
+
+00:08:02.319 --> 00:08:06.790 align:start position:0%
+Move, strike, shift, dodge.
+I'm<00:08:02.560><c> not</c><00:08:02.720><c> able</c><00:08:02.879><c> to</c><00:08:03.039><c> go.</c>
+
+00:08:06.790 --> 00:08:06.800 align:start position:0%
+ 
+ 
+
+00:08:06.800 --> 00:08:10.070 align:start position:0%
+ 
+Unlike<00:08:08.160><c> who</c><00:08:08.400><c> are</c><00:08:08.560><c> these</c><00:08:08.800><c> guys,</c><00:08:09.120><c> guys.</c><00:08:09.840><c> Oh,</c>
+
+00:08:10.070 --> 00:08:10.080 align:start position:0%
+Unlike who are these guys, guys. Oh,
+ 
+
+00:08:10.080 --> 00:08:13.029 align:start position:0%
+Unlike who are these guys, guys. Oh,
+maybe<00:08:10.240><c> I</c><00:08:10.319><c> have</c><00:08:10.479><c> to</c><00:08:10.560><c> go</c><00:08:10.639><c> inside</c><00:08:10.879><c> the</c><00:08:11.120><c> cave.</c>
+
+00:08:13.029 --> 00:08:13.039 align:start position:0%
+maybe I have to go inside the cave.
+ 
+
+00:08:13.039 --> 00:08:16.869 align:start position:0%
+maybe I have to go inside the cave.
+I<00:08:13.120><c> have</c><00:08:13.280><c> to</c><00:08:13.440><c> speak.</c><00:08:13.919><c> E.</c><00:08:14.800><c> Okay.</c><00:08:15.199><c> So,</c><00:08:16.319><c> we</c><00:08:16.560><c> learn</c>
+
+00:08:16.869 --> 00:08:16.879 align:start position:0%
+I have to speak. E. Okay. So, we learn
+ 
+
+00:08:16.879 --> 00:08:21.909 align:start position:0%
+I have to speak. E. Okay. So, we learn
+who<00:08:17.039><c> dwells.</c><00:08:17.520><c> Okay.</c><00:08:17.919><c> Do</c><00:08:18.160><c> something.</c>
+
+00:08:21.909 --> 00:08:21.919 align:start position:0%
+ 
+ 
+
+00:08:21.919 --> 00:08:24.309 align:start position:0%
+ 
+For<00:08:22.240><c> some</c><00:08:22.479><c> reason,</c><00:08:22.879><c> once</c><00:08:23.199><c> again,</c><00:08:23.599><c> my</c><00:08:24.080><c> right</c>
+
+00:08:24.309 --> 00:08:24.319 align:start position:0%
+For some reason, once again, my right
+ 
+
+00:08:24.319 --> 00:08:27.029 align:start position:0%
+For some reason, once again, my right
+and<00:08:24.560><c> left</c><00:08:24.800><c> are</c><00:08:24.960><c> swapped.</c>
+
+00:08:27.029 --> 00:08:27.039 align:start position:0%
+and left are swapped.
+ 
+
+00:08:27.039 --> 00:08:32.949 align:start position:0%
+and left are swapped.
+I'm<00:08:27.199><c> going</c><00:08:27.440><c> to</c><00:08:27.599><c> the</c><00:08:27.759><c> cave.</c><00:08:28.319><c> Nope.</c>
+
+00:08:32.949 --> 00:08:32.959 align:start position:0%
+ 
+ 
+
+00:08:32.959 --> 00:08:36.630 align:start position:0%
+ 
+Where<00:08:33.200><c> is</c><00:08:33.440><c> Cyclops,</c><00:08:34.080><c> bro?</c>
+
+00:08:36.630 --> 00:08:36.640 align:start position:0%
+Where is Cyclops, bro?
+ 
+
+00:08:36.640 --> 00:08:40.870 align:start position:0%
+Where is Cyclops, bro?
+No<00:08:36.880><c> idea.</c><00:08:37.919><c> I</c><00:08:38.080><c> resolved.</c><00:08:38.719><c> I</c><00:08:39.120><c> Where?</c>
+
+00:08:40.870 --> 00:08:40.880 align:start position:0%
+No idea. I resolved. I Where?
+ 
+
+00:08:40.880 --> 00:08:44.070 align:start position:0%
+No idea. I resolved. I Where?
+Okay,<00:08:41.279><c> this</c><00:08:41.440><c> is</c><00:08:41.599><c> like</c><00:08:41.919><c> one</c>
+
+00:08:44.070 --> 00:08:44.080 align:start position:0%
+Okay, this is like one
+ 
+
+00:08:44.080 --> 00:08:47.350 align:start position:0%
+Okay, this is like one
+find<00:08:44.399><c> polymer's</c><00:08:45.120><c> cave.</c><00:08:46.000><c> Polyfamous</c><00:08:46.720><c> cave</c><00:08:47.120><c> and</c>
+
+00:08:47.350 --> 00:08:47.360 align:start position:0%
+find polymer's cave. Polyfamous cave and
+ 
+
+00:08:47.360 --> 00:08:51.030 align:start position:0%
+find polymer's cave. Polyfamous cave and
+choose<00:08:48.320><c> how</c><00:08:48.640><c> DCS</c><00:08:49.120><c> answer.</c><00:08:50.080><c> I</c><00:08:50.399><c> think</c><00:08:50.560><c> this</c><00:08:50.720><c> is</c><00:08:50.880><c> a</c>
+
+00:08:51.030 --> 00:08:51.040 align:start position:0%
+choose how DCS answer. I think this is a
+ 
+
+00:08:51.040 --> 00:08:52.949 align:start position:0%
+choose how DCS answer. I think this is a
+cave.
+
+00:08:52.949 --> 00:08:52.959 align:start position:0%
+cave.
+ 
+
+00:08:52.959 --> 00:08:59.829 align:start position:0%
+cave.
+Isn't<00:08:53.279><c> it</c><00:08:53.440><c> the</c><00:08:53.600><c> cave?</c>
+
+00:08:59.829 --> 00:08:59.839 align:start position:0%
+ 
+ 
+
+00:08:59.839 --> 00:09:01.750 align:start position:0%
+ 
+Okay,<00:09:00.080><c> there</c><00:09:00.240><c> is</c><00:09:00.320><c> a</c><00:09:00.480><c> cave.</c><00:09:01.279><c> Well,</c><00:09:01.440><c> let</c><00:09:01.600><c> me</c>
+
+00:09:01.750 --> 00:09:01.760 align:start position:0%
+Okay, there is a cave. Well, let me
+ 
+
+00:09:01.760 --> 00:09:04.310 align:start position:0%
+Okay, there is a cave. Well, let me
+refresh<00:09:02.080><c> this</c><00:09:02.399><c> to</c><00:09:02.560><c> be</c><00:09:02.640><c> honest.</c><00:09:03.360><c> Let's</c><00:09:03.600><c> see</c><00:09:03.920><c> if</c>
+
+00:09:04.310 --> 00:09:04.320 align:start position:0%
+refresh this to be honest. Let's see if
+ 
+
+00:09:04.320 --> 00:09:06.790 align:start position:0%
+refresh this to be honest. Let's see if
+Okay,<00:09:04.560><c> there</c><00:09:04.720><c> is</c><00:09:04.800><c> a</c><00:09:04.959><c> journal.</c>
+
+00:09:06.790 --> 00:09:06.800 align:start position:0%
+Okay, there is a journal.
+ 
+
+00:09:06.800 --> 00:09:09.829 align:start position:0%
+Okay, there is a journal.
+Um,<00:09:07.680><c> but</c><00:09:08.000><c> it</c><00:09:08.320><c> doesn't</c><00:09:08.720><c> look</c><00:09:09.040><c> like</c><00:09:09.200><c> I</c><00:09:09.440><c> can</c><00:09:09.600><c> go</c><00:09:09.680><c> to</c>
+
+00:09:09.829 --> 00:09:09.839 align:start position:0%
+Um, but it doesn't look like I can go to
+ 
+
+00:09:09.839 --> 00:09:14.470 align:start position:0%
+Um, but it doesn't look like I can go to
+the<00:09:10.000><c> other</c><00:09:10.399><c> stages</c><00:09:10.959><c> without</c><00:09:11.440><c> playing</c><00:09:11.760><c> this.</c>
+
+00:09:14.470 --> 00:09:14.480 align:start position:0%
+the other stages without playing this.
+ 
+
+00:09:14.480 --> 00:09:17.670 align:start position:0%
+the other stages without playing this.
+Maybe<00:09:14.800><c> we</c><00:09:15.040><c> should</c><00:09:15.360><c> have</c><00:09:16.240><c> for</c><00:09:16.640><c> for</c><00:09:16.880><c> like</c><00:09:17.360><c> poor</c>
+
+00:09:17.670 --> 00:09:17.680 align:start position:0%
+Maybe we should have for for like poor
+ 
+
+00:09:17.680 --> 00:09:20.710 align:start position:0%
+Maybe we should have for for like poor
+gamers<00:09:18.000><c> like</c><00:09:18.160><c> me,</c><00:09:18.399><c> I</c><00:09:18.560><c> should</c><00:09:18.800><c> have</c><00:09:19.279><c> added</c><00:09:20.320><c> auto</c>
+
+00:09:20.710 --> 00:09:20.720 align:start position:0%
+gamers like me, I should have added auto
+ 
+
+00:09:20.720 --> 00:09:28.710 align:start position:0%
+gamers like me, I should have added auto
+play.
+
+00:09:28.710 --> 00:09:28.720 align:start position:0%
+ 
+ 
+
+00:09:28.720 --> 00:09:35.990 align:start position:0%
+ 
+Okay,
+
+00:09:35.990 --> 00:09:36.000 align:start position:0%
+ 
+ 
+
+00:09:36.000 --> 00:09:38.710 align:start position:0%
+ 
+raise<00:09:36.240><c> your</c><00:09:36.560><c> shortened</c><00:09:37.040><c> defense.</c>
+
+00:09:38.710 --> 00:09:38.720 align:start position:0%
+raise your shortened defense.
+ 
+
+00:09:38.720 --> 00:09:41.509 align:start position:0%
+raise your shortened defense.
+Okay,<00:09:39.040><c> so</c><00:09:39.279><c> we've</c><00:09:39.680><c> done</c><00:09:39.839><c> something.</c><00:09:41.120><c> We</c><00:09:41.360><c> came</c>
+
+00:09:41.509 --> 00:09:41.519 align:start position:0%
+Okay, so we've done something. We came
+ 
+
+00:09:41.519 --> 00:09:44.550 align:start position:0%
+Okay, so we've done something. We came
+to<00:09:41.760><c> the</c><00:09:41.920><c> next</c><00:09:42.000><c> one</c><00:09:42.240><c> it</c><00:09:42.399><c> seems.</c><00:09:43.040><c> Circus.</c><00:09:44.240><c> Okay.</c>
+
+00:09:44.550 --> 00:09:44.560 align:start position:0%
+to the next one it seems. Circus. Okay.
+ 
+
+00:09:44.560 --> 00:09:46.230 align:start position:0%
+to the next one it seems. Circus. Okay.
+So<00:09:44.880><c> really</c><00:09:45.120><c> you're</c><00:09:45.360><c> not</c><00:09:45.440><c> in</c><00:09:45.680><c> sort</c><00:09:45.839><c> of</c><00:09:46.000><c> like</c>
+
+00:09:46.230 --> 00:09:46.240 align:start position:0%
+So really you're not in sort of like
+ 
+
+00:09:46.240 --> 00:09:49.990 align:start position:0%
+So really you're not in sort of like
+battle.<00:09:46.800><c> You're</c><00:09:47.120><c> talking</c><00:09:47.360><c> to</c><00:09:47.680><c> circles.</c>
+
+00:09:49.990 --> 00:09:50.000 align:start position:0%
+battle. You're talking to circles.
+ 
+
+00:09:50.000 --> 00:09:52.710 align:start position:0%
+battle. You're talking to circles.
+Okay.<00:09:51.040><c> And</c><00:09:51.279><c> we</c><00:09:51.440><c> have</c><00:09:51.600><c> to</c><00:09:51.760><c> answer</c><00:09:52.000><c> this.</c><00:09:52.240><c> Cool.</c>
+
+00:09:52.710 --> 00:09:52.720 align:start position:0%
+Okay. And we have to answer this. Cool.
+ 
+
+00:09:52.720 --> 00:09:55.110 align:start position:0%
+Okay. And we have to answer this. Cool.
+Now<00:09:52.880><c> I</c><00:09:53.040><c> know</c><00:09:53.120><c> how</c><00:09:53.279><c> to</c><00:09:53.440><c> play</c><00:09:53.519><c> this</c><00:09:53.760><c> game.</c><00:09:54.800><c> Okay.</c>
+
+00:09:55.110 --> 00:09:55.120 align:start position:0%
+Now I know how to play this game. Okay.
+ 
+
+00:09:55.120 --> 00:09:58.230 align:start position:0%
+Now I know how to play this game. Okay.
+We<00:09:55.360><c> came</c><00:09:55.519><c> to</c><00:09:55.760><c> the</c><00:09:56.959><c> third</c><00:09:57.279><c> stage</c><00:09:57.680><c> I</c><00:09:57.839><c> guess.</c>
+
+00:09:58.230 --> 00:09:58.240 align:start position:0%
+We came to the third stage I guess.
+ 
+
+00:09:58.240 --> 00:10:02.389 align:start position:0%
+We came to the third stage I guess.
+Sirens<00:09:58.800><c> reach.</c><00:09:59.760><c> H.</c><00:10:00.640><c> It's</c><00:10:00.959><c> pretty</c><00:10:01.600><c> boring</c><00:10:02.240><c> I</c>
+
+00:10:02.389 --> 00:10:02.399 align:start position:0%
+Sirens reach. H. It's pretty boring I
+ 
+
+00:10:02.399 --> 00:10:06.550 align:start position:0%
+Sirens reach. H. It's pretty boring I
+would<00:10:02.560><c> say.</c>
+
+00:10:06.550 --> 00:10:06.560 align:start position:0%
+ 
+ 
+
+00:10:06.560 --> 00:10:08.310 align:start position:0%
+ 
+Okay.<00:10:06.880><c> We</c><00:10:07.120><c> on</c><00:10:07.200><c> the</c><00:10:07.360><c> fourth</c><00:10:07.519><c> stage.</c><00:10:07.920><c> Hall</c><00:10:08.160><c> of</c>
+
+00:10:08.310 --> 00:10:08.320 align:start position:0%
+Okay. We on the fourth stage. Hall of
+ 
+
+00:10:08.320 --> 00:10:12.150 align:start position:0%
+Okay. We on the fourth stage. Hall of
+Ia.
+
+00:10:12.150 --> 00:10:12.160 align:start position:0%
+ 
+ 
+
+00:10:12.160 --> 00:10:17.110 align:start position:0%
+ 
+speak.<00:10:12.640><c> It's</c><00:10:13.040><c> telemacus.</c><00:10:14.160><c> Hi.</c><00:10:14.959><c> Hi,</c><00:10:15.279><c> bro.</c>
+
+00:10:17.110 --> 00:10:17.120 align:start position:0%
+speak. It's telemacus. Hi. Hi, bro.
+ 
+
+00:10:17.120 --> 00:10:19.990 align:start position:0%
+speak. It's telemacus. Hi. Hi, bro.
+Seal<00:10:17.360><c> the</c><00:10:17.519><c> door.</c><00:10:17.680><c> No</c><00:10:17.839><c> one</c><00:10:17.920><c> escapes.</c>
+
+00:10:19.990 --> 00:10:20.000 align:start position:0%
+Seal the door. No one escapes.
+ 
+
+00:10:20.000 --> 00:10:21.590 align:start position:0%
+Seal the door. No one escapes.
+Then<00:10:20.320><c> tonight,</c><00:10:20.640><c> justice</c><00:10:20.959><c> will</c><00:10:21.279><c> have</c><00:10:21.360><c> no</c>
+
+00:10:21.590 --> 00:10:21.600 align:start position:0%
+Then tonight, justice will have no
+ 
+
+00:10:21.600 --> 00:10:24.150 align:start position:0%
+Then tonight, justice will have no
+witness.
+
+00:10:24.150 --> 00:10:24.160 align:start position:0%
+witness.
+ 
+
+00:10:24.160 --> 00:10:26.550 align:start position:0%
+witness.
+Maybe<00:10:24.399><c> I</c><00:10:24.640><c> should</c><00:10:25.519><c> Why</c><00:10:25.760><c> are</c><00:10:25.920><c> these</c><00:10:26.160><c> guys</c><00:10:26.320><c> coming</c>
+
+00:10:26.550 --> 00:10:26.560 align:start position:0%
+Maybe I should Why are these guys coming
+ 
+
+00:10:26.560 --> 00:10:32.630 align:start position:0%
+Maybe I should Why are these guys coming
+to<00:10:26.720><c> me?</c><00:10:27.839><c> Dies.</c>
+
+00:10:32.630 --> 00:10:32.640 align:start position:0%
+ 
+ 
+
+00:10:32.640 --> 00:10:35.269 align:start position:0%
+ 
+Okay,<00:10:32.880><c> so</c><00:10:33.040><c> Odicius</c><00:10:33.600><c> falls</c><00:10:33.839><c> before</c><00:10:34.000><c> I</c><00:10:34.560><c> resort.</c>
+
+00:10:35.269 --> 00:10:35.279 align:start position:0%
+Okay, so Odicius falls before I resort.
+ 
+
+00:10:35.279 --> 00:10:37.910 align:start position:0%
+Okay, so Odicius falls before I resort.
+Is<00:10:35.519><c> that</c><00:10:35.680><c> Is</c><00:10:35.920><c> that</c><00:10:36.079><c> like</c><00:10:36.160><c> a</c><00:10:36.399><c> spoiler?</c><00:10:36.800><c> He</c><00:10:37.040><c> dies.</c>
+
+00:10:37.910 --> 00:10:37.920 align:start position:0%
+Is that Is that like a spoiler? He dies.
+ 
+
+00:10:37.920 --> 00:10:39.509 align:start position:0%
+Is that Is that like a spoiler? He dies.
+Even<00:10:38.160><c> the</c><00:10:38.320><c> cleverest</c><00:10:38.720><c> hero</c><00:10:39.040><c> must</c><00:10:39.200><c> choose</c><00:10:39.360><c> the</c>
+
+00:10:39.509 --> 00:10:39.519 align:start position:0%
+Even the cleverest hero must choose the
+ 
+
+00:10:39.519 --> 00:10:41.110 align:start position:0%
+Even the cleverest hero must choose the
+moment<00:10:39.760><c> to</c><00:10:39.920><c> strike</c><00:10:40.160><c> the</c><00:10:40.320><c> moment</c><00:10:40.480><c> to</c><00:10:40.560><c> evade.</c>
+
+00:10:41.110 --> 00:10:41.120 align:start position:0%
+moment to strike the moment to evade.
+ 
+
+00:10:41.120 --> 00:10:43.910 align:start position:0%
+moment to strike the moment to evade.
+Okay,<00:10:42.240><c> cool.</c>
+
+00:10:43.910 --> 00:10:43.920 align:start position:0%
+Okay, cool.
+ 
+
+00:10:43.920 --> 00:10:46.630 align:start position:0%
+Okay, cool.
+Very<00:10:44.160><c> underwhelming</c><00:10:44.720><c> for</c><00:10:44.959><c> GPT</c><00:10:45.360><c> 5.6</c><00:10:45.920><c> soul.</c>
+
+00:10:46.630 --> 00:10:46.640 align:start position:0%
+Very underwhelming for GPT 5.6 soul.
+ 
+
+00:10:46.640 --> 00:10:49.750 align:start position:0%
+Very underwhelming for GPT 5.6 soul.
+Now,<00:10:46.880><c> we're</c><00:10:47.200><c> going</c><00:10:47.360><c> to</c><00:10:47.839><c> go</c><00:10:48.160><c> see</c>
+
+00:10:49.750 --> 00:10:49.760 align:start position:0%
+Now, we're going to go see
+ 
+
+00:10:49.760 --> 00:10:51.590 align:start position:0%
+Now, we're going to go see
+I'm<00:10:50.000><c> going</c><00:10:50.079><c> to</c><00:10:50.240><c> close</c><00:10:50.480><c> the</c><00:10:50.720><c> other</c><00:10:50.959><c> two</c><00:10:51.360><c> or</c>
+
+00:10:51.590 --> 00:10:51.600 align:start position:0%
+I'm going to close the other two or
+ 
+
+00:10:51.600 --> 00:10:53.350 align:start position:0%
+I'm going to close the other two or
+maybe<00:10:51.839><c> I'm</c><00:10:52.079><c> going</c><00:10:52.160><c> to</c><00:10:52.240><c> mute</c><00:10:52.560><c> them</c><00:10:52.720><c> so</c><00:10:52.959><c> that</c><00:10:53.200><c> you</c>
+
+00:10:53.350 --> 00:10:53.360 align:start position:0%
+maybe I'm going to mute them so that you
+ 
+
+00:10:53.360 --> 00:10:54.790 align:start position:0%
+maybe I'm going to mute them so that you
+know<00:10:53.440><c> we</c><00:10:53.680><c> don't</c><00:10:53.760><c> hear</c><00:10:54.000><c> the</c><00:10:54.160><c> audio</c><00:10:54.399><c> from</c><00:10:54.560><c> the</c>
+
+00:10:54.790 --> 00:10:54.800 align:start position:0%
+know we don't hear the audio from the
+ 
+
+00:10:54.800 --> 00:10:57.910 align:start position:0%
+know we don't hear the audio from the
+other<00:10:54.959><c> two.</c><00:10:55.920><c> Now,</c><00:10:56.160><c> this</c><00:10:56.399><c> is</c><00:10:56.560><c> what</c><00:10:57.120><c> uh</c><00:10:57.360><c> Claude</c>
+
+00:10:57.910 --> 00:10:57.920 align:start position:0%
+other two. Now, this is what uh Claude
+ 
+
+00:10:57.920 --> 00:10:59.990 align:start position:0%
+other two. Now, this is what uh Claude
+Fable<00:10:58.399><c> 5</c><00:10:58.720><c> after</c><00:10:59.040><c> like</c><00:10:59.200><c> probably</c><00:10:59.519><c> like</c><00:10:59.760><c> 50</c>
+
+00:10:59.990 --> 00:11:00.000 align:start position:0%
+Fable 5 after like probably like 50
+ 
+
+00:11:00.000 --> 00:11:02.550 align:start position:0%
+Fable 5 after like probably like 50
+minutes<00:11:00.399><c> and</c><00:11:00.640><c> burning</c><00:11:00.959><c> a</c><00:11:01.120><c> lot</c><00:11:01.200><c> of</c><00:11:01.279><c> tokens</c><00:11:01.760><c> did.</c>
+
+00:11:02.550 --> 00:11:02.560 align:start position:0%
+minutes and burning a lot of tokens did.
+ 
+
+00:11:02.560 --> 00:11:06.150 align:start position:0%
+minutes and burning a lot of tokens did.
+It's<00:11:02.880><c> calling</c><00:11:03.120><c> homecoming</c><00:11:03.839><c> new</c><00:11:04.079><c> voyage</c>
+
+00:11:06.150 --> 00:11:06.160 align:start position:0%
+It's calling homecoming new voyage
+ 
+
+00:11:06.160 --> 00:11:09.430 align:start position:0%
+It's calling homecoming new voyage
+is<00:11:06.399><c> interact</c><00:11:07.760><c> 9</c><00:11:08.079><c> days</c><00:11:08.320><c> the</c><00:11:08.560><c> storm</c><00:11:08.800><c> winds.</c>
+
+00:11:09.430 --> 00:11:09.440 align:start position:0%
+is interact 9 days the storm winds.
+ 
+
+00:11:09.440 --> 00:11:12.310 align:start position:0%
+is interact 9 days the storm winds.
+Okay,
+
+00:11:12.310 --> 00:11:12.320 align:start position:0%
+Okay,
+ 
+
+00:11:12.320 --> 00:11:15.350 align:start position:0%
+Okay,
+it's<00:11:12.560><c> giving</c><00:11:12.720><c> me</c><00:11:12.880><c> a</c><00:11:13.040><c> lot.</c><00:11:13.680><c> Wow.</c>
+
+00:11:15.350 --> 00:11:15.360 align:start position:0%
+it's giving me a lot. Wow.
+ 
+
+00:11:15.360 --> 00:11:19.670 align:start position:0%
+it's giving me a lot. Wow.
+Who's<00:11:15.680><c> this</c><00:11:15.920><c> guy</c>
+
+00:11:19.670 --> 00:11:19.680 align:start position:0%
+ 
+ 
+
+00:11:19.680 --> 00:11:22.069 align:start position:0%
+ 
+smoke<00:11:20.000><c> on</c><00:11:20.240><c> the</c><00:11:20.320><c> hill?</c><00:11:20.560><c> I</c><00:11:20.800><c> hear</c><00:11:21.279><c> and</c><00:11:21.519><c> flocks</c><00:11:21.920><c> I</c>
+
+00:11:22.069 --> 00:11:22.079 align:start position:0%
+smoke on the hill? I hear and flocks I
+ 
+
+00:11:22.079 --> 00:11:26.550 align:start position:0%
+smoke on the hill? I hear and flocks I
+hear<00:11:22.320><c> them.</c><00:11:22.560><c> Bro,</c><00:11:22.800><c> who</c><00:11:22.959><c> are</c><00:11:23.120><c> you?</c>
+
+00:11:26.550 --> 00:11:26.560 align:start position:0%
+ 
+ 
+
+00:11:26.560 --> 00:11:31.269 align:start position:0%
+ 
+Okay.<00:11:26.880><c> I</c><00:11:27.040><c> said</c><00:11:27.279><c> go</c>
+
+00:11:31.269 --> 00:11:31.279 align:start position:0%
+ 
+ 
+
+00:11:31.279 --> 00:11:38.230 align:start position:0%
+ 
+take<00:11:31.600><c> God.</c>
+
+00:11:38.230 --> 00:11:38.240 align:start position:0%
+ 
+ 
+
+00:11:38.240 --> 00:11:41.030 align:start position:0%
+ 
+Carrying<00:11:38.720><c> wine</c><00:11:39.040><c> of</c><00:11:39.279><c> man.</c><00:11:40.399><c> What</c><00:11:40.560><c> am</c><00:11:40.720><c> I</c><00:11:40.880><c> supposed</c>
+
+00:11:41.030 --> 00:11:41.040 align:start position:0%
+Carrying wine of man. What am I supposed
+ 
+
+00:11:41.040 --> 00:11:50.710 align:start position:0%
+Carrying wine of man. What am I supposed
+to<00:11:41.200><c> do</c><00:11:41.360><c> now?</c><00:11:42.399><c> Click</c><00:11:42.800><c> attack.</c>
+
+00:11:50.710 --> 00:11:50.720 align:start position:0%
+ 
+ 
+
+00:11:50.720 --> 00:11:59.509 align:start position:0%
+ 
+Shift<00:11:51.120><c> is</c><00:11:51.279><c> to</c><00:11:51.440><c> run</c><00:11:52.640><c> four.</c>
+
+00:11:59.509 --> 00:11:59.519 align:start position:0%
+ 
+ 
+
+00:11:59.519 --> 00:12:00.949 align:start position:0%
+ 
+Okay,<00:11:59.839><c> I'm</c><00:12:00.079><c> going.</c><00:12:00.320><c> Where</c><00:12:00.480><c> am</c><00:12:00.640><c> I</c><00:12:00.720><c> going?</c>
+
+00:12:00.949 --> 00:12:00.959 align:start position:0%
+Okay, I'm going. Where am I going?
+ 
+
+00:12:00.959 --> 00:12:03.430 align:start position:0%
+Okay, I'm going. Where am I going?
+Actually,<00:12:01.360><c> what</c><00:12:01.519><c> am</c><00:12:01.600><c> I</c><00:12:01.760><c> supposed</c><00:12:01.920><c> to</c><00:12:02.079><c> do?</c>
+
+00:12:03.430 --> 00:12:03.440 align:start position:0%
+Actually, what am I supposed to do?
+ 
+
+00:12:03.440 --> 00:12:05.269 align:start position:0%
+Actually, what am I supposed to do?
+There<00:12:03.680><c> are</c><00:12:03.839><c> sheeps.</c><00:12:04.320><c> Okay,</c><00:12:04.640><c> climb</c><00:12:04.880><c> the</c><00:12:04.959><c> hill.</c>
+
+00:12:05.269 --> 00:12:05.279 align:start position:0%
+There are sheeps. Okay, climb the hill.
+ 
+
+00:12:05.279 --> 00:12:07.750 align:start position:0%
+There are sheeps. Okay, climb the hill.
+Enter<00:12:05.440><c> the</c><00:12:05.600><c> grave.</c><00:12:06.880><c> I</c><00:12:07.120><c> can</c><00:12:07.279><c> hit</c><00:12:07.360><c> the</c><00:12:07.519><c> sheep.</c>
+
+00:12:07.750 --> 00:12:07.760 align:start position:0%
+Enter the grave. I can hit the sheep.
+ 
+
+00:12:07.760 --> 00:12:09.030 align:start position:0%
+Enter the grave. I can hit the sheep.
+Should<00:12:07.839><c> I</c><00:12:08.000><c> hit</c><00:12:08.079><c> the</c><00:12:08.240><c> sheep?</c><00:12:08.480><c> Am</c><00:12:08.639><c> I</c><00:12:08.800><c> supposed</c><00:12:08.880><c> to</c>
+
+00:12:09.030 --> 00:12:09.040 align:start position:0%
+Should I hit the sheep? Am I supposed to
+ 
+
+00:12:09.040 --> 00:12:11.750 align:start position:0%
+Should I hit the sheep? Am I supposed to
+do<00:12:09.120><c> that?</c><00:12:09.360><c> Okay,</c><00:12:09.600><c> let's</c>
+
+00:12:11.750 --> 00:12:11.760 align:start position:0%
+do that? Okay, let's
+ 
+
+00:12:11.760 --> 00:12:17.269 align:start position:0%
+do that? Okay, let's
+pretty<00:12:12.000><c> good</c><00:12:12.240><c> hiking.</c>
+
+00:12:17.269 --> 00:12:17.279 align:start position:0%
+ 
+ 
+
+00:12:17.279 --> 00:12:19.509 align:start position:0%
+ 
+I<00:12:17.519><c> I</c><00:12:17.600><c> I</c><00:12:18.000><c> mean</c><00:12:18.160><c> the</c><00:12:18.399><c> world</c><00:12:18.720><c> building.</c><00:12:19.040><c> If</c><00:12:19.279><c> you</c>
+
+00:12:19.509 --> 00:12:19.519 align:start position:0%
+I I I mean the world building. If you
+ 
+
+00:12:19.519 --> 00:12:20.949 align:start position:0%
+I I I mean the world building. If you
+talk<00:12:19.760><c> about</c><00:12:19.839><c> the</c><00:12:20.000><c> world</c><00:12:20.320><c> building,</c><00:12:20.639><c> I</c><00:12:20.800><c> think</c>
+
+00:12:20.949 --> 00:12:20.959 align:start position:0%
+talk about the world building, I think
+ 
+
+00:12:20.959 --> 00:12:29.110 align:start position:0%
+talk about the world building, I think
+this<00:12:21.120><c> is</c>
+
+00:12:29.110 --> 00:12:29.120 align:start position:0%
+ 
+ 
+
+00:12:29.120 --> 00:12:31.190 align:start position:0%
+ 
+probably<00:12:29.519><c> the</c><00:12:29.920><c> best</c><00:12:30.240><c> old</c><00:12:30.560><c> building</c><00:12:30.880><c> I</c><00:12:31.040><c> would</c>
+
+00:12:31.190 --> 00:12:31.200 align:start position:0%
+probably the best old building I would
+ 
+
+00:12:31.200 --> 00:12:38.790 align:start position:0%
+probably the best old building I would
+say.
+
+00:12:38.790 --> 00:12:38.800 align:start position:0%
+ 
+ 
+
+00:12:38.800 --> 00:12:41.670 align:start position:0%
+ 
+Okay.<00:12:39.120><c> Say</c><00:12:39.360><c> nothing</c><00:12:39.600><c> and</c><00:12:39.760><c> stand</c><00:12:40.079><c> your</c><00:12:40.240><c> god.</c><00:12:41.519><c> We</c>
+
+00:12:41.670 --> 00:12:41.680 align:start position:0%
+Okay. Say nothing and stand your god. We
+ 
+
+00:12:41.680 --> 00:12:44.389 align:start position:0%
+Okay. Say nothing and stand your god. We
+ask<00:12:42.000><c> you're</c><00:12:42.240><c> welcome.</c><00:12:42.880><c> Okay.</c><00:12:43.200><c> So</c><00:12:43.360><c> it's</c><00:12:44.079><c> I</c>
+
+00:12:44.389 --> 00:12:44.399 align:start position:0%
+ask you're welcome. Okay. So it's I
+ 
+
+00:12:44.399 --> 00:12:46.629 align:start position:0%
+ask you're welcome. Okay. So it's I
+think<00:12:44.560><c> very</c><00:12:44.880><c> similar</c><00:12:45.120><c> like</c><00:12:45.360><c> open</c><00:12:45.680><c> a</c><00:12:46.160><c> it</c><00:12:46.399><c> is</c>
+
+00:12:46.629 --> 00:12:46.639 align:start position:0%
+think very similar like open a it is
+ 
+
+00:12:46.639 --> 00:12:48.310 align:start position:0%
+think very similar like open a it is
+making<00:12:46.880><c> me</c><00:12:47.120><c> do</c><00:12:47.360><c> a</c><00:12:47.519><c> bunch</c><00:12:47.680><c> of</c><00:12:47.760><c> choices.</c><00:12:48.079><c> So</c><00:12:48.160><c> I</c>
+
+00:12:48.310 --> 00:12:48.320 align:start position:0%
+making me do a bunch of choices. So I
+ 
+
+00:12:48.320 --> 00:12:49.670 align:start position:0%
+making me do a bunch of choices. So I
+don't<00:12:48.399><c> know</c><00:12:48.399><c> if</c><00:12:48.560><c> that</c><00:12:48.720><c> is</c><00:12:48.800><c> how</c><00:12:49.040><c> it</c><00:12:49.200><c> is</c><00:12:49.360><c> in</c><00:12:49.519><c> the</c>
+
+00:12:49.670 --> 00:12:49.680 align:start position:0%
+don't know if that is how it is in the
+ 
+
+00:12:49.680 --> 00:12:52.790 align:start position:0%
+don't know if that is how it is in the
+book.<00:12:50.880><c> Um</c>
+
+00:12:52.790 --> 00:12:52.800 align:start position:0%
+book. Um
+ 
+
+00:12:52.800 --> 00:12:54.949 align:start position:0%
+book. Um
+but<00:12:53.120><c> it</c><00:12:53.360><c> has</c><00:12:53.440><c> got</c><00:12:53.600><c> a</c><00:12:53.760><c> like</c><00:12:53.920><c> bunch</c><00:12:54.160><c> of</c><00:12:54.320><c> audio.</c><00:12:54.720><c> It</c>
+
+00:12:54.949 --> 00:12:54.959 align:start position:0%
+but it has got a like bunch of audio. It
+ 
+
+00:12:54.959 --> 00:12:56.470 align:start position:0%
+but it has got a like bunch of audio. It
+is<00:12:55.120><c> trying</c><00:12:55.279><c> to</c><00:12:55.440><c> make</c><00:12:55.600><c> me</c><00:12:55.839><c> do</c><00:12:56.000><c> a</c><00:12:56.079><c> bunch</c><00:12:56.320><c> of</c>
+
+00:12:56.470 --> 00:12:56.480 align:start position:0%
+is trying to make me do a bunch of
+ 
+
+00:12:56.480 --> 00:12:58.230 align:start position:0%
+is trying to make me do a bunch of
+things.
+
+00:12:58.230 --> 00:12:58.240 align:start position:0%
+things.
+ 
+
+00:12:58.240 --> 00:13:04.870 align:start position:0%
+things.
+It's<00:12:58.480><c> kind</c><00:12:58.639><c> of</c><00:12:58.800><c> interesting.</c><00:12:59.440><c> And</c><00:13:00.079><c> like</c>
+
+00:13:04.870 --> 00:13:04.880 align:start position:0%
+ 
+ 
+
+00:13:04.880 --> 00:13:17.190 align:start position:0%
+ 
+drive<00:13:05.360><c> the</c><00:13:05.600><c> steak</c><00:13:05.920><c> into</c><00:13:06.160><c> his</c><00:13:06.480><c> eye.</c>
+
+00:13:17.190 --> 00:13:17.200 align:start position:0%
+ 
+ 
+
+00:13:17.200 --> 00:13:20.069 align:start position:0%
+ 
+No<00:13:17.440><c> idea</c><00:13:17.680><c> honestly</c><00:13:18.160><c> speaking.</c><00:13:19.600><c> I</c><00:13:19.839><c> have</c><00:13:19.920><c> to</c>
+
+00:13:20.069 --> 00:13:20.079 align:start position:0%
+No idea honestly speaking. I have to
+ 
+
+00:13:20.079 --> 00:13:22.949 align:start position:0%
+No idea honestly speaking. I have to
+just<00:13:20.240><c> press</c><00:13:20.560><c> E.</c>
+
+00:13:22.949 --> 00:13:22.959 align:start position:0%
+just press E.
+ 
+
+00:13:22.959 --> 00:13:30.150 align:start position:0%
+just press E.
+Okay.<00:13:23.440><c> So</c><00:13:23.600><c> I</c><00:13:23.839><c> can</c><00:13:24.000><c> go</c><00:13:24.079><c> to</c><00:13:24.240><c> the</c><00:13:24.399><c> next</c><00:13:24.560><c> one.</c>
+
+00:13:30.150 --> 00:13:30.160 align:start position:0%
+ 
+ 
+
+00:13:30.160 --> 00:13:32.310 align:start position:0%
+ 
+Click.<00:13:30.560><c> Okay.</c><00:13:30.880><c> So</c><00:13:31.040><c> it</c><00:13:31.279><c> it</c><00:13:31.600><c> basically</c><00:13:31.920><c> tells</c><00:13:32.160><c> me</c>
+
+00:13:32.310 --> 00:13:32.320 align:start position:0%
+Click. Okay. So it it basically tells me
+ 
+
+00:13:32.320 --> 00:13:35.110 align:start position:0%
+Click. Okay. So it it basically tells me
+what<00:13:32.480><c> to</c><00:13:32.639><c> do.</c><00:13:33.279><c> I</c><00:13:33.600><c> have</c><00:13:33.760><c> to</c><00:13:33.920><c> pay</c><00:13:34.079><c> attention.</c><00:13:34.880><c> I'm</c>
+
+00:13:35.110 --> 00:13:35.120 align:start position:0%
+what to do. I have to pay attention. I'm
+ 
+
+00:13:35.120 --> 00:13:41.030 align:start position:0%
+what to do. I have to pay attention. I'm
+not<00:13:35.279><c> going</c><00:13:35.360><c> to</c><00:13:35.519><c> pray</c><00:13:35.760><c> more.</c><00:13:36.160><c> Um</c><00:13:36.959><c> but</c><00:13:38.240><c> I</c><00:13:38.639><c> think</c>
+
+00:13:41.030 --> 00:13:41.040 align:start position:0%
+not going to pray more. Um but I think
+ 
+
+00:13:41.040 --> 00:13:43.670 align:start position:0%
+not going to pray more. Um but I think
+I'm<00:13:41.440><c> most</c><00:13:42.639><c> impressed</c><00:13:43.040><c> with</c><00:13:43.200><c> the</c><00:13:43.440><c> world</c>
+
+00:13:43.670 --> 00:13:43.680 align:start position:0%
+I'm most impressed with the world
+ 
+
+00:13:43.680 --> 00:13:44.949 align:start position:0%
+I'm most impressed with the world
+building<00:13:44.000><c> here.</c><00:13:44.240><c> Okay.</c><00:13:44.399><c> Okay,</c><00:13:44.639><c> I'm</c><00:13:44.720><c> going</c><00:13:44.800><c> to</c>
+
+00:13:44.949 --> 00:13:44.959 align:start position:0%
+building here. Okay. Okay, I'm going to
+ 
+
+00:13:44.959 --> 00:13:46.790 align:start position:0%
+building here. Okay. Okay, I'm going to
+refresh<00:13:45.279><c> this.</c>
+
+00:13:46.790 --> 00:13:46.800 align:start position:0%
+refresh this.
+ 
+
+00:13:46.800 --> 00:13:48.230 align:start position:0%
+refresh this.
+Let's<00:13:47.040><c> see</c><00:13:47.120><c> if</c><00:13:47.279><c> we</c><00:13:47.360><c> can</c><00:13:47.519><c> select</c><00:13:47.680><c> the</c><00:13:47.839><c> chapters.</c>
+
+00:13:48.230 --> 00:13:48.240 align:start position:0%
+Let's see if we can select the chapters.
+ 
+
+00:13:48.240 --> 00:13:49.670 align:start position:0%
+Let's see if we can select the chapters.
+No,<00:13:48.480><c> we</c><00:13:48.639><c> can't</c><00:13:48.800><c> select</c><00:13:48.959><c> the</c><00:13:49.120><c> chapters.</c><00:13:49.519><c> This</c>
+
+00:13:49.670 --> 00:13:49.680 align:start position:0%
+No, we can't select the chapters. This
+ 
+
+00:13:49.680 --> 00:13:54.389 align:start position:0%
+No, we can't select the chapters. This
+is<00:13:49.839><c> a</c><00:13:50.000><c> bummer.</c>
+
+00:13:54.389 --> 00:13:54.399 align:start position:0%
+ 
+ 
+
+00:13:54.399 --> 00:13:56.389 align:start position:0%
+ 
+I<00:13:54.560><c> have</c><00:13:54.720><c> to</c><00:13:55.440><c> Somebody's</c><00:13:55.839><c> saying</c><00:13:56.000><c> I</c><00:13:56.240><c> don't</c><00:13:56.320><c> like</c>
+
+00:13:56.389 --> 00:13:56.399 align:start position:0%
+I have to Somebody's saying I don't like
+ 
+
+00:13:56.399 --> 00:13:57.990 align:start position:0%
+I have to Somebody's saying I don't like
+the<00:13:56.639><c> island,</c><00:13:56.880><c> bro.</c><00:13:57.120><c> I</c><00:13:57.279><c> don't</c><00:13:57.440><c> like</c><00:13:57.519><c> the</c><00:13:57.680><c> island</c>
+
+00:13:57.990 --> 00:13:58.000 align:start position:0%
+the island, bro. I don't like the island
+ 
+
+00:13:58.000 --> 00:14:00.790 align:start position:0%
+the island, bro. I don't like the island
+either.<00:13:58.480><c> Okay,</c>
+
+00:14:00.790 --> 00:14:00.800 align:start position:0%
+either. Okay,
+ 
+
+00:14:00.800 --> 00:14:02.710 align:start position:0%
+either. Okay,
+let's<00:14:01.040><c> see</c><00:14:01.120><c> if</c><00:14:01.279><c> we</c><00:14:01.440><c> can</c><00:14:01.519><c> go</c><00:14:01.600><c> to</c><00:14:01.760><c> the</c><00:14:01.920><c> ship.</c><00:14:02.480><c> Oh,</c>
+
+00:14:02.710 --> 00:14:02.720 align:start position:0%
+let's see if we can go to the ship. Oh,
+ 
+
+00:14:02.720 --> 00:14:05.829 align:start position:0%
+let's see if we can go to the ship. Oh,
+I'll<00:14:02.880><c> die.</c><00:14:03.120><c> It</c><00:14:03.279><c> seems</c><00:14:03.760><c> wrong.</c><00:14:04.720><c> Can</c><00:14:04.959><c> I</c><00:14:05.120><c> swim,</c>
+
+00:14:05.829 --> 00:14:05.839 align:start position:0%
+I'll die. It seems wrong. Can I swim,
+ 
+
+00:14:05.839 --> 00:14:07.430 align:start position:0%
+I'll die. It seems wrong. Can I swim,
+bro?
+
+00:14:07.430 --> 00:14:07.440 align:start position:0%
+bro?
+ 
+
+00:14:07.440 --> 00:14:12.150 align:start position:0%
+bro?
+Nope.<00:14:08.560><c> Okay,</c><00:14:09.839><c> so</c><00:14:10.480><c> these</c><00:14:10.720><c> are</c><00:14:10.880><c> the</c><00:14:11.040><c> three</c><00:14:11.279><c> games</c>
+
+00:14:12.150 --> 00:14:12.160 align:start position:0%
+Nope. Okay, so these are the three games
+ 
+
+00:14:12.160 --> 00:14:15.910 align:start position:0%
+Nope. Okay, so these are the three games
+I<00:14:12.560><c> if</c><00:14:12.800><c> I</c><00:14:12.959><c> were</c><00:14:13.199><c> to</c><00:14:13.360><c> rank,</c><00:14:13.680><c> I</c><00:14:13.920><c> would</c><00:14:14.079><c> say</c><00:14:15.120><c> Fable</c><00:14:15.600><c> 5</c>
+
+00:14:15.910 --> 00:14:15.920 align:start position:0%
+I if I were to rank, I would say Fable 5
+ 
+
+00:14:15.920 --> 00:14:17.509 align:start position:0%
+I if I were to rank, I would say Fable 5
+is<00:14:16.160><c> probably</c><00:14:16.399><c> the</c><00:14:16.639><c> best.</c><00:14:16.880><c> The</c><00:14:17.040><c> world</c><00:14:17.279><c> building</c>
+
+00:14:17.509 --> 00:14:17.519 align:start position:0%
+is probably the best. The world building
+ 
+
+00:14:17.519 --> 00:14:18.790 align:start position:0%
+is probably the best. The world building
+is<00:14:17.680><c> best.</c><00:14:17.920><c> You</c><00:14:18.079><c> have</c><00:14:18.240><c> got</c><00:14:18.320><c> a</c><00:14:18.560><c> lot</c><00:14:18.639><c> of</c>
+
+00:14:18.790 --> 00:14:18.800 align:start position:0%
+is best. You have got a lot of
+ 
+
+00:14:18.800 --> 00:14:20.470 align:start position:0%
+is best. You have got a lot of
+characters.
+
+00:14:20.470 --> 00:14:20.480 align:start position:0%
+characters.
+ 
+
+00:14:20.480 --> 00:14:25.509 align:start position:0%
+characters.
+It<00:14:20.720><c> looks</c><00:14:22.000><c> nice.</c><00:14:22.480><c> It</c><00:14:22.720><c> looks</c><00:14:23.199><c> um</c><00:14:24.480><c> I</c><00:14:24.720><c> must</c><00:14:24.959><c> say</c>
+
+00:14:25.509 --> 00:14:25.519 align:start position:0%
+It looks nice. It looks um I must say
+ 
+
+00:14:25.519 --> 00:14:28.389 align:start position:0%
+It looks nice. It looks um I must say
+aesthetically<00:14:26.079><c> it</c><00:14:26.320><c> looks</c><00:14:26.560><c> beautiful.</c><00:14:27.920><c> Um</c>
+
+00:14:28.389 --> 00:14:28.399 align:start position:0%
+aesthetically it looks beautiful. Um
+ 
+
+00:14:28.399 --> 00:14:30.629 align:start position:0%
+aesthetically it looks beautiful. Um
+second,<00:14:28.720><c> I</c><00:14:28.880><c> would</c><00:14:28.959><c> say</c><00:14:29.120><c> Kim</c><00:14:29.440><c> K3.</c><00:14:29.920><c> Um</c><00:14:30.160><c> it</c><00:14:30.480><c> gave</c>
+
+00:14:30.629 --> 00:14:30.639 align:start position:0%
+second, I would say Kim K3. Um it gave
+ 
+
+00:14:30.639 --> 00:14:34.230 align:start position:0%
+second, I would say Kim K3. Um it gave
+me<00:14:30.800><c> like</c><00:14:30.959><c> an</c><00:14:31.120><c> option</c><00:14:31.360><c> to</c><00:14:32.639><c> go</c><00:14:33.279><c> like</c><00:14:33.519><c> look</c><00:14:33.920><c> into</c>
+
+00:14:34.230 --> 00:14:34.240 align:start position:0%
+me like an option to go like look into
+ 
+
+00:14:34.240 --> 00:14:37.829 align:start position:0%
+me like an option to go like look into
+other<00:14:34.560><c> worlds</c><00:14:34.880><c> or</c><00:14:35.120><c> other</c><00:14:35.519><c> uh</c><00:14:36.800><c> quests.</c><00:14:37.440><c> And</c><00:14:37.600><c> the</c>
+
+00:14:37.829 --> 00:14:37.839 align:start position:0%
+other worlds or other uh quests. And the
+ 
+
+00:14:37.839 --> 00:14:41.430 align:start position:0%
+other worlds or other uh quests. And the
+third<00:14:38.000><c> one</c><00:14:38.240><c> I</c><00:14:38.399><c> would</c><00:14:38.480><c> say</c><00:14:38.720><c> GPD</c><00:14:39.279><c> 5.6.</c>
+
+00:14:41.430 --> 00:14:41.440 align:start position:0%
+third one I would say GPD 5.6.
+ 
+
+00:14:41.440 --> 00:14:43.350 align:start position:0%
+third one I would say GPD 5.6.
+The<00:14:42.079><c> the</c><00:14:42.320><c> reason</c><00:14:42.560><c> I</c><00:14:42.720><c> was</c><00:14:42.880><c> experimenting</c><00:14:43.279><c> with</c>
+
+00:14:43.350 --> 00:14:43.360 align:start position:0%
+The the reason I was experimenting with
+ 
+
+00:14:43.360 --> 00:14:45.110 align:start position:0%
+The the reason I was experimenting with
+this<00:14:43.600><c> because</c><00:14:43.839><c> everybody</c><00:14:44.079><c> was</c><00:14:44.240><c> like</c><00:14:44.399><c> Kim</c><00:14:44.800><c> K3</c>
+
+00:14:45.110 --> 00:14:45.120 align:start position:0%
+this because everybody was like Kim K3
+ 
+
+00:14:45.120 --> 00:14:47.750 align:start position:0%
+this because everybody was like Kim K3
+is<00:14:45.279><c> like</c><00:14:45.440><c> a</c><00:14:45.600><c> Fable</c><00:14:46.000><c> 5</c><00:14:46.240><c> level</c><00:14:47.040><c> but</c><00:14:47.279><c> I</c><00:14:47.519><c> believe</c>
+
+00:14:47.750 --> 00:14:47.760 align:start position:0%
+is like a Fable 5 level but I believe
+ 
+
+00:14:47.760 --> 00:14:49.430 align:start position:0%
+is like a Fable 5 level but I believe
+you<00:14:48.000><c> can</c><00:14:48.160><c> actually</c><00:14:48.480><c> see</c><00:14:48.639><c> the</c><00:14:48.880><c> difference</c><00:14:49.279><c> to</c>
+
+00:14:49.430 --> 00:14:49.440 align:start position:0%
+you can actually see the difference to
+ 
+
+00:14:49.440 --> 00:14:51.910 align:start position:0%
+you can actually see the difference to
+be<00:14:49.600><c> honest</c><00:14:49.920><c> like</c><00:14:50.079><c> when</c><00:14:50.240><c> you</c><00:14:50.399><c> see</c><00:14:50.560><c> Kim</c><00:14:51.040><c> K3</c><00:14:51.760><c> um</c>
+
+00:14:51.910 --> 00:14:51.920 align:start position:0%
+be honest like when you see Kim K3 um
+ 
+
+00:14:51.920 --> 00:14:55.750 align:start position:0%
+be honest like when you see Kim K3 um
+this<00:14:52.160><c> one</c><00:14:53.519><c> and</c><00:14:54.079><c> uh</c>
+
+00:14:55.750 --> 00:14:55.760 align:start position:0%
+this one and uh
+ 
+
+00:14:55.760 --> 00:14:59.269 align:start position:0%
+this one and uh
+I<00:14:56.079><c> I</c><00:14:56.240><c> I</c><00:14:57.199><c> feel</c><00:14:57.360><c> [snorts]</c><00:14:57.600><c> that</c><00:14:58.000><c> there</c><00:14:58.240><c> is</c><00:14:58.399><c> a</c><00:14:58.720><c> good</c>
+
+00:14:59.269 --> 00:14:59.279 align:start position:0%
+I I I feel [snorts] that there is a good
+ 
+
+00:14:59.279 --> 00:15:01.189 align:start position:0%
+I I I feel [snorts] that there is a good
+aesthetic<00:14:59.920><c> difference</c><00:15:00.240><c> the</c><00:15:00.480><c> kind</c><00:15:00.639><c> of</c><00:15:00.720><c> choices</c>
+
+00:15:01.189 --> 00:15:01.199 align:start position:0%
+aesthetic difference the kind of choices
+ 
+
+00:15:01.199 --> 00:15:03.990 align:start position:0%
+aesthetic difference the kind of choices
+the<00:15:01.360><c> model</c><00:15:01.600><c> made</c><00:15:02.320><c> to</c><00:15:02.720><c> design</c><00:15:03.120><c> this</c><00:15:03.440><c> and</c><00:15:03.680><c> design</c>
+
+00:15:03.990 --> 00:15:04.000 align:start position:0%
+the model made to design this and design
+ 
+
+00:15:04.000 --> 00:15:07.110 align:start position:0%
+the model made to design this and design
+this<00:15:04.399><c> like</c><00:15:05.279><c> if</c><00:15:05.680><c> you</c><00:15:05.920><c> show</c><00:15:06.160><c> this</c><00:15:06.399><c> to</c><00:15:06.560><c> me</c><00:15:06.720><c> as</c><00:15:06.959><c> a</c>
+
+00:15:07.110 --> 00:15:07.120 align:start position:0%
+this like if you show this to me as a
+ 
+
+00:15:07.120 --> 00:15:09.670 align:start position:0%
+this like if you show this to me as a
+common<00:15:07.440><c> man</c><00:15:07.600><c> and</c><00:15:07.839><c> then</c><00:15:08.000><c> say</c><00:15:08.240><c> like</c><00:15:09.040><c> this</c><00:15:09.360><c> the</c>
+
+00:15:09.670 --> 00:15:09.680 align:start position:0%
+common man and then say like this the
+ 
+
+00:15:09.680 --> 00:15:11.350 align:start position:0%
+common man and then say like this the
+person<00:15:09.839><c> who</c><00:15:10.000><c> built</c><00:15:10.160><c> this</c><00:15:10.399><c> has</c><00:15:10.639><c> like</c><00:15:10.959><c> let's</c><00:15:11.120><c> say</c>
+
+00:15:11.350 --> 00:15:11.360 align:start position:0%
+person who built this has like let's say
+ 
+
+00:15:11.360 --> 00:15:13.110 align:start position:0%
+person who built this has like let's say
+15<00:15:11.600><c> years</c><00:15:11.839><c> experience</c><00:15:12.160><c> and</c><00:15:12.560><c> the</c><00:15:12.800><c> person</c><00:15:12.959><c> who</c>
+
+00:15:13.110 --> 00:15:13.120 align:start position:0%
+15 years experience and the person who
+ 
+
+00:15:13.120 --> 00:15:14.470 align:start position:0%
+15 years experience and the person who
+built<00:15:13.279><c> this</c><00:15:13.440><c> is</c><00:15:13.600><c> like</c><00:15:13.760><c> an</c><00:15:13.920><c> intern</c><00:15:14.240><c> I</c><00:15:14.399><c> would</c>
+
+00:15:14.470 --> 00:15:14.480 align:start position:0%
+built this is like an intern I would
+ 
+
+00:15:14.480 --> 00:15:17.110 align:start position:0%
+built this is like an intern I would
+strongly<00:15:14.800><c> believe</c><00:15:15.040><c> it</c><00:15:15.760><c> I</c><00:15:16.000><c> mean</c><00:15:16.399><c> let's</c><00:15:16.720><c> leave</c>
+
+00:15:17.110 --> 00:15:17.120 align:start position:0%
+strongly believe it I mean let's leave
+ 
+
+00:15:17.120 --> 00:15:20.069 align:start position:0%
+strongly believe it I mean let's leave
+this<00:15:17.360><c> one</c><00:15:17.600><c> for</c><00:15:17.760><c> a</c><00:15:17.920><c> second</c><00:15:18.240><c> okay</c><00:15:18.800><c> so</c><00:15:19.199><c> this</c><00:15:19.440><c> is</c>
+
+00:15:20.069 --> 00:15:20.079 align:start position:0%
+this one for a second okay so this is
+ 
+
+00:15:20.079 --> 00:15:21.829 align:start position:0%
+this one for a second okay so this is
+this<00:15:20.320><c> is</c><00:15:20.480><c> again</c><00:15:20.720><c> like</c><00:15:20.880><c> very</c><00:15:21.120><c> childish</c><00:15:21.519><c> I</c><00:15:21.680><c> must</c>
+
+00:15:21.829 --> 00:15:21.839 align:start position:0%
+this is again like very childish I must
+ 
+
+00:15:21.839 --> 00:15:24.230 align:start position:0%
+this is again like very childish I must
+say<00:15:22.240><c> u</c><00:15:22.320><c> but</c><00:15:22.480><c> like</c><00:15:22.800><c> it</c><00:15:23.199><c> at</c><00:15:23.279><c> least</c><00:15:23.519><c> has</c><00:15:23.760><c> got</c><00:15:24.000><c> story</c>
+
+00:15:24.230 --> 00:15:24.240 align:start position:0%
+say u but like it at least has got story
+ 
+
+00:15:24.240 --> 00:15:26.389 align:start position:0%
+say u but like it at least has got story
+line<00:15:24.639><c> that's</c><00:15:24.880><c> why</c><00:15:25.040><c> I've</c><00:15:25.360><c> given</c><00:15:25.760><c> third</c><00:15:26.160><c> place</c>
+
+00:15:26.389 --> 00:15:26.399 align:start position:0%
+line that's why I've given third place
+ 
+
+00:15:26.399 --> 00:15:28.629 align:start position:0%
+line that's why I've given third place
+to<00:15:26.560><c> it</c><00:15:27.279><c> but</c><00:15:27.519><c> I</c><00:15:27.760><c> think</c><00:15:27.920><c> overall</c><00:15:28.240><c> the</c><00:15:28.399><c> world</c>
+
+00:15:28.629 --> 00:15:28.639 align:start position:0%
+to it but I think overall the world
+ 
+
+00:15:28.639 --> 00:15:29.990 align:start position:0%
+to it but I think overall the world
+building<00:15:28.880><c> here</c><00:15:29.040><c> is</c><00:15:29.199><c> like</c><00:15:29.360><c> it's</c><00:15:29.519><c> a</c><00:15:29.680><c> shame</c><00:15:29.839><c> I'm</c>
+
+00:15:29.990 --> 00:15:30.000 align:start position:0%
+building here is like it's a shame I'm
+ 
+
+00:15:30.000 --> 00:15:31.189 align:start position:0%
+building here is like it's a shame I'm
+not<00:15:30.079><c> going</c><00:15:30.160><c> to</c><00:15:30.320><c> play</c><00:15:30.480><c> more</c><00:15:30.720><c> because</c><00:15:30.880><c> I</c><00:15:31.040><c> don't</c>
+
+00:15:31.189 --> 00:15:31.199 align:start position:0%
+not going to play more because I don't
+ 
+
+00:15:31.199 --> 00:15:33.829 align:start position:0%
+not going to play more because I don't
+want<00:15:31.279><c> to</c><00:15:31.360><c> waste</c><00:15:31.600><c> your</c><00:15:31.839><c> time</c><00:15:32.720><c> but</c><00:15:33.120><c> I</c><00:15:33.440><c> believe</c>
+
+00:15:33.829 --> 00:15:33.839 align:start position:0%
+want to waste your time but I believe
+ 
+
+00:15:33.839 --> 00:15:36.629 align:start position:0%
+want to waste your time but I believe
+Fable<00:15:34.320><c> 5</c><00:15:34.720><c> is</c><00:15:34.959><c> still</c><00:15:35.120><c> the</c><00:15:35.360><c> best</c><00:15:35.680><c> coding</c><00:15:36.079><c> model</c>
+
+00:15:36.629 --> 00:15:36.639 align:start position:0%
+Fable 5 is still the best coding model
+ 
+
+00:15:36.639 --> 00:15:39.990 align:start position:0%
+Fable 5 is still the best coding model
+that<00:15:37.199><c> uh</c><00:15:37.680><c> we</c><00:15:38.000><c> have</c><00:15:38.399><c> we</c><00:15:38.800><c> don't</c><00:15:39.040><c> have.</c><00:15:39.600><c> It's</c><00:15:39.839><c> kind</c>
+
+00:15:39.990 --> 00:15:40.000 align:start position:0%
+that uh we have we don't have. It's kind
+ 
+
+00:15:40.000 --> 00:15:42.790 align:start position:0%
+that uh we have we don't have. It's kind
+of<00:15:40.079><c> like</c><00:15:40.639><c> like</c><00:15:40.880><c> a</c><00:15:41.120><c> Schroinger's</c><00:15:41.760><c> cat.</c><00:15:42.639><c> But</c>
+
+00:15:42.790 --> 00:15:42.800 align:start position:0%
+of like like a Schroinger's cat. But
+ 
+
+00:15:42.800 --> 00:15:43.990 align:start position:0%
+of like like a Schroinger's cat. But
+anyways,<00:15:43.199><c> let</c><00:15:43.360><c> me</c><00:15:43.440><c> know</c><00:15:43.519><c> in</c><00:15:43.680><c> the</c><00:15:43.760><c> comment</c>
+
+00:15:43.990 --> 00:15:44.000 align:start position:0%
+anyways, let me know in the comment
+ 
+
+00:15:44.000 --> 00:15:46.629 align:start position:0%
+anyways, let me know in the comment
+section<00:15:44.399><c> which</c><00:15:44.880><c> game</c><00:15:45.199><c> you</c><00:15:45.760><c> like</c><00:15:46.000><c> the</c><00:15:46.240><c> most</c><00:15:46.399><c> and</c>
+
+00:15:46.629 --> 00:15:46.639 align:start position:0%
+section which game you like the most and
+ 
+
+00:15:46.639 --> 00:15:48.150 align:start position:0%
+section which game you like the most and
+if<00:15:46.720><c> you</c><00:15:46.880><c> had</c><00:15:47.040><c> known</c><00:15:47.279><c> the</c><00:15:47.519><c> story</c><00:15:47.839><c> like</c><00:15:48.000><c> which</c>
+
+00:15:48.150 --> 00:15:48.160 align:start position:0%
+if you had known the story like which
+ 
+
+00:15:48.160 --> 00:15:49.990 align:start position:0%
+if you had known the story like which
+one<00:15:48.320><c> aligns</c><00:15:48.959><c> more</c><00:15:49.199><c> with</c><00:15:49.360><c> the</c><00:15:49.600><c> story</c><00:15:49.759><c> in</c>
+
+00:15:49.990 --> 00:15:50.000 align:start position:0%
+one aligns more with the story in
+ 
+
+00:15:50.000 --> 00:15:52.389 align:start position:0%
+one aligns more with the story in
+itself.<00:15:50.959><c> But</c><00:15:51.120><c> otherwise,</c><00:15:51.600><c> here</c><00:15:51.839><c> is</c><00:15:52.160><c> the</c>
+
+00:15:52.389 --> 00:15:52.399 align:start position:0%
+itself. But otherwise, here is the
+ 
+
+00:15:52.399 --> 00:15:57.269 align:start position:0%
+itself. But otherwise, here is the
+Odyssey<00:15:53.040><c> by</c><00:15:53.360><c> Fable</c><00:15:53.920><c> 5,</c><00:15:54.639><c> by</c><00:15:54.959><c> Kim</c><00:15:55.360><c> K3</c><00:15:56.079><c> and</c><00:15:56.320><c> by</c><00:15:56.639><c> GPD</c>
+
+00:15:57.269 --> 00:15:57.279 align:start position:0%
+Odyssey by Fable 5, by Kim K3 and by GPD
+ 
+
+00:15:57.279 --> 00:16:00.470 align:start position:0%
+Odyssey by Fable 5, by Kim K3 and by GPD
+5.6<00:15:58.240><c> solve</c><00:15:58.720><c> high.</c><00:15:59.440><c> See</c><00:15:59.600><c> you</c><00:15:59.680><c> in</c><00:15:59.839><c> the</c><00:16:00.000><c> video.</c>
+
+00:16:00.470 --> 00:16:00.480 align:start position:0%
+5.6 solve high. See you in the video.
+ 
+
+00:16:00.480 --> 00:16:02.800 align:start position:0%
+5.6 solve high. See you in the video.
+Different.
+

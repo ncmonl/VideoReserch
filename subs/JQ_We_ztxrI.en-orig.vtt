@@ -1,0 +1,3696 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.110 align:start position:0%
+ 
+It<00:00:00.200><c> was</c><00:00:00.360><c> 12:00</c><00:00:00.680><c> a.m.</c><00:00:00.920><c> yesterday</c><00:00:01.480><c> and</c><00:00:01.760><c> a</c><00:00:01.840><c> bunch</c>
+
+00:00:02.110 --> 00:00:02.120 align:start position:0%
+It was 12:00 a.m. yesterday and a bunch
+ 
+
+00:00:02.120 --> 00:00:04.270 align:start position:0%
+It was 12:00 a.m. yesterday and a bunch
+of<00:00:02.200><c> PRs</c><00:00:02.560><c> still</c><00:00:02.880><c> come</c><00:00:03.120><c> into</c><00:00:03.440><c> our</c><00:00:03.560><c> codebase</c><00:00:04.080><c> and</c>
+
+00:00:04.270 --> 00:00:04.280 align:start position:0%
+of PRs still come into our codebase and
+ 
+
+00:00:04.280 --> 00:00:05.830 align:start position:0%
+of PRs still come into our codebase and
+it<00:00:04.360><c> was</c><00:00:04.520><c> not</c><00:00:04.800><c> because</c><00:00:05.120><c> of</c><00:00:05.240><c> us</c><00:00:05.560><c> working</c>
+
+00:00:05.830 --> 00:00:05.840 align:start position:0%
+it was not because of us working
+ 
+
+00:00:05.840 --> 00:00:07.510 align:start position:0%
+it was not because of us working
+particularly<00:00:06.200><c> hard,</c><00:00:06.800><c> but</c><00:00:06.960><c> we</c><00:00:07.040><c> have</c><00:00:07.200><c> agent</c>
+
+00:00:07.510 --> 00:00:07.520 align:start position:0%
+particularly hard, but we have agent
+ 
+
+00:00:07.520 --> 00:00:09.350 align:start position:0%
+particularly hard, but we have agent
+wake<00:00:07.760><c> up</c><00:00:07.880><c> every</c><00:00:08.120><c> 30</c><00:00:08.400><c> minutes,</c><00:00:08.960><c> scan</c><00:00:09.280><c> our</c>
+
+00:00:09.350 --> 00:00:09.360 align:start position:0%
+wake up every 30 minutes, scan our
+ 
+
+00:00:09.360 --> 00:00:11.110 align:start position:0%
+wake up every 30 minutes, scan our
+codebase<00:00:09.960><c> for</c><00:00:10.200><c> any</c><00:00:10.480><c> improvements</c><00:00:11.000><c> and</c>
+
+00:00:11.110 --> 00:00:11.120 align:start position:0%
+codebase for any improvements and
+ 
+
+00:00:11.120 --> 00:00:12.990 align:start position:0%
+codebase for any improvements and
+errors,<00:00:11.440><c> check</c><00:00:11.680><c> our</c><00:00:11.800><c> server</c><00:00:12.120><c> logs,</c><00:00:12.560><c> and</c><00:00:12.720><c> ship</c>
+
+00:00:12.990 --> 00:00:13.000 align:start position:0%
+errors, check our server logs, and ship
+ 
+
+00:00:13.000 --> 00:00:15.270 align:start position:0%
+errors, check our server logs, and ship
+a<00:00:13.040><c> PR.</c><00:00:13.520><c> And</c><00:00:13.640><c> every</c><00:00:13.840><c> PR</c><00:00:14.240><c> in</c><00:00:14.280><c> Verify</c><00:00:14.800><c> agent</c><00:00:15.160><c> will</c>
+
+00:00:15.270 --> 00:00:15.280 align:start position:0%
+a PR. And every PR in Verify agent will
+ 
+
+00:00:15.280 --> 00:00:16.870 align:start position:0%
+a PR. And every PR in Verify agent will
+test<00:00:15.520><c> fully</c><00:00:15.840><c> and</c><00:00:16.000><c> attach</c><00:00:16.280><c> your</c><00:00:16.360><c> evidence</c><00:00:16.720><c> for</c>
+
+00:00:16.870 --> 00:00:16.880 align:start position:0%
+test fully and attach your evidence for
+ 
+
+00:00:16.880 --> 00:00:18.630 align:start position:0%
+test fully and attach your evidence for
+us<00:00:16.960><c> to</c><00:00:17.040><c> review.</c><00:00:17.520><c> For</c><00:00:17.640><c> some</c><00:00:17.840><c> low-risk</c><00:00:18.280><c> fix,</c><00:00:18.560><c> it</c>
+
+00:00:18.630 --> 00:00:18.640 align:start position:0%
+us to review. For some low-risk fix, it
+ 
+
+00:00:18.640 --> 00:00:20.910 align:start position:0%
+us to review. For some low-risk fix, it
+can<00:00:18.880><c> even</c><00:00:19.400><c> merge</c><00:00:19.680><c> directly.</c><00:00:20.120><c> And</c><00:00:20.240><c> also,</c><00:00:20.440><c> a</c><00:00:20.480><c> CRM</c>
+
+00:00:20.910 --> 00:00:20.920 align:start position:0%
+can even merge directly. And also, a CRM
+ 
+
+00:00:20.920 --> 00:00:22.590 align:start position:0%
+can even merge directly. And also, a CRM
+lifecycle<00:00:21.440><c> agent</c><00:00:22.000><c> will</c><00:00:22.120><c> scan</c><00:00:22.400><c> through</c><00:00:22.520><c> our</c>
+
+00:00:22.590 --> 00:00:22.600 align:start position:0%
+lifecycle agent will scan through our
+ 
+
+00:00:22.600 --> 00:00:24.750 align:start position:0%
+lifecycle agent will scan through our
+user<00:00:22.840><c> base</c><00:00:23.080><c> and</c><00:00:23.280><c> find</c><00:00:23.640><c> useful</c><00:00:24.040><c> segments</c><00:00:24.640><c> to</c>
+
+00:00:24.750 --> 00:00:24.760 align:start position:0%
+user base and find useful segments to
+ 
+
+00:00:24.760 --> 00:00:26.230 align:start position:0%
+user base and find useful segments to
+outreach<00:00:25.160><c> and</c><00:00:25.280><c> nurture.</c><00:00:25.760><c> And</c><00:00:25.880><c> also,</c><00:00:26.080><c> poor</c>
+
+00:00:26.230 --> 00:00:26.240 align:start position:0%
+outreach and nurture. And also, poor
+ 
+
+00:00:26.240 --> 00:00:28.070 align:start position:0%
+outreach and nurture. And also, poor
+ticket<00:00:26.600><c> is</c><00:00:26.760><c> automatically</c><00:00:27.280><c> handled,</c><00:00:27.960><c> no</c>
+
+00:00:28.070 --> 00:00:28.080 align:start position:0%
+ticket is automatically handled, no
+ 
+
+00:00:28.080 --> 00:00:29.150 align:start position:0%
+ticket is automatically handled, no
+matter<00:00:28.360><c> which</c><00:00:28.560><c> language</c><00:00:28.840><c> users</c><00:00:29.120><c> are</c>
+
+00:00:29.150 --> 00:00:29.160 align:start position:0%
+matter which language users are
+ 
+
+00:00:29.160 --> 00:00:31.190 align:start position:0%
+matter which language users are
+speaking.<00:00:29.640><c> And</c><00:00:29.800><c> none</c><00:00:30.000><c> of</c><00:00:30.080><c> this</c><00:00:30.280><c> is</c><00:00:30.400><c> a</c><00:00:30.440><c> demo.</c>
+
+00:00:31.190 --> 00:00:31.200 align:start position:0%
+speaking. And none of this is a demo.
+ 
+
+00:00:31.200 --> 00:00:32.470 align:start position:0%
+speaking. And none of this is a demo.
+All<00:00:31.320><c> this</c><00:00:31.480><c> loop</c><00:00:31.720><c> has</c><00:00:31.920><c> been</c><00:00:32.119><c> running</c><00:00:32.400><c> our</c>
+
+00:00:32.470 --> 00:00:32.480 align:start position:0%
+All this loop has been running our
+ 
+
+00:00:32.480 --> 00:00:34.070 align:start position:0%
+All this loop has been running our
+company<00:00:32.840><c> Super</c><00:00:33.120><c> Divine</c><00:00:33.560><c> for</c><00:00:33.680><c> the</c><00:00:33.760><c> past</c>
+
+00:00:34.070 --> 00:00:34.080 align:start position:0%
+company Super Divine for the past
+ 
+
+00:00:34.080 --> 00:00:35.670 align:start position:0%
+company Super Divine for the past
+months.<00:00:34.800><c> And</c><00:00:34.880><c> today</c><00:00:35.040><c> I'm</c><00:00:35.160><c> going</c><00:00:35.320><c> to</c><00:00:35.400><c> show</c><00:00:35.520><c> you</c>
+
+00:00:35.670 --> 00:00:35.680 align:start position:0%
+months. And today I'm going to show you
+ 
+
+00:00:35.680 --> 00:00:37.110 align:start position:0%
+months. And today I'm going to show you
+exactly<00:00:36.280><c> what</c><00:00:36.400><c> we</c><00:00:36.520><c> learned</c><00:00:36.720><c> from</c><00:00:36.880><c> building</c>
+
+00:00:37.110 --> 00:00:37.120 align:start position:0%
+exactly what we learned from building
+ 
+
+00:00:37.120 --> 00:00:38.710 align:start position:0%
+exactly what we learned from building
+this<00:00:37.280><c> loops,</c><00:00:37.840><c> what</c><00:00:37.960><c> worked</c><00:00:38.240><c> and</c><00:00:38.320><c> what</c><00:00:38.480><c> didn't</c>
+
+00:00:38.710 --> 00:00:38.720 align:start position:0%
+this loops, what worked and what didn't
+ 
+
+00:00:38.720 --> 00:00:39.950 align:start position:0%
+this loops, what worked and what didn't
+work.<00:00:38.960><c> So,</c><00:00:39.040><c> hopefully</c><00:00:39.400><c> by</c><00:00:39.560><c> the</c><00:00:39.680><c> end</c><00:00:39.800><c> of</c><00:00:39.840><c> this</c>
+
+00:00:39.950 --> 00:00:39.960 align:start position:0%
+work. So, hopefully by the end of this
+ 
+
+00:00:39.960 --> 00:00:41.750 align:start position:0%
+work. So, hopefully by the end of this
+video,<00:00:40.360><c> you</c><00:00:40.560><c> understand</c><00:00:41.080><c> loops</c><00:00:41.400><c> than</c><00:00:41.520><c> most</c>
+
+00:00:41.750 --> 00:00:41.760 align:start position:0%
+video, you understand loops than most
+ 
+
+00:00:41.760 --> 00:00:43.230 align:start position:0%
+video, you understand loops than most
+people<00:00:42.000><c> in</c><00:00:42.080><c> your</c><00:00:42.200><c> timeline.</c><00:00:42.640><c> So,</c><00:00:42.760><c> last</c><00:00:42.960><c> week</c><00:00:43.160><c> I</c>
+
+00:00:43.230 --> 00:00:43.240 align:start position:0%
+people in your timeline. So, last week I
+ 
+
+00:00:43.240 --> 00:00:44.910 align:start position:0%
+people in your timeline. So, last week I
+wrote<00:00:43.480><c> about</c><00:00:43.880><c> Loop</c><00:00:44.040><c> Engineer,</c><00:00:44.520><c> the</c><00:00:44.600><c> shift</c>
+
+00:00:44.910 --> 00:00:44.920 align:start position:0%
+wrote about Loop Engineer, the shift
+ 
+
+00:00:44.920 --> 00:00:46.470 align:start position:0%
+wrote about Loop Engineer, the shift
+from<00:00:45.280><c> you</c><00:00:45.480><c> prompting</c><00:00:45.880><c> the</c><00:00:46.000><c> agent</c><00:00:46.240><c> to</c><00:00:46.320><c> do</c><00:00:46.440><c> a</c>
+
+00:00:46.470 --> 00:00:46.480 align:start position:0%
+from you prompting the agent to do a
+ 
+
+00:00:46.480 --> 00:00:48.670 align:start position:0%
+from you prompting the agent to do a
+task<00:00:47.080><c> towards</c><00:00:47.440><c> designing</c><00:00:47.800><c> system</c><00:00:48.400><c> where</c><00:00:48.560><c> the</c>
+
+00:00:48.670 --> 00:00:48.680 align:start position:0%
+task towards designing system where the
+ 
+
+00:00:48.680 --> 00:00:50.230 align:start position:0%
+task towards designing system where the
+agent<00:00:48.920><c> can</c><00:00:49.080><c> decide</c><00:00:49.520><c> what</c><00:00:49.720><c> to</c><00:00:49.800><c> work</c><00:00:50.000><c> on,</c>
+
+00:00:50.230 --> 00:00:50.240 align:start position:0%
+agent can decide what to work on,
+ 
+
+00:00:50.240 --> 00:00:52.150 align:start position:0%
+agent can decide what to work on,
+execute,<00:00:50.720><c> verifies,</c><00:00:51.440><c> and</c><00:00:51.560><c> improve</c><00:00:52.000><c> over</c>
+
+00:00:52.150 --> 00:00:52.160 align:start position:0%
+execute, verifies, and improve over
+ 
+
+00:00:52.160 --> 00:00:53.950 align:start position:0%
+execute, verifies, and improve over
+time.<00:00:52.760><c> And</c><00:00:52.920><c> a</c><00:00:52.960><c> lot</c><00:00:53.120><c> of</c><00:00:53.200><c> you</c><00:00:53.320><c> said,</c><00:00:53.680><c> "Okay,</c><00:00:53.880><c> I'm</c>
+
+00:00:53.950 --> 00:00:53.960 align:start position:0%
+time. And a lot of you said, "Okay, I'm
+ 
+
+00:00:53.960 --> 00:00:55.010 align:start position:0%
+time. And a lot of you said, "Okay, I'm
+sold,<00:00:54.280><c> but</c><00:00:54.640><c> how</c><00:00:54.760><c> do</c><00:00:54.880><c> I</c><00:00:54.960><c> actually</c>
+
+00:00:55.010 --> 00:00:55.020 align:start position:0%
+sold, but how do I actually
+ 
+
+00:00:55.020 --> 00:00:56.350 align:start position:0%
+sold, but how do I actually
+[clears throat]<00:00:55.240><c> build</c><00:00:55.480><c> one</c><00:00:55.720><c> that</c><00:00:56.000><c> actually</c>
+
+00:00:56.350 --> 00:00:56.360 align:start position:0%
+[clears throat] build one that actually
+ 
+
+00:00:56.360 --> 00:00:58.110 align:start position:0%
+[clears throat] build one that actually
+works?"<00:00:57.040><c> Because</c><00:00:57.320><c> honestly,</c><00:00:57.680><c> everyone</c><00:00:58.000><c> can</c>
+
+00:00:58.110 --> 00:00:58.120 align:start position:0%
+works?" Because honestly, everyone can
+ 
+
+00:00:58.120 --> 00:01:00.310 align:start position:0%
+works?" Because honestly, everyone can
+just<00:00:58.320><c> put</c><00:00:58.480><c> together</c><00:00:58.840><c> a</c><00:00:58.960><c> loop</c><00:00:59.280><c> using</c><00:00:59.880><c> Copilot</c>
+
+00:01:00.310 --> 00:01:00.320 align:start position:0%
+just put together a loop using Copilot
+ 
+
+00:01:00.320 --> 00:01:02.350 align:start position:0%
+just put together a loop using Copilot
+or<00:01:00.400><c> Codex</c><00:01:01.000><c> and</c><00:01:01.160><c> code</c><00:01:01.320><c> it</c><00:01:01.400><c> down.</c><00:01:01.960><c> But</c><00:01:02.080><c> that's</c>
+
+00:01:02.350 --> 00:01:02.360 align:start position:0%
+or Codex and code it down. But that's
+ 
+
+00:01:02.360 --> 00:01:04.470 align:start position:0%
+or Codex and code it down. But that's
+easy<00:01:02.640><c> 5%.</c><00:01:03.360><c> The</c><00:01:03.520><c> real</c><00:01:03.720><c> work</c><00:01:03.960><c> is</c><00:01:04.120><c> how</c><00:01:04.280><c> do</c><00:01:04.400><c> you</c>
+
+00:01:04.470 --> 00:01:04.480 align:start position:0%
+easy 5%. The real work is how do you
+ 
+
+00:01:04.480 --> 00:01:06.350 align:start position:0%
+easy 5%. The real work is how do you
+design<00:01:04.879><c> guardrails</c><00:01:05.440><c> that</c><00:01:05.560><c> let</c><00:01:05.760><c> you</c><00:01:05.880><c> walk</c><00:01:06.120><c> away</c>
+
+00:01:06.350 --> 00:01:06.360 align:start position:0%
+design guardrails that let you walk away
+ 
+
+00:01:06.360 --> 00:01:08.190 align:start position:0%
+design guardrails that let you walk away
+from<00:01:06.560><c> it?</c><00:01:06.920><c> The</c><00:01:07.040><c> loop</c><00:01:07.240><c> that</c><00:01:07.400><c> can</c><00:01:07.520><c> consistently</c>
+
+00:01:08.190 --> 00:01:08.200 align:start position:0%
+from it? The loop that can consistently
+ 
+
+00:01:08.200 --> 00:01:10.230 align:start position:0%
+from it? The loop that can consistently
+delivering<00:01:08.600><c> the</c><00:01:08.720><c> work</c><00:01:09.200><c> safely</c><00:01:09.640><c> and</c><00:01:09.800><c> improve</c>
+
+00:01:10.230 --> 00:01:10.240 align:start position:0%
+delivering the work safely and improve
+ 
+
+00:01:10.240 --> 00:01:11.910 align:start position:0%
+delivering the work safely and improve
+themselves<00:01:10.760><c> over</c><00:01:10.920><c> time.</c><00:01:11.240><c> So,</c><00:01:11.320><c> every</c><00:01:11.560><c> loop</c><00:01:11.760><c> we</c>
+
+00:01:11.910 --> 00:01:11.920 align:start position:0%
+themselves over time. So, every loop we
+ 
+
+00:01:11.920 --> 00:01:13.550 align:start position:0%
+themselves over time. So, every loop we
+build<00:01:12.160><c> internally</c><00:01:12.880><c> has</c><00:01:13.040><c> this</c><00:01:13.200><c> exact</c>
+
+00:01:13.550 --> 00:01:13.560 align:start position:0%
+build internally has this exact
+ 
+
+00:01:13.560 --> 00:01:15.070 align:start position:0%
+build internally has this exact
+structure.<00:01:14.000><c> We</c><00:01:14.120><c> normally</c><00:01:14.320><c> have</c><00:01:14.520><c> one</c><00:01:14.760><c> markdown</c>
+
+00:01:15.070 --> 00:01:15.080 align:start position:0%
+structure. We normally have one markdown
+ 
+
+00:01:15.080 --> 00:01:16.750 align:start position:0%
+structure. We normally have one markdown
+file<00:01:15.560><c> that</c><00:01:15.720><c> is</c><00:01:15.840><c> holding</c><00:01:16.160><c> both</c><00:01:16.400><c> what</c><00:01:16.520><c> we</c><00:01:16.600><c> call</c>
+
+00:01:16.750 --> 00:01:16.760 align:start position:0%
+file that is holding both what we call
+ 
+
+00:01:16.760 --> 00:01:19.110 align:start position:0%
+file that is holding both what we call
+loop<00:01:17.080><c> contract</c><00:01:17.920><c> as</c><00:01:18.080><c> well</c><00:01:18.200><c> as</c><00:01:18.320><c> state</c><00:01:18.560><c> and</c><00:01:18.720><c> lock</c>
+
+00:01:19.110 --> 00:01:19.120 align:start position:0%
+loop contract as well as state and lock
+ 
+
+00:01:19.120 --> 00:01:20.710 align:start position:0%
+loop contract as well as state and lock
+of<00:01:19.240><c> this</c><00:01:19.400><c> loop.</c><00:01:19.840><c> And</c><00:01:19.960><c> this</c><00:01:20.160><c> serving</c><00:01:20.520><c> as</c><00:01:20.680><c> a</c>
+
+00:01:20.710 --> 00:01:20.720 align:start position:0%
+of this loop. And this serving as a
+ 
+
+00:01:20.720 --> 00:01:22.470 align:start position:0%
+of this loop. And this serving as a
+living<00:01:21.160><c> documentations</c><00:01:22.000><c> about</c><00:01:22.240><c> the</c><00:01:22.320><c> loop</c>
+
+00:01:22.470 --> 00:01:22.480 align:start position:0%
+living documentations about the loop
+ 
+
+00:01:22.480 --> 00:01:24.150 align:start position:0%
+living documentations about the loop
+itself.<00:01:23.200><c> Then</c><00:01:23.360><c> there</c><00:01:23.480><c> will</c><00:01:23.600><c> be</c><00:01:23.640><c> trigger</c><00:01:23.920><c> layer</c>
+
+00:01:24.150 --> 00:01:24.160 align:start position:0%
+itself. Then there will be trigger layer
+ 
+
+00:01:24.160 --> 00:01:25.510 align:start position:0%
+itself. Then there will be trigger layer
+that<00:01:24.320><c> actually</c><00:01:24.600><c> wake</c><00:01:24.840><c> up</c><00:01:25.000><c> agent</c><00:01:25.240><c> to</c><00:01:25.320><c> do</c><00:01:25.440><c> the</c>
+
+00:01:25.510 --> 00:01:25.520 align:start position:0%
+that actually wake up agent to do the
+ 
+
+00:01:25.520 --> 00:01:27.030 align:start position:0%
+that actually wake up agent to do the
+work.<00:01:26.160><c> And</c><00:01:26.280><c> there</c><00:01:26.400><c> are</c><00:01:26.440><c> different</c><00:01:26.720><c> type</c><00:01:26.920><c> of</c>
+
+00:01:27.030 --> 00:01:27.040 align:start position:0%
+work. And there are different type of
+ 
+
+00:01:27.040 --> 00:01:28.390 align:start position:0%
+work. And there are different type of
+trigger,<00:01:27.400><c> which</c><00:01:27.560><c> I</c><00:01:27.640><c> will</c><00:01:27.760><c> talk</c><00:01:27.960><c> through</c><00:01:28.160><c> a</c><00:01:28.200><c> bit</c>
+
+00:01:28.390 --> 00:01:28.400 align:start position:0%
+trigger, which I will talk through a bit
+ 
+
+00:01:28.400 --> 00:01:30.870 align:start position:0%
+trigger, which I will talk through a bit
+more.<00:01:28.960><c> Then</c><00:01:29.240><c> the</c><00:01:29.520><c> actual</c><00:01:29.920><c> agent</c><00:01:30.560><c> that's</c><00:01:30.760><c> going</c>
+
+00:01:30.870 --> 00:01:30.880 align:start position:0%
+more. Then the actual agent that's going
+ 
+
+00:01:30.880 --> 00:01:32.670 align:start position:0%
+more. Then the actual agent that's going
+to<00:01:30.960><c> find</c><00:01:31.240><c> a</c><00:01:31.280><c> work,</c><00:01:31.600><c> does</c><00:01:31.760><c> the</c><00:01:31.840><c> work,</c><00:01:32.280><c> improves</c>
+
+00:01:32.670 --> 00:01:32.680 align:start position:0%
+to find a work, does the work, improves
+ 
+
+00:01:32.680 --> 00:01:34.230 align:start position:0%
+to find a work, does the work, improves
+the<00:01:32.760><c> work</c><00:01:33.000><c> has</c><00:01:33.160><c> been</c><00:01:33.280><c> done</c><00:01:33.480><c> properly,</c><00:01:34.120><c> and</c>
+
+00:01:34.230 --> 00:01:34.240 align:start position:0%
+the work has been done properly, and
+ 
+
+00:01:34.240 --> 00:01:35.790 align:start position:0%
+the work has been done properly, and
+keep<00:01:34.440><c> updating</c><00:01:34.840><c> the</c><00:01:34.920><c> docs.</c><00:01:35.400><c> So,</c><00:01:35.480><c> the</c><00:01:35.560><c> next</c>
+
+00:01:35.790 --> 00:01:35.800 align:start position:0%
+keep updating the docs. So, the next
+ 
+
+00:01:35.800 --> 00:01:37.470 align:start position:0%
+keep updating the docs. So, the next
+round<00:01:36.000><c> starts</c><00:01:36.280><c> smarter.</c><00:01:36.760><c> So,</c><00:01:36.880><c> first</c><00:01:37.160><c> part</c><00:01:37.400><c> of</c>
+
+00:01:37.470 --> 00:01:37.480 align:start position:0%
+round starts smarter. So, first part of
+ 
+
+00:01:37.480 --> 00:01:39.270 align:start position:0%
+round starts smarter. So, first part of
+the<00:01:37.520><c> loop</c><00:01:37.760><c> contract,</c><00:01:38.400><c> this</c><00:01:38.560><c> is</c><00:01:38.680><c> crux</c><00:01:39.080><c> of</c><00:01:39.200><c> the</c>
+
+00:01:39.270 --> 00:01:39.280 align:start position:0%
+the loop contract, this is crux of the
+ 
+
+00:01:39.280 --> 00:01:41.150 align:start position:0%
+the loop contract, this is crux of the
+MD<00:01:39.520><c> file.</c><00:01:40.160><c> It's</c><00:01:40.280><c> like</c><00:01:40.440><c> the</c><00:01:40.520><c> constitution</c><00:01:41.040><c> of</c>
+
+00:01:41.150 --> 00:01:41.160 align:start position:0%
+MD file. It's like the constitution of
+ 
+
+00:01:41.160 --> 00:01:42.750 align:start position:0%
+MD file. It's like the constitution of
+loop.<00:01:41.680><c> There's</c><00:01:41.800><c> three</c><00:01:42.000><c> things</c><00:01:42.240><c> really</c><00:01:42.480><c> matter</c>
+
+00:01:42.750 --> 00:01:42.760 align:start position:0%
+loop. There's three things really matter
+ 
+
+00:01:42.760 --> 00:01:44.590 align:start position:0%
+loop. There's three things really matter
+and<00:01:42.880><c> lives</c><00:01:43.080><c> inside.</c><00:01:43.720><c> One</c><00:01:43.920><c> is</c><00:01:44.000><c> the</c><00:01:44.040><c> goal.</c><00:01:44.440><c> So,</c>
+
+00:01:44.590 --> 00:01:44.600 align:start position:0%
+and lives inside. One is the goal. So,
+ 
+
+00:01:44.600 --> 00:01:46.230 align:start position:0%
+and lives inside. One is the goal. So,
+what<00:01:44.760><c> does</c><00:01:44.880><c> the</c><00:01:44.960><c> winning</c><00:01:45.240><c> look</c><00:01:45.480><c> like?</c><00:01:45.920><c> Whether</c>
+
+00:01:46.230 --> 00:01:46.240 align:start position:0%
+what does the winning look like? Whether
+ 
+
+00:01:46.240 --> 00:01:48.070 align:start position:0%
+what does the winning look like? Whether
+there's<00:01:46.520><c> even</c><00:01:46.840><c> a</c><00:01:46.920><c> finish</c><00:01:47.200><c> line.</c><00:01:47.760><c> And</c><00:01:47.880><c> also,</c>
+
+00:01:48.070 --> 00:01:48.080 align:start position:0%
+there's even a finish line. And also,
+ 
+
+00:01:48.080 --> 00:01:49.710 align:start position:0%
+there's even a finish line. And also,
+the<00:01:48.160><c> boundaries.</c><00:01:49.040><c> You</c><00:01:49.160><c> want</c><00:01:49.280><c> to</c><00:01:49.360><c> make</c><00:01:49.480><c> it</c><00:01:49.520><c> very</c>
+
+00:01:49.710 --> 00:01:49.720 align:start position:0%
+the boundaries. You want to make it very
+ 
+
+00:01:49.720 --> 00:01:52.070 align:start position:0%
+the boundaries. You want to make it very
+clear<00:01:50.240><c> what</c><00:01:50.440><c> agent</c><00:01:50.680><c> can</c><00:01:50.840><c> just</c><00:01:51.040><c> do</c><00:01:51.240><c> by</c><00:01:51.400><c> itself</c>
+
+00:01:52.070 --> 00:01:52.080 align:start position:0%
+clear what agent can just do by itself
+ 
+
+00:01:52.080 --> 00:01:53.350 align:start position:0%
+clear what agent can just do by itself
+versus<00:01:52.440><c> the</c><00:01:52.560><c> ones</c><00:01:52.800><c> that</c><00:01:52.920><c> actually</c><00:01:53.160><c> need</c><00:01:53.240><c> to</c>
+
+00:01:53.350 --> 00:01:53.360 align:start position:0%
+versus the ones that actually need to
+ 
+
+00:01:53.360 --> 00:01:55.950 align:start position:0%
+versus the ones that actually need to
+escalate<00:01:53.800><c> human.</c><00:01:54.440><c> And</c><00:01:54.560><c> third</c><00:01:54.800><c> is</c><00:01:54.960><c> SOP.</c><00:01:55.720><c> If</c><00:01:55.880><c> you</c>
+
+00:01:55.950 --> 00:01:55.960 align:start position:0%
+escalate human. And third is SOP. If you
+ 
+
+00:01:55.960 --> 00:01:57.550 align:start position:0%
+escalate human. And third is SOP. If you
+have<00:01:56.040><c> a</c><00:01:56.120><c> specific</c><00:01:56.520><c> workflow</c><00:01:56.920><c> or</c><00:01:57.040><c> principles</c>
+
+00:01:57.550 --> 00:01:57.560 align:start position:0%
+have a specific workflow or principles
+ 
+
+00:01:57.560 --> 00:01:59.310 align:start position:0%
+have a specific workflow or principles
+that<00:01:57.760><c> you</c><00:01:57.880><c> want</c><00:01:58.160><c> agent</c><00:01:58.480><c> follow</c><00:01:58.800><c> every</c><00:01:58.960><c> time.</c>
+
+00:01:59.310 --> 00:01:59.320 align:start position:0%
+that you want agent follow every time.
+ 
+
+00:01:59.320 --> 00:02:00.710 align:start position:0%
+that you want agent follow every time.
+And<00:01:59.440><c> after</c><00:01:59.680><c> that,</c><00:01:59.840><c> there's</c><00:02:00.040><c> a</c><00:02:00.080><c> state</c><00:02:00.480><c> and</c>
+
+00:02:00.710 --> 00:02:00.720 align:start position:0%
+And after that, there's a state and
+ 
+
+00:02:00.720 --> 00:02:02.590 align:start position:0%
+And after that, there's a state and
+logs.<00:02:01.400><c> So,</c><00:02:01.520><c> this</c><00:02:01.680><c> is</c><00:02:01.760><c> what</c><00:02:01.920><c> it</c><00:02:02.000><c> keep</c><00:02:02.280><c> agent</c>
+
+00:02:02.590 --> 00:02:02.600 align:start position:0%
+logs. So, this is what it keep agent
+ 
+
+00:02:02.600 --> 00:02:03.870 align:start position:0%
+logs. So, this is what it keep agent
+remember<00:02:03.080><c> what</c><00:02:03.240><c> are</c><00:02:03.280><c> the</c><00:02:03.360><c> things</c><00:02:03.640><c> that</c><00:02:03.840><c> they</c>
+
+00:02:03.870 --> 00:02:03.880 align:start position:0%
+remember what are the things that they
+ 
+
+00:02:03.880 --> 00:02:05.110 align:start position:0%
+remember what are the things that they
+have<00:02:03.960><c> tried</c><00:02:04.280><c> before,</c><00:02:04.840><c> what</c><00:02:05.000><c> are</c><00:02:05.040><c> the</c>
+
+00:02:05.110 --> 00:02:05.120 align:start position:0%
+have tried before, what are the
+ 
+
+00:02:05.120 --> 00:02:06.710 align:start position:0%
+have tried before, what are the
+learnings.<00:02:05.760><c> And</c><00:02:05.880><c> I'm</c><00:02:06.000><c> splitting</c><00:02:06.360><c> into</c><00:02:06.560><c> two</c>
+
+00:02:06.710 --> 00:02:06.720 align:start position:0%
+learnings. And I'm splitting into two
+ 
+
+00:02:06.720 --> 00:02:08.710 align:start position:0%
+learnings. And I'm splitting into two
+parts.<00:02:07.120><c> One</c><00:02:07.360><c> is</c><00:02:07.440><c> the</c><00:02:07.520><c> state.</c><00:02:08.160><c> So,</c><00:02:08.280><c> state</c><00:02:08.560><c> is</c>
+
+00:02:08.710 --> 00:02:08.720 align:start position:0%
+parts. One is the state. So, state is
+ 
+
+00:02:08.720 --> 00:02:10.510 align:start position:0%
+parts. One is the state. So, state is
+like<00:02:08.960><c> a</c><00:02:09.039><c> durable</c><00:02:09.560><c> picture.</c><00:02:10.280><c> What's</c><00:02:10.440><c> the</c>
+
+00:02:10.510 --> 00:02:10.520 align:start position:0%
+like a durable picture. What's the
+ 
+
+00:02:10.520 --> 00:02:12.350 align:start position:0%
+like a durable picture. What's the
+current<00:02:10.759><c> hypothesis</c><00:02:11.280><c> agent</c><00:02:11.520><c> has?</c><00:02:12.160><c> What</c><00:02:12.280><c> are</c>
+
+00:02:12.350 --> 00:02:12.360 align:start position:0%
+current hypothesis agent has? What are
+ 
+
+00:02:12.360 --> 00:02:13.910 align:start position:0%
+current hypothesis agent has? What are
+the<00:02:12.440><c> old</c><00:02:12.600><c> backlogs?</c><00:02:13.400><c> What</c><00:02:13.520><c> are</c><00:02:13.600><c> the</c><00:02:13.680><c> things</c>
+
+00:02:13.910 --> 00:02:13.920 align:start position:0%
+the old backlogs? What are the things
+ 
+
+00:02:13.920 --> 00:02:15.949 align:start position:0%
+the old backlogs? What are the things
+that<00:02:14.200><c> agent</c><00:02:14.480><c> has</c><00:02:14.720><c> shipped</c><00:02:15.280><c> but</c><00:02:15.480><c> needs</c><00:02:15.680><c> follow</c>
+
+00:02:15.949 --> 00:02:15.959 align:start position:0%
+that agent has shipped but needs follow
+ 
+
+00:02:15.959 --> 00:02:17.430 align:start position:0%
+that agent has shipped but needs follow
+up?<00:02:16.400><c> And</c><00:02:16.480><c> this</c><00:02:16.600><c> part</c><00:02:16.840><c> generally</c><00:02:17.160><c> you</c><00:02:17.240><c> want</c><00:02:17.360><c> to</c>
+
+00:02:17.430 --> 00:02:17.440 align:start position:0%
+up? And this part generally you want to
+ 
+
+00:02:17.440 --> 00:02:19.750 align:start position:0%
+up? And this part generally you want to
+keep<00:02:17.640><c> it</c><00:02:17.720><c> very</c><00:02:18.200><c> small</c><00:02:18.520><c> and</c><00:02:18.640><c> on</c><00:02:18.800><c> purpose.</c>
+
+00:02:19.750 --> 00:02:19.760 align:start position:0%
+keep it very small and on purpose.
+ 
+
+00:02:19.760 --> 00:02:22.310 align:start position:0%
+keep it very small and on purpose.
+Versus<00:02:20.080><c> log</c><00:02:20.400><c> is</c><00:02:20.520><c> the</c><00:02:20.640><c> append-only</c><00:02:21.440><c> record</c><00:02:22.120><c> of</c>
+
+00:02:22.310 --> 00:02:22.320 align:start position:0%
+Versus log is the append-only record of
+ 
+
+00:02:22.320 --> 00:02:24.190 align:start position:0%
+Versus log is the append-only record of
+whatever<00:02:22.760><c> happened</c><00:02:23.360><c> run</c><00:02:23.520><c> by</c><00:02:23.640><c> run.</c><00:02:24.080><c> And</c>
+
+00:02:24.190 --> 00:02:24.200 align:start position:0%
+whatever happened run by run. And
+ 
+
+00:02:24.200 --> 00:02:25.590 align:start position:0%
+whatever happened run by run. And
+without<00:02:24.440><c> this</c><00:02:24.600><c> block,</c><00:02:25.000><c> every</c><00:02:25.200><c> morning</c><00:02:25.480><c> in</c>
+
+00:02:25.590 --> 00:02:25.600 align:start position:0%
+without this block, every morning in
+ 
+
+00:02:25.600 --> 00:02:27.110 align:start position:0%
+without this block, every morning in
+loop<00:02:25.800><c> just</c><00:02:26.000><c> rediscover</c><00:02:26.480><c> the</c><00:02:26.560><c> same</c><00:02:26.800><c> noise</c>
+
+00:02:27.110 --> 00:02:27.120 align:start position:0%
+loop just rediscover the same noise
+ 
+
+00:02:27.120 --> 00:02:28.949 align:start position:0%
+loop just rediscover the same noise
+arrow,<00:02:27.640><c> waste</c><00:02:27.840><c> token</c><00:02:28.080><c> on</c><00:02:28.240><c> chasing</c><00:02:28.600><c> the</c><00:02:28.680><c> scene</c>
+
+00:02:28.949 --> 00:02:28.959 align:start position:0%
+arrow, waste token on chasing the scene
+ 
+
+00:02:28.959 --> 00:02:30.470 align:start position:0%
+arrow, waste token on chasing the scene
+that<00:02:29.160><c> already</c><00:02:29.440><c> tried.</c><00:02:30.000><c> And</c><00:02:30.080><c> for</c><00:02:30.200><c> most</c><00:02:30.400><c> of</c>
+
+00:02:30.470 --> 00:02:30.480 align:start position:0%
+that already tried. And for most of
+ 
+
+00:02:30.480 --> 00:02:32.070 align:start position:0%
+that already tried. And for most of
+small<00:02:30.720><c> loops,</c><00:02:30.920><c> you</c><00:02:31.000><c> can</c><00:02:31.160><c> basically</c><00:02:31.480><c> just</c><00:02:31.680><c> put</c>
+
+00:02:32.070 --> 00:02:32.080 align:start position:0%
+small loops, you can basically just put
+ 
+
+00:02:32.080 --> 00:02:34.070 align:start position:0%
+small loops, you can basically just put
+most<00:02:32.280><c> loop</c><00:02:32.480><c> contract</c><00:02:32.920><c> and</c><00:02:33.000><c> state</c><00:02:33.280><c> and</c><00:02:33.480><c> block</c>
+
+00:02:34.070 --> 00:02:34.080 align:start position:0%
+most loop contract and state and block
+ 
+
+00:02:34.080 --> 00:02:35.510 align:start position:0%
+most loop contract and state and block
+into<00:02:34.320><c> just</c><00:02:34.480><c> one</c><00:02:34.640><c> file.</c><00:02:35.160><c> And</c><00:02:35.240><c> let's</c><00:02:35.360><c> take</c>
+
+00:02:35.510 --> 00:02:35.520 align:start position:0%
+into just one file. And let's take
+ 
+
+00:02:35.520 --> 00:02:37.230 align:start position:0%
+into just one file. And let's take
+through<00:02:35.840><c> one</c><00:02:36.000><c> example.</c><00:02:36.520><c> This</c><00:02:36.680><c> is</c><00:02:36.760><c> one</c><00:02:36.920><c> loop</c><00:02:37.120><c> we</c>
+
+00:02:37.230 --> 00:02:37.240 align:start position:0%
+through one example. This is one loop we
+ 
+
+00:02:37.240 --> 00:02:38.590 align:start position:0%
+through one example. This is one loop we
+are<00:02:37.360><c> running</c><00:02:37.680><c> in</c><00:02:37.800><c> our</c><00:02:37.880><c> code</c><00:02:38.040><c> base</c><00:02:38.320><c> called</c>
+
+00:02:38.590 --> 00:02:38.600 align:start position:0%
+are running in our code base called
+ 
+
+00:02:38.600 --> 00:02:40.630 align:start position:0%
+are running in our code base called
+react<00:02:38.959><c> doctor</c><00:02:39.320><c> checks.</c><00:02:40.080><c> What</c><00:02:40.200><c> it</c><00:02:40.320><c> does</c><00:02:40.520><c> is</c>
+
+00:02:40.630 --> 00:02:40.640 align:start position:0%
+react doctor checks. What it does is
+ 
+
+00:02:40.640 --> 00:02:42.670 align:start position:0%
+react doctor checks. What it does is
+that<00:02:41.080><c> we're</c><00:02:41.240><c> utilizing</c><00:02:41.800><c> this</c><00:02:42.080><c> open</c><00:02:42.320><c> source</c>
+
+00:02:42.670 --> 00:02:42.680 align:start position:0%
+that we're utilizing this open source
+ 
+
+00:02:42.680 --> 00:02:44.470 align:start position:0%
+that we're utilizing this open source
+CRI<00:02:43.120><c> tool</c><00:02:43.280><c> called</c><00:02:43.480><c> react</c><00:02:43.720><c> doctor,</c><00:02:44.240><c> which</c><00:02:44.400><c> is</c>
+
+00:02:44.470 --> 00:02:44.480 align:start position:0%
+CRI tool called react doctor, which is
+ 
+
+00:02:44.480 --> 00:02:46.070 align:start position:0%
+CRI tool called react doctor, which is
+CRI<00:02:44.840><c> you</c><00:02:44.920><c> can</c><00:02:45.160><c> run</c><00:02:45.360><c> in</c><00:02:45.480><c> your</c><00:02:45.640><c> phone</c><00:02:45.840><c> and</c><00:02:45.920><c> code</c>
+
+00:02:46.070 --> 00:02:46.080 align:start position:0%
+CRI you can run in your phone and code
+ 
+
+00:02:46.080 --> 00:02:48.150 align:start position:0%
+CRI you can run in your phone and code
+base<00:02:46.560><c> and</c><00:02:46.760><c> it</c><00:02:46.800><c> will</c><00:02:46.920><c> automatically</c><00:02:47.640><c> identify</c>
+
+00:02:48.150 --> 00:02:48.160 align:start position:0%
+base and it will automatically identify
+ 
+
+00:02:48.160 --> 00:02:50.190 align:start position:0%
+base and it will automatically identify
+some<00:02:48.400><c> of</c><00:02:48.480><c> the</c><00:02:48.720><c> critical</c><00:02:49.120><c> issues,</c><00:02:49.920><c> listing</c>
+
+00:02:50.190 --> 00:02:50.200 align:start position:0%
+some of the critical issues, listing
+ 
+
+00:02:50.200 --> 00:02:51.870 align:start position:0%
+some of the critical issues, listing
+them<00:02:50.480><c> and</c><00:02:50.600><c> give</c><00:02:50.760><c> you</c><00:02:50.880><c> score.</c><00:02:51.400><c> So,</c><00:02:51.520><c> this</c><00:02:51.720><c> loop</c>
+
+00:02:51.870 --> 00:02:51.880 align:start position:0%
+them and give you score. So, this loop
+ 
+
+00:02:51.880 --> 00:02:53.750 align:start position:0%
+them and give you score. So, this loop
+is<00:02:52.000><c> basically</c><00:02:52.840><c> uh</c><00:02:52.880><c> running</c><00:02:53.200><c> this</c><00:02:53.360><c> react</c>
+
+00:02:53.750 --> 00:02:53.760 align:start position:0%
+is basically uh running this react
+ 
+
+00:02:53.760 --> 00:02:56.110 align:start position:0%
+is basically uh running this react
+doctor<00:02:54.240><c> scan</c><00:02:54.680><c> on</c><00:02:54.880><c> our</c><00:02:55.000><c> code</c><00:02:55.120><c> base</c><00:02:55.360><c> every</c><00:02:55.600><c> day</c>
+
+00:02:56.110 --> 00:02:56.120 align:start position:0%
+doctor scan on our code base every day
+ 
+
+00:02:56.120 --> 00:02:57.510 align:start position:0%
+doctor scan on our code base every day
+and<00:02:56.240><c> pick</c><00:02:56.400><c> up</c><00:02:56.520><c> the</c><00:02:56.600><c> one</c><00:02:56.760><c> of</c><00:02:56.840><c> the</c><00:02:56.880><c> most</c><00:02:57.160><c> critical</c>
+
+00:02:57.510 --> 00:02:57.520 align:start position:0%
+and pick up the one of the most critical
+ 
+
+00:02:57.520 --> 00:02:59.430 align:start position:0%
+and pick up the one of the most critical
+issue<00:02:57.800><c> to</c><00:02:57.920><c> fix</c><00:02:58.400><c> automatically.</c><00:02:59.000><c> So,</c><00:02:59.160><c> in</c><00:02:59.280><c> this</c>
+
+00:02:59.430 --> 00:02:59.440 align:start position:0%
+issue to fix automatically. So, in this
+ 
+
+00:02:59.440 --> 00:03:00.870 align:start position:0%
+issue to fix automatically. So, in this
+loop's<00:02:59.640><c> contract</c><00:03:00.040><c> doc,</c><00:03:00.280><c> we</c><00:03:00.400><c> have</c><00:03:00.519><c> a</c><00:03:00.560><c> scope</c>
+
+00:03:00.870 --> 00:03:00.880 align:start position:0%
+loop's contract doc, we have a scope
+ 
+
+00:03:00.880 --> 00:03:02.790 align:start position:0%
+loop's contract doc, we have a scope
+folder<00:03:01.560><c> that</c><00:03:01.720><c> is</c><00:03:01.840><c> talking</c><00:03:02.080><c> about</c><00:03:02.320><c> the</c><00:03:02.400><c> purpose</c>
+
+00:03:02.790 --> 00:03:02.800 align:start position:0%
+folder that is talking about the purpose
+ 
+
+00:03:02.800 --> 00:03:04.430 align:start position:0%
+folder that is talking about the purpose
+of<00:03:02.880><c> this</c><00:03:03.000><c> loop</c><00:03:03.480><c> and</c><00:03:03.600><c> also</c><00:03:03.840><c> a</c><00:03:03.920><c> boundary</c>
+
+00:03:04.430 --> 00:03:04.440 align:start position:0%
+of this loop and also a boundary
+ 
+
+00:03:04.440 --> 00:03:06.430 align:start position:0%
+of this loop and also a boundary
+section.<00:03:05.239><c> And</c><00:03:05.360><c> we're</c><00:03:05.519><c> talking</c><00:03:05.720><c> about</c><00:03:06.000><c> how</c><00:03:06.360><c> it</c>
+
+00:03:06.430 --> 00:03:06.440 align:start position:0%
+section. And we're talking about how it
+ 
+
+00:03:06.440 --> 00:03:08.670 align:start position:0%
+section. And we're talking about how it
+should<00:03:06.600><c> spawn</c><00:03:07.040><c> a</c><00:03:07.120><c> sub-agent</c><00:03:07.640><c> to</c><00:03:07.720><c> do</c><00:03:07.880><c> the</c><00:03:08.000><c> fix</c>
+
+00:03:08.670 --> 00:03:08.680 align:start position:0%
+should spawn a sub-agent to do the fix
+ 
+
+00:03:08.680 --> 00:03:10.870 align:start position:0%
+should spawn a sub-agent to do the fix
+in<00:03:08.920><c> isolated</c><00:03:09.440><c> work</c><00:03:09.640><c> trees</c><00:03:09.920><c> format</c><00:03:10.480><c> and</c><00:03:10.680><c> how</c><00:03:10.800><c> it</c>
+
+00:03:10.870 --> 00:03:10.880 align:start position:0%
+in isolated work trees format and how it
+ 
+
+00:03:10.880 --> 00:03:12.870 align:start position:0%
+in isolated work trees format and how it
+needs<00:03:11.080><c> to</c><00:03:11.320><c> run</c><00:03:11.519><c> through</c><00:03:11.720><c> the</c><00:03:11.920><c> verification</c>
+
+00:03:12.870 --> 00:03:12.880 align:start position:0%
+needs to run through the verification
+ 
+
+00:03:12.880 --> 00:03:14.790 align:start position:0%
+needs to run through the verification
+process<00:03:13.239><c> as</c><00:03:13.400><c> well,</c><00:03:14.040><c> as</c><00:03:14.200><c> well</c><00:03:14.320><c> as</c><00:03:14.440><c> what</c><00:03:14.600><c> kind</c><00:03:14.720><c> of</c>
+
+00:03:14.790 --> 00:03:14.800 align:start position:0%
+process as well, as well as what kind of
+ 
+
+00:03:14.800 --> 00:03:16.430 align:start position:0%
+process as well, as well as what kind of
+change<00:03:15.080><c> it</c><00:03:15.200><c> can</c><00:03:15.360><c> just</c><00:03:15.519><c> merge</c><00:03:15.760><c> by</c><00:03:15.920><c> itself</c>
+
+00:03:16.430 --> 00:03:16.440 align:start position:0%
+change it can just merge by itself
+ 
+
+00:03:16.440 --> 00:03:18.949 align:start position:0%
+change it can just merge by itself
+versus<00:03:16.800><c> one</c><00:03:17.000><c> that</c><00:03:17.120><c> it</c><00:03:17.200><c> needs</c><00:03:17.480><c> human</c><00:03:18.200><c> reviews.</c>
+
+00:03:18.949 --> 00:03:18.959 align:start position:0%
+versus one that it needs human reviews.
+ 
+
+00:03:18.959 --> 00:03:21.110 align:start position:0%
+versus one that it needs human reviews.
+Below<00:03:19.160><c> that,</c><00:03:19.360><c> it</c><00:03:19.440><c> lists</c><00:03:19.680><c> out</c><00:03:19.800><c> a</c><00:03:19.880><c> SOP</c><00:03:20.440><c> about</c><00:03:21.040><c> the</c>
+
+00:03:21.110 --> 00:03:21.120 align:start position:0%
+Below that, it lists out a SOP about the
+ 
+
+00:03:21.120 --> 00:03:22.750 align:start position:0%
+Below that, it lists out a SOP about the
+common<00:03:21.440><c> workflow</c><00:03:21.800><c> it</c><00:03:21.880><c> should</c><00:03:22.000><c> follow,</c><00:03:22.600><c> as</c>
+
+00:03:22.750 --> 00:03:22.760 align:start position:0%
+common workflow it should follow, as
+ 
+
+00:03:22.760 --> 00:03:24.630 align:start position:0%
+common workflow it should follow, as
+well<00:03:22.959><c> as</c><00:03:23.080><c> a</c><00:03:23.120><c> state</c><00:03:23.519><c> section</c><00:03:24.200><c> that</c><00:03:24.480><c> is</c>
+
+00:03:24.630 --> 00:03:24.640 align:start position:0%
+well as a state section that is
+ 
+
+00:03:24.640 --> 00:03:25.870 align:start position:0%
+well as a state section that is
+mentioning<00:03:25.040><c> its</c><00:03:25.200><c> current</c><00:03:25.440><c> understanding</c>
+
+00:03:25.870 --> 00:03:25.880 align:start position:0%
+mentioning its current understanding
+ 
+
+00:03:25.880 --> 00:03:27.470 align:start position:0%
+mentioning its current understanding
+about<00:03:26.120><c> this</c><00:03:26.280><c> loop,</c><00:03:26.840><c> what</c><00:03:27.000><c> are</c><00:03:27.040><c> the</c><00:03:27.120><c> tickets</c>
+
+00:03:27.470 --> 00:03:27.480 align:start position:0%
+about this loop, what are the tickets
+ 
+
+00:03:27.480 --> 00:03:29.150 align:start position:0%
+about this loop, what are the tickets
+and<00:03:27.600><c> PR</c><00:03:27.760><c> already</c><00:03:28.080><c> open</c><00:03:28.360><c> and</c><00:03:28.480><c> shipped,</c><00:03:29.000><c> what</c>
+
+00:03:29.150 --> 00:03:29.160 align:start position:0%
+and PR already open and shipped, what
+ 
+
+00:03:29.160 --> 00:03:30.710 align:start position:0%
+and PR already open and shipped, what
+are<00:03:29.200><c> the</c><00:03:29.280><c> things</c><00:03:29.440><c> that</c><00:03:29.560><c> needs</c><00:03:29.760><c> follow</c><00:03:30.000><c> up,</c><00:03:30.600><c> and</c>
+
+00:03:30.710 --> 00:03:30.720 align:start position:0%
+are the things that needs follow up, and
+ 
+
+00:03:30.720 --> 00:03:32.990 align:start position:0%
+are the things that needs follow up, and
+then<00:03:30.920><c> append-only</c><00:03:31.600><c> logs</c><00:03:32.280><c> after</c><00:03:32.560><c> each</c><00:03:32.720><c> round</c>
+
+00:03:32.990 --> 00:03:33.000 align:start position:0%
+then append-only logs after each round
+ 
+
+00:03:33.000 --> 00:03:34.630 align:start position:0%
+then append-only logs after each round
+to<00:03:33.480><c> log</c><00:03:33.760><c> what</c><00:03:33.959><c> are</c><00:03:34.040><c> the</c><00:03:34.120><c> things</c><00:03:34.360><c> has</c><00:03:34.480><c> been</c>
+
+00:03:34.630 --> 00:03:34.640 align:start position:0%
+to log what are the things has been
+ 
+
+00:03:34.640 --> 00:03:36.030 align:start position:0%
+to log what are the things has been
+happening.<00:03:35.120><c> So,</c><00:03:35.239><c> every</c><00:03:35.440><c> day</c><00:03:35.600><c> we</c><00:03:35.760><c> agent</c><00:03:35.959><c> will</c>
+
+00:03:36.030 --> 00:03:36.040 align:start position:0%
+happening. So, every day we agent will
+ 
+
+00:03:36.040 --> 00:03:38.150 align:start position:0%
+happening. So, every day we agent will
+be<00:03:36.160><c> wake</c><00:03:36.440><c> up</c><00:03:37.040><c> with</c><00:03:37.160><c> this</c><00:03:37.239><c> documentation</c><00:03:37.920><c> as</c><00:03:38.080><c> a</c>
+
+00:03:38.150 --> 00:03:38.160 align:start position:0%
+be wake up with this documentation as a
+ 
+
+00:03:38.160 --> 00:03:39.590 align:start position:0%
+be wake up with this documentation as a
+prompt<00:03:38.600><c> to</c><00:03:38.720><c> trigger</c><00:03:38.959><c> the</c><00:03:39.040><c> agent</c><00:03:39.320><c> start</c><00:03:39.519><c> the</c>
+
+00:03:39.590 --> 00:03:39.600 align:start position:0%
+prompt to trigger the agent start the
+ 
+
+00:03:39.600 --> 00:03:41.070 align:start position:0%
+prompt to trigger the agent start the
+work.<00:03:40.080><c> And</c><00:03:40.200><c> we</c><00:03:40.239><c> actually</c><00:03:40.480><c> build</c><00:03:40.640><c> an</c><00:03:40.720><c> internal</c>
+
+00:03:41.070 --> 00:03:41.080 align:start position:0%
+work. And we actually build an internal
+ 
+
+00:03:41.080 --> 00:03:42.750 align:start position:0%
+work. And we actually build an internal
+tool<00:03:41.680><c> so</c><00:03:41.800><c> that</c><00:03:41.959><c> we</c><00:03:42.080><c> have</c><00:03:42.200><c> a</c><00:03:42.239><c> dashboard</c><00:03:42.680><c> to</c>
+
+00:03:42.750 --> 00:03:42.760 align:start position:0%
+tool so that we have a dashboard to
+ 
+
+00:03:42.760 --> 00:03:44.830 align:start position:0%
+tool so that we have a dashboard to
+track<00:03:43.400><c> what</c><00:03:43.600><c> are</c><00:03:43.680><c> the</c><00:03:43.840><c> PR</c><00:03:44.080><c> has</c><00:03:44.239><c> been</c><00:03:44.400><c> opened</c>
+
+00:03:44.830 --> 00:03:44.840 align:start position:0%
+track what are the PR has been opened
+ 
+
+00:03:44.840 --> 00:03:47.110 align:start position:0%
+track what are the PR has been opened
+and<00:03:45.000><c> merged,</c><00:03:45.680><c> and</c><00:03:45.800><c> how</c><00:03:45.920><c> is</c><00:03:46.040><c> the</c><00:03:46.120><c> react</c><00:03:46.480><c> doctor</c>
+
+00:03:47.110 --> 00:03:47.120 align:start position:0%
+and merged, and how is the react doctor
+ 
+
+00:03:47.120 --> 00:03:48.870 align:start position:0%
+and merged, and how is the react doctor
+health<00:03:47.320><c> score</c><00:03:47.560><c> improve</c><00:03:47.959><c> over</c><00:03:48.120><c> time.</c><00:03:48.640><c> And</c><00:03:48.720><c> this</c>
+
+00:03:48.870 --> 00:03:48.880 align:start position:0%
+health score improve over time. And this
+ 
+
+00:03:48.880 --> 00:03:50.630 align:start position:0%
+health score improve over time. And this
+loop<00:03:49.080><c> contract</c><00:03:49.480><c> documentation</c><00:03:50.120><c> is</c><00:03:50.239><c> not</c><00:03:50.440><c> just</c>
+
+00:03:50.630 --> 00:03:50.640 align:start position:0%
+loop contract documentation is not just
+ 
+
+00:03:50.640 --> 00:03:52.910 align:start position:0%
+loop contract documentation is not just
+applicable<00:03:51.160><c> to</c><00:03:51.400><c> engineering</c><00:03:52.000><c> tasks.</c><00:03:52.720><c> As</c><00:03:52.880><c> I</c>
+
+00:03:52.910 --> 00:03:52.920 align:start position:0%
+applicable to engineering tasks. As I
+ 
+
+00:03:52.920 --> 00:03:54.870 align:start position:0%
+applicable to engineering tasks. As I
+mentioned,<00:03:53.280><c> we</c><00:03:53.400><c> also</c><00:03:53.680><c> have</c><00:03:53.880><c> this</c><00:03:54.080><c> CRM</c><00:03:54.720><c> uh</c><00:03:54.800><c> uh</c>
+
+00:03:54.870 --> 00:03:54.880 align:start position:0%
+mentioned, we also have this CRM uh uh
+ 
+
+00:03:54.880 --> 00:03:56.870 align:start position:0%
+mentioned, we also have this CRM uh uh
+life<00:03:55.120><c> cycle</c><00:03:55.400><c> loop,</c><00:03:55.920><c> where</c><00:03:56.240><c> every</c><00:03:56.440><c> day</c><00:03:56.680><c> I</c><00:03:56.760><c> would</c>
+
+00:03:56.870 --> 00:03:56.880 align:start position:0%
+life cycle loop, where every day I would
+ 
+
+00:03:56.880 --> 00:03:58.790 align:start position:0%
+life cycle loop, where every day I would
+have<00:03:57.040><c> the</c><00:03:57.120><c> our</c><00:03:57.320><c> agent</c><00:03:57.800><c> to</c><00:03:57.920><c> monitor</c><00:03:58.560><c> all</c><00:03:58.680><c> the</c>
+
+00:03:58.790 --> 00:03:58.800 align:start position:0%
+have the our agent to monitor all the
+ 
+
+00:03:58.800 --> 00:04:00.670 align:start position:0%
+have the our agent to monitor all the
+daily<00:03:59.080><c> active</c><00:03:59.320><c> users,</c><00:03:59.840><c> group</c><00:04:00.160><c> them</c><00:04:00.400><c> into</c>
+
+00:04:00.670 --> 00:04:00.680 align:start position:0%
+daily active users, group them into
+ 
+
+00:04:00.680 --> 00:04:02.390 align:start position:0%
+daily active users, group them into
+different<00:04:00.920><c> segmentations,</c><00:04:01.680><c> like</c><00:04:01.880><c> ones</c><00:04:02.200><c> are</c>
+
+00:04:02.390 --> 00:04:02.400 align:start position:0%
+different segmentations, like ones are
+ 
+
+00:04:02.400 --> 00:04:03.910 align:start position:0%
+different segmentations, like ones are
+small<00:04:02.680><c> influencers</c><00:04:03.240><c> that</c><00:04:03.400><c> we</c><00:04:03.520><c> should</c><00:04:03.720><c> reach</c>
+
+00:04:03.910 --> 00:04:03.920 align:start position:0%
+small influencers that we should reach
+ 
+
+00:04:03.920 --> 00:04:05.630 align:start position:0%
+small influencers that we should reach
+out<00:04:04.040><c> for</c><00:04:04.280><c> affiliates</c><00:04:04.720><c> and</c><00:04:04.800><c> distribution,</c>
+
+00:04:05.630 --> 00:04:05.640 align:start position:0%
+out for affiliates and distribution,
+ 
+
+00:04:05.640 --> 00:04:07.270 align:start position:0%
+out for affiliates and distribution,
+users<00:04:05.880><c> who</c><00:04:05.960><c> are</c><00:04:06.080><c> clearly</c><00:04:06.360><c> frustrated</c><00:04:07.120><c> based</c>
+
+00:04:07.270 --> 00:04:07.280 align:start position:0%
+users who are clearly frustrated based
+ 
+
+00:04:07.280 --> 00:04:08.430 align:start position:0%
+users who are clearly frustrated based
+on<00:04:07.400><c> the</c><00:04:07.480><c> large</c><00:04:07.640><c> language</c><00:04:07.959><c> model</c><00:04:08.040><c> logs</c><00:04:08.320><c> we</c>
+
+00:04:08.430 --> 00:04:08.440 align:start position:0%
+on the large language model logs we
+ 
+
+00:04:08.440 --> 00:04:09.990 align:start position:0%
+on the large language model logs we
+have,<00:04:08.840><c> as</c><00:04:09.000><c> well</c><00:04:09.120><c> as</c><00:04:09.200><c> users</c><00:04:09.480><c> who</c><00:04:09.600><c> are</c><00:04:09.760><c> pretty</c>
+
+00:04:09.990 --> 00:04:10.000 align:start position:0%
+have, as well as users who are pretty
+ 
+
+00:04:10.000 --> 00:04:11.710 align:start position:0%
+have, as well as users who are pretty
+engaged<00:04:10.520><c> but</c><00:04:10.640><c> haven't</c><00:04:10.840><c> upgraded</c><00:04:11.240><c> yet.</c><00:04:11.600><c> And</c>
+
+00:04:11.710 --> 00:04:11.720 align:start position:0%
+engaged but haven't upgraded yet. And
+ 
+
+00:04:11.720 --> 00:04:13.190 align:start position:0%
+engaged but haven't upgraded yet. And
+for<00:04:11.920><c> each</c><00:04:12.080><c> segment,</c><00:04:12.440><c> depending</c><00:04:12.920><c> on</c><00:04:13.040><c> the</c>
+
+00:04:13.190 --> 00:04:13.200 align:start position:0%
+for each segment, depending on the
+ 
+
+00:04:13.200 --> 00:04:15.270 align:start position:0%
+for each segment, depending on the
+priorities<00:04:14.040><c> and</c><00:04:14.160><c> risk</c><00:04:14.400><c> level,</c><00:04:14.920><c> agent</c><00:04:15.160><c> can</c>
+
+00:04:15.270 --> 00:04:15.280 align:start position:0%
+priorities and risk level, agent can
+ 
+
+00:04:15.280 --> 00:04:17.270 align:start position:0%
+priorities and risk level, agent can
+just<00:04:15.440><c> either</c><00:04:15.760><c> auto</c><00:04:16.079><c> outreach</c><00:04:16.840><c> or</c><00:04:17.000><c> draft</c><00:04:17.239><c> a</c>
+
+00:04:17.270 --> 00:04:17.280 align:start position:0%
+just either auto outreach or draft a
+ 
+
+00:04:17.280 --> 00:04:19.150 align:start position:0%
+just either auto outreach or draft a
+message<00:04:17.840><c> to</c><00:04:17.920><c> waiting</c><00:04:18.160><c> for</c><00:04:18.280><c> me</c><00:04:18.400><c> for</c><00:04:18.519><c> approval.</c>
+
+00:04:19.150 --> 00:04:19.160 align:start position:0%
+message to waiting for me for approval.
+ 
+
+00:04:19.160 --> 00:04:20.789 align:start position:0%
+message to waiting for me for approval.
+And<00:04:19.280><c> this</c><00:04:19.480><c> CRM</c><00:04:19.799><c> daily</c><00:04:20.040><c> run</c><00:04:20.239><c> also</c><00:04:20.480><c> has</c><00:04:20.640><c> very</c>
+
+00:04:20.789 --> 00:04:20.799 align:start position:0%
+And this CRM daily run also has very
+ 
+
+00:04:20.799 --> 00:04:22.270 align:start position:0%
+And this CRM daily run also has very
+similar<00:04:21.079><c> structure.</c><00:04:21.880><c> So,</c><00:04:21.959><c> we</c><00:04:22.040><c> have</c><00:04:22.160><c> this</c>
+
+00:04:22.270 --> 00:04:22.280 align:start position:0%
+similar structure. So, we have this
+ 
+
+00:04:22.280 --> 00:04:23.950 align:start position:0%
+similar structure. So, we have this
+documentation<00:04:23.000><c> that</c><00:04:23.280><c> is</c><00:04:23.440><c> talking</c><00:04:23.680><c> about</c><00:04:23.880><c> the</c>
+
+00:04:23.950 --> 00:04:23.960 align:start position:0%
+documentation that is talking about the
+ 
+
+00:04:23.960 --> 00:04:26.670 align:start position:0%
+documentation that is talking about the
+goal<00:04:24.200><c> and</c><00:04:24.400><c> SOP</c><00:04:25.280><c> for</c><00:04:25.440><c> this</c><00:04:25.600><c> loop.</c><00:04:26.120><c> Then</c><00:04:26.360><c> we</c><00:04:26.480><c> have</c>
+
+00:04:26.670 --> 00:04:26.680 align:start position:0%
+goal and SOP for this loop. Then we have
+ 
+
+00:04:26.680 --> 00:04:28.510 align:start position:0%
+goal and SOP for this loop. Then we have
+a<00:04:26.760><c> list</c><00:04:27.000><c> of</c><00:04:27.120><c> boundaries.</c><00:04:27.880><c> What</c><00:04:28.040><c> are</c><00:04:28.120><c> personal</c>
+
+00:04:28.510 --> 00:04:28.520 align:start position:0%
+a list of boundaries. What are personal
+ 
+
+00:04:28.520 --> 00:04:30.070 align:start position:0%
+a list of boundaries. What are personal
+pitfalls<00:04:28.960><c> agent</c><00:04:29.240><c> should</c><00:04:29.360><c> be</c><00:04:29.480><c> aware</c><00:04:29.800><c> of</c><00:04:29.960><c> when</c>
+
+00:04:30.070 --> 00:04:30.080 align:start position:0%
+pitfalls agent should be aware of when
+ 
+
+00:04:30.080 --> 00:04:31.670 align:start position:0%
+pitfalls agent should be aware of when
+they<00:04:30.200><c> were</c><00:04:30.280><c> doing</c><00:04:30.480><c> the</c><00:04:30.600><c> research,</c><00:04:31.440><c> and</c><00:04:31.560><c> what</c>
+
+00:04:31.670 --> 00:04:31.680 align:start position:0%
+they were doing the research, and what
+ 
+
+00:04:31.680 --> 00:04:33.590 align:start position:0%
+they were doing the research, and what
+kind<00:04:31.800><c> of</c><00:04:31.840><c> message</c><00:04:32.280><c> agent</c><00:04:32.520><c> can</c><00:04:32.680><c> just</c><00:04:33.160><c> send</c><00:04:33.440><c> by</c>
+
+00:04:33.590 --> 00:04:33.600 align:start position:0%
+kind of message agent can just send by
+ 
+
+00:04:33.600 --> 00:04:35.630 align:start position:0%
+kind of message agent can just send by
+themselves<00:04:34.120><c> versus</c><00:04:34.560><c> where</c><00:04:34.680><c> need</c><00:04:34.880><c> approval.</c>
+
+00:04:35.630 --> 00:04:35.640 align:start position:0%
+themselves versus where need approval.
+ 
+
+00:04:35.640 --> 00:04:37.150 align:start position:0%
+themselves versus where need approval.
+Then<00:04:35.800><c> it</c><00:04:35.880><c> has</c><00:04:36.000><c> state</c><00:04:36.280><c> section</c><00:04:36.680><c> that</c><00:04:36.840><c> listing</c>
+
+00:04:37.150 --> 00:04:37.160 align:start position:0%
+Then it has state section that listing
+ 
+
+00:04:37.160 --> 00:04:38.909 align:start position:0%
+Then it has state section that listing
+out<00:04:37.720><c> its</c><00:04:37.880><c> current</c><00:04:38.160><c> understanding</c><00:04:38.760><c> and</c>
+
+00:04:38.909 --> 00:04:38.919 align:start position:0%
+out its current understanding and
+ 
+
+00:04:38.919 --> 00:04:40.990 align:start position:0%
+out its current understanding and
+hypothesis,<00:04:39.760><c> as</c><00:04:39.919><c> well</c><00:04:40.080><c> as</c><00:04:40.200><c> the</c><00:04:40.280><c> timeline.</c>
+
+00:04:40.990 --> 00:04:41.000 align:start position:0%
+hypothesis, as well as the timeline.
+ 
+
+00:04:41.000 --> 00:04:42.190 align:start position:0%
+hypothesis, as well as the timeline.
+Since<00:04:41.240><c> So,</c><00:04:41.360><c> since</c><00:04:41.560><c> we</c><00:04:41.640><c> have</c><00:04:41.720><c> been</c><00:04:41.919><c> running</c>
+
+00:04:42.190 --> 00:04:42.200 align:start position:0%
+Since So, since we have been running
+ 
+
+00:04:42.200 --> 00:04:44.430 align:start position:0%
+Since So, since we have been running
+this<00:04:42.480><c> loop</c><00:04:42.760><c> for</c><00:04:43.360><c> like</c><00:04:43.520><c> almost</c><00:04:43.760><c> a</c><00:04:43.800><c> month,</c><00:04:44.320><c> this</c>
+
+00:04:44.430 --> 00:04:44.440 align:start position:0%
+this loop for like almost a month, this
+ 
+
+00:04:44.440 --> 00:04:46.070 align:start position:0%
+this loop for like almost a month, this
+documentation<00:04:45.000><c> just</c><00:04:45.160><c> keep</c><00:04:45.400><c> getting</c><00:04:45.640><c> updated</c>
+
+00:04:46.070 --> 00:04:46.080 align:start position:0%
+documentation just keep getting updated
+ 
+
+00:04:46.080 --> 00:04:47.710 align:start position:0%
+documentation just keep getting updated
+after<00:04:46.480><c> every</c><00:04:46.760><c> single</c><00:04:47.080><c> run.</c><00:04:47.600><c> And</c><00:04:47.680><c> the</c>
+
+00:04:47.710 --> 00:04:47.720 align:start position:0%
+after every single run. And the
+ 
+
+00:04:47.720 --> 00:04:49.390 align:start position:0%
+after every single run. And the
+structure<00:04:48.040><c> we</c><00:04:48.160><c> have</c><00:04:48.320><c> is</c><00:04:48.840><c> basically</c><00:04:49.080><c> have</c><00:04:49.200><c> loop</c>
+
+00:04:49.390 --> 00:04:49.400 align:start position:0%
+structure we have is basically have loop
+ 
+
+00:04:49.400 --> 00:04:51.190 align:start position:0%
+structure we have is basically have loop
+folder<00:04:50.040><c> and</c><00:04:50.200><c> under</c><00:04:50.440><c> each</c><00:04:50.640><c> loop,</c><00:04:51.000><c> we</c><00:04:51.080><c> can</c>
+
+00:04:51.190 --> 00:04:51.200 align:start position:0%
+folder and under each loop, we can
+ 
+
+00:04:51.200 --> 00:04:53.110 align:start position:0%
+folder and under each loop, we can
+contain<00:04:51.520><c> one</c><00:04:51.720><c> readme</c><00:04:52.080><c> file.</c><00:04:52.680><c> And</c><00:04:52.800><c> sometimes</c>
+
+00:04:53.110 --> 00:04:53.120 align:start position:0%
+contain one readme file. And sometimes
+ 
+
+00:04:53.120 --> 00:04:55.150 align:start position:0%
+contain one readme file. And sometimes
+there<00:04:53.240><c> might</c><00:04:53.400><c> be</c><00:04:53.640><c> other</c><00:04:54.040><c> artifacts,</c><00:04:54.919><c> which</c>
+
+00:04:55.150 --> 00:04:55.160 align:start position:0%
+there might be other artifacts, which
+ 
+
+00:04:55.160 --> 00:04:56.950 align:start position:0%
+there might be other artifacts, which
+can<00:04:55.360><c> also</c><00:04:55.600><c> be</c><00:04:55.720><c> saved</c><00:04:56.040><c> in</c><00:04:56.160><c> the</c><00:04:56.240><c> folder</c><00:04:56.800><c> and</c>
+
+00:04:56.950 --> 00:04:56.960 align:start position:0%
+can also be saved in the folder and
+ 
+
+00:04:56.960 --> 00:04:58.670 align:start position:0%
+can also be saved in the folder and
+referenced<00:04:57.520><c> in</c><00:04:57.680><c> that</c><00:04:58.040><c> readme</c><00:04:58.200><c> file.</c><00:04:58.560><c> So,</c>
+
+00:04:58.670 --> 00:04:58.680 align:start position:0%
+referenced in that readme file. So,
+ 
+
+00:04:58.680 --> 00:04:59.950 align:start position:0%
+referenced in that readme file. So,
+these<00:04:58.800><c> are</c><00:04:58.880><c> first</c><00:04:59.200><c> two</c><00:04:59.360><c> parts,</c><00:04:59.640><c> the</c><00:04:59.720><c> loop</c>
+
+00:04:59.950 --> 00:04:59.960 align:start position:0%
+these are first two parts, the loop
+ 
+
+00:04:59.960 --> 00:05:01.710 align:start position:0%
+these are first two parts, the loop
+contract<00:05:00.600><c> as</c><00:05:00.760><c> well</c><00:05:00.880><c> as</c><00:05:00.960><c> the</c><00:05:01.000><c> state</c><00:05:01.320><c> log.</c><00:05:01.640><c> The</c>
+
+00:05:01.710 --> 00:05:01.720 align:start position:0%
+contract as well as the state log. The
+ 
+
+00:05:01.720 --> 00:05:03.470 align:start position:0%
+contract as well as the state log. The
+next<00:05:01.960><c> part</c><00:05:02.200><c> is</c><00:05:02.280><c> a</c><00:05:02.320><c> trigger.</c><00:05:03.000><c> So,</c><00:05:03.120><c> every</c><00:05:03.280><c> loop</c>
+
+00:05:03.470 --> 00:05:03.480 align:start position:0%
+next part is a trigger. So, every loop
+ 
+
+00:05:03.480 --> 00:05:05.270 align:start position:0%
+next part is a trigger. So, every loop
+will<00:05:03.600><c> have</c><00:05:04.000><c> some</c><00:05:04.240><c> sort</c><00:05:04.400><c> of</c><00:05:04.440><c> a</c><00:05:04.480><c> trigger,</c><00:05:05.160><c> but</c>
+
+00:05:05.270 --> 00:05:05.280 align:start position:0%
+will have some sort of a trigger, but
+ 
+
+00:05:05.280 --> 00:05:06.630 align:start position:0%
+will have some sort of a trigger, but
+depending<00:05:05.600><c> on</c><00:05:05.680><c> type</c><00:05:05.880><c> of</c><00:05:05.960><c> loop,</c><00:05:06.160><c> you</c><00:05:06.280><c> might</c>
+
+00:05:06.630 --> 00:05:06.640 align:start position:0%
+depending on type of loop, you might
+ 
+
+00:05:06.640 --> 00:05:08.550 align:start position:0%
+depending on type of loop, you might
+define<00:05:07.120><c> trigger</c><00:05:07.440><c> differently.</c><00:05:08.080><c> And</c><00:05:08.320><c> part</c><00:05:08.480><c> of</c>
+
+00:05:08.550 --> 00:05:08.560 align:start position:0%
+define trigger differently. And part of
+ 
+
+00:05:08.560 --> 00:05:10.390 align:start position:0%
+define trigger differently. And part of
+reason<00:05:08.840><c> why</c><00:05:08.960><c> current</c><00:05:09.320><c> loop</c><00:05:09.720><c> were</c><00:05:09.919><c> feel</c><00:05:10.120><c> a</c><00:05:10.160><c> bit</c>
+
+00:05:10.390 --> 00:05:10.400 align:start position:0%
+reason why current loop were feel a bit
+ 
+
+00:05:10.400 --> 00:05:11.909 align:start position:0%
+reason why current loop were feel a bit
+confusing<00:05:11.000><c> is</c><00:05:11.200><c> because</c><00:05:11.520><c> of</c><00:05:11.640><c> different</c>
+
+00:05:11.909 --> 00:05:11.919 align:start position:0%
+confusing is because of different
+ 
+
+00:05:11.919 --> 00:05:13.870 align:start position:0%
+confusing is because of different
+trigger<00:05:12.200><c> types.</c><00:05:12.880><c> So,</c><00:05:13.000><c> we</c><00:05:13.080><c> all</c><00:05:13.160><c> know</c><00:05:13.320><c> Codex</c><00:05:13.800><c> and</c>
+
+00:05:13.870 --> 00:05:13.880 align:start position:0%
+trigger types. So, we all know Codex and
+ 
+
+00:05:13.880 --> 00:05:15.590 align:start position:0%
+trigger types. So, we all know Codex and
+Cloud<00:05:14.120><c> Code</c><00:05:14.480><c> has</c><00:05:14.560><c> this</c><00:05:14.680><c> go</c><00:05:14.840><c> command,</c><00:05:15.440><c> where</c>
+
+00:05:15.590 --> 00:05:15.600 align:start position:0%
+Cloud Code has this go command, where
+ 
+
+00:05:15.600 --> 00:05:17.430 align:start position:0%
+Cloud Code has this go command, where
+you<00:05:15.680><c> can</c><00:05:15.800><c> define</c><00:05:16.120><c> condition</c><00:05:16.760><c> and</c><00:05:16.919><c> give</c><00:05:17.080><c> it</c><00:05:17.160><c> go.</c>
+
+00:05:17.430 --> 00:05:17.440 align:start position:0%
+you can define condition and give it go.
+ 
+
+00:05:17.440 --> 00:05:19.310 align:start position:0%
+you can define condition and give it go.
+Then<00:05:17.560><c> you'll</c><00:05:17.680><c> keep</c><00:05:17.919><c> running</c><00:05:18.200><c> for</c><00:05:18.400><c> loops</c><00:05:18.720><c> until</c>
+
+00:05:19.310 --> 00:05:19.320 align:start position:0%
+Then you'll keep running for loops until
+ 
+
+00:05:19.320 --> 00:05:20.909 align:start position:0%
+Then you'll keep running for loops until
+task<00:05:19.560><c> has</c><00:05:19.680><c> completed.</c><00:05:20.520><c> And</c><00:05:20.640><c> this</c><00:05:20.800><c> is</c><00:05:20.880><c> the</c>
+
+00:05:20.909 --> 00:05:20.919 align:start position:0%
+task has completed. And this is the
+ 
+
+00:05:20.919 --> 00:05:22.630 align:start position:0%
+task has completed. And this is the
+first<00:05:21.160><c> type</c><00:05:21.320><c> of</c><00:05:21.440><c> trigger,</c><00:05:22.240><c> is</c><00:05:22.400><c> like</c><00:05:22.560><c> a</c>
+
+00:05:22.630 --> 00:05:22.640 align:start position:0%
+first type of trigger, is like a
+ 
+
+00:05:22.640 --> 00:05:24.670 align:start position:0%
+first type of trigger, is like a
+continuous<00:05:23.200><c> for</c><00:05:23.400><c> loop.</c><00:05:23.880><c> You</c><00:05:23.960><c> can</c><00:05:24.080><c> imagine</c>
+
+00:05:24.670 --> 00:05:24.680 align:start position:0%
+continuous for loop. You can imagine
+ 
+
+00:05:24.680 --> 00:05:26.310 align:start position:0%
+continuous for loop. You can imagine
+behind<00:05:24.919><c> things</c><00:05:25.160><c> is</c><00:05:25.240><c> just</c><00:05:25.440><c> a</c><00:05:25.480><c> while</c><00:05:25.720><c> loop.</c>
+
+00:05:26.310 --> 00:05:26.320 align:start position:0%
+behind things is just a while loop.
+ 
+
+00:05:26.320 --> 00:05:28.350 align:start position:0%
+behind things is just a while loop.
+While<00:05:26.520><c> the</c><00:05:26.600><c> goal</c><00:05:26.840><c> is</c><00:05:27.000><c> not</c><00:05:27.200><c> satisfied,</c><00:05:28.080><c> or</c><00:05:28.280><c> you</c>
+
+00:05:28.350 --> 00:05:28.360 align:start position:0%
+While the goal is not satisfied, or you
+ 
+
+00:05:28.360 --> 00:05:30.350 align:start position:0%
+While the goal is not satisfied, or you
+sometimes<00:05:28.680><c> can</c><00:05:28.800><c> define</c><00:05:29.240><c> max</c><00:05:29.880><c> back</c><00:05:30.040><c> and</c><00:05:30.160><c> forth</c>
+
+00:05:30.350 --> 00:05:30.360 align:start position:0%
+sometimes can define max back and forth
+ 
+
+00:05:30.360 --> 00:05:32.350 align:start position:0%
+sometimes can define max back and forth
+turns,<00:05:30.880><c> or</c><00:05:31.040><c> a</c><00:05:31.080><c> token</c><00:05:31.400><c> budget.</c><00:05:31.960><c> And</c><00:05:32.080><c> before</c>
+
+00:05:32.350 --> 00:05:32.360 align:start position:0%
+turns, or a token budget. And before
+ 
+
+00:05:32.360 --> 00:05:33.710 align:start position:0%
+turns, or a token budget. And before
+those<00:05:32.520><c> things</c><00:05:32.720><c> are</c><00:05:32.840><c> hit,</c><00:05:33.320><c> it</c><00:05:33.440><c> will</c><00:05:33.560><c> just</c>
+
+00:05:33.710 --> 00:05:33.720 align:start position:0%
+those things are hit, it will just
+ 
+
+00:05:33.720 --> 00:05:35.390 align:start position:0%
+those things are hit, it will just
+continuously<00:05:34.240><c> doing</c><00:05:34.480><c> the</c><00:05:34.560><c> same,</c><00:05:35.120><c> look</c><00:05:35.280><c> at</c>
+
+00:05:35.390 --> 00:05:35.400 align:start position:0%
+continuously doing the same, look at
+ 
+
+00:05:35.400 --> 00:05:37.430 align:start position:0%
+continuously doing the same, look at
+this<00:05:35.560><c> contract,</c><00:05:36.000><c> do</c><00:05:36.120><c> next</c><00:05:36.400><c> step,</c><00:05:36.960><c> until</c><00:05:37.320><c> the</c>
+
+00:05:37.430 --> 00:05:37.440 align:start position:0%
+this contract, do next step, until the
+ 
+
+00:05:37.440 --> 00:05:39.070 align:start position:0%
+this contract, do next step, until the
+goal<00:05:37.720><c> is</c><00:05:37.880><c> satisfied.</c><00:05:38.480><c> And</c><00:05:38.640><c> this</c><00:05:38.800><c> as</c><00:05:39.000><c> I</c>
+
+00:05:39.070 --> 00:05:39.080 align:start position:0%
+goal is satisfied. And this as I
+ 
+
+00:05:39.080 --> 00:05:40.510 align:start position:0%
+goal is satisfied. And this as I
+mentioned<00:05:39.360><c> before</c><00:05:39.680><c> is</c><00:05:39.760><c> basically</c><00:05:40.040><c> the</c><00:05:40.200><c> goal</c>
+
+00:05:40.510 --> 00:05:40.520 align:start position:0%
+mentioned before is basically the goal
+ 
+
+00:05:40.520 --> 00:05:42.350 align:start position:0%
+mentioned before is basically the goal
+command.<00:05:41.280><c> It</c><00:05:41.400><c> is</c><00:05:41.520><c> particularly</c><00:05:41.919><c> good</c><00:05:42.200><c> for</c>
+
+00:05:42.350 --> 00:05:42.360 align:start position:0%
+command. It is particularly good for
+ 
+
+00:05:42.360 --> 00:05:43.909 align:start position:0%
+command. It is particularly good for
+scenario<00:05:42.800><c> where</c><00:05:43.000><c> you</c><00:05:43.040><c> can</c><00:05:43.200><c> get</c><00:05:43.440><c> immediate</c>
+
+00:05:43.909 --> 00:05:43.919 align:start position:0%
+scenario where you can get immediate
+ 
+
+00:05:43.919 --> 00:05:46.190 align:start position:0%
+scenario where you can get immediate
+feedback<00:05:44.360><c> loops,</c><00:05:44.960><c> like</c><00:05:45.200><c> bug</c><00:05:45.400><c> fixing</c><00:05:45.919><c> or</c>
+
+00:05:46.190 --> 00:05:46.200 align:start position:0%
+feedback loops, like bug fixing or
+ 
+
+00:05:46.200 --> 00:05:48.310 align:start position:0%
+feedback loops, like bug fixing or
+implementing<00:05:46.800><c> a</c><00:05:46.840><c> piece</c><00:05:47.120><c> of</c><00:05:47.480><c> complex</c><00:05:48.000><c> software</c>
+
+00:05:48.310 --> 00:05:48.320 align:start position:0%
+implementing a piece of complex software
+ 
+
+00:05:48.320 --> 00:05:49.630 align:start position:0%
+implementing a piece of complex software
+that<00:05:48.440><c> the</c><00:05:48.520><c> specs</c><00:05:48.800><c> is</c><00:05:48.920><c> well</c><00:05:49.080><c> defined.</c><00:05:49.560><c> And</c>
+
+00:05:49.630 --> 00:05:49.640 align:start position:0%
+that the specs is well defined. And
+ 
+
+00:05:49.640 --> 00:05:50.830 align:start position:0%
+that the specs is well defined. And
+meanwhile,<00:05:49.920><c> second</c><00:05:50.200><c> type</c><00:05:50.360><c> of</c><00:05:50.400><c> trigger</c><00:05:50.720><c> is</c>
+
+00:05:50.830 --> 00:05:50.840 align:start position:0%
+meanwhile, second type of trigger is
+ 
+
+00:05:50.840 --> 00:05:52.270 align:start position:0%
+meanwhile, second type of trigger is
+also<00:05:50.960><c> type</c><00:05:51.160><c> of</c><00:05:51.200><c> cron</c><00:05:51.440><c> job.</c><00:05:51.880><c> This</c><00:05:52.040><c> is</c><00:05:52.120><c> like</c>
+
+00:05:52.270 --> 00:05:52.280 align:start position:0%
+also type of cron job. This is like
+ 
+
+00:05:52.280 --> 00:05:54.670 align:start position:0%
+also type of cron job. This is like
+Codex<00:05:52.640><c> automation</c><00:05:53.200><c> or</c><00:05:53.360><c> cloud</c><00:05:53.640><c> codes</c><00:05:54.240><c> loop</c><00:05:54.520><c> or</c>
+
+00:05:54.670 --> 00:05:54.680 align:start position:0%
+Codex automation or cloud codes loop or
+ 
+
+00:05:54.680 --> 00:05:56.550 align:start position:0%
+Codex automation or cloud codes loop or
+schedule<00:05:55.120><c> comment.</c><00:05:55.800><c> Fundamentally,</c><00:05:56.360><c> it</c><00:05:56.480><c> will</c>
+
+00:05:56.550 --> 00:05:56.560 align:start position:0%
+schedule comment. Fundamentally, it will
+ 
+
+00:05:56.560 --> 00:05:58.670 align:start position:0%
+schedule comment. Fundamentally, it will
+just<00:05:56.800><c> trigger</c><00:05:57.200><c> and</c><00:05:57.400><c> wake</c><00:05:57.600><c> up</c><00:05:57.720><c> the</c><00:05:57.880><c> agent</c><00:05:58.560><c> in</c>
+
+00:05:58.670 --> 00:05:58.680 align:start position:0%
+just trigger and wake up the agent in
+ 
+
+00:05:58.680 --> 00:05:59.910 align:start position:0%
+just trigger and wake up the agent in
+certain<00:05:58.960><c> interval.</c><00:05:59.560><c> And</c><00:05:59.720><c> the</c><00:05:59.760><c> only</c>
+
+00:05:59.910 --> 00:05:59.920 align:start position:0%
+certain interval. And the only
+ 
+
+00:05:59.920 --> 00:06:01.270 align:start position:0%
+certain interval. And the only
+difference<00:06:00.200><c> between</c><00:06:00.480><c> loop</c><00:06:00.680><c> and</c><00:06:00.760><c> schedule</c><00:06:01.160><c> is</c>
+
+00:06:01.270 --> 00:06:01.280 align:start position:0%
+difference between loop and schedule is
+ 
+
+00:06:01.280 --> 00:06:03.030 align:start position:0%
+difference between loop and schedule is
+that<00:06:01.520><c> one</c><00:06:01.800><c> is</c><00:06:02.000><c> running</c><00:06:02.280><c> in</c><00:06:02.320><c> the</c><00:06:02.400><c> cloud</c><00:06:02.680><c> versus</c>
+
+00:06:03.030 --> 00:06:03.040 align:start position:0%
+that one is running in the cloud versus
+ 
+
+00:06:03.040 --> 00:06:04.950 align:start position:0%
+that one is running in the cloud versus
+one<00:06:03.320><c> is</c><00:06:03.520><c> running</c><00:06:03.800><c> in</c><00:06:03.920><c> the</c><00:06:04.000><c> same</c><00:06:04.280><c> session.</c><00:06:04.840><c> And</c>
+
+00:06:04.950 --> 00:06:04.960 align:start position:0%
+one is running in the same session. And
+ 
+
+00:06:04.960 --> 00:06:06.390 align:start position:0%
+one is running in the same session. And
+these<00:06:05.120><c> two</c><00:06:05.240><c> type</c><00:06:05.400><c> of</c><00:06:05.440><c> trigger</c><00:06:05.720><c> already</c><00:06:06.000><c> handle</c>
+
+00:06:06.390 --> 00:06:06.400 align:start position:0%
+these two type of trigger already handle
+ 
+
+00:06:06.400 --> 00:06:08.230 align:start position:0%
+these two type of trigger already handle
+a<00:06:06.520><c> good</c><00:06:06.760><c> amount</c><00:06:07.040><c> of</c><00:06:07.200><c> scenarios.</c><00:06:07.880><c> But</c><00:06:07.960><c> often</c><00:06:08.160><c> I</c>
+
+00:06:08.230 --> 00:06:08.240 align:start position:0%
+a good amount of scenarios. But often I
+ 
+
+00:06:08.240 --> 00:06:10.190 align:start position:0%
+a good amount of scenarios. But often I
+found<00:06:08.480><c> also</c><00:06:08.720><c> useful</c><00:06:09.200><c> to</c><00:06:09.320><c> have</c><00:06:09.560><c> event-based</c>
+
+00:06:10.190 --> 00:06:10.200 align:start position:0%
+found also useful to have event-based
+ 
+
+00:06:10.200 --> 00:06:11.830 align:start position:0%
+found also useful to have event-based
+loop<00:06:10.400><c> as</c><00:06:10.560><c> well,</c><00:06:11.080><c> which</c><00:06:11.240><c> means</c><00:06:11.400><c> it's</c><00:06:11.560><c> kind</c><00:06:11.720><c> of</c>
+
+00:06:11.830 --> 00:06:11.840 align:start position:0%
+loop as well, which means it's kind of
+ 
+
+00:06:11.840 --> 00:06:13.750 align:start position:0%
+loop as well, which means it's kind of
+reactive<00:06:12.480><c> to</c><00:06:12.680><c> certain</c><00:06:13.000><c> events,</c><00:06:13.560><c> like</c>
+
+00:06:13.750 --> 00:06:13.760 align:start position:0%
+reactive to certain events, like
+ 
+
+00:06:13.760 --> 00:06:15.550 align:start position:0%
+reactive to certain events, like
+whenever<00:06:14.160><c> there's</c><00:06:14.320><c> a</c><00:06:14.360><c> new</c><00:06:14.640><c> email,</c><00:06:15.280><c> you</c><00:06:15.400><c> might</c>
+
+00:06:15.550 --> 00:06:15.560 align:start position:0%
+whenever there's a new email, you might
+ 
+
+00:06:15.560 --> 00:06:17.190 align:start position:0%
+whenever there's a new email, you might
+want<00:06:15.680><c> to</c><00:06:15.760><c> wake</c><00:06:15.920><c> up</c><00:06:16.040><c> agent</c><00:06:16.360><c> and</c><00:06:16.640><c> let</c><00:06:16.840><c> it</c><00:06:16.920><c> handle</c>
+
+00:06:17.190 --> 00:06:17.200 align:start position:0%
+want to wake up agent and let it handle
+ 
+
+00:06:17.200 --> 00:06:19.230 align:start position:0%
+want to wake up agent and let it handle
+the<00:06:17.320><c> email.</c><00:06:18.040><c> Or</c><00:06:18.160><c> whenever</c><00:06:18.560><c> your</c><00:06:18.720><c> server</c><00:06:19.080><c> get</c>
+
+00:06:19.230 --> 00:06:19.240 align:start position:0%
+the email. Or whenever your server get
+ 
+
+00:06:19.240 --> 00:06:20.790 align:start position:0%
+the email. Or whenever your server get
+incident,<00:06:19.960><c> then</c><00:06:20.080><c> you</c><00:06:20.160><c> want</c><00:06:20.320><c> to</c><00:06:20.400><c> wake</c><00:06:20.600><c> up</c><00:06:20.680><c> the</c>
+
+00:06:20.790 --> 00:06:20.800 align:start position:0%
+incident, then you want to wake up the
+ 
+
+00:06:20.800 --> 00:06:22.430 align:start position:0%
+incident, then you want to wake up the
+agent<00:06:21.120><c> and</c><00:06:21.320><c> get</c><00:06:21.520><c> it</c><00:06:21.640><c> to</c><00:06:21.760><c> fix</c><00:06:22.000><c> the</c><00:06:22.040><c> incident</c>
+
+00:06:22.430 --> 00:06:22.440 align:start position:0%
+agent and get it to fix the incident
+ 
+
+00:06:22.440 --> 00:06:23.750 align:start position:0%
+agent and get it to fix the incident
+immediately.<00:06:23.240><c> And</c><00:06:23.320><c> those</c><00:06:23.520><c> type</c><00:06:23.680><c> of</c>
+
+00:06:23.750 --> 00:06:23.760 align:start position:0%
+immediately. And those type of
+ 
+
+00:06:23.760 --> 00:06:26.430 align:start position:0%
+immediately. And those type of
+event-based<00:06:24.840><c> trigger</c><00:06:25.640><c> is</c><00:06:25.800><c> particularly</c><00:06:26.200><c> good</c>
+
+00:06:26.430 --> 00:06:26.440 align:start position:0%
+event-based trigger is particularly good
+ 
+
+00:06:26.440 --> 00:06:27.870 align:start position:0%
+event-based trigger is particularly good
+for<00:06:26.760><c> things</c><00:06:27.000><c> that</c><00:06:27.200><c> needs</c><00:06:27.440><c> immediate</c>
+
+00:06:27.870 --> 00:06:27.880 align:start position:0%
+for things that needs immediate
+ 
+
+00:06:27.880 --> 00:06:29.430 align:start position:0%
+for things that needs immediate
+handling.<00:06:28.400><c> However,</c><00:06:28.680><c> both</c><00:06:28.919><c> cloud</c><00:06:29.160><c> code</c><00:06:29.320><c> and</c>
+
+00:06:29.430 --> 00:06:29.440 align:start position:0%
+handling. However, both cloud code and
+ 
+
+00:06:29.440 --> 00:06:31.630 align:start position:0%
+handling. However, both cloud code and
+Codex<00:06:29.880><c> don't</c><00:06:30.400><c> natively</c><00:06:30.840><c> support</c><00:06:31.240><c> those</c><00:06:31.400><c> type</c>
+
+00:06:31.630 --> 00:06:31.640 align:start position:0%
+Codex don't natively support those type
+ 
+
+00:06:31.640 --> 00:06:33.390 align:start position:0%
+Codex don't natively support those type
+of<00:06:31.919><c> triggers.</c><00:06:32.680><c> So,</c><00:06:32.800><c> what</c><00:06:32.919><c> you</c><00:06:33.000><c> want</c><00:06:33.120><c> to</c><00:06:33.200><c> do</c><00:06:33.280><c> is</c>
+
+00:06:33.390 --> 00:06:33.400 align:start position:0%
+of triggers. So, what you want to do is
+ 
+
+00:06:33.400 --> 00:06:35.190 align:start position:0%
+of triggers. So, what you want to do is
+actually<00:06:33.640><c> set</c><00:06:33.760><c> up</c><00:06:33.840><c> a</c><00:06:33.880><c> local</c><00:06:34.200><c> daemon</c><00:06:34.520><c> process</c>
+
+00:06:35.190 --> 00:06:35.200 align:start position:0%
+actually set up a local daemon process
+ 
+
+00:06:35.200 --> 00:06:37.470 align:start position:0%
+actually set up a local daemon process
+that<00:06:35.320><c> expose</c><00:06:35.640><c> a</c><00:06:35.720><c> URL</c><00:06:36.440><c> for</c><00:06:36.560><c> any</c><00:06:36.760><c> webhook</c><00:06:37.320><c> to</c>
+
+00:06:37.470 --> 00:06:37.480 align:start position:0%
+that expose a URL for any webhook to
+ 
+
+00:06:37.480 --> 00:06:39.110 align:start position:0%
+that expose a URL for any webhook to
+send<00:06:37.760><c> notifications.</c><00:06:38.600><c> So,</c><00:06:38.720><c> for</c><00:06:38.800><c> example,</c><00:06:39.080><c> you</c>
+
+00:06:39.110 --> 00:06:39.120 align:start position:0%
+send notifications. So, for example, you
+ 
+
+00:06:39.120 --> 00:06:41.270 align:start position:0%
+send notifications. So, for example, you
+can<00:06:39.240><c> create</c><00:06:39.400><c> a</c><00:06:39.440><c> webhook</c><00:06:39.800><c> on</c><00:06:40.000><c> Render</c><00:06:40.800><c> and</c><00:06:41.200><c> uh</c>
+
+00:06:41.270 --> 00:06:41.280 align:start position:0%
+can create a webhook on Render and uh
+ 
+
+00:06:41.280 --> 00:06:43.310 align:start position:0%
+can create a webhook on Render and uh
+point<00:06:41.560><c> to</c><00:06:41.600><c> your</c><00:06:41.760><c> local</c><00:06:42.320><c> daemon</c><00:06:42.560><c> URL</c><00:06:43.200><c> to</c>
+
+00:06:43.310 --> 00:06:43.320 align:start position:0%
+point to your local daemon URL to
+ 
+
+00:06:43.320 --> 00:06:45.190 align:start position:0%
+point to your local daemon URL to
+receive<00:06:43.720><c> certain</c><00:06:44.120><c> failed</c><00:06:44.440><c> events.</c><00:06:45.080><c> And</c>
+
+00:06:45.190 --> 00:06:45.200 align:start position:0%
+receive certain failed events. And
+ 
+
+00:06:45.200 --> 00:06:46.909 align:start position:0%
+receive certain failed events. And
+fourth<00:06:45.480><c> and</c><00:06:45.680><c> probably</c><00:06:45.960><c> the</c><00:06:46.040><c> most</c><00:06:46.440><c> useful</c><00:06:46.760><c> type</c>
+
+00:06:46.909 --> 00:06:46.919 align:start position:0%
+fourth and probably the most useful type
+ 
+
+00:06:46.919 --> 00:06:49.030 align:start position:0%
+fourth and probably the most useful type
+of<00:06:47.000><c> trigger</c><00:06:47.360><c> I</c><00:06:47.480><c> found</c><00:06:48.040><c> is</c><00:06:48.280><c> what</c><00:06:48.440><c> I</c><00:06:48.520><c> call</c><00:06:48.919><c> uh</c>
+
+00:06:49.030 --> 00:06:49.040 align:start position:0%
+of trigger I found is what I call uh
+ 
+
+00:06:49.040 --> 00:06:51.110 align:start position:0%
+of trigger I found is what I call uh
+combo<00:06:49.600><c> or</c><00:06:49.760><c> workflow.</c><00:06:50.440><c> So,</c><00:06:50.560><c> we</c><00:06:50.640><c> can</c><00:06:50.800><c> have</c><00:06:51.000><c> a</c>
+
+00:06:51.110 --> 00:06:51.120 align:start position:0%
+combo or workflow. So, we can have a
+ 
+
+00:06:51.120 --> 00:06:53.070 align:start position:0%
+combo or workflow. So, we can have a
+ticker<00:06:51.560><c> that's</c><00:06:51.840><c> still</c><00:06:52.080><c> running</c><00:06:52.440><c> interval,</c>
+
+00:06:53.070 --> 00:06:53.080 align:start position:0%
+ticker that's still running interval,
+ 
+
+00:06:53.080 --> 00:06:54.550 align:start position:0%
+ticker that's still running interval,
+but<00:06:53.200><c> instead</c><00:06:53.440><c> of</c><00:06:53.600><c> trigger</c><00:06:54.040><c> the</c><00:06:54.200><c> agent</c>
+
+00:06:54.550 --> 00:06:54.560 align:start position:0%
+but instead of trigger the agent
+ 
+
+00:06:54.560 --> 00:06:56.430 align:start position:0%
+but instead of trigger the agent
+immediately,<00:06:55.560><c> ideally</c><00:06:55.880><c> we</c><00:06:56.000><c> just</c><00:06:56.240><c> run</c><00:06:56.400><c> a</c>
+
+00:06:56.430 --> 00:06:56.440 align:start position:0%
+immediately, ideally we just run a
+ 
+
+00:06:56.440 --> 00:06:58.270 align:start position:0%
+immediately, ideally we just run a
+script<00:06:57.240><c> to</c><00:06:57.320><c> fetch</c><00:06:57.560><c> from</c><00:06:57.720><c> data</c><00:06:57.960><c> source</c><00:06:58.160><c> to</c>
+
+00:06:58.270 --> 00:06:58.280 align:start position:0%
+script to fetch from data source to
+ 
+
+00:06:58.280 --> 00:07:00.150 align:start position:0%
+script to fetch from data source to
+check<00:06:58.640><c> programmatically</c><00:06:59.760><c> the</c><00:06:59.840><c> where</c><00:07:00.040><c> there</c>
+
+00:07:00.150 --> 00:07:00.160 align:start position:0%
+check programmatically the where there
+ 
+
+00:07:00.160 --> 00:07:01.870 align:start position:0%
+check programmatically the where there
+are<00:07:00.240><c> new</c><00:07:00.520><c> works</c><00:07:00.760><c> to</c><00:07:00.880><c> handle.</c><00:07:01.560><c> For</c><00:07:01.640><c> example,</c>
+
+00:07:01.870 --> 00:07:01.880 align:start position:0%
+are new works to handle. For example,
+ 
+
+00:07:01.880 --> 00:07:04.150 align:start position:0%
+are new works to handle. For example,
+for<00:07:02.040><c> our</c><00:07:02.160><c> support</c><00:07:02.640><c> inbox</c><00:07:03.000><c> triage</c><00:07:03.320><c> loop,</c><00:07:04.040><c> we</c>
+
+00:07:04.150 --> 00:07:04.160 align:start position:0%
+for our support inbox triage loop, we
+ 
+
+00:07:04.160 --> 00:07:05.990 align:start position:0%
+for our support inbox triage loop, we
+actually<00:07:04.400><c> define</c><00:07:04.760><c> a</c><00:07:04.800><c> JavaScript</c><00:07:05.320><c> here.</c><00:07:05.919><c> So,</c>
+
+00:07:05.990 --> 00:07:06.000 align:start position:0%
+actually define a JavaScript here. So,
+ 
+
+00:07:06.000 --> 00:07:07.510 align:start position:0%
+actually define a JavaScript here. So,
+you<00:07:06.040><c> can</c><00:07:06.200><c> fetch</c><00:07:06.480><c> from</c><00:07:06.720><c> Intercom</c><00:07:07.240><c> what</c><00:07:07.360><c> are</c><00:07:07.440><c> the</c>
+
+00:07:07.510 --> 00:07:07.520 align:start position:0%
+you can fetch from Intercom what are the
+ 
+
+00:07:07.520 --> 00:07:09.950 align:start position:0%
+you can fetch from Intercom what are the
+recent<00:07:07.760><c> updates</c><00:07:08.200><c> from</c><00:07:08.400><c> the</c><00:07:08.520><c> past</c><00:07:09.080><c> 30</c><00:07:09.360><c> minutes.</c>
+
+00:07:09.950 --> 00:07:09.960 align:start position:0%
+recent updates from the past 30 minutes.
+ 
+
+00:07:09.960 --> 00:07:12.110 align:start position:0%
+recent updates from the past 30 minutes.
+If<00:07:10.160><c> there</c><00:07:10.400><c> are</c><00:07:10.560><c> any</c><00:07:10.919><c> real</c><00:07:11.120><c> updates,</c><00:07:11.880><c> then</c>
+
+00:07:12.110 --> 00:07:12.120 align:start position:0%
+If there are any real updates, then
+ 
+
+00:07:12.120 --> 00:07:13.870 align:start position:0%
+If there are any real updates, then
+trigger<00:07:12.440><c> the</c><00:07:12.560><c> agent</c><00:07:12.880><c> to</c><00:07:13.000><c> handle.</c><00:07:13.480><c> If</c><00:07:13.640><c> not,</c>
+
+00:07:13.870 --> 00:07:13.880 align:start position:0%
+trigger the agent to handle. If not,
+ 
+
+00:07:13.880 --> 00:07:15.750 align:start position:0%
+trigger the agent to handle. If not,
+just<00:07:14.120><c> skip</c><00:07:14.360><c> this</c><00:07:14.840><c> this</c><00:07:15.000><c> the</c><00:07:15.120><c> run.</c><00:07:15.480><c> And</c><00:07:15.600><c> this</c>
+
+00:07:15.750 --> 00:07:15.760 align:start position:0%
+just skip this this the run. And this
+ 
+
+00:07:15.760 --> 00:07:17.470 align:start position:0%
+just skip this this the run. And this
+one<00:07:15.960><c> we</c><00:07:16.040><c> found</c><00:07:16.240><c> is</c><00:07:16.360><c> particularly</c><00:07:17.000><c> effective</c>
+
+00:07:17.470 --> 00:07:17.480 align:start position:0%
+one we found is particularly effective
+ 
+
+00:07:17.480 --> 00:07:19.430 align:start position:0%
+one we found is particularly effective
+and<00:07:17.640><c> useful</c><00:07:18.240><c> because</c><00:07:18.400><c> we</c><00:07:18.480><c> can</c><00:07:18.640><c> run</c><00:07:18.840><c> the</c><00:07:18.919><c> loop</c>
+
+00:07:19.430 --> 00:07:19.440 align:start position:0%
+and useful because we can run the loop
+ 
+
+00:07:19.440 --> 00:07:21.310 align:start position:0%
+and useful because we can run the loop
+in<00:07:19.800><c> much</c><00:07:20.000><c> more</c><00:07:20.240><c> cost</c><00:07:20.600><c> and</c><00:07:20.720><c> token</c><00:07:20.919><c> efficient</c>
+
+00:07:21.310 --> 00:07:21.320 align:start position:0%
+in much more cost and token efficient
+ 
+
+00:07:21.320 --> 00:07:23.270 align:start position:0%
+in much more cost and token efficient
+way<00:07:21.840><c> by</c><00:07:21.960><c> batching</c><00:07:22.400><c> a</c><00:07:22.480><c> good</c><00:07:22.680><c> amount</c><00:07:22.960><c> of</c><00:07:23.080><c> work</c>
+
+00:07:23.270 --> 00:07:23.280 align:start position:0%
+way by batching a good amount of work
+ 
+
+00:07:23.280 --> 00:07:24.990 align:start position:0%
+way by batching a good amount of work
+together<00:07:23.800><c> for</c><00:07:24.000><c> the</c><00:07:24.080><c> agent</c><00:07:24.280><c> to</c><00:07:24.360><c> handle</c><00:07:24.800><c> and</c>
+
+00:07:24.990 --> 00:07:25.000 align:start position:0%
+together for the agent to handle and
+ 
+
+00:07:25.000 --> 00:07:26.630 align:start position:0%
+together for the agent to handle and
+only<00:07:25.240><c> wake</c><00:07:25.440><c> up</c><00:07:25.600><c> agent</c><00:07:25.880><c> when</c><00:07:26.040><c> there's</c><00:07:26.320><c> real</c>
+
+00:07:26.630 --> 00:07:26.640 align:start position:0%
+only wake up agent when there's real
+ 
+
+00:07:26.640 --> 00:07:28.430 align:start position:0%
+only wake up agent when there's real
+work.<00:07:27.120><c> And</c><00:07:27.200><c> both</c><00:07:27.360><c> first</c><00:07:27.640><c> two</c><00:07:27.760><c> triggers</c>
+
+00:07:28.430 --> 00:07:28.440 align:start position:0%
+work. And both first two triggers
+ 
+
+00:07:28.440 --> 00:07:29.950 align:start position:0%
+work. And both first two triggers
+support<00:07:28.800><c> out</c><00:07:28.919><c> of</c><00:07:29.000><c> box</c><00:07:29.240><c> from</c><00:07:29.440><c> cloud</c><00:07:29.680><c> code</c><00:07:29.840><c> and</c>
+
+00:07:29.950 --> 00:07:29.960 align:start position:0%
+support out of box from cloud code and
+ 
+
+00:07:29.960 --> 00:07:31.470 align:start position:0%
+support out of box from cloud code and
+Codex,<00:07:30.680><c> but</c><00:07:30.800><c> the</c><00:07:30.919><c> other</c><00:07:31.120><c> two</c><00:07:31.240><c> type</c><00:07:31.400><c> of</c>
+
+00:07:31.470 --> 00:07:31.480 align:start position:0%
+Codex, but the other two type of
+ 
+
+00:07:31.480 --> 00:07:33.270 align:start position:0%
+Codex, but the other two type of
+triggers<00:07:31.919><c> you</c><00:07:32.040><c> will</c><00:07:32.200><c> need</c><00:07:32.400><c> to</c><00:07:32.680><c> set</c><00:07:32.880><c> up</c><00:07:33.080><c> your</c>
+
+00:07:33.270 --> 00:07:33.280 align:start position:0%
+triggers you will need to set up your
+ 
+
+00:07:33.280 --> 00:07:35.510 align:start position:0%
+triggers you will need to set up your
+own<00:07:33.760><c> local</c><00:07:34.040><c> script</c><00:07:34.320><c> and</c><00:07:34.440><c> daemon</c><00:07:34.720><c> service.</c><00:07:35.440><c> And</c>
+
+00:07:35.510 --> 00:07:35.520 align:start position:0%
+own local script and daemon service. And
+ 
+
+00:07:35.520 --> 00:07:36.950 align:start position:0%
+own local script and daemon service. And
+for<00:07:35.640><c> us,</c><00:07:35.760><c> we</c><00:07:35.880><c> have</c><00:07:36.000><c> this</c><00:07:36.120><c> internal</c><00:07:36.560><c> tool</c><00:07:36.800><c> that</c>
+
+00:07:36.950 --> 00:07:36.960 align:start position:0%
+for us, we have this internal tool that
+ 
+
+00:07:36.960 --> 00:07:39.030 align:start position:0%
+for us, we have this internal tool that
+we<00:07:37.080><c> built</c><00:07:37.480><c> to</c><00:07:37.600><c> run</c><00:07:37.800><c> these</c><00:07:37.960><c> type</c><00:07:38.120><c> of</c><00:07:38.200><c> triggers,</c>
+
+00:07:39.030 --> 00:07:39.040 align:start position:0%
+we built to run these type of triggers,
+ 
+
+00:07:39.040 --> 00:07:40.390 align:start position:0%
+we built to run these type of triggers,
+which<00:07:39.200><c> we</c><00:07:39.320><c> just</c><00:07:39.520><c> open</c><00:07:39.800><c> source</c><00:07:40.040><c> and</c><00:07:40.160><c> you</c><00:07:40.200><c> can</c>
+
+00:07:40.390 --> 00:07:40.400 align:start position:0%
+which we just open source and you can
+ 
+
+00:07:40.400 --> 00:07:42.190 align:start position:0%
+which we just open source and you can
+run<00:07:40.560><c> locally.</c><00:07:41.360><c> It</c><00:07:41.440><c> talks</c><00:07:41.640><c> directly</c><00:07:42.000><c> to</c><00:07:42.120><c> your</c>
+
+00:07:42.190 --> 00:07:42.200 align:start position:0%
+run locally. It talks directly to your
+ 
+
+00:07:42.200 --> 00:07:43.670 align:start position:0%
+run locally. It talks directly to your
+local<00:07:42.600><c> agent,</c><00:07:42.960><c> but</c><00:07:43.080><c> your</c><00:07:43.200><c> team</c><00:07:43.440><c> will</c><00:07:43.520><c> have</c>
+
+00:07:43.670 --> 00:07:43.680 align:start position:0%
+local agent, but your team will have
+ 
+
+00:07:43.680 --> 00:07:45.710 align:start position:0%
+local agent, but your team will have
+this<00:07:43.800><c> kind</c><00:07:44.000><c> of</c><00:07:44.040><c> centralized</c><00:07:44.560><c> place</c><00:07:44.840><c> to</c><00:07:44.960><c> manage</c>
+
+00:07:45.710 --> 00:07:45.720 align:start position:0%
+this kind of centralized place to manage
+ 
+
+00:07:45.720 --> 00:07:47.310 align:start position:0%
+this kind of centralized place to manage
+all<00:07:45.800><c> the</c><00:07:45.920><c> loops,</c><00:07:46.120><c> contracts,</c><00:07:46.720><c> state,</c><00:07:47.000><c> login,</c>
+
+00:07:47.310 --> 00:07:47.320 align:start position:0%
+all the loops, contracts, state, login,
+ 
+
+00:07:47.320 --> 00:07:48.590 align:start position:0%
+all the loops, contracts, state, login,
+triggers.<00:07:47.920><c> And</c><00:07:48.040><c> I'll</c><00:07:48.120><c> talk</c><00:07:48.280><c> about</c><00:07:48.480><c> this</c>
+
+00:07:48.590 --> 00:07:48.600 align:start position:0%
+triggers. And I'll talk about this
+ 
+
+00:07:48.600 --> 00:07:50.390 align:start position:0%
+triggers. And I'll talk about this
+project<00:07:48.880><c> a</c><00:07:48.920><c> bit</c><00:07:49.000><c> later.</c><00:07:49.560><c> But</c><00:07:49.680><c> this</c><00:07:49.800><c> third</c><00:07:50.040><c> part</c>
+
+00:07:50.390 --> 00:07:50.400 align:start position:0%
+project a bit later. But this third part
+ 
+
+00:07:50.400 --> 00:07:51.990 align:start position:0%
+project a bit later. But this third part
+of<00:07:50.480><c> the</c><00:07:50.600><c> trigger,</c><00:07:51.160><c> I</c><00:07:51.240><c> think</c><00:07:51.560><c> choosing</c><00:07:51.880><c> the</c>
+
+00:07:51.990 --> 00:07:52.000 align:start position:0%
+of the trigger, I think choosing the
+ 
+
+00:07:52.000 --> 00:07:53.710 align:start position:0%
+of the trigger, I think choosing the
+right<00:07:52.240><c> trigger</c><00:07:52.520><c> for</c><00:07:53.120><c> the</c><00:07:53.200><c> specific</c><00:07:53.480><c> type</c><00:07:53.640><c> of</c>
+
+00:07:53.710 --> 00:07:53.720 align:start position:0%
+right trigger for the specific type of
+ 
+
+00:07:53.720 --> 00:07:55.110 align:start position:0%
+right trigger for the specific type of
+loop<00:07:53.880><c> that</c><00:07:54.000><c> you're</c><00:07:54.200><c> running</c><00:07:54.760><c> will</c><00:07:54.920><c> really</c>
+
+00:07:55.110 --> 00:07:55.120 align:start position:0%
+loop that you're running will really
+ 
+
+00:07:55.120 --> 00:07:56.750 align:start position:0%
+loop that you're running will really
+drive<00:07:55.360><c> down</c><00:07:55.520><c> the</c><00:07:55.600><c> cost</c><00:07:55.880><c> a</c><00:07:55.960><c> lot.</c><00:07:56.320><c> Third</c><00:07:56.600><c> is</c><00:07:56.720><c> the</c>
+
+00:07:56.750 --> 00:07:56.760 align:start position:0%
+drive down the cost a lot. Third is the
+ 
+
+00:07:56.760 --> 00:07:58.630 align:start position:0%
+drive down the cost a lot. Third is the
+actual<00:07:57.040><c> agent</c><00:07:57.360><c> that's</c><00:07:57.800><c> is</c><00:07:57.920><c> going</c><00:07:58.160><c> to</c><00:07:58.240><c> be</c><00:07:58.360><c> wake</c>
+
+00:07:58.630 --> 00:07:58.640 align:start position:0%
+actual agent that's is going to be wake
+ 
+
+00:07:58.640 --> 00:08:00.550 align:start position:0%
+actual agent that's is going to be wake
+up<00:07:58.880><c> and</c><00:07:59.120><c> execute</c><00:07:59.480><c> the</c><00:07:59.560><c> tasks.</c><00:08:00.200><c> And</c><00:08:00.280><c> normally</c>
+
+00:08:00.550 --> 00:08:00.560 align:start position:0%
+up and execute the tasks. And normally
+ 
+
+00:08:00.560 --> 00:08:02.350 align:start position:0%
+up and execute the tasks. And normally
+agent<00:08:00.840><c> will</c><00:08:00.960><c> go</c><00:08:01.160><c> through</c><00:08:01.480><c> the</c><00:08:01.600><c> three</c><00:08:01.840><c> stages</c>
+
+00:08:02.350 --> 00:08:02.360 align:start position:0%
+agent will go through the three stages
+ 
+
+00:08:02.360 --> 00:08:04.670 align:start position:0%
+agent will go through the three stages
+of<00:08:02.840><c> First,</c><00:08:03.120><c> it</c><00:08:03.240><c> gathers</c><00:08:03.640><c> the</c><00:08:03.760><c> signals</c><00:08:04.400><c> and</c>
+
+00:08:04.670 --> 00:08:04.680 align:start position:0%
+of First, it gathers the signals and
+ 
+
+00:08:04.680 --> 00:08:06.750 align:start position:0%
+of First, it gathers the signals and
+find<00:08:05.000><c> and</c><00:08:05.120><c> prioritize</c><00:08:05.560><c> the</c><00:08:05.680><c> work.</c><00:08:06.280><c> Then</c><00:08:06.520><c> start</c>
+
+00:08:06.750 --> 00:08:06.760 align:start position:0%
+find and prioritize the work. Then start
+ 
+
+00:08:06.760 --> 00:08:08.390 align:start position:0%
+find and prioritize the work. Then start
+executing<00:08:07.280><c> the</c><00:08:07.360><c> task.</c><00:08:07.920><c> And</c><00:08:08.120><c> if</c><00:08:08.240><c> it's</c><00:08:08.360><c> a</c>
+
+00:08:08.390 --> 00:08:08.400 align:start position:0%
+executing the task. And if it's a
+ 
+
+00:08:08.400 --> 00:08:10.270 align:start position:0%
+executing the task. And if it's a
+complex,<00:08:08.960><c> high-stakes</c><00:08:09.400><c> task</c><00:08:09.680><c> like</c><00:08:10.040><c> engineer</c>
+
+00:08:10.270 --> 00:08:10.280 align:start position:0%
+complex, high-stakes task like engineer
+ 
+
+00:08:10.280 --> 00:08:11.750 align:start position:0%
+complex, high-stakes task like engineer
+tickets,<00:08:11.000><c> you</c><00:08:11.120><c> typically</c><00:08:11.440><c> will</c><00:08:11.560><c> have</c><00:08:11.720><c> a</c>
+
+00:08:11.750 --> 00:08:11.760 align:start position:0%
+tickets, you typically will have a
+ 
+
+00:08:11.760 --> 00:08:13.909 align:start position:0%
+tickets, you typically will have a
+verifier<00:08:12.440><c> at</c><00:08:12.560><c> the</c><00:08:12.640><c> quality</c><00:08:13.280><c> before</c><00:08:13.600><c> it</c><00:08:13.680><c> claim</c>
+
+00:08:13.909 --> 00:08:13.919 align:start position:0%
+verifier at the quality before it claim
+ 
+
+00:08:13.919 --> 00:08:15.590 align:start position:0%
+verifier at the quality before it claim
+finish.<00:08:14.520><c> For</c><00:08:14.680><c> simpler</c><00:08:15.040><c> tasks,</c><00:08:15.360><c> you</c><00:08:15.440><c> might</c>
+
+00:08:15.590 --> 00:08:15.600 align:start position:0%
+finish. For simpler tasks, you might
+ 
+
+00:08:15.600 --> 00:08:17.830 align:start position:0%
+finish. For simpler tasks, you might
+have<00:08:15.720><c> just</c><00:08:15.919><c> one</c><00:08:16.200><c> agent</c><00:08:16.600><c> doing</c><00:08:17.240><c> both</c><00:08:17.520><c> three</c><00:08:17.720><c> of</c>
+
+00:08:17.830 --> 00:08:17.840 align:start position:0%
+have just one agent doing both three of
+ 
+
+00:08:17.840 --> 00:08:19.870 align:start position:0%
+have just one agent doing both three of
+these<00:08:18.080><c> jobs.</c><00:08:18.760><c> But</c><00:08:18.919><c> for</c><00:08:19.080><c> more</c><00:08:19.240><c> complex</c><00:08:19.640><c> type</c><00:08:19.800><c> of</c>
+
+00:08:19.870 --> 00:08:19.880 align:start position:0%
+these jobs. But for more complex type of
+ 
+
+00:08:19.880 --> 00:08:21.630 align:start position:0%
+these jobs. But for more complex type of
+tasks,<00:08:20.440><c> you</c><00:08:20.520><c> typically</c><00:08:20.840><c> will</c><00:08:20.960><c> want</c><00:08:21.200><c> to</c><00:08:21.360><c> break</c>
+
+00:08:21.630 --> 00:08:21.640 align:start position:0%
+tasks, you typically will want to break
+ 
+
+00:08:21.640 --> 00:08:23.630 align:start position:0%
+tasks, you typically will want to break
+down<00:08:21.919><c> into</c><00:08:22.240><c> three</c><00:08:22.520><c> different</c><00:08:22.880><c> roles.</c><00:08:23.520><c> And</c>
+
+00:08:23.630 --> 00:08:23.640 align:start position:0%
+down into three different roles. And
+ 
+
+00:08:23.640 --> 00:08:24.909 align:start position:0%
+down into three different roles. And
+most<00:08:23.840><c> common</c><00:08:24.160><c> structure</c><00:08:24.600><c> is</c><00:08:24.760><c> this</c>
+
+00:08:24.909 --> 00:08:24.919 align:start position:0%
+most common structure is this
+ 
+
+00:08:24.919 --> 00:08:26.590 align:start position:0%
+most common structure is this
+orchestrator<00:08:25.440><c> agent</c><00:08:25.919><c> which</c><00:08:26.120><c> will</c><00:08:26.200><c> receive</c>
+
+00:08:26.590 --> 00:08:26.600 align:start position:0%
+orchestrator agent which will receive
+ 
+
+00:08:26.600 --> 00:08:28.270 align:start position:0%
+orchestrator agent which will receive
+the<00:08:26.720><c> prompt</c><00:08:27.280><c> doing</c><00:08:27.520><c> the</c><00:08:27.640><c> research</c><00:08:28.120><c> and</c>
+
+00:08:28.270 --> 00:08:28.280 align:start position:0%
+the prompt doing the research and
+ 
+
+00:08:28.280 --> 00:08:30.190 align:start position:0%
+the prompt doing the research and
+planning<00:08:28.760><c> of</c><00:08:28.880><c> the</c><00:08:29.000><c> task.</c><00:08:29.720><c> Then</c><00:08:29.880><c> sponsor</c>
+
+00:08:30.190 --> 00:08:30.200 align:start position:0%
+planning of the task. Then sponsor
+ 
+
+00:08:30.200 --> 00:08:32.270 align:start position:0%
+planning of the task. Then sponsor
+agents,<00:08:30.760><c> each</c><00:08:31.040><c> one</c><00:08:31.240><c> working</c><00:08:31.600><c> isolated</c><00:08:32.120><c> work</c>
+
+00:08:32.270 --> 00:08:32.280 align:start position:0%
+agents, each one working isolated work
+ 
+
+00:08:32.280 --> 00:08:34.510 align:start position:0%
+agents, each one working isolated work
+tree,<00:08:32.840><c> so</c><00:08:33.000><c> tasks</c><00:08:33.320><c> can</c><00:08:33.440><c> be</c><00:08:33.599><c> run</c><00:08:33.840><c> in</c><00:08:34.000><c> parallel.</c>
+
+00:08:34.510 --> 00:08:34.520 align:start position:0%
+tree, so tasks can be run in parallel.
+ 
+
+00:08:34.520 --> 00:08:36.790 align:start position:0%
+tree, so tasks can be run in parallel.
+And<00:08:34.640><c> each</c><00:08:34.919><c> executor</c><00:08:35.840><c> should</c><00:08:36.039><c> hand</c><00:08:36.240><c> off</c><00:08:36.400><c> task</c>
+
+00:08:36.790 --> 00:08:36.800 align:start position:0%
+And each executor should hand off task
+ 
+
+00:08:36.800 --> 00:08:39.270 align:start position:0%
+And each executor should hand off task
+to<00:08:36.960><c> a</c><00:08:37.039><c> verifier</c><00:08:38.120><c> who</c><00:08:38.240><c> can</c><00:08:38.400><c> test</c><00:08:38.640><c> the</c><00:08:38.719><c> result</c>
+
+00:08:39.270 --> 00:08:39.280 align:start position:0%
+to a verifier who can test the result
+ 
+
+00:08:39.280 --> 00:08:41.310 align:start position:0%
+to a verifier who can test the result
+and<00:08:39.440><c> also</c><00:08:39.800><c> attach</c><00:08:40.080><c> evidence</c><00:08:40.719><c> to</c><00:08:40.800><c> the</c><00:08:40.919><c> PR,</c><00:08:41.240><c> so</c>
+
+00:08:41.310 --> 00:08:41.320 align:start position:0%
+and also attach evidence to the PR, so
+ 
+
+00:08:41.320 --> 00:08:43.029 align:start position:0%
+and also attach evidence to the PR, so
+it<00:08:41.400><c> can</c><00:08:41.479><c> become</c><00:08:41.840><c> much</c><00:08:42.080><c> easier</c><00:08:42.440><c> for</c><00:08:42.560><c> human</c><00:08:42.919><c> to</c>
+
+00:08:43.029 --> 00:08:43.039 align:start position:0%
+it can become much easier for human to
+ 
+
+00:08:43.039 --> 00:08:45.190 align:start position:0%
+it can become much easier for human to
+review<00:08:43.680><c> the</c><00:08:43.760><c> tasks.</c><00:08:44.360><c> And</c><00:08:44.520><c> all</c><00:08:44.640><c> the</c><00:08:44.720><c> updates</c>
+
+00:08:45.190 --> 00:08:45.200 align:start position:0%
+review the tasks. And all the updates
+ 
+
+00:08:45.200 --> 00:08:47.350 align:start position:0%
+review the tasks. And all the updates
+will<00:08:45.320><c> be</c><00:08:45.440><c> sent</c><00:08:45.800><c> back</c><00:08:46.400><c> to</c><00:08:46.560><c> the</c><00:08:46.760><c> loop</c><00:08:46.960><c> contract</c>
+
+00:08:47.350 --> 00:08:47.360 align:start position:0%
+will be sent back to the loop contract
+ 
+
+00:08:47.360 --> 00:08:49.630 align:start position:0%
+will be sent back to the loop contract
+doc.<00:08:47.760><c> So</c><00:08:47.920><c> this</c><00:08:48.120><c> kind</c><00:08:48.280><c> of</c><00:08:48.360><c> the</c><00:08:48.440><c> core</c><00:08:48.800><c> piece</c><00:08:49.440><c> of</c>
+
+00:08:49.630 --> 00:08:49.640 align:start position:0%
+doc. So this kind of the core piece of
+ 
+
+00:08:49.640 --> 00:08:51.270 align:start position:0%
+doc. So this kind of the core piece of
+every<00:08:49.920><c> loop</c><00:08:50.120><c> that</c><00:08:50.280><c> we</c><00:08:50.360><c> run.</c><00:08:50.920><c> And</c><00:08:51.040><c> I</c><00:08:51.080><c> have</c>
+
+00:08:51.270 --> 00:08:51.280 align:start position:0%
+every loop that we run. And I have
+ 
+
+00:08:51.280 --> 00:08:52.710 align:start position:0%
+every loop that we run. And I have
+talked<00:08:51.440><c> about</c><00:08:51.800><c> verifier</c><00:08:52.280><c> quite</c><00:08:52.520><c> a</c><00:08:52.560><c> bit</c>
+
+00:08:52.710 --> 00:08:52.720 align:start position:0%
+talked about verifier quite a bit
+ 
+
+00:08:52.720 --> 00:08:54.550 align:start position:0%
+talked about verifier quite a bit
+before,<00:08:53.040><c> especially</c><00:08:53.400><c> for</c><00:08:53.560><c> engineer</c><00:08:53.920><c> task.</c>
+
+00:08:54.550 --> 00:08:54.560 align:start position:0%
+before, especially for engineer task.
+ 
+
+00:08:54.560 --> 00:08:56.350 align:start position:0%
+before, especially for engineer task.
+This<00:08:54.760><c> is</c><00:08:54.880><c> like</c><00:08:55.040><c> the</c><00:08:55.200><c> prerequisite</c><00:08:56.040><c> to</c><00:08:56.160><c> any</c>
+
+00:08:56.350 --> 00:08:56.360 align:start position:0%
+This is like the prerequisite to any
+ 
+
+00:08:56.360 --> 00:08:58.430 align:start position:0%
+This is like the prerequisite to any
+loop<00:08:56.600><c> that</c><00:08:56.800><c> delivering</c><00:08:57.280><c> high-stake</c><00:08:57.839><c> work</c>
+
+00:08:58.430 --> 00:08:58.440 align:start position:0%
+loop that delivering high-stake work
+ 
+
+00:08:58.440 --> 00:09:00.350 align:start position:0%
+loop that delivering high-stake work
+like<00:08:58.839><c> real</c><00:08:59.080><c> production</c><00:08:59.440><c> code</c><00:08:59.680><c> change</c><00:09:00.160><c> or</c>
+
+00:09:00.350 --> 00:09:00.360 align:start position:0%
+like real production code change or
+ 
+
+00:09:00.360 --> 00:09:02.390 align:start position:0%
+like real production code change or
+messaging<00:09:00.960><c> real</c><00:09:01.160><c> customers.</c><00:09:01.960><c> Basically,</c><00:09:02.280><c> you</c>
+
+00:09:02.390 --> 00:09:02.400 align:start position:0%
+messaging real customers. Basically, you
+ 
+
+00:09:02.400 --> 00:09:04.150 align:start position:0%
+messaging real customers. Basically, you
+want<00:09:02.600><c> to</c><00:09:02.640><c> making</c><00:09:02.960><c> sure</c><00:09:03.160><c> the</c><00:09:03.360><c> process</c><00:09:03.760><c> is</c><00:09:03.880><c> quite</c>
+
+00:09:04.150 --> 00:09:04.160 align:start position:0%
+want to making sure the process is quite
+ 
+
+00:09:04.160 --> 00:09:06.270 align:start position:0%
+want to making sure the process is quite
+easy<00:09:04.800><c> and</c><00:09:04.920><c> produce</c><00:09:05.320><c> evidence</c><00:09:05.720><c> that</c><00:09:05.839><c> human</c><00:09:06.120><c> can</c>
+
+00:09:06.270 --> 00:09:06.280 align:start position:0%
+easy and produce evidence that human can
+ 
+
+00:09:06.280 --> 00:09:07.910 align:start position:0%
+easy and produce evidence that human can
+easily<00:09:06.520><c> review.</c><00:09:07.160><c> Generally,</c><00:09:07.480><c> that</c><00:09:07.680><c> means</c>
+
+00:09:07.910 --> 00:09:07.920 align:start position:0%
+easily review. Generally, that means
+ 
+
+00:09:07.920 --> 00:09:09.910 align:start position:0%
+easily review. Generally, that means
+that<00:09:08.080><c> you</c><00:09:08.200><c> want</c><00:09:08.400><c> to</c><00:09:08.600><c> give</c><00:09:09.080><c> agent</c><00:09:09.720><c> an</c>
+
+00:09:09.910 --> 00:09:09.920 align:start position:0%
+that you want to give agent an
+ 
+
+00:09:09.920 --> 00:09:12.070 align:start position:0%
+that you want to give agent an
+environment<00:09:10.920><c> that</c><00:09:11.080><c> they</c><00:09:11.160><c> can</c><00:09:11.320><c> verify</c><00:09:11.800><c> their</c>
+
+00:09:12.070 --> 00:09:12.080 align:start position:0%
+environment that they can verify their
+ 
+
+00:09:12.080 --> 00:09:13.790 align:start position:0%
+environment that they can verify their
+work<00:09:12.600><c> token</c><00:09:12.839><c> efficiently.</c><00:09:13.440><c> If</c><00:09:13.560><c> you've</c><00:09:13.680><c> been</c>
+
+00:09:13.790 --> 00:09:13.800 align:start position:0%
+work token efficiently. If you've been
+ 
+
+00:09:13.800 --> 00:09:15.230 align:start position:0%
+work token efficiently. If you've been
+following<00:09:14.040><c> my</c><00:09:14.160><c> content,</c><00:09:14.640><c> I've</c><00:09:14.800><c> made</c><00:09:14.960><c> a</c><00:09:15.000><c> few</c>
+
+00:09:15.230 --> 00:09:15.240 align:start position:0%
+following my content, I've made a few
+ 
+
+00:09:15.240 --> 00:09:17.350 align:start position:0%
+following my content, I've made a few
+articles<00:09:15.720><c> around</c><00:09:16.000><c> that</c><00:09:16.160><c> already</c><00:09:16.960><c> regarding</c>
+
+00:09:17.350 --> 00:09:17.360 align:start position:0%
+articles around that already regarding
+ 
+
+00:09:17.360 --> 00:09:19.070 align:start position:0%
+articles around that already regarding
+how<00:09:17.480><c> do</c><00:09:17.600><c> you</c><00:09:17.720><c> use</c><00:09:18.000><c> things</c><00:09:18.240><c> like</c><00:09:18.480><c> Playwright</c>
+
+00:09:19.070 --> 00:09:19.080 align:start position:0%
+how do you use things like Playwright
+ 
+
+00:09:19.080 --> 00:09:21.670 align:start position:0%
+how do you use things like Playwright
+CRI<00:09:19.800><c> to</c><00:09:19.880><c> let</c><00:09:20.080><c> agent</c><00:09:20.360><c> test</c><00:09:20.839><c> and</c><00:09:20.960><c> record</c><00:09:21.280><c> video</c>
+
+00:09:21.670 --> 00:09:21.680 align:start position:0%
+CRI to let agent test and record video
+ 
+
+00:09:21.680 --> 00:09:23.750 align:start position:0%
+CRI to let agent test and record video
+or<00:09:21.839><c> image</c><00:09:22.200><c> evidence</c><00:09:22.720><c> about</c><00:09:23.000><c> the</c><00:09:23.080><c> work</c><00:09:23.600><c> and</c>
+
+00:09:23.750 --> 00:09:23.760 align:start position:0%
+or image evidence about the work and
+ 
+
+00:09:23.760 --> 00:09:26.350 align:start position:0%
+or image evidence about the work and
+utilizing<00:09:24.200><c> things</c><00:09:24.400><c> like</c><00:09:24.600><c> Crabbox</c><00:09:25.080><c> to</c><00:09:25.240><c> set</c><00:09:25.560><c> up</c>
+
+00:09:26.350 --> 00:09:26.360 align:start position:0%
+utilizing things like Crabbox to set up
+ 
+
+00:09:26.360 --> 00:09:28.510 align:start position:0%
+utilizing things like Crabbox to set up
+remote<00:09:26.839><c> sandbox</c><00:09:27.400><c> environment</c><00:09:28.160><c> to</c><00:09:28.280><c> do</c><00:09:28.440><c> the</c>
+
+00:09:28.510 --> 00:09:28.520 align:start position:0%
+remote sandbox environment to do the
+ 
+
+00:09:28.520 --> 00:09:30.390 align:start position:0%
+remote sandbox environment to do the
+test,<00:09:29.000><c> so</c><00:09:29.160><c> you</c><00:09:29.280><c> won't</c><00:09:29.480><c> be</c><00:09:29.560><c> restricted</c><00:09:30.080><c> about</c>
+
+00:09:30.390 --> 00:09:30.400 align:start position:0%
+test, so you won't be restricted about
+ 
+
+00:09:30.400 --> 00:09:32.470 align:start position:0%
+test, so you won't be restricted about
+how<00:09:30.520><c> many</c><00:09:31.120><c> dev</c><00:09:31.320><c> server</c><00:09:31.640><c> you</c><00:09:31.720><c> can</c><00:09:31.920><c> run</c><00:09:32.280><c> in</c>
+
+00:09:32.470 --> 00:09:32.480 align:start position:0%
+how many dev server you can run in
+ 
+
+00:09:32.480 --> 00:09:34.070 align:start position:0%
+how many dev server you can run in
+parallel<00:09:33.000><c> on</c><00:09:33.080><c> your</c><00:09:33.160><c> local</c><00:09:33.440><c> machine.</c><00:09:33.920><c> And</c><00:09:34.040><c> I</c>
+
+00:09:34.070 --> 00:09:34.080 align:start position:0%
+parallel on your local machine. And I
+ 
+
+00:09:34.080 --> 00:09:36.470 align:start position:0%
+parallel on your local machine. And I
+have<00:09:34.200><c> packaged</c><00:09:34.640><c> this</c><00:09:35.040><c> links</c><00:09:35.200><c> into</c><00:09:35.640><c> a</c><00:09:35.760><c> skew</c>
+
+00:09:36.470 --> 00:09:36.480 align:start position:0%
+have packaged this links into a skew
+ 
+
+00:09:36.480 --> 00:09:38.550 align:start position:0%
+have packaged this links into a skew
+called<00:09:36.720><c> verifier</c><00:09:37.280><c> setup,</c><00:09:38.080><c> so</c><00:09:38.160><c> you</c><00:09:38.280><c> can</c><00:09:38.400><c> just</c>
+
+00:09:38.550 --> 00:09:38.560 align:start position:0%
+called verifier setup, so you can just
+ 
+
+00:09:38.560 --> 00:09:40.310 align:start position:0%
+called verifier setup, so you can just
+give<00:09:38.760><c> to</c><00:09:38.880><c> cloud</c><00:09:39.120><c> code</c><00:09:39.280><c> or</c><00:09:39.400><c> codex</c><00:09:39.880><c> in</c><00:09:39.960><c> your</c>
+
+00:09:40.310 --> 00:09:40.320 align:start position:0%
+give to cloud code or codex in your
+ 
+
+00:09:40.320 --> 00:09:42.630 align:start position:0%
+give to cloud code or codex in your
+actual<00:09:40.640><c> code</c><00:09:40.840><c> base.</c><00:09:41.400><c> Then</c><00:09:41.600><c> set</c><00:09:41.840><c> up</c><00:09:41.960><c> the</c><00:09:42.080><c> proper</c>
+
+00:09:42.630 --> 00:09:42.640 align:start position:0%
+actual code base. Then set up the proper
+ 
+
+00:09:42.640 --> 00:09:44.910 align:start position:0%
+actual code base. Then set up the proper
+verification<00:09:43.320><c> systems.</c><00:09:44.160><c> And</c><00:09:44.280><c> I</c><00:09:44.400><c> put</c><00:09:44.600><c> the</c><00:09:44.680><c> link</c>
+
+00:09:44.910 --> 00:09:44.920 align:start position:0%
+verification systems. And I put the link
+ 
+
+00:09:44.920 --> 00:09:47.270 align:start position:0%
+verification systems. And I put the link
+in<00:09:45.080><c> the</c><00:09:45.160><c> description</c><00:09:45.520><c> below</c><00:09:45.800><c> for</c><00:09:46.520><c> this</c><00:09:47.000><c> GitHub</c>
+
+00:09:47.270 --> 00:09:47.280 align:start position:0%
+in the description below for this GitHub
+ 
+
+00:09:47.280 --> 00:09:48.670 align:start position:0%
+in the description below for this GitHub
+repo<00:09:47.600><c> with</c><00:09:47.800><c> all</c><00:09:47.920><c> the</c><00:09:48.000><c> skills</c><00:09:48.320><c> that</c><00:09:48.440><c> we</c><00:09:48.520><c> talk</c>
+
+00:09:48.670 --> 00:09:48.680 align:start position:0%
+repo with all the skills that we talk
+ 
+
+00:09:48.680 --> 00:09:50.510 align:start position:0%
+repo with all the skills that we talk
+about<00:09:48.920><c> here.</c><00:09:49.280><c> So</c><00:09:49.400><c> you</c><00:09:49.440><c> can</c><00:09:49.600><c> use</c><00:09:49.760><c> it</c><00:09:49.840><c> for</c><00:09:49.960><c> free.</c>
+
+00:09:50.510 --> 00:09:50.520 align:start position:0%
+about here. So you can use it for free.
+ 
+
+00:09:50.520 --> 00:09:52.390 align:start position:0%
+about here. So you can use it for free.
+So<00:09:50.640><c> this</c><00:09:50.760><c> is</c><00:09:50.800><c> overall</c><00:09:51.080><c> system</c><00:09:51.440><c> and</c><00:09:51.640><c> anatomy</c><00:09:52.160><c> of</c>
+
+00:09:52.390 --> 00:09:52.400 align:start position:0%
+So this is overall system and anatomy of
+ 
+
+00:09:52.400 --> 00:09:53.870 align:start position:0%
+So this is overall system and anatomy of
+what<00:09:52.560><c> does</c><00:09:52.720><c> a</c><00:09:52.800><c> good</c><00:09:53.080><c> loop</c><00:09:53.320><c> look</c><00:09:53.480><c> like</c><00:09:53.640><c> in</c><00:09:53.760><c> our</c>
+
+00:09:53.870 --> 00:09:53.880 align:start position:0%
+what does a good loop look like in our
+ 
+
+00:09:53.880 --> 00:09:55.150 align:start position:0%
+what does a good loop look like in our
+case.<00:09:54.160><c> And</c><00:09:54.240><c> meanwhile,</c><00:09:54.560><c> another</c><00:09:54.840><c> really</c>
+
+00:09:55.150 --> 00:09:55.160 align:start position:0%
+case. And meanwhile, another really
+ 
+
+00:09:55.160 --> 00:09:57.110 align:start position:0%
+case. And meanwhile, another really
+useful<00:09:55.440><c> layer</c><00:09:55.800><c> we</c><00:09:55.960><c> found</c><00:09:56.320><c> is</c><00:09:56.440><c> this</c><00:09:56.680><c> evolve</c>
+
+00:09:57.110 --> 00:09:57.120 align:start position:0%
+useful layer we found is this evolve
+ 
+
+00:09:57.120 --> 00:09:58.910 align:start position:0%
+useful layer we found is this evolve
+loop.<00:09:57.760><c> So</c><00:09:57.880><c> the</c><00:09:57.960><c> concept</c><00:09:58.280><c> here</c><00:09:58.440><c> is</c><00:09:58.520><c> that</c><00:09:58.720><c> most</c>
+
+00:09:58.910 --> 00:09:58.920 align:start position:0%
+loop. So the concept here is that most
+ 
+
+00:09:58.920 --> 00:10:00.510 align:start position:0%
+loop. So the concept here is that most
+of<00:09:59.000><c> loop</c><00:09:59.240><c> when</c><00:09:59.480><c> you</c><00:09:59.680><c> just</c><00:09:59.880><c> getting</c><00:10:00.040><c> started</c>
+
+00:10:00.510 --> 00:10:00.520 align:start position:0%
+of loop when you just getting started
+ 
+
+00:10:00.520 --> 00:10:02.030 align:start position:0%
+of loop when you just getting started
+might<00:10:00.720><c> not</c><00:10:00.840><c> be</c><00:10:00.960><c> perfect.</c><00:10:01.560><c> There</c><00:10:01.720><c> could</c><00:10:01.880><c> be</c><00:10:02.000><c> a</c>
+
+00:10:02.030 --> 00:10:02.040 align:start position:0%
+might not be perfect. There could be a
+ 
+
+00:10:02.040 --> 00:10:03.910 align:start position:0%
+might not be perfect. There could be a
+lot<00:10:02.280><c> of</c><00:10:02.400><c> room</c><00:10:02.600><c> for</c><00:10:02.800><c> improvements</c><00:10:03.440><c> like</c><00:10:03.720><c> how</c><00:10:03.800><c> do</c>
+
+00:10:03.910 --> 00:10:03.920 align:start position:0%
+lot of room for improvements like how do
+ 
+
+00:10:03.920 --> 00:10:05.390 align:start position:0%
+lot of room for improvements like how do
+you<00:10:04.000><c> design</c><00:10:04.360><c> the</c><00:10:04.560><c> trigger?</c><00:10:05.040><c> So</c><00:10:05.040><c> it's</c><00:10:05.200><c> more</c>
+
+00:10:05.390 --> 00:10:05.400 align:start position:0%
+you design the trigger? So it's more
+ 
+
+00:10:05.400 --> 00:10:07.350 align:start position:0%
+you design the trigger? So it's more
+cost<00:10:05.640><c> effective.</c><00:10:06.520><c> How</c><00:10:06.680><c> can</c><00:10:06.800><c> you</c><00:10:06.880><c> turn</c><00:10:07.080><c> some</c><00:10:07.240><c> of</c>
+
+00:10:07.350 --> 00:10:07.360 align:start position:0%
+cost effective. How can you turn some of
+ 
+
+00:10:07.360 --> 00:10:09.910 align:start position:0%
+cost effective. How can you turn some of
+repetitive<00:10:07.960><c> SOP</c><00:10:08.760><c> into</c><00:10:09.040><c> script</c><00:10:09.560><c> that</c><00:10:09.720><c> agent</c>
+
+00:10:09.910 --> 00:10:09.920 align:start position:0%
+repetitive SOP into script that agent
+ 
+
+00:10:09.920 --> 00:10:11.430 align:start position:0%
+repetitive SOP into script that agent
+can<00:10:10.080><c> run?</c><00:10:10.440><c> And</c><00:10:10.560><c> a</c><00:10:10.600><c> lot</c><00:10:10.720><c> of</c><00:10:10.800><c> those</c><00:10:11.000><c> improvement</c>
+
+00:10:11.430 --> 00:10:11.440 align:start position:0%
+can run? And a lot of those improvement
+ 
+
+00:10:11.440 --> 00:10:12.910 align:start position:0%
+can run? And a lot of those improvement
+can<00:10:11.680><c> actually</c><00:10:11.960><c> be</c><00:10:12.080><c> optimized</c><00:10:12.440><c> by</c><00:10:12.560><c> the</c><00:10:12.720><c> large</c>
+
+00:10:12.910 --> 00:10:12.920 align:start position:0%
+can actually be optimized by the large
+ 
+
+00:10:12.920 --> 00:10:14.870 align:start position:0%
+can actually be optimized by the large
+language<00:10:13.120><c> model</c><00:10:13.320><c> itself.</c><00:10:13.960><c> If</c><00:10:14.120><c> you</c><00:10:14.200><c> give</c><00:10:14.440><c> agent</c>
+
+00:10:14.870 --> 00:10:14.880 align:start position:0%
+language model itself. If you give agent
+ 
+
+00:10:14.880 --> 00:10:16.470 align:start position:0%
+language model itself. If you give agent
+all<00:10:15.000><c> the</c><00:10:15.200><c> existing</c><00:10:15.600><c> configuration</c><00:10:16.240><c> of</c><00:10:16.360><c> the</c>
+
+00:10:16.470 --> 00:10:16.480 align:start position:0%
+all the existing configuration of the
+ 
+
+00:10:16.480 --> 00:10:19.190 align:start position:0%
+all the existing configuration of the
+agent,<00:10:17.160><c> the</c><00:10:17.280><c> past</c><00:10:17.640><c> run</c><00:10:17.840><c> state</c><00:10:18.200><c> and</c><00:10:18.360><c> logs,</c><00:10:19.000><c> as</c>
+
+00:10:19.190 --> 00:10:19.200 align:start position:0%
+agent, the past run state and logs, as
+ 
+
+00:10:19.200 --> 00:10:21.030 align:start position:0%
+agent, the past run state and logs, as
+well<00:10:19.400><c> as</c><00:10:19.520><c> the</c><00:10:19.640><c> raw</c><00:10:19.920><c> conversation</c><00:10:20.520><c> history</c><00:10:20.920><c> so</c>
+
+00:10:21.030 --> 00:10:21.040 align:start position:0%
+well as the raw conversation history so
+ 
+
+00:10:21.040 --> 00:10:22.870 align:start position:0%
+well as the raw conversation history so
+that<00:10:21.200><c> it</c><00:10:21.280><c> can</c><00:10:21.440><c> inspect</c><00:10:21.880><c> further.</c><00:10:22.600><c> And</c><00:10:22.720><c> all</c><00:10:22.800><c> we</c>
+
+00:10:22.870 --> 00:10:22.880 align:start position:0%
+that it can inspect further. And all we
+ 
+
+00:10:22.880 --> 00:10:25.110 align:start position:0%
+that it can inspect further. And all we
+need<00:10:23.000><c> to</c><00:10:23.080><c> do</c><00:10:23.320><c> is</c><00:10:23.440><c> just</c><00:10:23.720><c> after</c><00:10:24.200><c> every</c><00:10:24.520><c> five</c><00:10:24.960><c> or</c>
+
+00:10:25.110 --> 00:10:25.120 align:start position:0%
+need to do is just after every five or
+ 
+
+00:10:25.120 --> 00:10:27.750 align:start position:0%
+need to do is just after every five or
+10<00:10:25.560><c> loop</c><00:10:25.800><c> runs,</c><00:10:26.440><c> we</c><00:10:26.600><c> trigger</c><00:10:27.080><c> a</c><00:10:27.160><c> dedicated</c>
+
+00:10:27.750 --> 00:10:27.760 align:start position:0%
+10 loop runs, we trigger a dedicated
+ 
+
+00:10:27.760 --> 00:10:29.550 align:start position:0%
+10 loop runs, we trigger a dedicated
+evolve<00:10:28.080><c> session</c><00:10:28.800><c> where</c><00:10:29.000><c> the</c><00:10:29.120><c> agent</c><00:10:29.360><c> will</c><00:10:29.440><c> be</c>
+
+00:10:29.550 --> 00:10:29.560 align:start position:0%
+evolve session where the agent will be
+ 
+
+00:10:29.560 --> 00:10:31.870 align:start position:0%
+evolve session where the agent will be
+given<00:10:30.080><c> the</c><00:10:30.200><c> existing</c><00:10:30.640><c> configuration,</c><00:10:31.520><c> past</c>
+
+00:10:31.870 --> 00:10:31.880 align:start position:0%
+given the existing configuration, past
+ 
+
+00:10:31.880 --> 00:10:33.830 align:start position:0%
+given the existing configuration, past
+log<00:10:32.200><c> histories,</c><00:10:33.120><c> then</c><00:10:33.280><c> prioritize</c><00:10:33.720><c> some</c>
+
+00:10:33.830 --> 00:10:33.840 align:start position:0%
+log histories, then prioritize some
+ 
+
+00:10:33.840 --> 00:10:36.190 align:start position:0%
+log histories, then prioritize some
+change.<00:10:34.320><c> And</c><00:10:34.440><c> change</c><00:10:34.720><c> can</c><00:10:35.120><c> be</c><00:10:35.600><c> the</c><00:10:35.840><c> the</c><00:10:36.000><c> loop</c>
+
+00:10:36.190 --> 00:10:36.200 align:start position:0%
+change. And change can be the the loop
+ 
+
+00:10:36.200 --> 00:10:38.310 align:start position:0%
+change. And change can be the the loop
+contract<00:10:36.520><c> itself</c><00:10:36.960><c> or</c><00:10:37.120><c> some</c><00:10:37.360><c> outdated</c><00:10:37.800><c> state,</c>
+
+00:10:38.310 --> 00:10:38.320 align:start position:0%
+contract itself or some outdated state,
+ 
+
+00:10:38.320 --> 00:10:39.829 align:start position:0%
+contract itself or some outdated state,
+as<00:10:38.440><c> well</c><00:10:38.560><c> as</c><00:10:38.640><c> the</c><00:10:38.720><c> trigger</c><00:10:39.120><c> script</c><00:10:39.640><c> that</c><00:10:39.760><c> you</c>
+
+00:10:39.829 --> 00:10:39.839 align:start position:0%
+as well as the trigger script that you
+ 
+
+00:10:39.839 --> 00:10:41.950 align:start position:0%
+as well as the trigger script that you
+can<00:10:40.000><c> create</c><00:10:40.680><c> for</c><00:10:40.839><c> repetitive</c><00:10:41.280><c> actions.</c><00:10:41.839><c> And</c>
+
+00:10:41.950 --> 00:10:41.960 align:start position:0%
+can create for repetitive actions. And
+ 
+
+00:10:41.960 --> 00:10:43.790 align:start position:0%
+can create for repetitive actions. And
+support<00:10:42.320><c> loop</c><00:10:42.520><c> here</c><00:10:42.760><c> is</c><00:10:42.920><c> actually</c><00:10:43.240><c> a</c><00:10:43.400><c> perfect</c>
+
+00:10:43.790 --> 00:10:43.800 align:start position:0%
+support loop here is actually a perfect
+ 
+
+00:10:43.800 --> 00:10:45.590 align:start position:0%
+support loop here is actually a perfect
+example.<00:10:44.720><c> It</c><00:10:44.839><c> was</c><00:10:45.040><c> actually</c><00:10:45.280><c> during</c><00:10:45.560><c> the</c>
+
+00:10:45.590 --> 00:10:45.600 align:start position:0%
+example. It was actually during the
+ 
+
+00:10:45.600 --> 00:10:47.470 align:start position:0%
+example. It was actually during the
+evolve<00:10:46.000><c> run,</c><00:10:46.360><c> it</c><00:10:46.600><c> starts</c><00:10:46.880><c> setting</c><00:10:47.160><c> up</c><00:10:47.320><c> this</c>
+
+00:10:47.470 --> 00:10:47.480 align:start position:0%
+evolve run, it starts setting up this
+ 
+
+00:10:47.480 --> 00:10:49.470 align:start position:0%
+evolve run, it starts setting up this
+programmatic<00:10:48.000><c> trigger</c><00:10:48.480><c> to</c><00:10:48.720><c> only</c><00:10:49.000><c> wake</c><00:10:49.280><c> up</c>
+
+00:10:49.470 --> 00:10:49.480 align:start position:0%
+programmatic trigger to only wake up
+ 
+
+00:10:49.480 --> 00:10:50.870 align:start position:0%
+programmatic trigger to only wake up
+agent<00:10:49.800><c> when</c><00:10:49.960><c> it's</c><00:10:50.080><c> necessary.</c><00:10:50.520><c> So</c><00:10:50.680><c> this</c><00:10:50.839><c> is</c>
+
+00:10:50.870 --> 00:10:50.880 align:start position:0%
+agent when it's necessary. So this is
+ 
+
+00:10:50.880 --> 00:10:53.070 align:start position:0%
+agent when it's necessary. So this is
+overall<00:10:51.160><c> system</c><00:10:51.600><c> and</c><00:10:51.839><c> anatomy</c><00:10:52.600><c> of</c><00:10:52.800><c> what</c><00:10:52.920><c> does</c>
+
+00:10:53.070 --> 00:10:53.080 align:start position:0%
+overall system and anatomy of what does
+ 
+
+00:10:53.080 --> 00:10:54.990 align:start position:0%
+overall system and anatomy of what does
+a<00:10:53.160><c> good</c><00:10:53.440><c> loop</c><00:10:53.760><c> look</c><00:10:53.960><c> like</c><00:10:54.120><c> for</c><00:10:54.280><c> us.</c><00:10:54.640><c> And</c><00:10:54.760><c> we</c><00:10:54.880><c> can</c>
+
+00:10:54.990 --> 00:10:55.000 align:start position:0%
+a good loop look like for us. And we can
+ 
+
+00:10:55.000 --> 00:10:57.310 align:start position:0%
+a good loop look like for us. And we can
+go<00:10:55.120><c> through</c><00:10:55.440><c> a</c><00:10:55.560><c> few</c><00:10:55.880><c> examples</c><00:10:56.440><c> together</c><00:10:57.200><c> to</c>
+
+00:10:57.310 --> 00:10:57.320 align:start position:0%
+go through a few examples together to
+ 
+
+00:10:57.320 --> 00:10:59.150 align:start position:0%
+go through a few examples together to
+set<00:10:57.440><c> this</c><00:10:57.600><c> up.</c><00:10:58.240><c> And</c><00:10:58.400><c> one</c><00:10:58.560><c> really</c><00:10:58.760><c> good</c><00:10:58.920><c> one</c><00:10:59.080><c> to</c>
+
+00:10:59.150 --> 00:10:59.160 align:start position:0%
+set this up. And one really good one to
+ 
+
+00:10:59.160 --> 00:11:00.790 align:start position:0%
+set this up. And one really good one to
+start<00:10:59.400><c> with</c><00:10:59.920><c> is</c><00:11:00.040><c> this</c><00:11:00.160><c> documentation</c>
+
+00:11:00.790 --> 00:11:00.800 align:start position:0%
+start with is this documentation
+ 
+
+00:11:00.800 --> 00:11:02.750 align:start position:0%
+start with is this documentation
+maintainer<00:11:01.360><c> loop.</c><00:11:01.960><c> So</c><00:11:02.040><c> I</c><00:11:02.120><c> know</c><00:11:02.240><c> most</c><00:11:02.480><c> of</c><00:11:02.600><c> you</c>
+
+00:11:02.750 --> 00:11:02.760 align:start position:0%
+maintainer loop. So I know most of you
+ 
+
+00:11:02.760 --> 00:11:05.070 align:start position:0%
+maintainer loop. So I know most of you
+will<00:11:02.880><c> have</c><00:11:03.160><c> either</c><00:11:03.560><c> documentations</c><00:11:04.640><c> or</c><00:11:04.800><c> some</c>
+
+00:11:05.070 --> 00:11:05.080 align:start position:0%
+will have either documentations or some
+ 
+
+00:11:05.080 --> 00:11:06.510 align:start position:0%
+will have either documentations or some
+sort<00:11:05.240><c> of</c><00:11:05.400><c> cloud</c><00:11:05.640><c> or</c><00:11:05.720><c> MB</c><00:11:06.040><c> and</c><00:11:06.160><c> code</c><00:11:06.360><c> base</c>
+
+00:11:06.510 --> 00:11:06.520 align:start position:0%
+sort of cloud or MB and code base
+ 
+
+00:11:06.520 --> 00:11:08.510 align:start position:0%
+sort of cloud or MB and code base
+documentation<00:11:07.120><c> file</c><00:11:07.600><c> to</c><00:11:07.760><c> help</c><00:11:08.000><c> agent</c><00:11:08.320><c> gain</c>
+
+00:11:08.510 --> 00:11:08.520 align:start position:0%
+documentation file to help agent gain
+ 
+
+00:11:08.520 --> 00:11:10.510 align:start position:0%
+documentation file to help agent gain
+the<00:11:08.640><c> full</c><00:11:08.800><c> context.</c><00:11:09.640><c> But</c><00:11:09.760><c> that</c><00:11:09.960><c> context</c><00:11:10.360><c> can</c>
+
+00:11:10.510 --> 00:11:10.520 align:start position:0%
+the full context. But that context can
+ 
+
+00:11:10.520 --> 00:11:12.910 align:start position:0%
+the full context. But that context can
+often<00:11:11.000><c> get</c><00:11:11.400><c> outdated.</c><00:11:12.120><c> We</c><00:11:12.240><c> can</c><00:11:12.360><c> solve</c><00:11:12.600><c> this</c><00:11:12.760><c> by</c>
+
+00:11:12.910 --> 00:11:12.920 align:start position:0%
+often get outdated. We can solve this by
+ 
+
+00:11:12.920 --> 00:11:15.750 align:start position:0%
+often get outdated. We can solve this by
+setting<00:11:13.320><c> up</c><00:11:13.560><c> a</c><00:11:13.640><c> simple</c><00:11:14.080><c> loop</c><00:11:14.720><c> where</c><00:11:14.920><c> every</c><00:11:15.160><c> day</c>
+
+00:11:15.750 --> 00:11:15.760 align:start position:0%
+setting up a simple loop where every day
+ 
+
+00:11:15.760 --> 00:11:17.390 align:start position:0%
+setting up a simple loop where every day
+it<00:11:15.839><c> can</c><00:11:15.960><c> wake</c><00:11:16.160><c> up</c><00:11:16.280><c> the</c><00:11:16.360><c> agent</c><00:11:16.720><c> to</c><00:11:16.880><c> check</c><00:11:17.280><c> what</c>
+
+00:11:17.390 --> 00:11:17.400 align:start position:0%
+it can wake up the agent to check what
+ 
+
+00:11:17.400 --> 00:11:19.470 align:start position:0%
+it can wake up the agent to check what
+has<00:11:17.560><c> been</c><00:11:17.680><c> shipped</c><00:11:17.920><c> past</c><00:11:18.320><c> 24</c><00:11:18.680><c> hours</c><00:11:19.160><c> and</c><00:11:19.360><c> what</c>
+
+00:11:19.470 --> 00:11:19.480 align:start position:0%
+has been shipped past 24 hours and what
+ 
+
+00:11:19.480 --> 00:11:21.190 align:start position:0%
+has been shipped past 24 hours and what
+are<00:11:19.560><c> diffs.</c><00:11:20.120><c> And</c><00:11:20.240><c> compare</c><00:11:20.560><c> those</c><00:11:20.760><c> change</c><00:11:21.040><c> with</c>
+
+00:11:21.190 --> 00:11:21.200 align:start position:0%
+are diffs. And compare those change with
+ 
+
+00:11:21.200 --> 00:11:23.030 align:start position:0%
+are diffs. And compare those change with
+the<00:11:21.320><c> read</c><00:11:21.560><c> me,</c><00:11:21.760><c> the</c><00:11:21.880><c> setup</c><00:11:22.240><c> guide,</c><00:11:22.880><c> the</c>
+
+00:11:23.030 --> 00:11:23.040 align:start position:0%
+the read me, the setup guide, the
+ 
+
+00:11:23.040 --> 00:11:25.030 align:start position:0%
+the read me, the setup guide, the
+examples<00:11:23.680><c> and</c><00:11:23.800><c> run</c><00:11:23.960><c> books.</c><00:11:24.600><c> And</c><00:11:24.760><c> for</c><00:11:24.920><c> each</c>
+
+00:11:25.030 --> 00:11:25.040 align:start position:0%
+examples and run books. And for each
+ 
+
+00:11:25.040 --> 00:11:27.150 align:start position:0%
+examples and run books. And for each
+abnormal<00:11:25.440><c> part,</c><00:11:25.960><c> it</c><00:11:26.080><c> can</c><00:11:26.200><c> actually</c><00:11:26.480><c> verify</c>
+
+00:11:27.150 --> 00:11:27.160 align:start position:0%
+abnormal part, it can actually verify
+ 
+
+00:11:27.160 --> 00:11:28.870 align:start position:0%
+abnormal part, it can actually verify
+which<00:11:27.360><c> one</c><00:11:27.480><c> is</c><00:11:27.600><c> actually</c><00:11:27.880><c> true.</c><00:11:28.640><c> And</c><00:11:28.760><c> if</c>
+
+00:11:28.870 --> 00:11:28.880 align:start position:0%
+which one is actually true. And if
+ 
+
+00:11:28.880 --> 00:11:30.790 align:start position:0%
+which one is actually true. And if
+there's<00:11:29.040><c> nothing</c><00:11:29.360><c> stored,</c><00:11:30.040><c> then</c><00:11:30.280><c> just</c><00:11:30.560><c> finish</c>
+
+00:11:30.790 --> 00:11:30.800 align:start position:0%
+there's nothing stored, then just finish
+ 
+
+00:11:30.800 --> 00:11:32.710 align:start position:0%
+there's nothing stored, then just finish
+the<00:11:30.880><c> session.</c><00:11:31.280><c> But</c><00:11:31.440><c> if</c><00:11:31.640><c> there</c><00:11:31.920><c> is,</c><00:11:32.480><c> then</c><00:11:32.640><c> you</c>
+
+00:11:32.710 --> 00:11:32.720 align:start position:0%
+the session. But if there is, then you
+ 
+
+00:11:32.720 --> 00:11:34.430 align:start position:0%
+the session. But if there is, then you
+can<00:11:32.880><c> just</c><00:11:33.040><c> make</c><00:11:33.200><c> some</c><00:11:33.360><c> small</c><00:11:33.640><c> quick</c><00:11:33.920><c> fix</c><00:11:34.280><c> to</c>
+
+00:11:34.430 --> 00:11:34.440 align:start position:0%
+can just make some small quick fix to
+ 
+
+00:11:34.440 --> 00:11:35.950 align:start position:0%
+can just make some small quick fix to
+making<00:11:34.720><c> sure</c><00:11:34.880><c> the</c><00:11:34.960><c> documentation</c><00:11:35.560><c> is</c><00:11:35.720><c> up</c><00:11:35.840><c> to</c>
+
+00:11:35.950 --> 00:11:35.960 align:start position:0%
+making sure the documentation is up to
+ 
+
+00:11:35.960 --> 00:11:38.350 align:start position:0%
+making sure the documentation is up to
+date<00:11:36.520><c> and</c><00:11:36.680><c> open</c><00:11:36.960><c> a</c><00:11:37.000><c> PR</c><00:11:37.280><c> for</c><00:11:37.400><c> that.</c><00:11:37.960><c> This</c><00:11:38.160><c> loop</c>
+
+00:11:38.350 --> 00:11:38.360 align:start position:0%
+date and open a PR for that. This loop
+ 
+
+00:11:38.360 --> 00:11:40.230 align:start position:0%
+date and open a PR for that. This loop
+is<00:11:38.520><c> very</c><00:11:38.760><c> small,</c><00:11:39.120><c> but</c><00:11:39.480><c> quite</c><00:11:39.720><c> a</c><00:11:39.760><c> useful</c><00:11:40.120><c> to</c>
+
+00:11:40.230 --> 00:11:40.240 align:start position:0%
+is very small, but quite a useful to
+ 
+
+00:11:40.240 --> 00:11:42.550 align:start position:0%
+is very small, but quite a useful to
+use.<00:11:40.840><c> And</c><00:11:40.960><c> the</c><00:11:41.040><c> way</c><00:11:41.240><c> we</c><00:11:41.400><c> will</c><00:11:41.480><c> set</c><00:11:41.760><c> up</c><00:11:41.960><c> is</c><00:11:42.320><c> loop</c>
+
+00:11:42.550 --> 00:11:42.560 align:start position:0%
+use. And the way we will set up is loop
+ 
+
+00:11:42.560 --> 00:11:44.270 align:start position:0%
+use. And the way we will set up is loop
+contract<00:11:42.920><c> look</c><00:11:43.080><c> like</c><00:11:43.240><c> this.</c><00:11:43.720><c> They</c><00:11:43.840><c> clearly</c>
+
+00:11:44.270 --> 00:11:44.280 align:start position:0%
+contract look like this. They clearly
+ 
+
+00:11:44.280 --> 00:11:46.670 align:start position:0%
+contract look like this. They clearly
+list<00:11:44.560><c> out</c><00:11:44.680><c> the</c><00:11:44.800><c> goal</c><00:11:45.640><c> and</c><00:11:45.760><c> the</c><00:11:45.840><c> boundary</c><00:11:46.240><c> about</c>
+
+00:11:46.670 --> 00:11:46.680 align:start position:0%
+list out the goal and the boundary about
+ 
+
+00:11:46.680 --> 00:11:48.710 align:start position:0%
+list out the goal and the boundary about
+what<00:11:46.880><c> it</c><00:11:47.000><c> can</c><00:11:47.200><c> ship</c><00:11:47.440><c> by</c><00:11:47.560><c> itself</c><00:11:48.320><c> and</c><00:11:48.520><c> what</c><00:11:48.640><c> are</c>
+
+00:11:48.710 --> 00:11:48.720 align:start position:0%
+what it can ship by itself and what are
+ 
+
+00:11:48.720 --> 00:11:50.430 align:start position:0%
+what it can ship by itself and what are
+the<00:11:48.760><c> things</c><00:11:49.000><c> it</c><00:11:49.120><c> is</c><00:11:49.240><c> allowed</c><00:11:49.560><c> to</c><00:11:49.640><c> do.</c><00:11:50.160><c> And</c><00:11:50.320><c> you</c>
+
+00:11:50.430 --> 00:11:50.440 align:start position:0%
+the things it is allowed to do. And you
+ 
+
+00:11:50.440 --> 00:11:52.390 align:start position:0%
+the things it is allowed to do. And you
+will<00:11:50.560><c> notice</c><00:11:50.880><c> this</c><00:11:51.080><c> one</c><00:11:51.320><c> rules</c><00:11:51.600><c> here</c><00:11:51.840><c> called</c>
+
+00:11:52.390 --> 00:11:52.400 align:start position:0%
+will notice this one rules here called
+ 
+
+00:11:52.400 --> 00:11:54.550 align:start position:0%
+will notice this one rules here called
+never<00:11:52.840><c> rewrite</c><00:11:53.320><c> accurate</c><00:11:53.720><c> doc</c><00:11:53.960><c> to</c><00:11:54.080><c> look</c><00:11:54.320><c> busy</c>
+
+00:11:54.550 --> 00:11:54.560 align:start position:0%
+never rewrite accurate doc to look busy
+ 
+
+00:11:54.560 --> 00:11:57.070 align:start position:0%
+never rewrite accurate doc to look busy
+cuz<00:11:55.120><c> one</c><00:11:55.360><c> default</c><00:11:55.720><c> behavior</c><00:11:56.200><c> we</c><00:11:56.360><c> saw</c><00:11:56.760><c> agent</c>
+
+00:11:57.070 --> 00:11:57.080 align:start position:0%
+cuz one default behavior we saw agent
+ 
+
+00:11:57.080 --> 00:11:59.470 align:start position:0%
+cuz one default behavior we saw agent
+has<00:11:57.400><c> is</c><00:11:57.560><c> that</c><00:11:58.080><c> it</c><00:11:58.200><c> will</c><00:11:58.440><c> tend</c><00:11:58.760><c> to</c><00:11:58.920><c> do</c><00:11:59.080><c> something</c>
+
+00:11:59.470 --> 00:11:59.480 align:start position:0%
+has is that it will tend to do something
+ 
+
+00:11:59.480 --> 00:12:01.470 align:start position:0%
+has is that it will tend to do something
+even<00:11:59.720><c> though</c><00:11:59.880><c> it's</c><00:12:00.000><c> not</c><00:12:00.160><c> necessary.</c><00:12:01.000><c> So</c><00:12:01.360><c> this</c>
+
+00:12:01.470 --> 00:12:01.480 align:start position:0%
+even though it's not necessary. So this
+ 
+
+00:12:01.480 --> 00:12:02.670 align:start position:0%
+even though it's not necessary. So this
+kind<00:12:01.640><c> of</c><00:12:01.760><c> the</c><00:12:01.840><c> rules</c><00:12:02.080><c> is</c><00:12:02.240><c> actually</c><00:12:02.480><c> quite</c>
+
+00:12:02.670 --> 00:12:02.680 align:start position:0%
+kind of the rules is actually quite
+ 
+
+00:12:02.680 --> 00:12:05.110 align:start position:0%
+kind of the rules is actually quite
+useful<00:12:03.080><c> to</c><00:12:03.640><c> making</c><00:12:03.880><c> sure</c><00:12:04.400><c> it</c><00:12:04.480><c> produce</c><00:12:04.840><c> useful</c>
+
+00:12:05.110 --> 00:12:05.120 align:start position:0%
+useful to making sure it produce useful
+ 
+
+00:12:05.120 --> 00:12:07.710 align:start position:0%
+useful to making sure it produce useful
+results.<00:12:05.720><c> And</c><00:12:05.840><c> then</c><00:12:06.000><c> in</c><00:12:06.120><c> SOP</c><00:12:07.040><c> and</c><00:12:07.240><c> state</c><00:12:07.520><c> and</c>
+
+00:12:07.710 --> 00:12:07.720 align:start position:0%
+results. And then in SOP and state and
+ 
+
+00:12:07.720 --> 00:12:09.310 align:start position:0%
+results. And then in SOP and state and
+logs.<00:12:08.360><c> So</c><00:12:08.440><c> you</c><00:12:08.480><c> can</c><00:12:08.600><c> simply</c><00:12:08.920><c> give</c><00:12:09.120><c> this</c>
+
+00:12:09.310 --> 00:12:09.320 align:start position:0%
+logs. So you can simply give this
+ 
+
+00:12:09.320 --> 00:12:10.950 align:start position:0%
+logs. So you can simply give this
+markdown<00:12:09.680><c> file</c><00:12:09.920><c> to</c><00:12:10.000><c> your</c><00:12:10.120><c> cloud</c><00:12:10.400><c> code</c><00:12:10.560><c> or</c><00:12:10.680><c> code</c>
+
+00:12:10.950 --> 00:12:10.960 align:start position:0%
+markdown file to your cloud code or code
+ 
+
+00:12:10.960 --> 00:12:12.910 align:start position:0%
+markdown file to your cloud code or code
+acts<00:12:11.200><c> and</c><00:12:11.360><c> ask</c><00:12:11.560><c> it</c><00:12:11.640><c> to</c><00:12:11.720><c> set</c><00:12:11.920><c> up</c><00:12:12.080><c> loop</c><00:12:12.680><c> based</c><00:12:12.840><c> on</c>
+
+00:12:12.910 --> 00:12:12.920 align:start position:0%
+acts and ask it to set up loop based on
+ 
+
+00:12:12.920 --> 00:12:14.230 align:start position:0%
+acts and ask it to set up loop based on
+this.<00:12:13.400><c> But</c><00:12:13.560><c> as</c><00:12:13.680><c> I</c><00:12:13.720><c> mentioned</c><00:12:13.960><c> before,</c><00:12:14.160><c> we</c>
+
+00:12:14.230 --> 00:12:14.240 align:start position:0%
+this. But as I mentioned before, we
+ 
+
+00:12:14.240 --> 00:12:16.070 align:start position:0%
+this. But as I mentioned before, we
+actually<00:12:14.520><c> build</c><00:12:14.720><c> this</c><00:12:14.840><c> internal</c><00:12:15.280><c> tool</c><00:12:15.480><c> that</c>
+
+00:12:16.070 --> 00:12:16.080 align:start position:0%
+actually build this internal tool that
+ 
+
+00:12:16.080 --> 00:12:18.030 align:start position:0%
+actually build this internal tool that
+we<00:12:16.200><c> have</c><00:12:16.280><c> been</c><00:12:16.440><c> using</c><00:12:16.800><c> to</c><00:12:17.000><c> coordinate</c><00:12:17.520><c> and</c><00:12:17.840><c> set</c>
+
+00:12:18.030 --> 00:12:18.040 align:start position:0%
+we have been using to coordinate and set
+ 
+
+00:12:18.040 --> 00:12:19.870 align:start position:0%
+we have been using to coordinate and set
+up<00:12:18.160><c> loops</c><00:12:18.400><c> for</c><00:12:18.520><c> us.</c><00:12:18.920><c> It</c><00:12:19.040><c> allow</c><00:12:19.320><c> you</c><00:12:19.440><c> to</c><00:12:19.560><c> define</c>
+
+00:12:19.870 --> 00:12:19.880 align:start position:0%
+up loops for us. It allow you to define
+ 
+
+00:12:19.880 --> 00:12:21.950 align:start position:0%
+up loops for us. It allow you to define
+those<00:12:20.040><c> kind</c><00:12:20.200><c> of</c><00:12:20.280><c> programmatic</c><00:12:20.800><c> triggers</c><00:12:21.240><c> that</c>
+
+00:12:21.950 --> 00:12:21.960 align:start position:0%
+those kind of programmatic triggers that
+ 
+
+00:12:21.960 --> 00:12:23.950 align:start position:0%
+those kind of programmatic triggers that
+we<00:12:22.080><c> shared</c><00:12:22.320><c> before.</c><00:12:23.080><c> Also</c><00:12:23.280><c> set</c><00:12:23.400><c> up</c><00:12:23.480><c> a</c><00:12:23.520><c> contract</c>
+
+00:12:23.950 --> 00:12:23.960 align:start position:0%
+we shared before. Also set up a contract
+ 
+
+00:12:23.960 --> 00:12:25.150 align:start position:0%
+we shared before. Also set up a contract
+based<00:12:24.160><c> on</c><00:12:24.240><c> the</c><00:12:24.280><c> best</c><00:12:24.600><c> practice</c><00:12:24.920><c> that</c><00:12:25.080><c> we</c>
+
+00:12:25.150 --> 00:12:25.160 align:start position:0%
+based on the best practice that we
+ 
+
+00:12:25.160 --> 00:12:27.870 align:start position:0%
+based on the best practice that we
+learned.<00:12:25.640><c> And</c><00:12:25.760><c> also</c><00:12:26.320><c> past</c><00:12:26.680><c> raw</c><00:12:26.960><c> wrong</c><00:12:27.280><c> logs</c>
+
+00:12:27.870 --> 00:12:27.880 align:start position:0%
+learned. And also past raw wrong logs
+ 
+
+00:12:27.880 --> 00:12:29.430 align:start position:0%
+learned. And also past raw wrong logs
+will<00:12:28.000><c> also</c><00:12:28.200><c> be</c><00:12:28.320><c> stored</c><00:12:28.840><c> so</c><00:12:28.960><c> the</c><00:12:29.040><c> agent</c><00:12:29.280><c> can</c>
+
+00:12:29.430 --> 00:12:29.440 align:start position:0%
+will also be stored so the agent can
+ 
+
+00:12:29.440 --> 00:12:30.990 align:start position:0%
+will also be stored so the agent can
+remember<00:12:29.800><c> right</c><00:12:30.080><c> itself.</c><00:12:30.480><c> And</c><00:12:30.600><c> it</c><00:12:30.640><c> has</c><00:12:30.760><c> this</c>
+
+00:12:30.990 --> 00:12:31.000 align:start position:0%
+remember right itself. And it has this
+ 
+
+00:12:31.000 --> 00:12:32.310 align:start position:0%
+remember right itself. And it has this
+evolve<00:12:31.280><c> loop</c><00:12:31.480><c> behavior</c><00:12:31.920><c> building</c>
+
+00:12:32.310 --> 00:12:32.320 align:start position:0%
+evolve loop behavior building
+ 
+
+00:12:32.320 --> 00:12:33.870 align:start position:0%
+evolve loop behavior building
+automatically.<00:12:33.040><c> So</c><00:12:33.120><c> you</c><00:12:33.200><c> can</c><00:12:33.320><c> see</c><00:12:33.600><c> after</c>
+
+00:12:33.870 --> 00:12:33.880 align:start position:0%
+automatically. So you can see after
+ 
+
+00:12:33.880 --> 00:12:35.310 align:start position:0%
+automatically. So you can see after
+every<00:12:34.080><c> few</c><00:12:34.280><c> sessions</c><00:12:34.680><c> there</c><00:12:34.800><c> will</c><00:12:34.880><c> be</c><00:12:35.000><c> a</c><00:12:35.040><c> blue</c>
+
+00:12:35.310 --> 00:12:35.320 align:start position:0%
+every few sessions there will be a blue
+ 
+
+00:12:35.320 --> 00:12:37.470 align:start position:0%
+every few sessions there will be a blue
+dot<00:12:35.560><c> popping</c><00:12:35.960><c> up.</c><00:12:36.280><c> And</c><00:12:36.400><c> this</c><00:12:36.560><c> blue</c><00:12:36.760><c> dot</c><00:12:37.000><c> is</c><00:12:37.320><c> a</c>
+
+00:12:37.470 --> 00:12:37.480 align:start position:0%
+dot popping up. And this blue dot is a
+ 
+
+00:12:37.480 --> 00:12:39.430 align:start position:0%
+dot popping up. And this blue dot is a
+dedicated<00:12:38.080><c> evolve</c><00:12:38.480><c> run.</c><00:12:38.880><c> They</c><00:12:39.000><c> will</c><00:12:39.120><c> look</c><00:12:39.280><c> at</c>
+
+00:12:39.430 --> 00:12:39.440 align:start position:0%
+dedicated evolve run. They will look at
+ 
+
+00:12:39.440 --> 00:12:40.950 align:start position:0%
+dedicated evolve run. They will look at
+past<00:12:39.839><c> run</c><00:12:40.120><c> and</c><00:12:40.360><c> then</c><00:12:40.520><c> figure</c><00:12:40.800><c> out</c>
+
+00:12:40.950 --> 00:12:40.960 align:start position:0%
+past run and then figure out
+ 
+
+00:12:40.960 --> 00:12:42.430 align:start position:0%
+past run and then figure out
+improvements<00:12:41.480><c> that</c><00:12:41.680><c> can</c><00:12:41.800><c> be</c><00:12:41.920><c> done.</c><00:12:42.200><c> Like</c><00:12:42.320><c> in</c>
+
+00:12:42.430 --> 00:12:42.440 align:start position:0%
+improvements that can be done. Like in
+ 
+
+00:12:42.440 --> 00:12:44.070 align:start position:0%
+improvements that can be done. Like in
+this<00:12:42.680><c> specific</c><00:12:43.120><c> evolve,</c><00:12:43.640><c> it</c><00:12:43.720><c> sharpen</c><00:12:44.000><c> the</c>
+
+00:12:44.070 --> 00:12:44.080 align:start position:0%
+this specific evolve, it sharpen the
+ 
+
+00:12:44.080 --> 00:12:46.230 align:start position:0%
+this specific evolve, it sharpen the
+specs<00:12:44.520><c> and</c><00:12:44.680><c> SOP,</c><00:12:45.240><c> clean</c><00:12:45.480><c> up</c><00:12:45.600><c> some</c><00:12:45.800><c> outdated</c>
+
+00:12:46.230 --> 00:12:46.240 align:start position:0%
+specs and SOP, clean up some outdated
+ 
+
+00:12:46.240 --> 00:12:48.070 align:start position:0%
+specs and SOP, clean up some outdated
+state,<00:12:46.680><c> and</c><00:12:46.800><c> also</c><00:12:47.000><c> update</c><00:12:47.320><c> dashboard</c><00:12:47.839><c> for</c><00:12:47.960><c> us</c>
+
+00:12:48.070 --> 00:12:48.080 align:start position:0%
+state, and also update dashboard for us
+ 
+
+00:12:48.080 --> 00:12:49.829 align:start position:0%
+state, and also update dashboard for us
+to<00:12:48.200><c> easier</c><00:12:48.680><c> track</c><00:12:49.040><c> the</c><00:12:49.120><c> performance,</c><00:12:49.640><c> which</c>
+
+00:12:49.829 --> 00:12:49.839 align:start position:0%
+to easier track the performance, which
+ 
+
+00:12:49.839 --> 00:12:51.070 align:start position:0%
+to easier track the performance, which
+we<00:12:49.920><c> found</c><00:12:50.120><c> is</c><00:12:50.240><c> actually</c><00:12:50.480><c> pretty</c><00:12:50.640><c> useful.</c>
+
+00:12:51.070 --> 00:12:51.080 align:start position:0%
+we found is actually pretty useful.
+ 
+
+00:12:51.080 --> 00:12:52.430 align:start position:0%
+we found is actually pretty useful.
+Because<00:12:51.320><c> quite</c><00:12:51.600><c> often</c><00:12:52.000><c> you</c><00:12:52.080><c> don't</c><00:12:52.280><c> really</c>
+
+00:12:52.430 --> 00:12:52.440 align:start position:0%
+Because quite often you don't really
+ 
+
+00:12:52.440 --> 00:12:54.190 align:start position:0%
+Because quite often you don't really
+know<00:12:52.600><c> the</c><00:12:52.720><c> output</c><00:12:53.120><c> from</c><00:12:53.320><c> the</c><00:12:53.400><c> loop.</c><00:12:53.839><c> But</c><00:12:54.000><c> with</c>
+
+00:12:54.190 --> 00:12:54.200 align:start position:0%
+know the output from the loop. But with
+ 
+
+00:12:54.200 --> 00:12:55.790 align:start position:0%
+know the output from the loop. But with
+this<00:12:54.400><c> one</c><00:12:54.560><c> we</c><00:12:54.640><c> can</c><00:12:54.920><c> easily</c><00:12:55.200><c> track</c><00:12:55.600><c> what</c><00:12:55.720><c> are</c>
+
+00:12:55.790 --> 00:12:55.800 align:start position:0%
+this one we can easily track what are
+ 
+
+00:12:55.800 --> 00:12:58.190 align:start position:0%
+this one we can easily track what are
+the<00:12:55.880><c> open</c><00:12:56.400><c> things</c><00:12:56.720><c> that</c><00:12:56.880><c> needs</c><00:12:57.080><c> our</c><00:12:57.400><c> attention</c>
+
+00:12:58.190 --> 00:12:58.200 align:start position:0%
+the open things that needs our attention
+ 
+
+00:12:58.200 --> 00:13:00.070 align:start position:0%
+the open things that needs our attention
+and<00:12:58.480><c> how</c><00:12:58.680><c> the</c><00:12:59.120><c> performance</c><00:12:59.600><c> change</c><00:12:59.880><c> over</c>
+
+00:13:00.070 --> 00:13:00.080 align:start position:0%
+and how the performance change over
+ 
+
+00:13:00.080 --> 00:13:02.070 align:start position:0%
+and how the performance change over
+time.<00:13:00.680><c> And</c><00:13:00.800><c> if</c><00:13:00.960><c> needed,</c><00:13:01.440><c> can</c><00:13:01.600><c> just</c><00:13:01.839><c> click</c><00:13:02.040><c> a</c>
+
+00:13:02.070 --> 00:13:02.080 align:start position:0%
+time. And if needed, can just click a
+ 
+
+00:13:02.080 --> 00:13:04.070 align:start position:0%
+time. And if needed, can just click a
+button<00:13:02.680><c> which</c><00:13:02.839><c> will</c><00:13:03.000><c> copy</c><00:13:03.400><c> all</c><00:13:03.480><c> the</c><00:13:03.560><c> contacts</c>
+
+00:13:04.070 --> 00:13:04.080 align:start position:0%
+button which will copy all the contacts
+ 
+
+00:13:04.080 --> 00:13:05.829 align:start position:0%
+button which will copy all the contacts
+over<00:13:04.400><c> about</c><00:13:04.640><c> this</c><00:13:04.800><c> loop</c><00:13:05.360><c> to</c><00:13:05.480><c> my</c><00:13:05.600><c> local</c>
+
+00:13:05.829 --> 00:13:05.839 align:start position:0%
+over about this loop to my local
+ 
+
+00:13:05.839 --> 00:13:07.750 align:start position:0%
+over about this loop to my local
+computer<00:13:06.720><c> so</c><00:13:06.839><c> I</c><00:13:06.880><c> can</c><00:13:07.040><c> chat</c><00:13:07.280><c> with</c><00:13:07.440><c> agent</c><00:13:07.680><c> to</c>
+
+00:13:07.750 --> 00:13:07.760 align:start position:0%
+computer so I can chat with agent to
+ 
+
+00:13:07.760 --> 00:13:09.390 align:start position:0%
+computer so I can chat with agent to
+evolve<00:13:08.040><c> the</c><00:13:08.120><c> loop.</c><00:13:08.560><c> And</c><00:13:08.760><c> we</c><00:13:08.880><c> have</c><00:13:09.040><c> included</c><00:13:09.360><c> a</c>
+
+00:13:09.390 --> 00:13:09.400 align:start position:0%
+evolve the loop. And we have included a
+ 
+
+00:13:09.400 --> 00:13:11.390 align:start position:0%
+evolve the loop. And we have included a
+few<00:13:09.800><c> templates</c><00:13:10.200><c> here</c><00:13:10.400><c> already.</c><00:13:11.040><c> And</c><00:13:11.200><c> doc</c>
+
+00:13:11.390 --> 00:13:11.400 align:start position:0%
+few templates here already. And doc
+ 
+
+00:13:11.400 --> 00:13:13.270 align:start position:0%
+few templates here already. And doc
+maintainer<00:13:11.880><c> is</c><00:13:12.120><c> one</c><00:13:12.320><c> of</c><00:13:12.400><c> them.</c><00:13:12.839><c> So</c><00:13:12.960><c> I</c><00:13:13.000><c> can</c><00:13:13.120><c> just</c>
+
+00:13:13.270 --> 00:13:13.280 align:start position:0%
+maintainer is one of them. So I can just
+ 
+
+00:13:13.280 --> 00:13:15.790 align:start position:0%
+maintainer is one of them. So I can just
+copy<00:13:13.560><c> this</c><00:13:13.800><c> prompt</c><00:13:14.360><c> and</c><00:13:14.520><c> go</c><00:13:14.640><c> to</c><00:13:14.760><c> my</c><00:13:14.920><c> repo</c><00:13:15.680><c> and</c>
+
+00:13:15.790 --> 00:13:15.800 align:start position:0%
+copy this prompt and go to my repo and
+ 
+
+00:13:15.800 --> 00:13:17.390 align:start position:0%
+copy this prompt and go to my repo and
+paste<00:13:16.080><c> it</c><00:13:16.160><c> in.</c><00:13:16.600><c> It</c><00:13:16.680><c> will</c><00:13:16.800><c> automatically</c>
+
+00:13:17.390 --> 00:13:17.400 align:start position:0%
+paste it in. It will automatically
+ 
+
+00:13:17.400 --> 00:13:20.070 align:start position:0%
+paste it in. It will automatically
+include<00:13:18.000><c> a</c><00:13:18.280><c> list</c><00:13:18.600><c> of</c><00:13:18.720><c> instruction</c><00:13:19.280><c> about</c><00:13:19.920><c> how</c>
+
+00:13:20.070 --> 00:13:20.080 align:start position:0%
+include a list of instruction about how
+ 
+
+00:13:20.080 --> 00:13:22.030 align:start position:0%
+include a list of instruction about how
+this<00:13:20.320><c> loop</c><00:13:20.600><c> should</c><00:13:20.720><c> be</c><00:13:20.839><c> built</c><00:13:21.480><c> alongside</c><00:13:21.880><c> some</c>
+
+00:13:22.030 --> 00:13:22.040 align:start position:0%
+this loop should be built alongside some
+ 
+
+00:13:22.040 --> 00:13:24.390 align:start position:0%
+this loop should be built alongside some
+best<00:13:22.320><c> practice</c><00:13:22.720><c> that</c><00:13:23.200><c> we</c><00:13:23.360><c> encode</c><00:13:23.760><c> here.</c><00:13:24.240><c> Then</c>
+
+00:13:24.390 --> 00:13:24.400 align:start position:0%
+best practice that we encode here. Then
+ 
+
+00:13:24.400 --> 00:13:25.870 align:start position:0%
+best practice that we encode here. Then
+it<00:13:24.480><c> will</c><00:13:24.560><c> automatically</c><00:13:25.040><c> create</c><00:13:25.360><c> this</c><00:13:25.600><c> loop</c>
+
+00:13:25.870 --> 00:13:25.880 align:start position:0%
+it will automatically create this loop
+ 
+
+00:13:25.880 --> 00:13:28.110 align:start position:0%
+it will automatically create this loop
+knee<00:13:26.080><c> folder</c><00:13:26.880><c> in</c><00:13:27.000><c> your</c><00:13:27.120><c> code</c><00:13:27.320><c> base</c><00:13:27.680><c> as</c><00:13:27.880><c> well</c><00:13:28.000><c> as</c>
+
+00:13:28.110 --> 00:13:28.120 align:start position:0%
+knee folder in your code base as well as
+ 
+
+00:13:28.120 --> 00:13:30.470 align:start position:0%
+knee folder in your code base as well as
+this<00:13:28.280><c> doc</c><00:13:28.560><c> drift</c><00:13:29.280><c> sweep</c><00:13:29.600><c> loop.</c><00:13:30.160><c> So</c><00:13:30.280><c> this</c><00:13:30.400><c> is</c><00:13:30.440><c> a</c>
+
+00:13:30.470 --> 00:13:30.480 align:start position:0%
+this doc drift sweep loop. So this is a
+ 
+
+00:13:30.480 --> 00:13:32.390 align:start position:0%
+this doc drift sweep loop. So this is a
+loop<00:13:30.800><c> where</c><00:13:31.040><c> it</c><00:13:31.160><c> will</c><00:13:31.280><c> talk</c><00:13:31.440><c> about</c><00:13:31.680><c> scope</c><00:13:32.280><c> of</c>
+
+00:13:32.390 --> 00:13:32.400 align:start position:0%
+loop where it will talk about scope of
+ 
+
+00:13:32.400 --> 00:13:34.310 align:start position:0%
+loop where it will talk about scope of
+things<00:13:32.640><c> it</c><00:13:32.760><c> should</c><00:13:32.920><c> review</c><00:13:33.200><c> which</c><00:13:33.400><c> is</c><00:13:33.640><c> readme,</c>
+
+00:13:34.310 --> 00:13:34.320 align:start position:0%
+things it should review which is readme,
+ 
+
+00:13:34.320 --> 00:13:36.590 align:start position:0%
+things it should review which is readme,
+cloud<00:13:34.640><c> MD,</c><00:13:35.080><c> everything</c><00:13:35.480><c> in</c><00:13:35.560><c> the</c><00:13:35.680><c> docs</c><00:13:35.960><c> folder,</c>
+
+00:13:36.590 --> 00:13:36.600 align:start position:0%
+cloud MD, everything in the docs folder,
+ 
+
+00:13:36.600 --> 00:13:38.190 align:start position:0%
+cloud MD, everything in the docs folder,
+the<00:13:36.680><c> skill</c><00:13:36.960><c> file,</c><00:13:37.200><c> the</c><00:13:37.320><c> scripts,</c><00:13:37.840><c> and</c><00:13:37.960><c> then</c><00:13:38.080><c> it</c>
+
+00:13:38.190 --> 00:13:38.200 align:start position:0%
+the skill file, the scripts, and then it
+ 
+
+00:13:38.200 --> 00:13:40.030 align:start position:0%
+the skill file, the scripts, and then it
+will<00:13:38.280><c> talk</c><00:13:38.480><c> through</c><00:13:38.720><c> the</c><00:13:38.880><c> SOP</c><00:13:39.320><c> here</c><00:13:39.800><c> and</c><00:13:40.000><c> the</c>
+
+00:13:40.030 --> 00:13:40.040 align:start position:0%
+will talk through the SOP here and the
+ 
+
+00:13:40.040 --> 00:13:41.390 align:start position:0%
+will talk through the SOP here and the
+state<00:13:40.360><c> of</c><00:13:40.480><c> current</c><00:13:40.720><c> understanding</c><00:13:41.240><c> and</c>
+
+00:13:41.390 --> 00:13:41.400 align:start position:0%
+state of current understanding and
+ 
+
+00:13:41.400 --> 00:13:43.230 align:start position:0%
+state of current understanding and
+timeline<00:13:41.880><c> items.</c><00:13:42.480><c> And</c><00:13:42.600><c> then</c><00:13:42.800><c> we'll</c><00:13:42.920><c> have</c><00:13:43.040><c> this</c>
+
+00:13:43.230 --> 00:13:43.240 align:start position:0%
+timeline items. And then we'll have this
+ 
+
+00:13:43.240 --> 00:13:44.670 align:start position:0%
+timeline items. And then we'll have this
+loop<00:13:43.480><c> created</c><00:13:43.760><c> on</c><00:13:43.880><c> Loopery</c><00:13:44.480><c> which</c><00:13:44.600><c> will</c>
+
+00:13:44.670 --> 00:13:44.680 align:start position:0%
+loop created on Loopery which will
+ 
+
+00:13:44.680 --> 00:13:46.270 align:start position:0%
+loop created on Loopery which will
+automatically<00:13:45.040><c> trigger</c><00:13:45.280><c> the</c><00:13:45.360><c> agent</c><00:13:45.600><c> on</c><00:13:45.720><c> time</c>
+
+00:13:46.270 --> 00:13:46.280 align:start position:0%
+automatically trigger the agent on time
+ 
+
+00:13:46.280 --> 00:13:48.150 align:start position:0%
+automatically trigger the agent on time
+and<00:13:46.400><c> keep</c><00:13:46.640><c> log</c><00:13:46.920><c> of</c><00:13:47.080><c> things</c><00:13:47.360><c> ever</c><00:13:47.560><c> shipped,</c><00:13:48.040><c> all</c>
+
+00:13:48.150 --> 00:13:48.160 align:start position:0%
+and keep log of things ever shipped, all
+ 
+
+00:13:48.160 --> 00:13:49.870 align:start position:0%
+and keep log of things ever shipped, all
+the<00:13:48.280><c> artifacts</c><00:13:48.800><c> and</c><00:13:48.960><c> all</c><00:13:49.040><c> the</c><00:13:49.160><c> runs.</c><00:13:49.800><c> And</c>
+
+00:13:49.870 --> 00:13:49.880 align:start position:0%
+the artifacts and all the runs. And
+ 
+
+00:13:49.880 --> 00:13:51.150 align:start position:0%
+the artifacts and all the runs. And
+there<00:13:50.000><c> are</c><00:13:50.040><c> few</c><00:13:50.280><c> other</c><00:13:50.480><c> templates</c><00:13:50.840><c> that</c><00:13:51.040><c> we've</c>
+
+00:13:51.150 --> 00:13:51.160 align:start position:0%
+there are few other templates that we've
+ 
+
+00:13:51.160 --> 00:13:53.110 align:start position:0%
+there are few other templates that we've
+been<00:13:51.360><c> using</c><00:13:51.680><c> and</c><00:13:51.800><c> you</c><00:13:51.880><c> can</c><00:13:52.000><c> just</c><00:13:52.160><c> copy</c><00:13:52.520><c> paste</c>
+
+00:13:53.110 --> 00:13:53.120 align:start position:0%
+been using and you can just copy paste
+ 
+
+00:13:53.120 --> 00:13:55.590 align:start position:0%
+been using and you can just copy paste
+like<00:13:53.280><c> this</c><00:13:53.560><c> react</c><00:13:53.960><c> doctor</c><00:13:54.480><c> loop.</c><00:13:55.160><c> Other</c><00:13:55.400><c> loops</c>
+
+00:13:55.590 --> 00:13:55.600 align:start position:0%
+like this react doctor loop. Other loops
+ 
+
+00:13:55.600 --> 00:13:57.350 align:start position:0%
+like this react doctor loop. Other loops
+that<00:13:55.840><c> periodically</c><00:13:56.680><c> clean</c><00:13:56.920><c> up</c><00:13:57.040><c> the</c><00:13:57.120><c> tech</c>
+
+00:13:57.350 --> 00:13:57.360 align:start position:0%
+that periodically clean up the tech
+ 
+
+00:13:57.360 --> 00:13:58.630 align:start position:0%
+that periodically clean up the tech
+debt.<00:13:57.560><c> And</c><00:13:57.680><c> this</c><00:13:57.800><c> is</c><00:13:57.840><c> totally</c><00:13:58.160><c> open</c><00:13:58.400><c> source</c>
+
+00:13:58.630 --> 00:13:58.640 align:start position:0%
+debt. And this is totally open source
+ 
+
+00:13:58.640 --> 00:14:00.550 align:start position:0%
+debt. And this is totally open source
+and<00:13:58.760><c> free</c><00:13:58.920><c> to</c><00:13:59.040><c> use.</c><00:13:59.640><c> So</c><00:13:59.800><c> feel</c><00:13:59.960><c> free</c><00:14:00.120><c> to</c><00:14:00.240><c> just</c><00:14:00.440><c> go</c>
+
+00:14:00.550 --> 00:14:00.560 align:start position:0%
+and free to use. So feel free to just go
+ 
+
+00:14:00.560 --> 00:14:02.590 align:start position:0%
+and free to use. So feel free to just go
+to<00:14:00.680><c> GitHub</c><00:14:01.200><c> and</c><00:14:01.440><c> start</c><00:14:01.720><c> using</c><00:14:02.000><c> it.</c><00:14:02.240><c> I've</c><00:14:02.400><c> put</c><00:14:02.560><c> a</c>
+
+00:14:02.590 --> 00:14:02.600 align:start position:0%
+to GitHub and start using it. I've put a
+ 
+
+00:14:02.600 --> 00:14:04.150 align:start position:0%
+to GitHub and start using it. I've put a
+GitHub<00:14:02.920><c> link</c><00:14:03.320><c> in</c><00:14:03.480><c> the</c><00:14:03.520><c> description</c><00:14:03.840><c> below</c><00:14:04.080><c> so</c>
+
+00:14:04.150 --> 00:14:04.160 align:start position:0%
+GitHub link in the description below so
+ 
+
+00:14:04.160 --> 00:14:05.510 align:start position:0%
+GitHub link in the description below so
+you<00:14:04.240><c> can</c><00:14:04.360><c> try.</c><00:14:04.880><c> Thank</c><00:14:05.080><c> you</c><00:14:05.200><c> and</c><00:14:05.320><c> I'll</c><00:14:05.360><c> see</c><00:14:05.440><c> you</c>
+
+00:14:05.510 --> 00:14:05.520 align:start position:0%
+you can try. Thank you and I'll see you
+ 
+
+00:14:05.520 --> 00:14:08.000 align:start position:0%
+you can try. Thank you and I'll see you
+next<00:14:05.720><c> time.</c>
+

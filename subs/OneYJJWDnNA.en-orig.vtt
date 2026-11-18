@@ -1,0 +1,2520 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:03.270 align:start position:0%
+ 
+One<00:00:00.320><c> of</c><00:00:00.400><c> the</c><00:00:00.520><c> most</c><00:00:00.880><c> popular</c><00:00:01.920><c> OCR</c><00:00:02.400><c> model,</c><00:00:03.120><c> the</c>
+
+00:00:03.270 --> 00:00:03.280 align:start position:0%
+One of the most popular OCR model, the
+ 
+
+00:00:03.280 --> 00:00:05.910 align:start position:0%
+One of the most popular OCR model, the
+Baidu's<00:00:04.120><c> unlimited</c><00:00:04.680><c> OCR</c><00:00:05.120><c> has</c><00:00:05.320><c> got</c><00:00:05.480><c> a</c><00:00:05.560><c> newer</c>
+
+00:00:05.910 --> 00:00:05.920 align:start position:0%
+Baidu's unlimited OCR has got a newer
+ 
+
+00:00:05.920 --> 00:00:08.310 align:start position:0%
+Baidu's unlimited OCR has got a newer
+version.<00:00:06.680><c> The</c><00:00:06.800><c> newer</c><00:00:07.120><c> version</c><00:00:07.760><c> is</c><00:00:07.920><c> called</c>
+
+00:00:08.310 --> 00:00:08.320 align:start position:0%
+version. The newer version is called
+ 
+
+00:00:08.320 --> 00:00:11.030 align:start position:0%
+version. The newer version is called
+Baidu<00:00:08.680><c> OCR</c><00:00:09.080><c> 2</c><00:00:09.640><c> and</c><00:00:09.800><c> this</c><00:00:10.000><c> model</c><00:00:10.680><c> comes</c><00:00:10.920><c> with</c>
+
+00:00:11.030 --> 00:00:11.040 align:start position:0%
+Baidu OCR 2 and this model comes with
+ 
+
+00:00:11.040 --> 00:00:13.950 align:start position:0%
+Baidu OCR 2 and this model comes with
+something<00:00:11.360><c> that</c><00:00:11.560><c> is</c><00:00:11.680><c> called</c><00:00:12.320><c> SRSWA</c><00:00:13.720><c> which</c>
+
+00:00:13.950 --> 00:00:13.960 align:start position:0%
+something that is called SRSWA which
+ 
+
+00:00:13.960 --> 00:00:16.590 align:start position:0%
+something that is called SRSWA which
+stands<00:00:14.400><c> for</c><00:00:14.920><c> sparse</c><00:00:15.600><c> reference</c><00:00:16.160><c> sliding</c>
+
+00:00:16.590 --> 00:00:16.600 align:start position:0%
+stands for sparse reference sliding
+ 
+
+00:00:16.600 --> 00:00:18.710 align:start position:0%
+stands for sparse reference sliding
+window<00:00:16.960><c> attention.</c><00:00:17.760><c> And</c><00:00:18.000><c> as</c><00:00:18.120><c> you</c><00:00:18.240><c> can</c><00:00:18.400><c> see</c><00:00:18.600><c> on</c>
+
+00:00:18.710 --> 00:00:18.720 align:start position:0%
+window attention. And as you can see on
+ 
+
+00:00:18.720 --> 00:00:20.550 align:start position:0%
+window attention. And as you can see on
+my<00:00:18.840><c> screen</c><00:00:19.160><c> right</c><00:00:19.360><c> now,</c><00:00:19.640><c> we</c><00:00:19.840><c> are</c><00:00:19.960><c> actually</c>
+
+00:00:20.550 --> 00:00:20.560 align:start position:0%
+my screen right now, we are actually
+ 
+
+00:00:20.560 --> 00:00:23.910 align:start position:0%
+my screen right now, we are actually
+using<00:00:21.000><c> that</c><00:00:21.320><c> OCR</c><00:00:21.720><c> model</c><00:00:22.560><c> with</c><00:00:23.040><c> this</c><00:00:23.240><c> PDF.</c><00:00:23.720><c> This</c>
+
+00:00:23.910 --> 00:00:23.920 align:start position:0%
+using that OCR model with this PDF. This
+ 
+
+00:00:23.920 --> 00:00:26.790 align:start position:0%
+using that OCR model with this PDF. This
+is<00:00:24.560><c> approximately</c><00:00:25.280><c> 13</c><00:00:25.560><c> pages</c><00:00:25.880><c> PDF.</c><00:00:26.560><c> So,</c><00:00:26.680><c> we</c>
+
+00:00:26.790 --> 00:00:26.800 align:start position:0%
+is approximately 13 pages PDF. So, we
+ 
+
+00:00:26.800 --> 00:00:30.830 align:start position:0%
+is approximately 13 pages PDF. So, we
+are<00:00:26.920><c> using</c><00:00:27.400><c> this</c><00:00:28.080><c> OCR</c><00:00:28.520><c> model</c><00:00:29.040><c> on</c><00:00:29.200><c> this</c><00:00:29.400><c> PDF</c><00:00:30.160><c> to</c>
+
+00:00:30.830 --> 00:00:30.840 align:start position:0%
+are using this OCR model on this PDF to
+ 
+
+00:00:30.840 --> 00:00:32.950 align:start position:0%
+are using this OCR model on this PDF to
+get<00:00:31.200><c> every</c><00:00:31.520><c> text</c><00:00:31.800><c> that</c><00:00:31.960><c> is</c><00:00:32.080><c> possible.</c><00:00:32.840><c> So,</c><00:00:32.920><c> I'm</c>
+
+00:00:32.950 --> 00:00:32.960 align:start position:0%
+get every text that is possible. So, I'm
+ 
+
+00:00:32.960 --> 00:00:34.270 align:start position:0%
+get every text that is possible. So, I'm
+going<00:00:33.080><c> to</c><00:00:33.160><c> show</c><00:00:33.280><c> you</c><00:00:33.400><c> in</c><00:00:33.520><c> this</c><00:00:33.720><c> video</c><00:00:33.960><c> first</c><00:00:34.160><c> of</c>
+
+00:00:34.270 --> 00:00:34.280 align:start position:0%
+going to show you in this video first of
+ 
+
+00:00:34.280 --> 00:00:37.750 align:start position:0%
+going to show you in this video first of
+all<00:00:34.440><c> what</c><00:00:34.680><c> is</c><00:00:35.160><c> unlimited</c><00:00:35.800><c> OCR</c><00:00:36.280><c> 2</c><00:00:36.960><c> and</c><00:00:37.320><c> how</c><00:00:37.600><c> you</c>
+
+00:00:37.750 --> 00:00:37.760 align:start position:0%
+all what is unlimited OCR 2 and how you
+ 
+
+00:00:37.760 --> 00:00:39.470 align:start position:0%
+all what is unlimited OCR 2 and how you
+can<00:00:37.960><c> use</c><00:00:38.200><c> it.</c><00:00:38.360><c> I'm</c><00:00:38.520><c> using</c><00:00:38.760><c> it</c><00:00:38.880><c> on</c><00:00:39.000><c> a</c><00:00:39.080><c> RunPod</c>
+
+00:00:39.470 --> 00:00:39.480 align:start position:0%
+can use it. I'm using it on a RunPod
+ 
+
+00:00:39.480 --> 00:00:41.790 align:start position:0%
+can use it. I'm using it on a RunPod
+instance,<00:00:40.200><c> very</c><00:00:40.440><c> cheap,</c><00:00:40.720><c> less</c><00:00:40.880><c> than</c><00:00:41.080><c> $1</c><00:00:41.600><c> per</c>
+
+00:00:41.790 --> 00:00:41.800 align:start position:0%
+instance, very cheap, less than $1 per
+ 
+
+00:00:41.800 --> 00:00:44.910 align:start position:0%
+instance, very cheap, less than $1 per
+hour.<00:00:42.200><c> This</c><00:00:42.440><c> is</c><00:00:42.840><c> Baidu</c><00:00:43.480><c> unlimited</c><00:00:44.080><c> OCR</c><00:00:44.480><c> 2.</c><00:00:44.720><c> So,</c>
+
+00:00:44.910 --> 00:00:44.920 align:start position:0%
+hour. This is Baidu unlimited OCR 2. So,
+ 
+
+00:00:44.920 --> 00:00:46.950 align:start position:0%
+hour. This is Baidu unlimited OCR 2. So,
+you<00:00:45.040><c> can</c><00:00:45.200><c> see</c><00:00:45.400><c> here</c><00:00:46.280><c> they</c><00:00:46.440><c> are</c><00:00:46.520><c> saying</c><00:00:46.760><c> that</c>
+
+00:00:46.950 --> 00:00:46.960 align:start position:0%
+you can see here they are saying that
+ 
+
+00:00:46.960 --> 00:00:50.350 align:start position:0%
+you can see here they are saying that
+they<00:00:47.080><c> are</c><00:00:47.200><c> pioneering</c><00:00:48.160><c> the</c><00:00:48.440><c> era</c><00:00:48.720><c> of</c><00:00:48.960><c> OCR</c><00:00:49.280><c> 3.0</c>
+
+00:00:50.350 --> 00:00:50.360 align:start position:0%
+they are pioneering the era of OCR 3.0
+ 
+
+00:00:50.360 --> 00:00:53.430 align:start position:0%
+they are pioneering the era of OCR 3.0
+and<00:00:51.120><c> uh</c><00:00:51.200><c> from</c><00:00:51.520><c> long</c><00:00:52.080><c> to</c><00:00:52.240><c> unlimited</c><00:00:52.960><c> horizon</c>
+
+00:00:53.430 --> 00:00:53.440 align:start position:0%
+and uh from long to unlimited horizon
+ 
+
+00:00:53.440 --> 00:00:56.990 align:start position:0%
+and uh from long to unlimited horizon
+parsing.<00:00:54.280><c> And</c><00:00:54.560><c> this</c><00:00:54.760><c> is</c><00:00:54.960><c> being</c><00:00:55.320><c> enabled</c><00:00:56.400><c> by</c><00:00:56.880><c> a</c>
+
+00:00:56.990 --> 00:00:57.000 align:start position:0%
+parsing. And this is being enabled by a
+ 
+
+00:00:57.000 --> 00:00:58.670 align:start position:0%
+parsing. And this is being enabled by a
+new<00:00:57.400><c> technique</c><00:00:57.840><c> that</c><00:00:58.000><c> they</c><00:00:58.120><c> have</c><00:00:58.240><c> figured</c><00:00:58.560><c> out</c>
+
+00:00:58.670 --> 00:00:58.680 align:start position:0%
+new technique that they have figured out
+ 
+
+00:00:58.680 --> 00:01:00.990 align:start position:0%
+new technique that they have figured out
+which<00:00:58.800><c> is</c><00:00:58.920><c> called</c><00:00:59.240><c> SRSWA.</c>
+
+00:01:00.990 --> 00:01:01.000 align:start position:0%
+which is called SRSWA.
+ 
+
+00:01:01.000 --> 00:01:02.790 align:start position:0%
+which is called SRSWA.
+Before<00:01:01.400><c> we</c><00:01:01.640><c> try</c><00:01:01.880><c> to</c><00:01:02.000><c> understand</c><00:01:02.520><c> what</c>
+
+00:01:02.790 --> 00:01:02.800 align:start position:0%
+Before we try to understand what
+ 
+
+00:01:02.800 --> 00:01:04.990 align:start position:0%
+Before we try to understand what
+unlimited<00:01:03.400><c> OCR</c><00:01:03.800><c> 2</c><00:01:03.960><c> is</c><00:01:04.080><c> doing,</c><00:01:04.400><c> let</c><00:01:04.600><c> us</c><00:01:04.680><c> try</c><00:01:04.879><c> to</c>
+
+00:01:04.990 --> 00:01:05.000 align:start position:0%
+unlimited OCR 2 is doing, let us try to
+ 
+
+00:01:05.000 --> 00:01:07.590 align:start position:0%
+unlimited OCR 2 is doing, let us try to
+understand<00:01:05.480><c> how</c><00:01:05.800><c> traditionally</c><00:01:06.440><c> OCR</c><00:01:06.840><c> works.</c>
+
+00:01:07.590 --> 00:01:07.600 align:start position:0%
+understand how traditionally OCR works.
+ 
+
+00:01:07.600 --> 00:01:08.950 align:start position:0%
+understand how traditionally OCR works.
+So,<00:01:07.760><c> the</c><00:01:07.840><c> classical</c><00:01:08.320><c> approach</c><00:01:08.640><c> is</c><00:01:08.760><c> very</c>
+
+00:01:08.950 --> 00:01:08.960 align:start position:0%
+So, the classical approach is very
+ 
+
+00:01:08.960 --> 00:01:11.150 align:start position:0%
+So, the classical approach is very
+simple.<00:01:09.800><c> You</c><00:01:10.080><c> chop</c><00:01:10.440><c> the</c><00:01:10.560><c> document</c><00:01:11.000><c> into</c>
+
+00:01:11.150 --> 00:01:11.160 align:start position:0%
+simple. You chop the document into
+ 
+
+00:01:11.160 --> 00:01:13.830 align:start position:0%
+simple. You chop the document into
+multiple<00:01:11.560><c> pages</c><00:01:12.360><c> and</c><00:01:12.520><c> you</c><00:01:12.640><c> read</c><00:01:13.320><c> each</c><00:01:13.640><c> of</c><00:01:13.720><c> the</c>
+
+00:01:13.830 --> 00:01:13.840 align:start position:0%
+multiple pages and you read each of the
+ 
+
+00:01:13.840 --> 00:01:15.910 align:start position:0%
+multiple pages and you read each of the
+pages<00:01:14.200><c> on</c><00:01:14.360><c> its</c><00:01:14.520><c> own</c><00:01:15.160><c> and</c><00:01:15.280><c> then</c><00:01:15.400><c> you</c><00:01:15.520><c> finally</c>
+
+00:01:15.910 --> 00:01:15.920 align:start position:0%
+pages on its own and then you finally
+ 
+
+00:01:15.920 --> 00:01:18.390 align:start position:0%
+pages on its own and then you finally
+try<00:01:16.160><c> to</c><00:01:16.360><c> glue</c><00:01:16.720><c> the</c><00:01:16.840><c> results</c><00:01:17.240><c> back</c><00:01:17.480><c> together.</c>
+
+00:01:18.390 --> 00:01:18.400 align:start position:0%
+try to glue the results back together.
+ 
+
+00:01:18.400 --> 00:01:21.110 align:start position:0%
+try to glue the results back together.
+It<00:01:18.680><c> works</c><00:01:19.360><c> pretty</c><00:01:19.680><c> well</c><00:01:20.360><c> if</c><00:01:20.520><c> there</c><00:01:20.640><c> is</c><00:01:20.760><c> only</c>
+
+00:01:21.110 --> 00:01:21.120 align:start position:0%
+It works pretty well if there is only
+ 
+
+00:01:21.120 --> 00:01:24.310 align:start position:0%
+It works pretty well if there is only
+one<00:01:21.440><c> page</c><00:01:22.160><c> in</c><00:01:22.440><c> isolation.</c><00:01:23.000><c> So,</c><00:01:23.440><c> if</c><00:01:23.720><c> each</c><00:01:24.000><c> page</c>
+
+00:01:24.310 --> 00:01:24.320 align:start position:0%
+one page in isolation. So, if each page
+ 
+
+00:01:24.320 --> 00:01:25.790 align:start position:0%
+one page in isolation. So, if each page
+is<00:01:24.440><c> an</c><00:01:24.560><c> individual</c><00:01:25.000><c> read,</c><00:01:25.280><c> it</c><00:01:25.360><c> doesn't</c><00:01:25.640><c> have</c>
+
+00:01:25.790 --> 00:01:25.800 align:start position:0%
+is an individual read, it doesn't have
+ 
+
+00:01:25.800 --> 00:01:28.110 align:start position:0%
+is an individual read, it doesn't have
+to<00:01:25.920><c> have</c><00:01:26.160><c> context</c><00:01:26.720><c> across</c><00:01:27.120><c> the</c><00:01:27.240><c> pages,</c><00:01:27.960><c> then</c>
+
+00:01:28.110 --> 00:01:28.120 align:start position:0%
+to have context across the pages, then
+ 
+
+00:01:28.120 --> 00:01:30.030 align:start position:0%
+to have context across the pages, then
+it<00:01:28.280><c> works</c><00:01:28.560><c> extremely</c><00:01:28.960><c> fine.</c><00:01:29.560><c> But,</c><00:01:29.680><c> imagine</c>
+
+00:01:30.030 --> 00:01:30.040 align:start position:0%
+it works extremely fine. But, imagine
+ 
+
+00:01:30.040 --> 00:01:32.550 align:start position:0%
+it works extremely fine. But, imagine
+like<00:01:30.240><c> there</c><00:01:30.440><c> are</c><00:01:30.560><c> like</c><00:01:31.000><c> one</c><00:01:31.360><c> paragraph</c><00:01:32.360><c> there</c>
+
+00:01:32.550 --> 00:01:32.560 align:start position:0%
+like there are like one paragraph there
+ 
+
+00:01:32.560 --> 00:01:34.710 align:start position:0%
+like there are like one paragraph there
+is<00:01:32.680><c> one</c><00:01:32.920><c> paragraph</c><00:01:33.720><c> which</c><00:01:33.920><c> is</c><00:01:34.080><c> like</c><00:01:34.320><c> split</c>
+
+00:01:34.710 --> 00:01:34.720 align:start position:0%
+is one paragraph which is like split
+ 
+
+00:01:34.720 --> 00:01:37.590 align:start position:0%
+is one paragraph which is like split
+across<00:01:35.080><c> two</c><00:01:35.240><c> pages</c><00:01:36.120><c> and</c><00:01:36.400><c> then</c><00:01:36.640><c> this</c><00:01:36.840><c> becomes</c><00:01:37.520><c> a</c>
+
+00:01:37.590 --> 00:01:37.600 align:start position:0%
+across two pages and then this becomes a
+ 
+
+00:01:37.600 --> 00:01:39.630 align:start position:0%
+across two pages and then this becomes a
+really<00:01:37.920><c> hard</c><00:01:38.200><c> problem</c><00:01:38.600><c> to</c><00:01:38.720><c> solve.</c>
+
+00:01:39.630 --> 00:01:39.640 align:start position:0%
+really hard problem to solve.
+ 
+
+00:01:39.640 --> 00:01:42.350 align:start position:0%
+really hard problem to solve.
+And<00:01:39.840><c> that</c><00:01:40.040><c> is</c><00:01:40.400><c> exactly</c><00:01:40.920><c> why</c><00:01:41.560><c> attention</c><00:01:42.080><c> comes</c>
+
+00:01:42.350 --> 00:01:42.360 align:start position:0%
+And that is exactly why attention comes
+ 
+
+00:01:42.360 --> 00:01:45.430 align:start position:0%
+And that is exactly why attention comes
+to<00:01:42.480><c> help.</c><00:01:43.120><c> So,</c><00:01:43.360><c> now</c><00:01:43.720><c> the</c><00:01:43.880><c> model</c><00:01:44.640><c> like</c><00:01:45.160><c> these</c>
+
+00:01:45.430 --> 00:01:45.440 align:start position:0%
+to help. So, now the model like these
+ 
+
+00:01:45.440 --> 00:01:47.910 align:start position:0%
+to help. So, now the model like these
+models,<00:01:46.240><c> they</c><00:01:46.480><c> write</c><00:01:46.840><c> their</c><00:01:47.080><c> output</c><00:01:47.600><c> one</c>
+
+00:01:47.910 --> 00:01:47.920 align:start position:0%
+models, they write their output one
+ 
+
+00:01:47.920 --> 00:01:50.150 align:start position:0%
+models, they write their output one
+token<00:01:48.200><c> at</c><00:01:48.360><c> a</c><00:01:48.400><c> time.</c><00:01:49.000><c> And</c><00:01:49.120><c> before</c><00:01:49.480><c> writing</c><00:01:49.920><c> each</c>
+
+00:01:50.150 --> 00:01:50.160 align:start position:0%
+token at a time. And before writing each
+ 
+
+00:01:50.160 --> 00:01:51.870 align:start position:0%
+token at a time. And before writing each
+token,<00:01:50.520><c> the</c><00:01:50.640><c> model</c><00:01:50.960><c> looks</c><00:01:51.280><c> back</c><00:01:51.560><c> over</c>
+
+00:01:51.870 --> 00:01:51.880 align:start position:0%
+token, the model looks back over
+ 
+
+00:01:51.880 --> 00:01:54.190 align:start position:0%
+token, the model looks back over
+everything<00:01:52.360><c> that</c><00:01:52.480><c> it</c><00:01:52.600><c> has</c><00:01:52.800><c> in</c><00:01:52.920><c> context</c><00:01:53.840><c> for</c>
+
+00:01:54.190 --> 00:01:54.200 align:start position:0%
+everything that it has in context for
+ 
+
+00:01:54.200 --> 00:01:56.470 align:start position:0%
+everything that it has in context for
+every<00:01:54.560><c> image.</c><00:01:55.320><c> So,</c><00:01:55.680><c> we</c><00:01:55.800><c> have</c><00:01:55.960><c> got</c><00:01:56.120><c> like</c><00:01:56.280><c> three</c>
+
+00:01:56.470 --> 00:01:56.480 align:start position:0%
+every image. So, we have got like three
+ 
+
+00:01:56.480 --> 00:01:57.750 align:start position:0%
+every image. So, we have got like three
+images,<00:01:56.920><c> then</c><00:01:57.040><c> it</c><00:01:57.160><c> is</c><00:01:57.200><c> going</c><00:01:57.360><c> to</c><00:01:57.440><c> look</c><00:01:57.600><c> at</c>
+
+00:01:57.750 --> 00:01:57.760 align:start position:0%
+images, then it is going to look at
+ 
+
+00:01:57.760 --> 00:02:00.110 align:start position:0%
+images, then it is going to look at
+three<00:01:58.000><c> images</c><00:01:58.840><c> and</c><00:01:59.120><c> every</c><00:01:59.480><c> word</c><00:01:59.760><c> that</c><00:01:59.880><c> it</c><00:02:00.000><c> has</c>
+
+00:02:00.110 --> 00:02:00.120 align:start position:0%
+three images and every word that it has
+ 
+
+00:02:00.120 --> 00:02:02.910 align:start position:0%
+three images and every word that it has
+written.<00:02:00.720><c> So,</c><00:02:01.040><c> the</c><00:02:01.160><c> input</c><00:02:01.600><c> and</c><00:02:01.840><c> output.</c><00:02:02.640><c> And</c>
+
+00:02:02.910 --> 00:02:02.920 align:start position:0%
+written. So, the input and output. And
+ 
+
+00:02:02.920 --> 00:02:05.190 align:start position:0%
+written. So, the input and output. And
+this<00:02:03.400><c> look</c><00:02:03.680><c> back</c><00:02:03.920><c> is</c><00:02:04.080><c> technically</c><00:02:04.560><c> called</c><00:02:05.000><c> as</c>
+
+00:02:05.190 --> 00:02:05.200 align:start position:0%
+this look back is technically called as
+ 
+
+00:02:05.200 --> 00:02:07.030 align:start position:0%
+this look back is technically called as
+attention.<00:02:05.640><c> To</c><00:02:05.800><c> avoid</c><00:02:06.200><c> redoing</c><00:02:06.640><c> the</c><00:02:06.760><c> work,</c>
+
+00:02:07.030 --> 00:02:07.040 align:start position:0%
+attention. To avoid redoing the work,
+ 
+
+00:02:07.040 --> 00:02:09.710 align:start position:0%
+attention. To avoid redoing the work,
+the<00:02:07.120><c> model</c><00:02:07.479><c> keeps</c><00:02:07.840><c> a</c><00:02:07.920><c> memory</c><00:02:08.720><c> of</c><00:02:08.960><c> all</c><00:02:09.280><c> the</c><00:02:09.440><c> past</c>
+
+00:02:09.710 --> 00:02:09.720 align:start position:0%
+the model keeps a memory of all the past
+ 
+
+00:02:09.720 --> 00:02:12.070 align:start position:0%
+the model keeps a memory of all the past
+context.<00:02:10.479><c> And</c><00:02:10.640><c> this</c><00:02:10.800><c> is</c><00:02:10.920><c> called</c><00:02:11.160><c> KV</c><00:02:11.400><c> cache.</c>
+
+00:02:12.070 --> 00:02:12.080 align:start position:0%
+context. And this is called KV cache.
+ 
+
+00:02:12.080 --> 00:02:13.550 align:start position:0%
+context. And this is called KV cache.
+And<00:02:12.280><c> now,</c><00:02:12.520><c> as</c><00:02:12.680><c> you</c><00:02:12.800><c> know</c><00:02:13.000><c> that</c><00:02:13.200><c> the</c><00:02:13.240><c> number</c><00:02:13.480><c> of</c>
+
+00:02:13.550 --> 00:02:13.560 align:start position:0%
+And now, as you know that the number of
+ 
+
+00:02:13.560 --> 00:02:15.949 align:start position:0%
+And now, as you know that the number of
+pages<00:02:13.959><c> as</c><00:02:14.120><c> it</c><00:02:14.240><c> grows,</c><00:02:15.040><c> it</c><00:02:15.200><c> is</c><00:02:15.280><c> going</c><00:02:15.480><c> to</c><00:02:15.640><c> look</c>
+
+00:02:15.949 --> 00:02:15.959 align:start position:0%
+pages as it grows, it is going to look
+ 
+
+00:02:15.959 --> 00:02:18.190 align:start position:0%
+pages as it grows, it is going to look
+back<00:02:16.200><c> more</c><00:02:16.440><c> pages.</c><00:02:17.280><c> It</c><00:02:17.440><c> is</c><00:02:17.520><c> going</c><00:02:17.720><c> to</c><00:02:17.880><c> write</c>
+
+00:02:18.190 --> 00:02:18.200 align:start position:0%
+back more pages. It is going to write
+ 
+
+00:02:18.200 --> 00:02:21.110 align:start position:0%
+back more pages. It is going to write
+more<00:02:18.440><c> tokens.</c><00:02:19.160><c> And</c><00:02:19.320><c> that</c><00:02:19.520><c> means</c><00:02:19.880><c> the</c><00:02:20.040><c> KV</c><00:02:20.480><c> cache</c>
+
+00:02:21.110 --> 00:02:21.120 align:start position:0%
+more tokens. And that means the KV cache
+ 
+
+00:02:21.120 --> 00:02:23.630 align:start position:0%
+more tokens. And that means the KV cache
+is<00:02:21.280><c> going</c><00:02:21.520><c> to</c><00:02:21.680><c> grow.</c><00:02:22.440><c> And</c><00:02:22.800><c> that</c><00:02:23.040><c> is</c><00:02:23.120><c> the</c><00:02:23.240><c> first</c>
+
+00:02:23.630 --> 00:02:23.640 align:start position:0%
+is going to grow. And that is the first
+ 
+
+00:02:23.640 --> 00:02:26.750 align:start position:0%
+is going to grow. And that is the first
+fix<00:02:24.240><c> that</c><00:02:24.520><c> Baidu</c><00:02:25.040><c> did</c><00:02:25.240><c> with</c><00:02:25.840><c> the</c><00:02:26.080><c> first</c><00:02:26.480><c> model,</c>
+
+00:02:26.750 --> 00:02:26.760 align:start position:0%
+fix that Baidu did with the first model,
+ 
+
+00:02:26.760 --> 00:02:29.230 align:start position:0%
+fix that Baidu did with the first model,
+which<00:02:26.920><c> is</c><00:02:27.040><c> unlimited</c><00:02:27.680><c> OCR</c><00:02:28.120><c> 1.</c><00:02:28.680><c> So,</c><00:02:28.800><c> when</c><00:02:28.959><c> you</c>
+
+00:02:29.230 --> 00:02:29.240 align:start position:0%
+which is unlimited OCR 1. So, when you
+ 
+
+00:02:29.240 --> 00:02:31.750 align:start position:0%
+which is unlimited OCR 1. So, when you
+copy<00:02:29.560><c> a</c><00:02:29.640><c> book,</c><00:02:30.480><c> what</c><00:02:30.680><c> do</c><00:02:30.760><c> you</c><00:02:30.880><c> do?</c><00:02:31.280><c> You</c><00:02:31.400><c> don't</c>
+
+00:02:31.750 --> 00:02:31.760 align:start position:0%
+copy a book, what do you do? You don't
+ 
+
+00:02:31.760 --> 00:02:33.510 align:start position:0%
+copy a book, what do you do? You don't
+reread<00:02:32.360><c> everything</c><00:02:32.840><c> that</c><00:02:33.000><c> you</c><00:02:33.040><c> have</c><00:02:33.200><c> already</c>
+
+00:02:33.510 --> 00:02:33.520 align:start position:0%
+reread everything that you have already
+ 
+
+00:02:33.520 --> 00:02:35.310 align:start position:0%
+reread everything that you have already
+written.<00:02:34.120><c> So,</c><00:02:34.240><c> you</c><00:02:34.400><c> look</c><00:02:34.560><c> at</c><00:02:34.680><c> the</c><00:02:34.800><c> original</c>
+
+00:02:35.310 --> 00:02:35.320 align:start position:0%
+written. So, you look at the original
+ 
+
+00:02:35.320 --> 00:02:37.630 align:start position:0%
+written. So, you look at the original
+and<00:02:35.560><c> glance</c><00:02:36.080><c> at</c><00:02:36.520><c> the</c><00:02:36.680><c> last</c><00:02:37.040><c> few</c><00:02:37.280><c> words</c><00:02:37.520><c> that</c>
+
+00:02:37.630 --> 00:02:37.640 align:start position:0%
+and glance at the last few words that
+ 
+
+00:02:37.640 --> 00:02:40.150 align:start position:0%
+and glance at the last few words that
+you<00:02:37.800><c> wrote</c><00:02:38.400><c> and</c><00:02:38.520><c> then</c><00:02:38.680><c> write</c><00:02:39.080><c> the</c><00:02:39.200><c> next</c><00:02:39.560><c> word.</c>
+
+00:02:40.150 --> 00:02:40.160 align:start position:0%
+you wrote and then write the next word.
+ 
+
+00:02:40.160 --> 00:02:42.030 align:start position:0%
+you wrote and then write the next word.
+And<00:02:40.440><c> everything</c><00:02:40.920><c> older</c><00:02:41.200><c> just</c><00:02:41.440><c> fades.</c><00:02:41.760><c> So,</c>
+
+00:02:42.030 --> 00:02:42.040 align:start position:0%
+And everything older just fades. So,
+ 
+
+00:02:42.040 --> 00:02:44.590 align:start position:0%
+And everything older just fades. So,
+this<00:02:42.400><c> way</c><00:02:42.640><c> you</c><00:02:42.800><c> are</c><00:02:43.120><c> actually</c><00:02:43.800><c> keeping</c><00:02:44.160><c> the</c><00:02:44.280><c> KV</c>
+
+00:02:44.590 --> 00:02:44.600 align:start position:0%
+this way you are actually keeping the KV
+ 
+
+00:02:44.600 --> 00:02:47.670 align:start position:0%
+this way you are actually keeping the KV
+cache<00:02:45.040><c> minimum.</c><00:02:45.920><c> And</c><00:02:46.280><c> that</c><00:02:46.600><c> became</c><00:02:47.160><c> what</c><00:02:47.440><c> as</c>
+
+00:02:47.670 --> 00:02:47.680 align:start position:0%
+cache minimum. And that became what as
+ 
+
+00:02:47.680 --> 00:02:49.230 align:start position:0%
+cache minimum. And that became what as
+RSWA,
+
+00:02:49.230 --> 00:02:49.240 align:start position:0%
+RSWA,
+ 
+
+00:02:49.240 --> 00:02:52.030 align:start position:0%
+RSWA,
+reference<00:02:49.920><c> sliding</c><00:02:50.520><c> window</c><00:02:50.880><c> attention.</c><00:02:51.840><c> And</c>
+
+00:02:52.030 --> 00:02:52.040 align:start position:0%
+reference sliding window attention. And
+ 
+
+00:02:52.040 --> 00:02:54.310 align:start position:0%
+reference sliding window attention. And
+this<00:02:52.240><c> was</c><00:02:52.880><c> powering</c><00:02:53.320><c> the</c><00:02:53.440><c> first</c><00:02:53.800><c> unlimited</c>
+
+00:02:54.310 --> 00:02:54.320 align:start position:0%
+this was powering the first unlimited
+ 
+
+00:02:54.320 --> 00:02:56.550 align:start position:0%
+this was powering the first unlimited
+OCR<00:02:54.720><c> model.</c><00:02:55.200><c> Now,</c><00:02:55.480><c> the</c><00:02:55.600><c> unlimited</c><00:02:56.080><c> OCR</c><00:02:56.400><c> 2</c>
+
+00:02:56.550 --> 00:02:56.560 align:start position:0%
+OCR model. Now, the unlimited OCR 2
+ 
+
+00:02:56.560 --> 00:02:59.430 align:start position:0%
+OCR model. Now, the unlimited OCR 2
+model<00:02:57.240><c> comes</c><00:02:57.520><c> with</c><00:02:57.800><c> a</c><00:02:57.880><c> newer</c><00:02:58.320><c> fix,</c><00:02:58.680><c> which</c><00:02:58.920><c> is</c>
+
+00:02:59.430 --> 00:02:59.440 align:start position:0%
+model comes with a newer fix, which is
+ 
+
+00:02:59.440 --> 00:03:01.190 align:start position:0%
+model comes with a newer fix, which is
+SRSWA.
+
+00:03:01.190 --> 00:03:01.200 align:start position:0%
+SRSWA.
+ 
+
+00:03:01.200 --> 00:03:03.790 align:start position:0%
+SRSWA.
+That<00:03:01.400><c> is</c><00:03:01.800><c> sparse</c><00:03:02.519><c> reference</c><00:03:03.080><c> sliding</c><00:03:03.519><c> window</c>
+
+00:03:03.790 --> 00:03:03.800 align:start position:0%
+That is sparse reference sliding window
+ 
+
+00:03:03.800 --> 00:03:05.670 align:start position:0%
+That is sparse reference sliding window
+attention.<00:03:04.560><c> And</c><00:03:04.680><c> the</c><00:03:04.760><c> new</c><00:03:05.040><c> word</c><00:03:05.320><c> here</c><00:03:05.560><c> is</c>
+
+00:03:05.670 --> 00:03:05.680 align:start position:0%
+attention. And the new word here is
+ 
+
+00:03:05.680 --> 00:03:07.110 align:start position:0%
+attention. And the new word here is
+sparse.<00:03:06.080><c> That</c><00:03:06.200><c> is</c><00:03:06.320><c> very</c><00:03:06.480><c> important</c><00:03:06.880><c> for</c><00:03:07.000><c> us</c><00:03:07.080><c> to</c>
+
+00:03:07.110 --> 00:03:07.120 align:start position:0%
+sparse. That is very important for us to
+ 
+
+00:03:07.120 --> 00:03:08.790 align:start position:0%
+sparse. That is very important for us to
+understand.<00:03:07.800><c> Now,</c><00:03:08.000><c> if</c><00:03:08.120><c> we</c><00:03:08.239><c> go</c><00:03:08.400><c> back</c><00:03:08.600><c> to</c><00:03:08.680><c> the</c>
+
+00:03:08.790 --> 00:03:08.800 align:start position:0%
+understand. Now, if we go back to the
+ 
+
+00:03:08.800 --> 00:03:11.150 align:start position:0%
+understand. Now, if we go back to the
+same<00:03:09.160><c> analogy</c><00:03:09.959><c> where</c><00:03:10.200><c> a</c><00:03:10.280><c> person</c><00:03:10.640><c> was</c><00:03:10.800><c> copying</c>
+
+00:03:11.150 --> 00:03:11.160 align:start position:0%
+same analogy where a person was copying
+ 
+
+00:03:11.160 --> 00:03:13.790 align:start position:0%
+same analogy where a person was copying
+the<00:03:11.280><c> book,</c><00:03:11.959><c> now</c><00:03:12.280><c> you</c><00:03:12.440><c> know</c><00:03:12.680><c> that</c><00:03:12.920><c> they</c><00:03:13.040><c> don't</c>
+
+00:03:13.790 --> 00:03:13.800 align:start position:0%
+the book, now you know that they don't
+ 
+
+00:03:13.800 --> 00:03:16.350 align:start position:0%
+the book, now you know that they don't
+look<00:03:14.160><c> at</c><00:03:14.519><c> all</c><00:03:14.800><c> the</c><00:03:14.920><c> 300</c><00:03:15.480><c> pages</c><00:03:15.800><c> once.</c><00:03:16.120><c> If</c><00:03:16.280><c> you</c>
+
+00:03:16.350 --> 00:03:16.360 align:start position:0%
+look at all the 300 pages once. If you
+ 
+
+00:03:16.360 --> 00:03:18.550 align:start position:0%
+look at all the 300 pages once. If you
+have<00:03:16.480><c> got</c><00:03:16.640><c> 300</c><00:03:17.040><c> pages</c><00:03:17.320><c> document,</c><00:03:18.120><c> they</c><00:03:18.280><c> look</c>
+
+00:03:18.550 --> 00:03:18.560 align:start position:0%
+have got 300 pages document, they look
+ 
+
+00:03:18.560 --> 00:03:20.830 align:start position:0%
+have got 300 pages document, they look
+at<00:03:18.959><c> the</c><00:03:19.120><c> page</c><00:03:19.680><c> that</c><00:03:19.920><c> they</c><00:03:20.040><c> are</c><00:03:20.080><c> trying</c><00:03:20.400><c> to</c><00:03:20.480><c> copy</c>
+
+00:03:20.830 --> 00:03:20.840 align:start position:0%
+at the page that they are trying to copy
+ 
+
+00:03:20.840 --> 00:03:23.910 align:start position:0%
+at the page that they are trying to copy
+right<00:03:21.080><c> now</c><00:03:21.600><c> or</c><00:03:21.760><c> maybe</c><00:03:22.200><c> one</c><00:03:22.560><c> page</c><00:03:22.840><c> before.</c><00:03:23.480><c> So,</c>
+
+00:03:23.910 --> 00:03:23.920 align:start position:0%
+right now or maybe one page before. So,
+ 
+
+00:03:23.920 --> 00:03:26.670 align:start position:0%
+right now or maybe one page before. So,
+the<00:03:24.160><c> writing</c><00:03:24.640><c> is</c><00:03:25.000><c> equivalent</c><00:03:25.440><c> of</c><00:03:25.560><c> tokens</c><00:03:26.320><c> and</c>
+
+00:03:26.670 --> 00:03:26.680 align:start position:0%
+the writing is equivalent of tokens and
+ 
+
+00:03:26.680 --> 00:03:27.870 align:start position:0%
+the writing is equivalent of tokens and
+the<00:03:26.840><c> number</c><00:03:27.120><c> of</c><00:03:27.239><c> pages</c><00:03:27.560><c> that</c><00:03:27.720><c> they</c><00:03:27.800><c> are</c>
+
+00:03:27.870 --> 00:03:27.880 align:start position:0%
+the number of pages that they are
+ 
+
+00:03:27.880 --> 00:03:29.790 align:start position:0%
+the number of pages that they are
+looking<00:03:28.160><c> is</c><00:03:28.600><c> the</c><00:03:28.760><c> look</c><00:03:29.000><c> back,</c><00:03:29.239><c> the</c><00:03:29.400><c> attention</c>
+
+00:03:29.790 --> 00:03:29.800 align:start position:0%
+looking is the look back, the attention
+ 
+
+00:03:29.800 --> 00:03:32.509 align:start position:0%
+looking is the look back, the attention
+that<00:03:29.920><c> is</c><00:03:30.040><c> happening.</c><00:03:30.720><c> So,</c><00:03:30.920><c> sparse</c><00:03:31.640><c> reference</c>
+
+00:03:32.509 --> 00:03:32.519 align:start position:0%
+that is happening. So, sparse reference
+ 
+
+00:03:32.519 --> 00:03:34.590 align:start position:0%
+that is happening. So, sparse reference
+sliding<00:03:33.000><c> window</c><00:03:33.200><c> attention</c><00:03:34.040><c> does</c><00:03:34.239><c> the</c><00:03:34.360><c> same</c>
+
+00:03:34.590 --> 00:03:34.600 align:start position:0%
+sliding window attention does the same
+ 
+
+00:03:34.600 --> 00:03:37.110 align:start position:0%
+sliding window attention does the same
+thing.<00:03:34.800><c> For</c><00:03:35.040><c> each</c><00:03:35.320><c> new</c><00:03:35.519><c> token</c><00:03:35.880><c> that</c><00:03:36.040><c> the</c><00:03:36.519><c> LLM,</c>
+
+00:03:37.110 --> 00:03:37.120 align:start position:0%
+thing. For each new token that the LLM,
+ 
+
+00:03:37.120 --> 00:03:38.470 align:start position:0%
+thing. For each new token that the LLM,
+the<00:03:37.239><c> large</c><00:03:37.519><c> language</c><00:03:37.840><c> model</c><00:03:38.120><c> in</c><00:03:38.200><c> this</c><00:03:38.320><c> case,</c>
+
+00:03:38.470 --> 00:03:38.480 align:start position:0%
+the large language model in this case,
+ 
+
+00:03:38.480 --> 00:03:40.430 align:start position:0%
+the large language model in this case,
+the<00:03:38.600><c> OCR</c><00:03:38.920><c> model</c><00:03:39.200><c> is</c><00:03:39.360><c> writing,</c>
+
+00:03:40.430 --> 00:03:40.440 align:start position:0%
+the OCR model is writing,
+ 
+
+00:03:40.440 --> 00:03:42.509 align:start position:0%
+the OCR model is writing,
+instead<00:03:40.800><c> of</c><00:03:40.920><c> looking</c><00:03:41.239><c> back</c><00:03:41.760><c> every</c><00:03:42.160><c> single</c>
+
+00:03:42.509 --> 00:03:42.519 align:start position:0%
+instead of looking back every single
+ 
+
+00:03:42.519 --> 00:03:45.190 align:start position:0%
+instead of looking back every single
+page<00:03:42.800><c> that</c><00:03:42.959><c> was</c><00:03:43.160><c> before,</c><00:03:43.880><c> the</c><00:03:44.000><c> model</c><00:03:44.880><c> very</c>
+
+00:03:45.190 --> 00:03:45.200 align:start position:0%
+page that was before, the model very
+ 
+
+00:03:45.200 --> 00:03:47.630 align:start position:0%
+page that was before, the model very
+meticulously<00:03:46.239><c> picks</c><00:03:46.519><c> out</c><00:03:46.760><c> only</c><00:03:47.040><c> the</c><00:03:47.160><c> most</c>
+
+00:03:47.630 --> 00:03:47.640 align:start position:0%
+meticulously picks out only the most
+ 
+
+00:03:47.640 --> 00:03:50.110 align:start position:0%
+meticulously picks out only the most
+relevant<00:03:48.080><c> pieces.</c><00:03:48.840><c> And</c><00:03:49.040><c> Baidu</c><00:03:49.400><c> does</c><00:03:49.640><c> this</c>
+
+00:03:50.110 --> 00:03:50.120 align:start position:0%
+relevant pieces. And Baidu does this
+ 
+
+00:03:50.120 --> 00:03:52.030 align:start position:0%
+relevant pieces. And Baidu does this
+with<00:03:50.480><c> two</c><00:03:50.640><c> steps.</c><00:03:50.959><c> One</c><00:03:51.160><c> is</c><00:03:51.280><c> called</c><00:03:51.519><c> page</c><00:03:51.800><c> gate</c>
+
+00:03:52.030 --> 00:03:52.040 align:start position:0%
+with two steps. One is called page gate
+ 
+
+00:03:52.040 --> 00:03:53.310 align:start position:0%
+with two steps. One is called page gate
+and<00:03:52.240><c> the</c><00:03:52.320><c> second</c><00:03:52.600><c> one</c><00:03:52.720><c> is</c><00:03:52.800><c> called</c><00:03:53.000><c> token</c>
+
+00:03:53.310 --> 00:03:53.320 align:start position:0%
+and the second one is called token
+ 
+
+00:03:53.320 --> 00:03:55.670 align:start position:0%
+and the second one is called token
+sieve.<00:03:54.000><c> And</c><00:03:54.360><c> you</c><00:03:54.520><c> can</c><00:03:54.760><c> go</c><00:03:55.040><c> read</c><00:03:55.280><c> the</c><00:03:55.400><c> paper.</c>
+
+00:03:55.670 --> 00:03:55.680 align:start position:0%
+sieve. And you can go read the paper.
+ 
+
+00:03:55.680 --> 00:03:56.790 align:start position:0%
+sieve. And you can go read the paper.
+I'll<00:03:55.760><c> link</c><00:03:55.960><c> it</c><00:03:56.040><c> in</c><00:03:56.080><c> the</c><00:03:56.160><c> YouTube</c><00:03:56.400><c> description</c>
+
+00:03:56.790 --> 00:03:56.800 align:start position:0%
+I'll link it in the YouTube description
+ 
+
+00:03:56.800 --> 00:03:58.790 align:start position:0%
+I'll link it in the YouTube description
+for<00:03:56.920><c> you</c><00:03:57.040><c> to</c><00:03:57.120><c> understand</c><00:03:57.560><c> the</c><00:03:57.800><c> details.</c><00:03:58.640><c> So,</c>
+
+00:03:58.790 --> 00:03:58.800 align:start position:0%
+for you to understand the details. So,
+ 
+
+00:03:58.800 --> 00:04:00.430 align:start position:0%
+for you to understand the details. So,
+the<00:03:59.000><c> because</c><00:03:59.440><c> of</c><00:03:59.560><c> this,</c><00:03:59.800><c> the</c><00:03:59.920><c> result</c><00:04:00.280><c> is</c><00:04:00.400><c> a</c>
+
+00:04:00.430 --> 00:04:00.440 align:start position:0%
+the because of this, the result is a
+ 
+
+00:04:00.440 --> 00:04:03.110 align:start position:0%
+the because of this, the result is a
+small<00:04:00.920><c> fixed</c><00:04:01.280><c> set</c><00:04:01.480><c> of</c><00:04:01.640><c> working</c><00:04:02.080><c> references,</c>
+
+00:04:03.110 --> 00:04:03.120 align:start position:0%
+small fixed set of working references,
+ 
+
+00:04:03.120 --> 00:04:06.150 align:start position:0%
+small fixed set of working references,
+which<00:04:03.320><c> has</c><00:04:03.480><c> got</c><00:04:03.720><c> only</c><00:04:04.000><c> 512</c><00:04:05.200><c> tokens</c><00:04:05.520><c> that</c><00:04:05.680><c> it</c>
+
+00:04:06.150 --> 00:04:06.160 align:start position:0%
+which has got only 512 tokens that it
+ 
+
+00:04:06.160 --> 00:04:08.710 align:start position:0%
+which has got only 512 tokens that it
+has<00:04:06.360><c> to</c><00:04:06.480><c> keep</c><00:04:07.000><c> at</c><00:04:07.120><c> a</c><00:04:07.200><c> given</c><00:04:07.480><c> point,</c><00:04:08.160><c> chosen</c><00:04:08.560><c> in</c>
+
+00:04:08.710 --> 00:04:08.720 align:start position:0%
+has to keep at a given point, chosen in
+ 
+
+00:04:08.720 --> 00:04:12.870 align:start position:0%
+has to keep at a given point, chosen in
+16<00:04:09.320><c> blocks</c><00:04:09.640><c> of</c><00:04:09.760><c> 32.</c><00:04:10.240><c> So,</c><00:04:10.480><c> 16</c><00:04:11.240><c> by</c><00:04:11.440><c> 32</c><00:04:12.080><c> 512</c>
+
+00:04:12.870 --> 00:04:12.880 align:start position:0%
+16 blocks of 32. So, 16 by 32 512
+ 
+
+00:04:12.880 --> 00:04:15.310 align:start position:0%
+16 blocks of 32. So, 16 by 32 512
+tokens.<00:04:13.640><c> So,</c><00:04:13.800><c> 128</c>
+
+00:04:15.310 --> 00:04:15.320 align:start position:0%
+tokens. So, 128
+ 
+
+00:04:15.320 --> 00:04:18.509 align:start position:0%
+tokens. So, 128
+token<00:04:15.720><c> window</c><00:04:16.480><c> over</c><00:04:16.720><c> its</c><00:04:16.920><c> current</c><00:04:17.880><c> own</c><00:04:18.160><c> recent</c>
+
+00:04:18.509 --> 00:04:18.519 align:start position:0%
+token window over its current own recent
+ 
+
+00:04:18.519 --> 00:04:20.630 align:start position:0%
+token window over its current own recent
+output<00:04:18.880><c> stays</c><00:04:19.480><c> just</c><00:04:19.840><c> like</c><00:04:20.040><c> before.</c><00:04:20.320><c> So,</c><00:04:20.480><c> it's</c>
+
+00:04:20.630 --> 00:04:20.640 align:start position:0%
+output stays just like before. So, it's
+ 
+
+00:04:20.640 --> 00:04:23.470 align:start position:0%
+output stays just like before. So, it's
+going<00:04:20.799><c> to</c><00:04:20.880><c> have</c><00:04:21.079><c> like</c><00:04:21.200><c> 128</c><00:04:22.240><c> token</c><00:04:22.600><c> window</c><00:04:23.280><c> over</c>
+
+00:04:23.470 --> 00:04:23.480 align:start position:0%
+going to have like 128 token window over
+ 
+
+00:04:23.480 --> 00:04:26.150 align:start position:0%
+going to have like 128 token window over
+its<00:04:23.720><c> recent</c><00:04:24.240><c> output.</c><00:04:25.040><c> And</c><00:04:25.200><c> the</c><00:04:25.280><c> memory</c><00:04:26.000><c> for</c>
+
+00:04:26.150 --> 00:04:26.160 align:start position:0%
+its recent output. And the memory for
+ 
+
+00:04:26.160 --> 00:04:27.710 align:start position:0%
+its recent output. And the memory for
+the<00:04:26.280><c> parts</c><00:04:26.640><c> of</c><00:04:26.720><c> the</c><00:04:26.840><c> document</c><00:04:27.280><c> that</c><00:04:27.440><c> is</c><00:04:27.560><c> no</c>
+
+00:04:27.710 --> 00:04:27.720 align:start position:0%
+the parts of the document that is no
+ 
+
+00:04:27.720 --> 00:04:30.190 align:start position:0%
+the parts of the document that is no
+longer<00:04:28.360><c> needed</c><00:04:28.800><c> are</c><00:04:28.960><c> released.</c><00:04:29.680><c> That</c><00:04:29.880><c> means</c>
+
+00:04:30.190 --> 00:04:30.200 align:start position:0%
+longer needed are released. That means
+ 
+
+00:04:30.200 --> 00:04:33.190 align:start position:0%
+longer needed are released. That means
+it<00:04:30.680><c> constantly</c><00:04:31.360><c> flashes</c><00:04:31.880><c> out</c><00:04:32.000><c> the</c><00:04:32.120><c> KV</c><00:04:32.440><c> cache,</c>
+
+00:04:33.190 --> 00:04:33.200 align:start position:0%
+it constantly flashes out the KV cache,
+ 
+
+00:04:33.200 --> 00:04:35.670 align:start position:0%
+it constantly flashes out the KV cache,
+and<00:04:33.400><c> it</c><00:04:33.560><c> looks</c><00:04:33.760><c> at</c><00:04:34.000><c> very</c><00:04:34.320><c> few</c><00:04:34.680><c> items</c><00:04:35.440><c> that</c><00:04:35.600><c> are</c>
+
+00:04:35.670 --> 00:04:35.680 align:start position:0%
+and it looks at very few items that are
+ 
+
+00:04:35.680 --> 00:04:37.870 align:start position:0%
+and it looks at very few items that are
+selected<00:04:36.120><c> by</c><00:04:36.240><c> page</c><00:04:36.560><c> gate</c><00:04:36.840><c> and</c><00:04:37.000><c> token</c><00:04:37.240><c> sieve.</c>
+
+00:04:37.870 --> 00:04:37.880 align:start position:0%
+selected by page gate and token sieve.
+ 
+
+00:04:37.880 --> 00:04:41.310 align:start position:0%
+selected by page gate and token sieve.
+This<00:04:38.200><c> way,</c><00:04:39.080><c> now</c><00:04:39.560><c> what</c><00:04:39.840><c> Baidu</c><00:04:40.160><c> has</c><00:04:40.360><c> done</c><00:04:40.600><c> is</c><00:04:41.120><c> it</c>
+
+00:04:41.310 --> 00:04:41.320 align:start position:0%
+This way, now what Baidu has done is it
+ 
+
+00:04:41.320 --> 00:04:43.150 align:start position:0%
+This way, now what Baidu has done is it
+has<00:04:41.480><c> tried</c><00:04:41.760><c> to</c><00:04:41.880><c> fix</c><00:04:42.640><c> the</c><00:04:42.760><c> number</c><00:04:43.040><c> of</c>
+
+00:04:43.150 --> 00:04:43.160 align:start position:0%
+has tried to fix the number of
+ 
+
+00:04:43.160 --> 00:04:44.950 align:start position:0%
+has tried to fix the number of
+documents,<00:04:43.720><c> number</c><00:04:43.919><c> of</c><00:04:44.040><c> pages</c><00:04:44.520><c> it</c><00:04:44.640><c> has</c><00:04:44.840><c> to</c>
+
+00:04:44.950 --> 00:04:44.960 align:start position:0%
+documents, number of pages it has to
+ 
+
+00:04:44.960 --> 00:04:47.630 align:start position:0%
+documents, number of pages it has to
+look<00:04:45.200><c> back,</c><00:04:45.840><c> and</c><00:04:46.000><c> it</c><00:04:46.120><c> has</c><00:04:46.360><c> also</c><00:04:46.800><c> made</c><00:04:47.160><c> sure</c>
+
+00:04:47.630 --> 00:04:47.640 align:start position:0%
+look back, and it has also made sure
+ 
+
+00:04:47.640 --> 00:04:49.470 align:start position:0%
+look back, and it has also made sure
+that<00:04:47.840><c> you're</c><00:04:48.040><c> releasing</c><00:04:48.520><c> KV</c><00:04:48.840><c> cache</c><00:04:49.080><c> in</c><00:04:49.200><c> such</c><00:04:49.440><c> a</c>
+
+00:04:49.470 --> 00:04:49.480 align:start position:0%
+that you're releasing KV cache in such a
+ 
+
+00:04:49.480 --> 00:04:51.350 align:start position:0%
+that you're releasing KV cache in such a
+way<00:04:49.600><c> that</c><00:04:49.760><c> when</c><00:04:49.919><c> you</c><00:04:50.000><c> produce</c><00:04:50.400><c> new</c><00:04:50.600><c> tokens,</c>
+
+00:04:51.350 --> 00:04:51.360 align:start position:0%
+way that when you produce new tokens,
+ 
+
+00:04:51.360 --> 00:04:53.909 align:start position:0%
+way that when you produce new tokens,
+you're<00:04:51.560><c> not</c><00:04:52.520><c> filling</c><00:04:52.919><c> in</c><00:04:53.000><c> the</c><00:04:53.080><c> memory.</c><00:04:53.800><c> So,</c>
+
+00:04:53.909 --> 00:04:53.919 align:start position:0%
+you're not filling in the memory. So,
+ 
+
+00:04:53.919 --> 00:04:55.870 align:start position:0%
+you're not filling in the memory. So,
+this<00:04:54.120><c> way</c><00:04:54.240><c> the</c><00:04:54.320><c> computer</c><00:04:54.720><c> is</c><00:04:54.800><c> not</c><00:04:55.040><c> increasing.</c>
+
+00:04:55.870 --> 00:04:55.880 align:start position:0%
+this way the computer is not increasing.
+ 
+
+00:04:55.880 --> 00:04:58.670 align:start position:0%
+this way the computer is not increasing.
+Because<00:04:56.320><c> of</c><00:04:56.520><c> this,</c><00:04:57.200><c> because</c><00:04:57.520><c> of</c><00:04:57.680><c> this</c><00:04:58.240><c> changes</c>
+
+00:04:58.670 --> 00:04:58.680 align:start position:0%
+Because of this, because of this changes
+ 
+
+00:04:58.680 --> 00:05:00.990 align:start position:0%
+Because of this, because of this changes
+that<00:04:58.880><c> they</c><00:04:58.960><c> have</c><00:04:59.120><c> done,</c><00:04:59.800><c> this</c><00:05:00.080><c> model</c><00:05:00.680><c> is</c>
+
+00:05:00.990 --> 00:05:01.000 align:start position:0%
+that they have done, this model is
+ 
+
+00:05:01.000 --> 00:05:02.950 align:start position:0%
+that they have done, this model is
+according<00:05:01.360><c> to</c><00:05:01.560><c> a</c><00:05:01.640><c> benchmark</c><00:05:02.200><c> called</c><00:05:02.400><c> Marathon</c>
+
+00:05:02.950 --> 00:05:02.960 align:start position:0%
+according to a benchmark called Marathon
+ 
+
+00:05:02.960 --> 00:05:04.550 align:start position:0%
+according to a benchmark called Marathon
+Doc<00:05:03.280><c> Bench,</c><00:05:03.640><c> where</c><00:05:03.800><c> they've</c><00:05:04.000><c> tested</c><00:05:04.400><c> this</c>
+
+00:05:04.550 --> 00:05:04.560 align:start position:0%
+Doc Bench, where they've tested this
+ 
+
+00:05:04.560 --> 00:05:07.990 align:start position:0%
+Doc Bench, where they've tested this
+model.<00:05:05.360><c> This</c><00:05:05.680><c> model</c><00:05:06.400><c> can</c><00:05:06.960><c> handle</c><00:05:07.320><c> hundreds</c><00:05:07.840><c> of</c>
+
+00:05:07.990 --> 00:05:08.000 align:start position:0%
+model. This model can handle hundreds of
+ 
+
+00:05:08.000 --> 00:05:11.990 align:start position:0%
+model. This model can handle hundreds of
+pages<00:05:08.560><c> long,</c><00:05:09.400><c> and</c><00:05:09.720><c> Baidu's</c><00:05:10.520><c> unlimited</c><00:05:11.120><c> OCR</c><00:05:11.480><c> 2</c>
+
+00:05:11.990 --> 00:05:12.000 align:start position:0%
+pages long, and Baidu's unlimited OCR 2
+ 
+
+00:05:12.000 --> 00:05:15.190 align:start position:0%
+pages long, and Baidu's unlimited OCR 2
+has<00:05:12.200><c> scored</c><00:05:12.600><c> 77.</c><00:05:13.919><c> And</c><00:05:14.040><c> the</c><00:05:14.160><c> next</c><00:05:14.640><c> best</c><00:05:14.919><c> model,</c>
+
+00:05:15.190 --> 00:05:15.200 align:start position:0%
+has scored 77. And the next best model,
+ 
+
+00:05:15.200 --> 00:05:16.870 align:start position:0%
+has scored 77. And the next best model,
+which<00:05:15.360><c> has</c><00:05:15.520><c> a</c><00:05:15.560><c> vision</c><00:05:15.919><c> model</c><00:05:16.160><c> language</c><00:05:16.560><c> model</c>
+
+00:05:16.870 --> 00:05:16.880 align:start position:0%
+which has a vision model language model
+ 
+
+00:05:16.880 --> 00:05:18.790 align:start position:0%
+which has a vision model language model
+large<00:05:17.120><c> language</c><00:05:17.480><c> model</c><00:05:17.720><c> but</c><00:05:17.880><c> with</c><00:05:18.000><c> a</c><00:05:18.040><c> vision,</c>
+
+00:05:18.790 --> 00:05:18.800 align:start position:0%
+large language model but with a vision,
+ 
+
+00:05:18.800 --> 00:05:22.510 align:start position:0%
+large language model but with a vision,
+is<00:05:19.120><c> Kimi</c><00:05:19.400><c> K3</c><00:05:19.800><c> has</c><00:05:19.960><c> scored</c><00:05:20.320><c> 33.7,</c><00:05:21.680><c> and</c><00:05:21.919><c> G</c>
+
+00:05:22.510 --> 00:05:22.520 align:start position:0%
+is Kimi K3 has scored 33.7, and G
+ 
+
+00:05:22.520 --> 00:05:24.990 align:start position:0%
+is Kimi K3 has scored 33.7, and G
+Gemini's<00:05:23.080><c> flagship</c><00:05:23.600><c> Gemini</c><00:05:23.960><c> 3.8</c><00:05:24.600><c> flash</c><00:05:24.880><c> the</c>
+
+00:05:24.990 --> 00:05:25.000 align:start position:0%
+Gemini's flagship Gemini 3.8 flash the
+ 
+
+00:05:25.000 --> 00:05:28.830 align:start position:0%
+Gemini's flagship Gemini 3.8 flash the
+flagship<00:05:25.520><c> flash</c><00:05:25.800><c> model</c><00:05:26.480><c> has</c><00:05:26.680><c> scored</c><00:05:27.320><c> 28.6.</c>
+
+00:05:28.830 --> 00:05:28.840 align:start position:0%
+flagship flash model has scored 28.6.
+ 
+
+00:05:28.840 --> 00:05:30.710 align:start position:0%
+flagship flash model has scored 28.6.
+So,<00:05:29.040><c> not</c><00:05:29.360><c> only</c><00:05:29.600><c> that</c><00:05:29.800><c> this</c><00:05:29.960><c> is</c><00:05:30.080><c> going</c><00:05:30.280><c> to</c><00:05:30.400><c> help</c>
+
+00:05:30.710 --> 00:05:30.720 align:start position:0%
+So, not only that this is going to help
+ 
+
+00:05:30.720 --> 00:05:33.110 align:start position:0%
+So, not only that this is going to help
+you<00:05:30.919><c> look</c><00:05:31.240><c> through</c><00:05:31.600><c> all</c><00:05:31.840><c> the</c><00:05:31.960><c> pages</c><00:05:32.680><c> in</c><00:05:32.880><c> one</c>
+
+00:05:33.110 --> 00:05:33.120 align:start position:0%
+you look through all the pages in one
+ 
+
+00:05:33.120 --> 00:05:35.950 align:start position:0%
+you look through all the pages in one
+single<00:05:33.480><c> pass,</c><00:05:34.080><c> but</c><00:05:34.240><c> it</c><00:05:34.360><c> can</c><00:05:34.520><c> also</c><00:05:34.840><c> help</c><00:05:35.160><c> you</c><00:05:35.720><c> do</c>
+
+00:05:35.950 --> 00:05:35.960 align:start position:0%
+single pass, but it can also help you do
+ 
+
+00:05:35.960 --> 00:05:37.909 align:start position:0%
+single pass, but it can also help you do
+the<00:05:36.080><c> same</c><00:05:36.320><c> thing</c><00:05:36.840><c> with</c><00:05:37.080><c> highest</c><00:05:37.440><c> accuracy.</c>
+
+00:05:37.909 --> 00:05:37.919 align:start position:0%
+the same thing with highest accuracy.
+ 
+
+00:05:37.919 --> 00:05:41.230 align:start position:0%
+the same thing with highest accuracy.
+And<00:05:38.080><c> that</c><00:05:38.280><c> is</c><00:05:38.720><c> the</c><00:05:39.520><c> whole</c><00:05:39.919><c> gist</c><00:05:40.440><c> of</c><00:05:40.720><c> why</c><00:05:41.000><c> this</c>
+
+00:05:41.230 --> 00:05:41.240 align:start position:0%
+And that is the whole gist of why this
+ 
+
+00:05:41.240 --> 00:05:43.750 align:start position:0%
+And that is the whole gist of why this
+is<00:05:41.400><c> very</c><00:05:41.680><c> important.</c><00:05:42.560><c> And</c><00:05:42.919><c> this</c><00:05:43.120><c> innovation</c>
+
+00:05:43.750 --> 00:05:43.760 align:start position:0%
+is very important. And this innovation
+ 
+
+00:05:43.760 --> 00:05:46.710 align:start position:0%
+is very important. And this innovation
+brings<00:05:44.400><c> state-of-the-art</c><00:05:45.720><c> OCR</c><00:05:46.160><c> model.</c><00:05:46.600><c> And</c>
+
+00:05:46.710 --> 00:05:46.720 align:start position:0%
+brings state-of-the-art OCR model. And
+ 
+
+00:05:46.720 --> 00:05:48.150 align:start position:0%
+brings state-of-the-art OCR model. And
+the<00:05:46.800><c> machine</c><00:05:47.120><c> in</c><00:05:47.240><c> which</c><00:05:47.600><c> currently</c><00:05:48.040><c> I'm</c>
+
+00:05:48.150 --> 00:05:48.160 align:start position:0%
+the machine in which currently I'm
+ 
+
+00:05:48.160 --> 00:05:49.750 align:start position:0%
+the machine in which currently I'm
+running<00:05:48.400><c> is</c><00:05:48.520><c> I'm</c><00:05:48.680><c> currently</c><00:05:49.000><c> running</c><00:05:49.200><c> it</c><00:05:49.320><c> on</c>
+
+00:05:49.750 --> 00:05:49.760 align:start position:0%
+running is I'm currently running it on
+ 
+
+00:05:49.760 --> 00:05:51.670 align:start position:0%
+running is I'm currently running it on
+runpod<00:05:50.240><c> no</c><00:05:50.440><c> sponsor</c><00:05:50.840><c> or</c><00:05:50.960><c> anything.</c><00:05:51.440><c> So</c><00:05:51.520><c> this</c>
+
+00:05:51.670 --> 00:05:51.680 align:start position:0%
+runpod no sponsor or anything. So this
+ 
+
+00:05:51.680 --> 00:05:53.910 align:start position:0%
+runpod no sponsor or anything. So this
+is<00:05:51.800><c> currently</c><00:05:52.120><c> running</c><00:05:52.360><c> on</c><00:05:52.440><c> a</c><00:05:52.520><c> 4090</c><00:05:53.480><c> which</c><00:05:53.680><c> is</c>
+
+00:05:53.910 --> 00:05:53.920 align:start position:0%
+is currently running on a 4090 which is
+ 
+
+00:05:53.920 --> 00:05:56.510 align:start position:0%
+is currently running on a 4090 which is
+kind<00:05:54.240><c> of</c><00:05:54.320><c> a</c><00:05:54.400><c> consumer</c><00:05:54.840><c> based</c><00:05:55.040><c> GPU</c><00:05:55.480><c> and</c><00:05:55.760><c> this</c><00:05:55.920><c> is</c>
+
+00:05:56.510 --> 00:05:56.520 align:start position:0%
+kind of a consumer based GPU and this is
+ 
+
+00:05:56.520 --> 00:05:59.030 align:start position:0%
+kind of a consumer based GPU and this is
+going<00:05:56.680><c> to</c><00:05:56.800><c> charge</c><00:05:57.160><c> me</c><00:05:57.320><c> less</c><00:05:57.560><c> than</c><00:05:57.920><c> $1</c><00:05:58.840><c> less</c>
+
+00:05:59.030 --> 00:05:59.040 align:start position:0%
+going to charge me less than $1 less
+ 
+
+00:05:59.040 --> 00:06:01.750 align:start position:0%
+going to charge me less than $1 less
+than<00:05:59.160><c> $1</c><00:06:00.120><c> per</c><00:06:00.280><c> hour.</c><00:06:00.840><c> So</c><00:06:00.960><c> even</c><00:06:01.200><c> if</c><00:06:01.320><c> I</c><00:06:01.360><c> run</c><00:06:01.600><c> this</c>
+
+00:06:01.750 --> 00:06:01.760 align:start position:0%
+than $1 per hour. So even if I run this
+ 
+
+00:06:01.760 --> 00:06:04.510 align:start position:0%
+than $1 per hour. So even if I run this
+continuously<00:06:02.320><c> for</c><00:06:02.520><c> $1</c><00:06:03.520><c> the</c><00:06:03.720><c> compute</c><00:06:04.200><c> is</c><00:06:04.320><c> going</c>
+
+00:06:04.510 --> 00:06:04.520 align:start position:0%
+continuously for $1 the compute is going
+ 
+
+00:06:04.520 --> 00:06:06.710 align:start position:0%
+continuously for $1 the compute is going
+to<00:06:04.600><c> cost</c><00:06:04.880><c> me</c><00:06:05.000><c> less</c><00:06:05.160><c> than</c><00:06:05.360><c> $1.</c><00:06:05.800><c> First</c><00:06:06.080><c> spin</c><00:06:06.440><c> up</c>
+
+00:06:06.710 --> 00:06:06.720 align:start position:0%
+to cost me less than $1. First spin up
+ 
+
+00:06:06.720 --> 00:06:08.670 align:start position:0%
+to cost me less than $1. First spin up
+an<00:06:06.840><c> environment</c><00:06:07.480><c> deploy</c><00:06:07.840><c> a</c><00:06:07.880><c> new</c><00:06:08.120><c> pod.</c><00:06:08.560><c> When</c>
+
+00:06:08.670 --> 00:06:08.680 align:start position:0%
+an environment deploy a new pod. When
+ 
+
+00:06:08.680 --> 00:06:10.150 align:start position:0%
+an environment deploy a new pod. When
+you<00:06:08.800><c> deploy</c><00:06:09.120><c> a</c><00:06:09.200><c> new</c><00:06:09.400><c> pod</c><00:06:09.600><c> make</c><00:06:09.760><c> sure</c><00:06:09.920><c> that</c><00:06:10.080><c> you</c>
+
+00:06:10.150 --> 00:06:10.160 align:start position:0%
+you deploy a new pod make sure that you
+ 
+
+00:06:10.160 --> 00:06:11.350 align:start position:0%
+you deploy a new pod make sure that you
+are<00:06:10.240><c> deploying</c><00:06:10.680><c> it</c><00:06:10.760><c> with</c><00:06:10.960><c> CUDA</c><00:06:11.240><c> and</c>
+
+00:06:11.350 --> 00:06:11.360 align:start position:0%
+are deploying it with CUDA and
+ 
+
+00:06:11.360 --> 00:06:13.710 align:start position:0%
+are deploying it with CUDA and
+everything<00:06:12.200><c> and</c><00:06:12.360><c> then</c><00:06:12.520><c> get</c><00:06:12.840><c> a</c><00:06:12.920><c> 4090</c><00:06:13.440><c> machine</c>
+
+00:06:13.710 --> 00:06:13.720 align:start position:0%
+everything and then get a 4090 machine
+ 
+
+00:06:13.720 --> 00:06:15.070 align:start position:0%
+everything and then get a 4090 machine
+or<00:06:13.840><c> any</c><00:06:14.040><c> machine</c><00:06:14.280><c> that</c><00:06:14.400><c> you</c><00:06:14.440><c> have</c><00:06:14.560><c> got</c><00:06:14.760><c> like</c>
+
+00:06:15.070 --> 00:06:15.080 align:start position:0%
+or any machine that you have got like
+ 
+
+00:06:15.080 --> 00:06:17.950 align:start position:0%
+or any machine that you have got like
+minimum<00:06:15.680><c> 24</c><00:06:16.040><c> GB</c><00:06:16.360><c> RAM</c><00:06:16.480><c> the</c><00:06:16.600><c> graphics</c><00:06:17.000><c> memory.</c>
+
+00:06:17.950 --> 00:06:17.960 align:start position:0%
+minimum 24 GB RAM the graphics memory.
+ 
+
+00:06:17.960 --> 00:06:19.950 align:start position:0%
+minimum 24 GB RAM the graphics memory.
+Once<00:06:18.200><c> you</c><00:06:18.320><c> have</c><00:06:18.520><c> that</c><00:06:18.840><c> you</c><00:06:18.960><c> can</c><00:06:19.280><c> open</c><00:06:19.600><c> your</c>
+
+00:06:19.950 --> 00:06:19.960 align:start position:0%
+Once you have that you can open your
+ 
+
+00:06:19.960 --> 00:06:21.750 align:start position:0%
+Once you have that you can open your
+Jupiter<00:06:20.280><c> notebook.</c><00:06:21.000><c> Install</c><00:06:21.360><c> the</c><00:06:21.440><c> required</c>
+
+00:06:21.750 --> 00:06:21.760 align:start position:0%
+Jupiter notebook. Install the required
+ 
+
+00:06:21.760 --> 00:06:23.030 align:start position:0%
+Jupiter notebook. Install the required
+libraries.<00:06:22.200><c> We</c><00:06:22.320><c> are</c><00:06:22.360><c> trying</c><00:06:22.600><c> to</c><00:06:22.680><c> make</c><00:06:22.880><c> sure</c>
+
+00:06:23.030 --> 00:06:23.040 align:start position:0%
+libraries. We are trying to make sure
+ 
+
+00:06:23.040 --> 00:06:25.350 align:start position:0%
+libraries. We are trying to make sure
+that<00:06:23.240><c> we</c><00:06:23.320><c> have</c><00:06:23.600><c> all</c><00:06:23.800><c> the</c><00:06:23.919><c> libraries</c><00:06:24.800><c> exactly</c>
+
+00:06:25.350 --> 00:06:25.360 align:start position:0%
+that we have all the libraries exactly
+ 
+
+00:06:25.360 --> 00:06:27.390 align:start position:0%
+that we have all the libraries exactly
+like<00:06:25.520><c> Baidu</c><00:06:25.840><c> has</c><00:06:25.960><c> given.</c><00:06:26.480><c> Baidu</c><00:06:26.880><c> has</c><00:06:27.080><c> very</c>
+
+00:06:27.390 --> 00:06:27.400 align:start position:0%
+like Baidu has given. Baidu has very
+ 
+
+00:06:27.400 --> 00:06:29.950 align:start position:0%
+like Baidu has given. Baidu has very
+clearly<00:06:27.919><c> said</c><00:06:28.320><c> that</c><00:06:28.600><c> use</c><00:06:28.919><c> transformers</c><00:06:29.720><c> like</c>
+
+00:06:29.950 --> 00:06:29.960 align:start position:0%
+clearly said that use transformers like
+ 
+
+00:06:29.960 --> 00:06:31.150 align:start position:0%
+clearly said that use transformers like
+I'm<00:06:30.160><c> showing.</c>
+
+00:06:31.150 --> 00:06:31.160 align:start position:0%
+I'm showing.
+ 
+
+00:06:31.160 --> 00:06:33.030 align:start position:0%
+I'm showing.
+If<00:06:31.320><c> you</c><00:06:31.440><c> are</c><00:06:31.480><c> trying</c><00:06:31.760><c> to</c><00:06:31.880><c> just</c><00:06:32.360><c> test</c><00:06:32.640><c> bed</c><00:06:32.840><c> like</c>
+
+00:06:33.030 --> 00:06:33.040 align:start position:0%
+If you are trying to just test bed like
+ 
+
+00:06:33.040 --> 00:06:35.070 align:start position:0%
+If you are trying to just test bed like
+you<00:06:33.120><c> want</c><00:06:33.280><c> to</c><00:06:33.400><c> do</c><00:06:33.520><c> like</c><00:06:33.720><c> once</c><00:06:34.000><c> or</c><00:06:34.080><c> twice.</c>
+
+00:06:35.070 --> 00:06:35.080 align:start position:0%
+you want to do like once or twice.
+ 
+
+00:06:35.080 --> 00:06:37.310 align:start position:0%
+you want to do like once or twice.
+But<00:06:35.200><c> if</c><00:06:35.320><c> you</c><00:06:35.440><c> want</c><00:06:35.720><c> to</c><00:06:35.800><c> do</c><00:06:36.000><c> like</c><00:06:36.160><c> a</c><00:06:36.600><c> surf</c><00:06:37.160><c> like</c>
+
+00:06:37.310 --> 00:06:37.320 align:start position:0%
+But if you want to do like a surf like
+ 
+
+00:06:37.320 --> 00:06:38.790 align:start position:0%
+But if you want to do like a surf like
+if<00:06:37.480><c> you</c><00:06:37.560><c> want</c><00:06:37.760><c> to</c><00:06:37.840><c> like</c><00:06:38.000><c> create</c><00:06:38.240><c> a</c><00:06:38.320><c> product</c><00:06:38.720><c> on</c>
+
+00:06:38.790 --> 00:06:38.800 align:start position:0%
+if you want to like create a product on
+ 
+
+00:06:38.800 --> 00:06:40.830 align:start position:0%
+if you want to like create a product on
+top<00:06:39.040><c> of</c><00:06:39.160><c> it</c><00:06:39.600><c> or</c><00:06:39.760><c> keep</c><00:06:39.960><c> this</c><00:06:40.120><c> endpoint</c><00:06:40.520><c> always</c>
+
+00:06:40.830 --> 00:06:40.840 align:start position:0%
+top of it or keep this endpoint always
+ 
+
+00:06:40.840 --> 00:06:43.190 align:start position:0%
+top of it or keep this endpoint always
+running<00:06:41.080><c> on</c><00:06:41.200><c> serverless</c><00:06:41.640><c> then</c><00:06:41.880><c> use</c><00:06:42.160><c> SG</c><00:06:42.480><c> lang.</c>
+
+00:06:43.190 --> 00:06:43.200 align:start position:0%
+running on serverless then use SG lang.
+ 
+
+00:06:43.200 --> 00:06:45.470 align:start position:0%
+running on serverless then use SG lang.
+So<00:06:43.240><c> currently</c><00:06:43.640><c> we</c><00:06:43.760><c> are</c><00:06:43.880><c> using</c><00:06:44.200><c> transformers.</c>
+
+00:06:45.470 --> 00:06:45.480 align:start position:0%
+So currently we are using transformers.
+ 
+
+00:06:45.480 --> 00:06:47.670 align:start position:0%
+So currently we are using transformers.
+So<00:06:45.680><c> as</c><00:06:45.840><c> you</c><00:06:45.960><c> can</c><00:06:46.160><c> see</c><00:06:46.440><c> here</c><00:06:47.240><c> we</c><00:06:47.360><c> are</c><00:06:47.440><c> using</c>
+
+00:06:47.670 --> 00:06:47.680 align:start position:0%
+So as you can see here we are using
+ 
+
+00:06:47.680 --> 00:06:49.670 align:start position:0%
+So as you can see here we are using
+transformers<00:06:48.600><c> but</c><00:06:48.760><c> if</c><00:06:48.840><c> you</c><00:06:48.960><c> wanted</c><00:06:49.280><c> to</c><00:06:49.400><c> for</c>
+
+00:06:49.670 --> 00:06:49.680 align:start position:0%
+transformers but if you wanted to for
+ 
+
+00:06:49.680 --> 00:06:51.270 align:start position:0%
+transformers but if you wanted to for
+like<00:06:49.880><c> real</c><00:06:50.200><c> production</c><00:06:50.680><c> use</c><00:06:50.840><c> case</c><00:06:51.040><c> where</c><00:06:51.200><c> you</c>
+
+00:06:51.270 --> 00:06:51.280 align:start position:0%
+like real production use case where you
+ 
+
+00:06:51.280 --> 00:06:54.070 align:start position:0%
+like real production use case where you
+want<00:06:51.440><c> to</c><00:06:51.520><c> serve</c><00:06:51.840><c> this</c><00:06:52.600><c> then</c><00:06:52.800><c> you</c><00:06:52.919><c> can</c><00:06:53.160><c> use</c><00:06:53.720><c> SG</c>
+
+00:06:54.070 --> 00:06:54.080 align:start position:0%
+want to serve this then you can use SG
+ 
+
+00:06:54.080 --> 00:06:56.630 align:start position:0%
+want to serve this then you can use SG
+lang<00:06:54.400><c> as</c><00:06:54.600><c> a</c><00:06:55.080><c> serving</c><00:06:55.480><c> platform.</c>
+
+00:06:56.630 --> 00:06:56.640 align:start position:0%
+lang as a serving platform.
+ 
+
+00:06:56.640 --> 00:06:57.830 align:start position:0%
+lang as a serving platform.
+And<00:06:56.760><c> here</c><00:06:57.000><c> I'm</c><00:06:57.120><c> using</c><00:06:57.400><c> hugging</c><00:06:57.680><c> face</c>
+
+00:06:57.830 --> 00:06:57.840 align:start position:0%
+And here I'm using hugging face
+ 
+
+00:06:57.840 --> 00:06:59.430 align:start position:0%
+And here I'm using hugging face
+transformers.<00:06:58.800><c> Once</c><00:06:59.000><c> we</c><00:06:59.120><c> install</c><00:06:59.360><c> the</c>
+
+00:06:59.430 --> 00:06:59.440 align:start position:0%
+transformers. Once we install the
+ 
+
+00:06:59.440 --> 00:07:00.550 align:start position:0%
+transformers. Once we install the
+required<00:06:59.720><c> library</c><00:07:00.000><c> I'm</c><00:07:00.080><c> going</c><00:07:00.200><c> to</c><00:07:00.280><c> import</c>
+
+00:07:00.550 --> 00:07:00.560 align:start position:0%
+required library I'm going to import
+ 
+
+00:07:00.560 --> 00:07:02.590 align:start position:0%
+required library I'm going to import
+torch<00:07:01.320><c> and</c><00:07:01.520><c> I'm</c><00:07:01.600><c> going</c><00:07:01.720><c> to</c><00:07:01.800><c> import</c><00:07:02.120><c> auto</c><00:07:02.320><c> model</c>
+
+00:07:02.590 --> 00:07:02.600 align:start position:0%
+torch and I'm going to import auto model
+ 
+
+00:07:02.600 --> 00:07:05.190 align:start position:0%
+torch and I'm going to import auto model
+and<00:07:02.720><c> auto</c><00:07:02.960><c> tokenizer.</c><00:07:03.880><c> I'm</c><00:07:04.080><c> going</c><00:07:04.280><c> to</c><00:07:04.919><c> call</c>
+
+00:07:05.190 --> 00:07:05.200 align:start position:0%
+and auto tokenizer. I'm going to call
+ 
+
+00:07:05.200 --> 00:07:07.390 align:start position:0%
+and auto tokenizer. I'm going to call
+the<00:07:05.320><c> model</c><00:07:05.680><c> in</c><00:07:05.800><c> this</c><00:07:05.960><c> case</c><00:07:06.280><c> like</c>
+
+00:07:07.390 --> 00:07:07.400 align:start position:0%
+the model in this case like
+ 
+
+00:07:07.400 --> 00:07:09.430 align:start position:0%
+the model in this case like
+define<00:07:07.720><c> the</c><00:07:07.800><c> model</c><00:07:08.080><c> Baidu</c><00:07:08.440><c> unlimited</c><00:07:08.840><c> OCR.</c><00:07:09.320><c> It</c>
+
+00:07:09.430 --> 00:07:09.440 align:start position:0%
+define the model Baidu unlimited OCR. It
+ 
+
+00:07:09.440 --> 00:07:11.590 align:start position:0%
+define the model Baidu unlimited OCR. It
+is<00:07:09.600><c> literally</c><00:07:09.960><c> coming</c><00:07:10.240><c> from</c><00:07:10.440><c> here</c><00:07:11.160><c> and</c><00:07:11.320><c> after</c>
+
+00:07:11.590 --> 00:07:11.600 align:start position:0%
+is literally coming from here and after
+ 
+
+00:07:11.600 --> 00:07:13.110 align:start position:0%
+is literally coming from here and after
+we<00:07:11.760><c> have</c><00:07:12.000><c> that</c><00:07:12.120><c> in</c><00:07:12.240><c> place</c><00:07:12.560><c> then</c><00:07:12.720><c> define</c><00:07:13.040><c> the</c>
+
+00:07:13.110 --> 00:07:13.120 align:start position:0%
+we have that in place then define the
+ 
+
+00:07:13.120 --> 00:07:15.390 align:start position:0%
+we have that in place then define the
+tokenizer<00:07:13.640><c> define</c><00:07:13.919><c> the</c><00:07:14.000><c> model</c><00:07:14.760><c> and</c><00:07:15.160><c> as</c><00:07:15.320><c> you</c>
+
+00:07:15.390 --> 00:07:15.400 align:start position:0%
+tokenizer define the model and as you
+ 
+
+00:07:15.400 --> 00:07:17.230 align:start position:0%
+tokenizer define the model and as you
+can<00:07:15.560><c> see</c><00:07:15.720><c> here</c><00:07:16.000><c> as</c><00:07:16.160><c> we</c><00:07:16.560><c> are</c><00:07:16.720><c> importing</c><00:07:17.160><c> the</c>
+
+00:07:17.230 --> 00:07:17.240 align:start position:0%
+can see here as we are importing the
+ 
+
+00:07:17.240 --> 00:07:19.590 align:start position:0%
+can see here as we are importing the
+model<00:07:17.480><c> we</c><00:07:17.560><c> are</c><00:07:17.640><c> moving</c><00:07:17.919><c> it</c><00:07:18.000><c> to</c><00:07:18.080><c> CUDA</c><00:07:18.480><c> the</c><00:07:18.640><c> GPU.</c>
+
+00:07:19.590 --> 00:07:19.600 align:start position:0%
+model we are moving it to CUDA the GPU.
+ 
+
+00:07:19.600 --> 00:07:21.750 align:start position:0%
+model we are moving it to CUDA the GPU.
+And<00:07:20.240><c> takes</c><00:07:20.480><c> like</c><00:07:20.640><c> very</c><00:07:20.840><c> few</c><00:07:21.000><c> seconds.</c><00:07:21.400><c> Once</c><00:07:21.640><c> we</c>
+
+00:07:21.750 --> 00:07:21.760 align:start position:0%
+And takes like very few seconds. Once we
+ 
+
+00:07:21.760 --> 00:07:24.630 align:start position:0%
+And takes like very few seconds. Once we
+do<00:07:21.919><c> that</c><00:07:22.720><c> if</c><00:07:22.880><c> you</c><00:07:23.080><c> want</c><00:07:23.600><c> PDF</c><00:07:24.000><c> to</c><00:07:24.120><c> be</c><00:07:24.240><c> enabled</c>
+
+00:07:24.630 --> 00:07:24.640 align:start position:0%
+do that if you want PDF to be enabled
+ 
+
+00:07:24.640 --> 00:07:27.710 align:start position:0%
+do that if you want PDF to be enabled
+then<00:07:24.800><c> you</c><00:07:24.880><c> need</c><00:07:25.120><c> this</c><00:07:25.440><c> very</c><00:07:25.760><c> short</c><00:07:26.360><c> thing.</c><00:07:27.160><c> I</c><00:07:27.520><c> I</c>
+
+00:07:27.710 --> 00:07:27.720 align:start position:0%
+then you need this very short thing. I I
+ 
+
+00:07:27.720 --> 00:07:29.430 align:start position:0%
+then you need this very short thing. I I
+just<00:07:28.000><c> thought</c><00:07:28.200><c> like</c><00:07:28.760><c> we</c><00:07:28.960><c> are</c><00:07:29.040><c> going</c><00:07:29.200><c> to</c><00:07:29.280><c> use</c>
+
+00:07:29.430 --> 00:07:29.440 align:start position:0%
+just thought like we are going to use
+ 
+
+00:07:29.440 --> 00:07:31.230 align:start position:0%
+just thought like we are going to use
+PDF<00:07:29.760><c> so</c><00:07:29.840><c> I've</c><00:07:30.000><c> added</c><00:07:30.280><c> it.</c><00:07:30.800><c> We</c><00:07:30.880><c> are</c><00:07:30.960><c> using</c><00:07:31.200><c> a</c>
+
+00:07:31.230 --> 00:07:31.240 align:start position:0%
+PDF so I've added it. We are using a
+ 
+
+00:07:31.240 --> 00:07:34.390 align:start position:0%
+PDF so I've added it. We are using a
+library<00:07:31.560><c> called</c><00:07:31.800><c> PyMuPDF</c><00:07:33.040><c> and</c><00:07:33.360><c> after</c><00:07:33.600><c> that</c>
+
+00:07:34.390 --> 00:07:34.400 align:start position:0%
+library called PyMuPDF and after that
+ 
+
+00:07:34.400 --> 00:07:36.430 align:start position:0%
+library called PyMuPDF and after that
+the<00:07:34.520><c> small</c><00:07:34.880><c> utility</c><00:07:35.320><c> function</c><00:07:36.000><c> and</c><00:07:36.160><c> once</c><00:07:36.360><c> you</c>
+
+00:07:36.430 --> 00:07:36.440 align:start position:0%
+the small utility function and once you
+ 
+
+00:07:36.440 --> 00:07:38.790 align:start position:0%
+the small utility function and once you
+do<00:07:36.560><c> that</c><00:07:36.800><c> we</c><00:07:37.080><c> send</c><00:07:37.320><c> the</c><00:07:37.440><c> PDF</c><00:07:38.240><c> we</c><00:07:38.400><c> upload</c><00:07:38.720><c> the</c>
+
+00:07:38.790 --> 00:07:38.800 align:start position:0%
+do that we send the PDF we upload the
+ 
+
+00:07:38.800 --> 00:07:40.590 align:start position:0%
+do that we send the PDF we upload the
+PDF<00:07:39.080><c> into</c><00:07:39.320><c> our</c><00:07:39.440><c> current</c><00:07:40.120><c> environment</c>
+
+00:07:40.590 --> 00:07:40.600 align:start position:0%
+PDF into our current environment
+ 
+
+00:07:40.600 --> 00:07:42.110 align:start position:0%
+PDF into our current environment
+wherever<00:07:41.000><c> if</c><00:07:41.160><c> you</c><00:07:41.200><c> have</c><00:07:41.320><c> got</c><00:07:41.520><c> the</c><00:07:41.600><c> PDF</c><00:07:41.880><c> already</c>
+
+00:07:42.110 --> 00:07:42.120 align:start position:0%
+wherever if you have got the PDF already
+ 
+
+00:07:42.120 --> 00:07:44.270 align:start position:0%
+wherever if you have got the PDF already
+in<00:07:42.200><c> your</c><00:07:42.360><c> working</c><00:07:42.680><c> folder,</c><00:07:43.040><c> good</c><00:07:43.240><c> and</c><00:07:43.360><c> fine.</c>
+
+00:07:44.270 --> 00:07:44.280 align:start position:0%
+in your working folder, good and fine.
+ 
+
+00:07:44.280 --> 00:07:46.150 align:start position:0%
+in your working folder, good and fine.
+Then<00:07:44.440><c> we</c><00:07:44.560><c> convert</c><00:07:44.880><c> all</c><00:07:45.000><c> those</c><00:07:45.160><c> PDFs</c><00:07:45.920><c> into</c>
+
+00:07:46.150 --> 00:07:46.160 align:start position:0%
+Then we convert all those PDFs into
+ 
+
+00:07:46.160 --> 00:07:48.950 align:start position:0%
+Then we convert all those PDFs into
+pages<00:07:46.800><c> and</c><00:07:46.960><c> we</c><00:07:47.080><c> send</c><00:07:47.600><c> those</c><00:07:47.840><c> pages.</c><00:07:48.680><c> There</c><00:07:48.840><c> are</c>
+
+00:07:48.950 --> 00:07:48.960 align:start position:0%
+pages and we send those pages. There are
+ 
+
+00:07:48.960 --> 00:07:50.910 align:start position:0%
+pages and we send those pages. There are
+two<00:07:49.400><c> ways</c><00:07:49.640><c> to</c><00:07:49.760><c> do</c><00:07:50.000><c> inference</c><00:07:50.520><c> according</c><00:07:50.840><c> to</c>
+
+00:07:50.910 --> 00:07:50.920 align:start position:0%
+two ways to do inference according to
+ 
+
+00:07:50.920 --> 00:07:53.630 align:start position:0%
+two ways to do inference according to
+Baidu.<00:07:51.440><c> So,</c><00:07:51.640><c> one</c><00:07:51.960><c> is</c><00:07:52.160><c> what</c><00:07:52.360><c> we</c><00:07:52.480><c> call</c><00:07:52.880><c> as</c><00:07:53.240><c> infer</c>
+
+00:07:53.630 --> 00:07:53.640 align:start position:0%
+Baidu. So, one is what we call as infer
+ 
+
+00:07:53.640 --> 00:07:54.710 align:start position:0%
+Baidu. So, one is what we call as infer
+multi,
+
+00:07:54.710 --> 00:07:54.720 align:start position:0%
+multi,
+ 
+
+00:07:54.720 --> 00:07:56.510 align:start position:0%
+multi,
+which<00:07:55.000><c> is</c><00:07:55.120><c> what</c><00:07:55.280><c> we</c><00:07:55.360><c> are</c><00:07:55.440><c> doing.</c><00:07:56.040><c> The</c><00:07:56.200><c> second</c>
+
+00:07:56.510 --> 00:07:56.520 align:start position:0%
+which is what we are doing. The second
+ 
+
+00:07:56.520 --> 00:07:58.110 align:start position:0%
+which is what we are doing. The second
+one<00:07:56.680><c> is</c><00:07:56.800><c> what</c><00:07:57.080><c> they</c><00:07:57.200><c> call</c><00:07:57.360><c> as</c><00:07:57.760><c> infer</c>
+
+00:07:58.110 --> 00:07:58.120 align:start position:0%
+one is what they call as infer
+ 
+
+00:07:58.120 --> 00:07:59.670 align:start position:0%
+one is what they call as infer
+model.infer,<00:07:58.840><c> which</c><00:07:59.000><c> is</c><00:07:59.080><c> a</c><00:07:59.160><c> single</c><00:07:59.480><c> page</c>
+
+00:07:59.670 --> 00:07:59.680 align:start position:0%
+model.infer, which is a single page
+ 
+
+00:07:59.680 --> 00:08:02.790 align:start position:0%
+model.infer, which is a single page
+inference.<00:08:00.600><c> In</c><00:08:00.760><c> a</c><00:08:00.800><c> single</c><00:08:01.280><c> page</c><00:08:01.680><c> inference,</c>
+
+00:08:02.790 --> 00:08:02.800 align:start position:0%
+inference. In a single page inference,
+ 
+
+00:08:02.800 --> 00:08:05.350 align:start position:0%
+inference. In a single page inference,
+in<00:08:02.880><c> a</c><00:08:02.920><c> multi-page</c><00:08:03.440><c> inference,</c><00:08:04.280><c> all</c><00:08:04.600><c> the</c><00:08:04.760><c> pages</c>
+
+00:08:05.350 --> 00:08:05.360 align:start position:0%
+in a multi-page inference, all the pages
+ 
+
+00:08:05.360 --> 00:08:08.150 align:start position:0%
+in a multi-page inference, all the pages
+of<00:08:05.520><c> a</c><00:08:05.560><c> document</c><00:08:06.040><c> are</c><00:08:06.200><c> passed</c><00:08:06.640><c> in</c><00:08:06.840><c> one</c><00:08:07.120><c> request.</c>
+
+00:08:08.150 --> 00:08:08.160 align:start position:0%
+of a document are passed in one request.
+ 
+
+00:08:08.160 --> 00:08:10.430 align:start position:0%
+of a document are passed in one request.
+So,<00:08:08.600><c> the</c><00:08:08.800><c> context</c><00:08:09.440><c> stays</c><00:08:09.760><c> like</c><00:08:09.960><c> the</c><00:08:10.040><c> problem</c>
+
+00:08:10.430 --> 00:08:10.440 align:start position:0%
+So, the context stays like the problem
+ 
+
+00:08:10.440 --> 00:08:11.950 align:start position:0%
+So, the context stays like the problem
+that<00:08:10.600><c> we</c><00:08:10.720><c> described</c><00:08:11.160><c> at</c><00:08:11.280><c> the</c><00:08:11.360><c> start,</c><00:08:11.760><c> like</c>
+
+00:08:11.950 --> 00:08:11.960 align:start position:0%
+that we described at the start, like
+ 
+
+00:08:11.960 --> 00:08:13.510 align:start position:0%
+that we described at the start, like
+where<00:08:12.120><c> a</c><00:08:12.160><c> paragraph</c><00:08:12.640><c> is</c><00:08:12.760><c> cut</c><00:08:12.960><c> into</c><00:08:13.120><c> multiple</c>
+
+00:08:13.510 --> 00:08:13.520 align:start position:0%
+where a paragraph is cut into multiple
+ 
+
+00:08:13.520 --> 00:08:15.550 align:start position:0%
+where a paragraph is cut into multiple
+pages,<00:08:14.360><c> that</c><00:08:14.640><c> will</c><00:08:14.800><c> be</c><00:08:14.960><c> handled</c><00:08:15.280><c> in</c><00:08:15.360><c> this</c>
+
+00:08:15.550 --> 00:08:15.560 align:start position:0%
+pages, that will be handled in this
+ 
+
+00:08:15.560 --> 00:08:17.590 align:start position:0%
+pages, that will be handled in this
+case.<00:08:16.160><c> But</c><00:08:16.320><c> if</c><00:08:16.440><c> you</c><00:08:16.600><c> have</c><00:08:16.840><c> only</c><00:08:17.120><c> one</c><00:08:17.360><c> page,</c>
+
+00:08:17.590 --> 00:08:17.600 align:start position:0%
+case. But if you have only one page,
+ 
+
+00:08:17.600 --> 00:08:19.830 align:start position:0%
+case. But if you have only one page,
+you've<00:08:17.800><c> got</c><00:08:18.000><c> only</c><00:08:18.320><c> one</c><00:08:18.600><c> JPEG,</c><00:08:19.320><c> then</c><00:08:19.520><c> you</c><00:08:19.600><c> don't</c>
+
+00:08:19.830 --> 00:08:19.840 align:start position:0%
+you've got only one JPEG, then you don't
+ 
+
+00:08:19.840 --> 00:08:21.190 align:start position:0%
+you've got only one JPEG, then you don't
+have<00:08:20.000><c> to</c><00:08:20.120><c> do</c><00:08:20.280><c> it,</c><00:08:20.360><c> you</c><00:08:20.440><c> can</c><00:08:20.600><c> save</c><00:08:20.880><c> further</c>
+
+00:08:21.190 --> 00:08:21.200 align:start position:0%
+have to do it, you can save further
+ 
+
+00:08:21.200 --> 00:08:22.950 align:start position:0%
+have to do it, you can save further
+memory.<00:08:21.840><c> So,</c><00:08:22.000><c> in</c><00:08:22.160><c> that</c><00:08:22.360><c> case,</c><00:08:22.560><c> you</c><00:08:22.680><c> just</c><00:08:22.840><c> have</c>
+
+00:08:22.950 --> 00:08:22.960 align:start position:0%
+memory. So, in that case, you just have
+ 
+
+00:08:22.960 --> 00:08:24.270 align:start position:0%
+memory. So, in that case, you just have
+to
+
+00:08:24.270 --> 00:08:24.280 align:start position:0%
+to
+ 
+
+00:08:24.280 --> 00:08:27.390 align:start position:0%
+to
+A<00:08:24.360><c> single</c><00:08:24.760><c> page</c><00:08:25.120><c> is</c><00:08:25.320><c> encoded</c><00:08:26.240><c> with</c><00:08:26.960><c> dynamic</c>
+
+00:08:27.390 --> 00:08:27.400 align:start position:0%
+A single page is encoded with dynamic
+ 
+
+00:08:27.400 --> 00:08:29.510 align:start position:0%
+A single page is encoded with dynamic
+tiling,<00:08:27.720><c> which</c><00:08:28.360><c> they</c><00:08:28.480><c> call</c><00:08:28.640><c> as</c><00:08:28.800><c> like</c><00:08:29.080><c> Gundam</c>
+
+00:08:29.510 --> 00:08:29.520 align:start position:0%
+tiling, which they call as like Gundam
+ 
+
+00:08:29.520 --> 00:08:31.470 align:start position:0%
+tiling, which they call as like Gundam
+mode.<00:08:30.160><c> So,</c><00:08:30.320><c> that</c><00:08:30.640><c> is</c><00:08:30.919><c> something</c><00:08:31.280><c> that</c><00:08:31.400><c> you</c>
+
+00:08:31.470 --> 00:08:31.480 align:start position:0%
+mode. So, that is something that you
+ 
+
+00:08:31.480 --> 00:08:32.909 align:start position:0%
+mode. So, that is something that you
+need<00:08:31.640><c> to</c><00:08:31.680><c> keep</c><00:08:31.880><c> in</c><00:08:31.960><c> mind.</c><00:08:32.159><c> Right</c><00:08:32.360><c> now,</c><00:08:32.520><c> I've</c>
+
+00:08:32.909 --> 00:08:32.919 align:start position:0%
+need to keep in mind. Right now, I've
+ 
+
+00:08:32.919 --> 00:08:34.909 align:start position:0%
+need to keep in mind. Right now, I've
+written<00:08:33.240><c> the</c><00:08:33.320><c> code</c><00:08:34.000><c> for</c><00:08:34.159><c> multiple</c><00:08:34.640><c> page</c>
+
+00:08:34.909 --> 00:08:34.919 align:start position:0%
+written the code for multiple page
+ 
+
+00:08:34.919 --> 00:08:36.469 align:start position:0%
+written the code for multiple page
+inferences<00:08:35.520><c> because</c><00:08:35.840><c> we</c><00:08:35.960><c> are</c><00:08:36.039><c> dealing</c><00:08:36.320><c> with</c>
+
+00:08:36.469 --> 00:08:36.479 align:start position:0%
+inferences because we are dealing with
+ 
+
+00:08:36.479 --> 00:08:38.589 align:start position:0%
+inferences because we are dealing with
+PDFs.<00:08:37.280><c> So,</c><00:08:37.400><c> we</c><00:08:37.520><c> are</c><00:08:37.599><c> going</c><00:08:37.760><c> to</c><00:08:37.880><c> do</c><00:08:38.360><c> send</c><00:08:38.520><c> the</c>
+
+00:08:38.589 --> 00:08:38.599 align:start position:0%
+PDFs. So, we are going to do send the
+ 
+
+00:08:38.599 --> 00:08:41.110 align:start position:0%
+PDFs. So, we are going to do send the
+tokenizer,<00:08:39.240><c> the</c><00:08:39.400><c> pages,</c><00:08:40.400><c> the</c><00:08:40.560><c> output</c><00:08:40.880><c> path</c>
+
+00:08:41.110 --> 00:08:41.120 align:start position:0%
+tokenizer, the pages, the output path
+ 
+
+00:08:41.120 --> 00:08:42.390 align:start position:0%
+tokenizer, the pages, the output path
+where<00:08:41.280><c> the</c><00:08:41.360><c> result</c><00:08:41.599><c> has</c><00:08:41.719><c> to</c><00:08:41.800><c> be</c><00:08:41.919><c> saved,</c><00:08:42.280><c> and</c>
+
+00:08:42.390 --> 00:08:42.400 align:start position:0%
+where the result has to be saved, and
+ 
+
+00:08:42.400 --> 00:08:43.909 align:start position:0%
+where the result has to be saved, and
+then<00:08:42.560><c> the</c><00:08:42.640><c> result,</c><00:08:43.080><c> and</c><00:08:43.240><c> we</c><00:08:43.320><c> are</c><00:08:43.400><c> printing</c><00:08:43.800><c> the</c>
+
+00:08:43.909 --> 00:08:43.919 align:start position:0%
+then the result, and we are printing the
+ 
+
+00:08:43.919 --> 00:08:45.670 align:start position:0%
+then the result, and we are printing the
+token<00:08:44.200><c> as</c><00:08:44.320><c> well.</c><00:08:44.400><c> So,</c><00:08:44.560><c> you</c><00:08:44.680><c> can</c><00:08:44.839><c> see</c><00:08:45.000><c> here,</c>
+
+00:08:45.670 --> 00:08:45.680 align:start position:0%
+token as well. So, you can see here,
+ 
+
+00:08:45.680 --> 00:08:47.790 align:start position:0%
+token as well. So, you can see here,
+sorry,<00:08:45.920><c> the</c><00:08:46.320><c> text</c><00:08:46.560><c> that</c><00:08:46.680><c> we</c><00:08:46.760><c> captured.</c><00:08:47.600><c> All</c>
+
+00:08:47.790 --> 00:08:47.800 align:start position:0%
+sorry, the text that we captured. All
+ 
+
+00:08:47.800 --> 00:08:49.310 align:start position:0%
+sorry, the text that we captured. All
+the<00:08:47.920><c> text</c><00:08:48.120><c> that</c><00:08:48.280><c> we</c><00:08:48.360><c> captured</c><00:08:48.760><c> is</c><00:08:48.880><c> here.</c><00:08:49.280><c> I'm</c>
+
+00:08:49.310 --> 00:08:49.320 align:start position:0%
+the text that we captured is here. I'm
+ 
+
+00:08:49.320 --> 00:08:51.110 align:start position:0%
+the text that we captured is here. I'm
+going<00:08:49.440><c> to</c><00:08:49.520><c> go</c><00:08:49.680><c> to</c><00:08:49.800><c> the</c><00:08:49.880><c> output.</c>
+
+00:08:51.110 --> 00:08:51.120 align:start position:0%
+going to go to the output.
+ 
+
+00:08:51.120 --> 00:08:53.430 align:start position:0%
+going to go to the output.
+And<00:08:51.600><c> we</c><00:08:51.720><c> have</c><00:08:51.839><c> multi.</c><00:08:52.839><c> Okay,</c><00:08:53.080><c> this</c><00:08:53.240><c> is</c><00:08:53.360><c> the</c>
+
+00:08:53.430 --> 00:08:53.440 align:start position:0%
+And we have multi. Okay, this is the
+ 
+
+00:08:53.440 --> 00:08:55.230 align:start position:0%
+And we have multi. Okay, this is the
+input<00:08:53.720><c> PDF,</c><00:08:54.200><c> and</c><00:08:54.400><c> you</c><00:08:54.480><c> can</c><00:08:54.640><c> see</c><00:08:54.839><c> the</c><00:08:54.960><c> result</c>
+
+00:08:55.230 --> 00:08:55.240 align:start position:0%
+input PDF, and you can see the result
+ 
+
+00:08:55.240 --> 00:08:58.390 align:start position:0%
+input PDF, and you can see the result
+here.<00:08:55.880><c> So,</c><00:08:56.000><c> we</c><00:08:56.120><c> have</c><00:08:56.240><c> the</c><00:08:56.360><c> raw</c><00:08:57.120><c> markdown</c><00:08:57.600><c> file.</c>
+
+00:08:58.390 --> 00:08:58.400 align:start position:0%
+here. So, we have the raw markdown file.
+ 
+
+00:08:58.400 --> 00:09:00.870 align:start position:0%
+here. So, we have the raw markdown file.
+So,<00:08:58.640><c> everything</c><00:08:59.160><c> that</c><00:08:59.320><c> we</c><00:08:59.440><c> have</c><00:09:00.000><c> gotten</c><00:09:00.400><c> from</c>
+
+00:09:00.870 --> 00:09:00.880 align:start position:0%
+So, everything that we have gotten from
+ 
+
+00:09:00.880 --> 00:09:03.590 align:start position:0%
+So, everything that we have gotten from
+this<00:09:01.200><c> PDF</c><00:09:01.839><c> is</c><00:09:01.960><c> available</c><00:09:02.360><c> here.</c><00:09:03.120><c> That</c><00:09:03.320><c> was</c><00:09:03.480><c> the</c>
+
+00:09:03.590 --> 00:09:03.600 align:start position:0%
+this PDF is available here. That was the
+ 
+
+00:09:03.600 --> 00:09:06.070 align:start position:0%
+this PDF is available here. That was the
+raw<00:09:03.800><c> file.</c><00:09:04.080><c> Here</c><00:09:04.360><c> it</c><00:09:04.480><c> is</c><00:09:04.600><c> like</c><00:09:04.800><c> a</c><00:09:04.880><c> parsed</c><00:09:05.320><c> file.</c>
+
+00:09:06.070 --> 00:09:06.080 align:start position:0%
+raw file. Here it is like a parsed file.
+ 
+
+00:09:06.080 --> 00:09:08.190 align:start position:0%
+raw file. Here it is like a parsed file.
+And<00:09:06.440><c> we</c><00:09:06.560><c> can</c><00:09:06.800><c> go</c><00:09:07.040><c> pick</c><00:09:07.320><c> one</c><00:09:07.560><c> of</c><00:09:07.680><c> the</c><00:09:07.839><c> elements.</c>
+
+00:09:08.190 --> 00:09:08.200 align:start position:0%
+And we can go pick one of the elements.
+ 
+
+00:09:08.200 --> 00:09:10.990 align:start position:0%
+And we can go pick one of the elements.
+Like<00:09:08.400><c> for</c><00:09:08.480><c> example,</c><00:09:08.880><c> we</c><00:09:09.000><c> can</c><00:09:09.200><c> go</c><00:09:09.480><c> see</c><00:09:10.680><c> how</c><00:09:10.839><c> the</c>
+
+00:09:10.990 --> 00:09:11.000 align:start position:0%
+Like for example, we can go see how the
+ 
+
+00:09:11.000 --> 00:09:12.870 align:start position:0%
+Like for example, we can go see how the
+table<00:09:11.360><c> is</c><00:09:11.480><c> looking</c><00:09:11.720><c> here.</c><00:09:11.920><c> This</c><00:09:12.120><c> is</c><00:09:12.240><c> in</c><00:09:12.360><c> page</c>
+
+00:09:12.870 --> 00:09:12.880 align:start position:0%
+table is looking here. This is in page
+ 
+
+00:09:12.880 --> 00:09:15.150 align:start position:0%
+table is looking here. This is in page
+number<00:09:13.280><c> 10.</c><00:09:14.120><c> And</c>
+
+00:09:15.150 --> 00:09:15.160 align:start position:0%
+number 10. And
+ 
+
+00:09:15.160 --> 00:09:17.030 align:start position:0%
+number 10. And
+what<00:09:15.440><c> is</c><00:09:15.760><c> this</c><00:09:16.000><c> table</c><00:09:16.360><c> called?</c><00:09:16.720><c> This</c><00:09:16.880><c> is</c>
+
+00:09:17.030 --> 00:09:17.040 align:start position:0%
+what is this table called? This is
+ 
+
+00:09:17.040 --> 00:09:18.550 align:start position:0%
+what is this table called? This is
+called
+
+00:09:18.550 --> 00:09:18.560 align:start position:0%
+called
+ 
+
+00:09:18.560 --> 00:09:21.110 align:start position:0%
+called
+COSCHL<00:09:20.000><c> scene.</c><00:09:20.400><c> So,</c><00:09:20.520><c> I'm</c><00:09:20.560><c> going</c><00:09:20.680><c> to</c><00:09:20.760><c> go</c><00:09:20.920><c> back</c>
+
+00:09:21.110 --> 00:09:21.120 align:start position:0%
+COSCHL scene. So, I'm going to go back
+ 
+
+00:09:21.120 --> 00:09:22.510 align:start position:0%
+COSCHL scene. So, I'm going to go back
+here
+
+00:09:22.510 --> 00:09:22.520 align:start position:0%
+here
+ 
+
+00:09:22.520 --> 00:09:24.670 align:start position:0%
+here
+to<00:09:22.720><c> my</c><00:09:22.839><c> result</c><00:09:23.240><c> and</c><00:09:23.360><c> then</c><00:09:23.520><c> search</c><00:09:23.760><c> for</c><00:09:23.920><c> it.</c><00:09:24.480><c> And</c>
+
+00:09:24.670 --> 00:09:24.680 align:start position:0%
+to my result and then search for it. And
+ 
+
+00:09:24.680 --> 00:09:26.750 align:start position:0%
+to my result and then search for it. And
+we<00:09:24.800><c> have</c><00:09:24.920><c> the</c><00:09:25.000><c> table</c><00:09:25.280><c> here.</c><00:09:25.440><c> So,</c><00:09:25.600><c> you</c><00:09:25.720><c> can</c><00:09:25.920><c> see</c>
+
+00:09:26.750 --> 00:09:26.760 align:start position:0%
+we have the table here. So, you can see
+ 
+
+00:09:26.760 --> 00:09:28.710 align:start position:0%
+we have the table here. So, you can see
+what<00:09:26.960><c> we</c><00:09:27.080><c> are</c><00:09:27.160><c> seeing</c><00:09:27.440><c> here</c><00:09:27.720><c> is</c>
+
+00:09:28.710 --> 00:09:28.720 align:start position:0%
+what we are seeing here is
+ 
+
+00:09:28.720 --> 00:09:31.270 align:start position:0%
+what we are seeing here is
+Sorry,<00:09:29.240><c> what</c><00:09:29.480><c> we</c><00:09:29.600><c> are</c><00:09:29.680><c> seeing</c><00:09:29.960><c> here</c>
+
+00:09:31.270 --> 00:09:31.280 align:start position:0%
+Sorry, what we are seeing here
+ 
+
+00:09:31.280 --> 00:09:34.829 align:start position:0%
+Sorry, what we are seeing here
+is<00:09:31.880><c> this</c><00:09:32.240><c> benchmark,</c><00:09:33.080><c> COSCHL</c><00:09:33.440><c> scene,</c><00:09:34.360><c> and</c><00:09:34.800><c> the</c>
+
+00:09:34.829 --> 00:09:34.839 align:start position:0%
+is this benchmark, COSCHL scene, and the
+ 
+
+00:09:34.839 --> 00:09:37.750 align:start position:0%
+is this benchmark, COSCHL scene, and the
+accuracy<00:09:35.320><c> is</c><00:09:35.400><c> 77.8717,</c>
+
+00:09:37.750 --> 00:09:37.760 align:start position:0%
+accuracy is 77.8717,
+ 
+
+00:09:37.760 --> 00:09:41.070 align:start position:0%
+accuracy is 77.8717,
+and<00:09:38.160><c> we</c><00:09:38.280><c> can</c><00:09:38.920><c> cross</c><00:09:39.280><c> verify</c><00:09:39.680><c> it.</c><00:09:40.040><c> So,</c><00:09:40.280><c> the</c><00:09:40.920><c> it</c>
+
+00:09:41.070 --> 00:09:41.080 align:start position:0%
+and we can cross verify it. So, the it
+ 
+
+00:09:41.080 --> 00:09:42.790 align:start position:0%
+and we can cross verify it. So, the it
+is<00:09:41.200><c> converted</c><00:09:41.680><c> into</c><00:09:41.880><c> a</c><00:09:41.960><c> table</c><00:09:42.320><c> first</c><00:09:42.560><c> of</c><00:09:42.680><c> all</c>
+
+00:09:42.790 --> 00:09:42.800 align:start position:0%
+is converted into a table first of all
+ 
+
+00:09:42.800 --> 00:09:45.310 align:start position:0%
+is converted into a table first of all
+in<00:09:42.880><c> HTML</c><00:09:43.320><c> or</c><00:09:43.400><c> markdown</c><00:09:43.800><c> table</c><00:09:44.600><c> and</c><00:09:44.800><c> the</c><00:09:44.960><c> exact</c>
+
+00:09:45.310 --> 00:09:45.320 align:start position:0%
+in HTML or markdown table and the exact
+ 
+
+00:09:45.320 --> 00:09:49.350 align:start position:0%
+in HTML or markdown table and the exact
+value<00:09:45.560><c> is</c><00:09:45.640><c> there</c><00:09:45.880><c> Nsynth</c><00:09:46.480><c> which</c><00:09:46.680><c> is</c><00:09:46.800><c> 72.2900.</c>
+
+00:09:49.350 --> 00:09:49.360 align:start position:0%
+value is there Nsynth which is 72.2900.
+ 
+
+00:09:49.360 --> 00:09:50.910 align:start position:0%
+value is there Nsynth which is 72.2900.
+And<00:09:49.720><c> oh</c><00:09:49.800><c> my</c><00:09:49.960><c> goodness,</c><00:09:50.280><c> I</c><00:09:50.360><c> keep</c><00:09:50.520><c> on</c><00:09:50.600><c> going</c><00:09:50.800><c> for</c>
+
+00:09:50.910 --> 00:09:50.920 align:start position:0%
+And oh my goodness, I keep on going for
+ 
+
+00:09:50.920 --> 00:09:53.390 align:start position:0%
+And oh my goodness, I keep on going for
+the<00:09:50.960><c> wrong</c><00:09:51.160><c> one.</c><00:09:51.840><c> 72.</c><00:09:52.680><c> This</c><00:09:52.880><c> is</c><00:09:53.000><c> So,</c><00:09:53.160><c> let's</c>
+
+00:09:53.390 --> 00:09:53.400 align:start position:0%
+the wrong one. 72. This is So, let's
+ 
+
+00:09:53.400 --> 00:09:55.310 align:start position:0%
+the wrong one. 72. This is So, let's
+pick<00:09:53.640><c> one</c><00:09:53.840><c> more</c><00:09:54.040><c> and</c><00:09:54.120><c> then</c><00:09:54.240><c> cross</c><00:09:54.520><c> check.</c><00:09:55.160><c> So,</c>
+
+00:09:55.310 --> 00:09:55.320 align:start position:0%
+pick one more and then cross check. So,
+ 
+
+00:09:55.320 --> 00:09:57.790 align:start position:0%
+pick one more and then cross check. So,
+in<00:09:55.440><c> this</c><00:09:55.640><c> case,</c><00:09:56.080><c> let's</c><00:09:56.320><c> go</c><00:09:56.480><c> further</c><00:09:56.880><c> down.</c>
+
+00:09:57.790 --> 00:09:57.800 align:start position:0%
+in this case, let's go further down.
+ 
+
+00:09:57.800 --> 00:09:59.750 align:start position:0%
+in this case, let's go further down.
+I'm<00:09:57.840><c> going</c><00:09:57.960><c> to</c><00:09:58.040><c> go</c><00:09:58.120><c> to</c><00:09:58.240><c> page</c><00:09:58.520><c> number</c><00:09:58.840><c> 11</c><00:09:59.400><c> and</c><00:09:59.680><c> in</c>
+
+00:09:59.750 --> 00:09:59.760 align:start position:0%
+I'm going to go to page number 11 and in
+ 
+
+00:09:59.760 --> 00:10:01.230 align:start position:0%
+I'm going to go to page number 11 and in
+this<00:09:59.960><c> case</c><00:10:00.160><c> I'm</c><00:10:00.240><c> going</c><00:10:00.360><c> to</c><00:10:00.480><c> look</c><00:10:00.640><c> for</c><00:10:00.840><c> voice</c>
+
+00:10:01.230 --> 00:10:01.240 align:start position:0%
+this case I'm going to look for voice
+ 
+
+00:10:01.240 --> 00:10:02.910 align:start position:0%
+this case I'm going to look for voice
+moss.
+
+00:10:02.910 --> 00:10:02.920 align:start position:0%
+moss.
+ 
+
+00:10:02.920 --> 00:10:06.910 align:start position:0%
+moss.
+Come<00:10:03.080><c> back</c><00:10:03.280><c> here,</c><00:10:03.640><c> look</c><00:10:03.840><c> for</c><00:10:04.040><c> voice</c><00:10:04.400><c> moss.</c>
+
+00:10:06.910 --> 00:10:06.920 align:start position:0%
+ 
+ 
+
+00:10:06.920 --> 00:10:08.510 align:start position:0%
+ 
+We<00:10:07.040><c> have</c><00:10:07.160><c> voice</c><00:10:07.440><c> moss</c><00:10:07.640><c> in</c><00:10:07.720><c> multiple</c><00:10:08.120><c> places.</c>
+
+00:10:08.510 --> 00:10:08.520 align:start position:0%
+We have voice moss in multiple places.
+ 
+
+00:10:08.520 --> 00:10:10.070 align:start position:0%
+We have voice moss in multiple places.
+Okay,<00:10:08.720><c> so</c><00:10:08.880><c> here</c><00:10:09.200><c> we</c><00:10:09.320><c> have</c><00:10:09.480><c> voice</c><00:10:09.720><c> moss</c><00:10:09.920><c> which</c>
+
+00:10:10.070 --> 00:10:10.080 align:start position:0%
+Okay, so here we have voice moss which
+ 
+
+00:10:10.080 --> 00:10:14.390 align:start position:0%
+Okay, so here we have voice moss which
+is<00:10:10.200><c> in</c><00:10:10.280><c> the</c><00:10:10.360><c> table</c><00:10:11.120><c> 0.81347.</c>
+
+00:10:14.390 --> 00:10:14.400 align:start position:0%
+ 
+ 
+
+00:10:14.400 --> 00:10:15.870 align:start position:0%
+ 
+So,<00:10:14.640><c> point</c>
+
+00:10:15.870 --> 00:10:15.880 align:start position:0%
+So, point
+ 
+
+00:10:15.880 --> 00:10:17.870 align:start position:0%
+So, point
+my<00:10:16.240><c> goodness.</c>
+
+00:10:17.870 --> 00:10:17.880 align:start position:0%
+my goodness.
+ 
+
+00:10:17.880 --> 00:10:20.870 align:start position:0%
+my goodness.
+0.81347.<00:10:19.320><c> So,</c><00:10:19.440><c> as</c><00:10:19.600><c> you</c><00:10:19.680><c> can</c><00:10:19.840><c> see</c><00:10:20.040><c> here,</c><00:10:20.760><c> it</c>
+
+00:10:20.870 --> 00:10:20.880 align:start position:0%
+0.81347. So, as you can see here, it
+ 
+
+00:10:20.880 --> 00:10:23.110 align:start position:0%
+0.81347. So, as you can see here, it
+managed<00:10:21.200><c> to</c><00:10:21.280><c> capture</c><00:10:21.640><c> the</c><00:10:21.760><c> table</c><00:10:22.120><c> pretty</c><00:10:22.440><c> well</c>
+
+00:10:23.110 --> 00:10:23.120 align:start position:0%
+managed to capture the table pretty well
+ 
+
+00:10:23.120 --> 00:10:25.630 align:start position:0%
+managed to capture the table pretty well
+and<00:10:23.360><c> it</c><00:10:23.520><c> has</c><00:10:23.720><c> all</c><00:10:23.920><c> the</c><00:10:24.080><c> text</c><00:10:24.640><c> and</c><00:10:25.320><c> let's</c><00:10:25.520><c> see</c>
+
+00:10:25.630 --> 00:10:25.640 align:start position:0%
+and it has all the text and let's see
+ 
+
+00:10:25.640 --> 00:10:28.870 align:start position:0%
+and it has all the text and let's see
+how<00:10:25.920><c> it</c><00:10:26.080><c> has</c><00:10:26.240><c> done</c><00:10:26.400><c> the</c><00:10:26.520><c> equation.</c><00:10:26.960><c> So,</c><00:10:27.960><c> I'm</c>
+
+00:10:28.870 --> 00:10:28.880 align:start position:0%
+how it has done the equation. So, I'm
+ 
+
+00:10:28.880 --> 00:10:31.030 align:start position:0%
+how it has done the equation. So, I'm
+I'm<00:10:29.080><c> also</c><00:10:29.280><c> figuring</c><00:10:29.640><c> out</c><00:10:29.800><c> the</c><00:10:29.920><c> time</c><00:10:30.240><c> like</c><00:10:30.880><c> it's</c>
+
+00:10:31.030 --> 00:10:31.040 align:start position:0%
+I'm also figuring out the time like it's
+ 
+
+00:10:31.040 --> 00:10:34.070 align:start position:0%
+I'm also figuring out the time like it's
+a<00:10:31.120><c> live</c><00:10:31.360><c> demo.</c><00:10:31.640><c> So,</c><00:10:32.440><c> let's</c><00:10:32.680><c> see</c><00:10:32.960><c> um</c><00:10:33.680><c> so,</c><00:10:33.840><c> this</c>
+
+00:10:34.070 --> 00:10:34.080 align:start position:0%
+a live demo. So, let's see um so, this
+ 
+
+00:10:34.080 --> 00:10:36.830 align:start position:0%
+a live demo. So, let's see um so, this
+is<00:10:34.240><c> in</c><00:10:34.720><c> page</c><00:10:34.960><c> number</c><00:10:35.160><c> six</c><00:10:35.640><c> choice</c>
+
+00:10:36.830 --> 00:10:36.840 align:start position:0%
+is in page number six choice
+ 
+
+00:10:36.840 --> 00:10:39.230 align:start position:0%
+is in page number six choice
+categorical<00:10:37.440><c> cross</c><00:10:37.680><c> entropy.</c>
+
+00:10:39.230 --> 00:10:39.240 align:start position:0%
+categorical cross entropy.
+ 
+
+00:10:39.240 --> 00:10:41.150 align:start position:0%
+categorical cross entropy.
+So,<00:10:39.400><c> let's</c><00:10:39.680><c> see</c><00:10:40.000><c> where</c><00:10:40.240><c> do</c><00:10:40.360><c> we</c><00:10:40.480><c> have</c><00:10:40.640><c> Okay,</c><00:10:40.920><c> we</c>
+
+00:10:41.150 --> 00:10:41.160 align:start position:0%
+So, let's see where do we have Okay, we
+ 
+
+00:10:41.160 --> 00:10:43.910 align:start position:0%
+So, let's see where do we have Okay, we
+have<00:10:41.480><c> the</c><00:10:41.640><c> equation</c><00:10:42.160><c> here.</c>
+
+00:10:43.910 --> 00:10:43.920 align:start position:0%
+have the equation here.
+ 
+
+00:10:43.920 --> 00:10:47.190 align:start position:0%
+have the equation here.
+We<00:10:44.040><c> have</c><00:10:44.360><c> equation</c><00:10:45.200><c> that</c><00:10:45.440><c> explains</c>
+
+00:10:47.190 --> 00:10:47.200 align:start position:0%
+We have equation that explains
+ 
+
+00:10:47.200 --> 00:10:48.990 align:start position:0%
+We have equation that explains
+This<00:10:47.360><c> is</c><00:10:47.480><c> the</c><00:10:47.560><c> equation.</c><00:10:48.240><c> Okay,</c><00:10:48.520><c> so</c><00:10:48.680><c> this</c><00:10:48.880><c> is</c>
+
+00:10:48.990 --> 00:10:49.000 align:start position:0%
+This is the equation. Okay, so this is
+ 
+
+00:10:49.000 --> 00:10:50.550 align:start position:0%
+This is the equation. Okay, so this is
+the<00:10:49.080><c> equation.</c><00:10:49.520><c> So,</c><00:10:49.640><c> let's</c><00:10:49.960><c> see</c><00:10:50.200><c> how</c><00:10:50.400><c> it</c>
+
+00:10:50.550 --> 00:10:50.560 align:start position:0%
+the equation. So, let's see how it
+ 
+
+00:10:50.560 --> 00:10:51.590 align:start position:0%
+the equation. So, let's see how it
+looks.
+
+00:10:51.590 --> 00:10:51.600 align:start position:0%
+looks.
+ 
+
+00:10:51.600 --> 00:10:54.270 align:start position:0%
+looks.
+If<00:10:51.760><c> it</c><00:10:51.880><c> looks</c><00:10:52.160><c> exactly</c><00:10:53.000><c> like</c><00:10:53.280><c> how</c><00:10:53.480><c> it</c><00:10:53.600><c> has</c><00:10:53.720><c> been</c>
+
+00:10:54.270 --> 00:10:54.280 align:start position:0%
+If it looks exactly like how it has been
+ 
+
+00:10:54.280 --> 00:10:57.790 align:start position:0%
+If it looks exactly like how it has been
+p<00:10:54.680><c> i</c><00:10:54.960><c> k</c><00:10:55.360><c> p</c><00:10:55.720><c> i</c><00:10:55.920><c> k</c>
+
+00:10:57.790 --> 00:10:57.800 align:start position:0%
+p i k p i k
+ 
+
+00:10:57.800 --> 00:11:01.430 align:start position:0%
+p i k p i k
+Perfect.<00:10:58.400><c> Um</c><00:10:58.720><c> k</c><00:10:59.400><c> belongs</c><00:10:59.800><c> to</c><00:10:59.920><c> c</c><00:11:00.120><c> of</c><00:11:00.360><c> i</c>
+
+00:11:01.430 --> 00:11:01.440 align:start position:0%
+Perfect. Um k belongs to c of i
+ 
+
+00:11:01.440 --> 00:11:04.950 align:start position:0%
+Perfect. Um k belongs to c of i
+uh<00:11:01.720><c> lower</c><00:11:02.000><c> case</c><00:11:02.240><c> k</c><00:11:02.800><c> and</c><00:11:03.080><c> uh</c><00:11:03.600><c> Okay,</c><00:11:04.040><c> it</c><00:11:04.200><c> looks</c>
+
+00:11:04.950 --> 00:11:04.960 align:start position:0%
+uh lower case k and uh Okay, it looks
+ 
+
+00:11:04.960 --> 00:11:06.430 align:start position:0%
+uh lower case k and uh Okay, it looks
+pretty<00:11:05.200><c> good.</c><00:11:05.600><c> Um</c><00:11:05.920><c> I</c><00:11:06.000><c> would</c><00:11:06.160><c> strongly</c>
+
+00:11:06.430 --> 00:11:06.440 align:start position:0%
+pretty good. Um I would strongly
+ 
+
+00:11:06.440 --> 00:11:08.350 align:start position:0%
+pretty good. Um I would strongly
+encourage<00:11:06.800><c> you</c><00:11:06.960><c> to</c><00:11:07.080><c> try</c><00:11:07.240><c> it</c><00:11:07.400><c> out.</c><00:11:08.080><c> I</c><00:11:08.160><c> think</c>
+
+00:11:08.350 --> 00:11:08.360 align:start position:0%
+encourage you to try it out. I think
+ 
+
+00:11:08.360 --> 00:11:09.790 align:start position:0%
+encourage you to try it out. I think
+that<00:11:08.520><c> takes</c><00:11:08.760><c> us</c><00:11:08.839><c> to</c><00:11:08.960><c> the</c><00:11:09.040><c> end</c><00:11:09.200><c> of</c><00:11:09.280><c> the</c><00:11:09.400><c> video.</c>
+
+00:11:09.790 --> 00:11:09.800 align:start position:0%
+that takes us to the end of the video.
+ 
+
+00:11:09.800 --> 00:11:11.310 align:start position:0%
+that takes us to the end of the video.
+All<00:11:09.960><c> you</c><00:11:10.040><c> have</c><00:11:10.160><c> to</c><00:11:10.240><c> do</c><00:11:10.400><c> is</c><00:11:10.600><c> now</c><00:11:10.960><c> close</c><00:11:11.240><c> the</c>
+
+00:11:11.310 --> 00:11:11.320 align:start position:0%
+All you have to do is now close the
+ 
+
+00:11:11.320 --> 00:11:13.710 align:start position:0%
+All you have to do is now close the
+notepad.<00:11:12.120><c> In</c><00:11:12.240><c> this</c><00:11:12.480><c> case,</c><00:11:13.000><c> notebook.</c><00:11:13.480><c> In</c><00:11:13.600><c> this</c>
+
+00:11:13.710 --> 00:11:13.720 align:start position:0%
+notepad. In this case, notebook. In this
+ 
+
+00:11:13.720 --> 00:11:15.310 align:start position:0%
+notepad. In this case, notebook. In this
+case,<00:11:13.920><c> I'm</c><00:11:14.000><c> going</c><00:11:14.120><c> to</c><00:11:14.160><c> download</c><00:11:14.600><c> it</c><00:11:14.839><c> and</c><00:11:15.240><c> uh</c>
+
+00:11:15.310 --> 00:11:15.320 align:start position:0%
+case, I'm going to download it and uh
+ 
+
+00:11:15.320 --> 00:11:17.230 align:start position:0%
+case, I'm going to download it and uh
+keep<00:11:15.480><c> it</c><00:11:15.600><c> ready</c><00:11:15.800><c> so</c><00:11:15.920><c> that</c><00:11:16.680><c> I</c><00:11:16.760><c> can</c><00:11:16.920><c> share</c><00:11:17.120><c> it</c>
+
+00:11:17.230 --> 00:11:17.240 align:start position:0%
+keep it ready so that I can share it
+ 
+
+00:11:17.240 --> 00:11:19.670 align:start position:0%
+keep it ready so that I can share it
+with<00:11:17.360><c> you</c><00:11:17.480><c> on</c><00:11:17.600><c> GitHub</c><00:11:18.320><c> and</c><00:11:18.880><c> um</c>
+
+00:11:19.670 --> 00:11:19.680 align:start position:0%
+with you on GitHub and um
+ 
+
+00:11:19.680 --> 00:11:22.030 align:start position:0%
+with you on GitHub and um
+shut<00:11:19.920><c> down</c><00:11:20.080><c> the</c><00:11:20.160><c> run</c><00:11:20.360><c> pod.</c><00:11:20.839><c> Uh</c><00:11:20.920><c> let</c><00:11:21.280><c> us</c><00:11:21.480><c> go</c><00:11:21.839><c> and</c>
+
+00:11:22.030 --> 00:11:22.040 align:start position:0%
+shut down the run pod. Uh let us go and
+ 
+
+00:11:22.040 --> 00:11:24.550 align:start position:0%
+shut down the run pod. Uh let us go and
+do<00:11:22.160><c> the</c><00:11:22.280><c> same</c><00:11:22.480><c> thing</c><00:11:22.640><c> here.</c><00:11:23.400><c> So,</c><00:11:23.600><c> stop</c><00:11:24.280><c> the</c>
+
+00:11:24.550 --> 00:11:24.560 align:start position:0%
+do the same thing here. So, stop the
+ 
+
+00:11:24.560 --> 00:11:25.829 align:start position:0%
+do the same thing here. So, stop the
+pod.
+
+00:11:25.829 --> 00:11:25.839 align:start position:0%
+pod.
+ 
+
+00:11:25.839 --> 00:11:27.950 align:start position:0%
+pod.
+Stop<00:11:26.080><c> the</c><00:11:26.200><c> pod.</c><00:11:26.720><c> Make</c><00:11:26.920><c> sure</c><00:11:27.200><c> all</c><00:11:27.400><c> the</c><00:11:27.560><c> data</c><00:11:27.800><c> is</c>
+
+00:11:27.950 --> 00:11:27.960 align:start position:0%
+Stop the pod. Make sure all the data is
+ 
+
+00:11:27.960 --> 00:11:29.950 align:start position:0%
+Stop the pod. Make sure all the data is
+gone<00:11:28.200><c> like</c><00:11:28.400><c> no</c><00:11:28.600><c> other</c><00:11:28.839><c> pod</c><00:11:29.040><c> is</c><00:11:29.160><c> running.</c>
+
+00:11:29.950 --> 00:11:29.960 align:start position:0%
+gone like no other pod is running.
+ 
+
+00:11:29.960 --> 00:11:32.270 align:start position:0%
+gone like no other pod is running.
+Terminate<00:11:30.320><c> the</c><00:11:30.400><c> pod.</c><00:11:30.880><c> Terminate</c><00:11:31.280><c> the</c><00:11:31.360><c> pod.</c>
+
+00:11:32.270 --> 00:11:32.280 align:start position:0%
+Terminate the pod. Terminate the pod.
+ 
+
+00:11:32.280 --> 00:11:33.550 align:start position:0%
+Terminate the pod. Terminate the pod.
+After<00:11:32.520><c> you</c><00:11:32.640><c> terminate</c><00:11:32.960><c> the</c><00:11:33.040><c> bot,</c><00:11:33.200><c> everything</c>
+
+00:11:33.550 --> 00:11:33.560 align:start position:0%
+After you terminate the bot, everything
+ 
+
+00:11:33.560 --> 00:11:35.750 align:start position:0%
+After you terminate the bot, everything
+is<00:11:33.680><c> gone.</c><00:11:34.360><c> And</c><00:11:34.640><c> uh</c><00:11:34.680><c> less</c><00:11:34.920><c> than</c><00:11:35.160><c> $1,</c><00:11:35.640><c> we</c>
+
+00:11:35.750 --> 00:11:35.760 align:start position:0%
+is gone. And uh less than $1, we
+ 
+
+00:11:35.760 --> 00:11:37.510 align:start position:0%
+is gone. And uh less than $1, we
+successfully<00:11:36.280><c> managed</c><00:11:36.600><c> to</c><00:11:36.680><c> run</c><00:11:36.920><c> unlimited</c>
+
+00:11:37.510 --> 00:11:37.520 align:start position:0%
+successfully managed to run unlimited
+ 
+
+00:11:37.520 --> 00:11:38.750 align:start position:0%
+successfully managed to run unlimited
+OCR<00:11:37.920><c> 2</c>
+
+00:11:38.750 --> 00:11:38.760 align:start position:0%
+OCR 2
+ 
+
+00:11:38.760 --> 00:11:41.270 align:start position:0%
+OCR 2
+from<00:11:38.880><c> Baidu</c><00:11:39.200><c> with</c><00:11:39.440><c> a</c><00:11:39.520><c> sparse</c>
+
+00:11:41.270 --> 00:11:41.280 align:start position:0%
+from Baidu with a sparse
+ 
+
+00:11:41.280 --> 00:11:42.750 align:start position:0%
+from Baidu with a sparse
+reference
+
+00:11:42.750 --> 00:11:42.760 align:start position:0%
+reference
+ 
+
+00:11:42.760 --> 00:11:46.670 align:start position:0%
+reference
+sliding<00:11:43.160><c> window</c><00:11:43.400><c> attention,</c><00:11:43.920><c> S</c><00:11:44.480><c> R</c><00:11:44.920><c> S</c><00:11:45.120><c> W</c><00:11:45.480><c> A.</c><00:11:46.000><c> And</c>
+
+00:11:46.670 --> 00:11:46.680 align:start position:0%
+sliding window attention, S R S W A. And
+ 
+
+00:11:46.680 --> 00:11:48.110 align:start position:0%
+sliding window attention, S R S W A. And
+um<00:11:46.800><c> I</c><00:11:46.880><c> hope</c><00:11:47.080><c> this</c><00:11:47.240><c> video</c><00:11:47.440><c> was</c><00:11:47.560><c> helpful</c><00:11:47.840><c> to</c><00:11:47.920><c> you</c>
+
+00:11:48.110 --> 00:11:48.120 align:start position:0%
+um I hope this video was helpful to you
+ 
+
+00:11:48.120 --> 00:11:50.790 align:start position:0%
+um I hope this video was helpful to you
+in<00:11:48.320><c> understanding</c><00:11:48.880><c> a</c><00:11:48.960><c> very</c><00:11:49.280><c> new</c><00:11:49.560><c> OCR</c><00:11:50.400><c> fresh</c>
+
+00:11:50.790 --> 00:11:50.800 align:start position:0%
+in understanding a very new OCR fresh
+ 
+
+00:11:50.800 --> 00:11:52.790 align:start position:0%
+in understanding a very new OCR fresh
+off<00:11:51.040><c> the</c><00:11:51.920><c> oven.</c>
+
+00:11:52.790 --> 00:11:52.800 align:start position:0%
+off the oven.
+ 
+
+00:11:52.800 --> 00:11:56.120 align:start position:0%
+off the oven.
+See<00:11:52.840><c> you</c><00:11:52.880><c> in</c><00:11:52.960><c> the</c><00:11:53.040><c> video.</c><00:11:53.480><c> Happy</c><00:11:53.680><c> prompting.</c>
+

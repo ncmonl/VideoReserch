@@ -1,0 +1,3864 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.400 --> 00:00:02.350 align:start position:0%
+ 
+Thanks<00:00:00.720><c> HubSpot</c><00:00:01.440><c> for</c><00:00:01.560><c> sponsoring</c><00:00:02.160><c> this</c>
+
+00:00:02.350 --> 00:00:02.360 align:start position:0%
+Thanks HubSpot for sponsoring this
+ 
+
+00:00:02.360 --> 00:00:03.430 align:start position:0%
+Thanks HubSpot for sponsoring this
+video.
+
+00:00:03.430 --> 00:00:03.440 align:start position:0%
+video.
+ 
+
+00:00:03.440 --> 00:00:04.990 align:start position:0%
+video.
+If<00:00:03.560><c> you're</c><00:00:03.760><c> into</c><00:00:04.080><c> AI</c><00:00:04.280><c> agents,</c><00:00:04.880><c> you've</c>
+
+00:00:04.990 --> 00:00:05.000 align:start position:0%
+If you're into AI agents, you've
+ 
+
+00:00:05.000 --> 00:00:07.030 align:start position:0%
+If you're into AI agents, you've
+probably<00:00:05.240><c> heard</c><00:00:05.440><c> about</c><00:00:05.720><c> this</c><00:00:05.920><c> Pi</c><00:00:06.360><c> agent</c><00:00:06.800><c> quite</c>
+
+00:00:07.030 --> 00:00:07.040 align:start position:0%
+probably heard about this Pi agent quite
+ 
+
+00:00:07.040 --> 00:00:08.830 align:start position:0%
+probably heard about this Pi agent quite
+a<00:00:07.120><c> lot</c><00:00:07.360><c> recently.</c><00:00:08.080><c> And</c><00:00:08.160><c> most</c><00:00:08.320><c> of</c><00:00:08.440><c> you</c><00:00:08.560><c> probably</c>
+
+00:00:08.830 --> 00:00:08.840 align:start position:0%
+a lot recently. And most of you probably
+ 
+
+00:00:08.840 --> 00:00:10.790 align:start position:0%
+a lot recently. And most of you probably
+know<00:00:09.000><c> Pi</c><00:00:09.320><c> agent</c><00:00:09.880><c> because</c><00:00:10.240><c> it</c><00:00:10.360><c> was</c><00:00:10.600><c> what</c>
+
+00:00:10.790 --> 00:00:10.800 align:start position:0%
+know Pi agent because it was what
+ 
+
+00:00:10.800 --> 00:00:12.750 align:start position:0%
+know Pi agent because it was what
+powering<00:00:11.360><c> Open</c><00:00:11.600><c> Claw.</c><00:00:12.240><c> And</c><00:00:12.320><c> today</c><00:00:12.520><c> I</c><00:00:12.560><c> want</c><00:00:12.680><c> to</c>
+
+00:00:12.750 --> 00:00:12.760 align:start position:0%
+powering Open Claw. And today I want to
+ 
+
+00:00:12.760 --> 00:00:14.510 align:start position:0%
+powering Open Claw. And today I want to
+give<00:00:12.920><c> you</c><00:00:12.960><c> a</c><00:00:13.000><c> breakdown</c><00:00:13.520><c> of</c><00:00:13.960><c> what's</c><00:00:14.200><c> special</c>
+
+00:00:14.510 --> 00:00:14.520 align:start position:0%
+give you a breakdown of what's special
+ 
+
+00:00:14.520 --> 00:00:16.390 align:start position:0%
+give you a breakdown of what's special
+about<00:00:14.720><c> Pi</c><00:00:14.920><c> agent,</c><00:00:15.400><c> why</c><00:00:15.640><c> it</c><00:00:15.760><c> is</c><00:00:15.920><c> one</c><00:00:16.080><c> of</c><00:00:16.200><c> the</c>
+
+00:00:16.390 --> 00:00:16.400 align:start position:0%
+about Pi agent, why it is one of the
+ 
+
+00:00:16.400 --> 00:00:18.110 align:start position:0%
+about Pi agent, why it is one of the
+best<00:00:16.640><c> option</c><00:00:17.200><c> for</c><00:00:17.320><c> you</c><00:00:17.440><c> to</c><00:00:17.560><c> build</c><00:00:17.880><c> agent</c>
+
+00:00:18.110 --> 00:00:18.120 align:start position:0%
+best option for you to build agent
+ 
+
+00:00:18.120 --> 00:00:19.830 align:start position:0%
+best option for you to build agent
+system,<00:00:18.800><c> and</c><00:00:18.920><c> in</c><00:00:19.000><c> the</c><00:00:19.120><c> end</c><00:00:19.360><c> how</c><00:00:19.480><c> can</c><00:00:19.600><c> you</c><00:00:19.680><c> use</c>
+
+00:00:19.830 --> 00:00:19.840 align:start position:0%
+system, and in the end how can you use
+ 
+
+00:00:19.840 --> 00:00:22.150 align:start position:0%
+system, and in the end how can you use
+Pi<00:00:20.400><c> to</c><00:00:20.520><c> build</c><00:00:20.800><c> some</c><00:00:21.040><c> agentic</c><00:00:21.440><c> system</c><00:00:21.960><c> like</c>
+
+00:00:22.150 --> 00:00:22.160 align:start position:0%
+Pi to build some agentic system like
+ 
+
+00:00:22.160 --> 00:00:24.030 align:start position:0%
+Pi to build some agentic system like
+Post<00:00:22.360><c> AI</c><00:00:22.440><c> from</c><00:00:22.640><c> scratch,</c><00:00:23.320><c> which</c><00:00:23.480><c> is</c><00:00:23.600><c> agent</c>
+
+00:00:24.030 --> 00:00:24.040 align:start position:0%
+Post AI from scratch, which is agent
+ 
+
+00:00:24.040 --> 00:00:26.150 align:start position:0%
+Post AI from scratch, which is agent
+that<00:00:24.200><c> designed</c><00:00:24.560><c> to</c><00:00:25.000><c> launching</c><00:00:25.480><c> and</c><00:00:25.760><c> running</c><00:00:26.080><c> a</c>
+
+00:00:26.150 --> 00:00:26.160 align:start position:0%
+that designed to launching and running a
+ 
+
+00:00:26.160 --> 00:00:28.030 align:start position:0%
+that designed to launching and running a
+business.<00:00:26.720><c> But</c><00:00:26.800><c> before</c><00:00:27.000><c> we</c><00:00:27.080><c> dive</c><00:00:27.280><c> into</c><00:00:27.520><c> Pi,</c><00:00:28.000><c> I</c>
+
+00:00:28.030 --> 00:00:28.040 align:start position:0%
+business. But before we dive into Pi, I
+ 
+
+00:00:28.040 --> 00:00:29.670 align:start position:0%
+business. But before we dive into Pi, I
+know<00:00:28.160><c> a</c><00:00:28.200><c> lot</c><00:00:28.400><c> of</c><00:00:28.520><c> you</c><00:00:28.680><c> already</c><00:00:29.040><c> using</c><00:00:29.360><c> coding</c>
+
+00:00:29.670 --> 00:00:29.680 align:start position:0%
+know a lot of you already using coding
+ 
+
+00:00:29.680 --> 00:00:31.910 align:start position:0%
+know a lot of you already using coding
+agent<00:00:30.000><c> like</c><00:00:30.200><c> Cloud</c><00:00:30.480><c> Code</c><00:00:30.760><c> or</c><00:00:30.880><c> Codec</c><00:00:31.320><c> everyday.</c>
+
+00:00:31.910 --> 00:00:31.920 align:start position:0%
+agent like Cloud Code or Codec everyday.
+ 
+
+00:00:31.920 --> 00:00:34.470 align:start position:0%
+agent like Cloud Code or Codec everyday.
+But<00:00:32.040><c> this</c><00:00:32.240><c> probably</c><00:00:32.640><c> a</c><00:00:32.759><c> 10</c><00:00:33.200><c> or</c><00:00:33.400><c> even</c><00:00:33.640><c> 100X</c>
+
+00:00:34.470 --> 00:00:34.480 align:start position:0%
+But this probably a 10 or even 100X
+ 
+
+00:00:34.480 --> 00:00:36.630 align:start position:0%
+But this probably a 10 or even 100X
+difference<00:00:35.080><c> between</c><00:00:35.440><c> someone</c><00:00:35.920><c> who</c><00:00:36.080><c> just</c><00:00:36.320><c> open</c>
+
+00:00:36.630 --> 00:00:36.640 align:start position:0%
+difference between someone who just open
+ 
+
+00:00:36.640 --> 00:00:38.470 align:start position:0%
+difference between someone who just open
+terminal,<00:00:37.120><c> send</c><00:00:37.360><c> a</c><00:00:37.400><c> prompt,</c><00:00:37.800><c> and</c><00:00:37.960><c> hopes</c><00:00:38.360><c> for</c>
+
+00:00:38.470 --> 00:00:38.480 align:start position:0%
+terminal, send a prompt, and hopes for
+ 
+
+00:00:38.480 --> 00:00:40.390 align:start position:0%
+terminal, send a prompt, and hopes for
+the<00:00:38.600><c> best</c><00:00:39.120><c> versus</c><00:00:39.440><c> someone</c><00:00:39.720><c> who</c><00:00:39.920><c> fully</c>
+
+00:00:40.390 --> 00:00:40.400 align:start position:0%
+the best versus someone who fully
+ 
+
+00:00:40.400 --> 00:00:42.870 align:start position:0%
+the best versus someone who fully
+utilize<00:00:41.040><c> every</c><00:00:41.400><c> aspect</c><00:00:41.920><c> of</c><00:00:42.160><c> what</c><00:00:42.320><c> this</c><00:00:42.480><c> modern</c>
+
+00:00:42.870 --> 00:00:42.880 align:start position:0%
+utilize every aspect of what this modern
+ 
+
+00:00:42.880 --> 00:00:44.310 align:start position:0%
+utilize every aspect of what this modern
+harness<00:00:43.200><c> provides.</c><00:00:43.520><c> Things</c><00:00:43.720><c> like</c><00:00:44.040><c> what</c><00:00:44.160><c> type</c>
+
+00:00:44.310 --> 00:00:44.320 align:start position:0%
+harness provides. Things like what type
+ 
+
+00:00:44.320 --> 00:00:46.510 align:start position:0%
+harness provides. Things like what type
+of<00:00:44.440><c> Cloud</c><00:00:44.760><c> or</c><00:00:44.840><c> MD</c><00:00:45.120><c> or</c><00:00:45.320><c> agent.md</c><00:00:46.160><c> actually</c>
+
+00:00:46.510 --> 00:00:46.520 align:start position:0%
+of Cloud or MD or agent.md actually
+ 
+
+00:00:46.520 --> 00:00:48.190 align:start position:0%
+of Cloud or MD or agent.md actually
+works,<00:00:46.840><c> how</c><00:00:47.000><c> you</c><00:00:47.120><c> structure</c><00:00:47.480><c> code</c><00:00:47.720><c> base</c><00:00:47.960><c> that</c>
+
+00:00:48.190 --> 00:00:48.200 align:start position:0%
+works, how you structure code base that
+ 
+
+00:00:48.200 --> 00:00:50.110 align:start position:0%
+works, how you structure code base that
+is<00:00:48.400><c> agent</c><00:00:48.680><c> ready,</c><00:00:48.960><c> what</c><00:00:49.120><c> are</c><00:00:49.240><c> hooks</c><00:00:49.640><c> that</c><00:00:49.880><c> up,</c>
+
+00:00:50.110 --> 00:00:50.120 align:start position:0%
+is agent ready, what are hooks that up,
+ 
+
+00:00:50.120 --> 00:00:51.750 align:start position:0%
+is agent ready, what are hooks that up,
+and<00:00:50.240><c> how</c><00:00:50.360><c> to</c><00:00:50.520><c> keep</c><00:00:50.720><c> a</c><00:00:50.800><c> long</c><00:00:51.000><c> running</c><00:00:51.360><c> work</c><00:00:51.600><c> on</c>
+
+00:00:51.750 --> 00:00:51.760 align:start position:0%
+and how to keep a long running work on
+ 
+
+00:00:51.760 --> 00:00:54.030 align:start position:0%
+and how to keep a long running work on
+track<00:00:52.120><c> with</c><00:00:52.320><c> task</c><00:00:52.720><c> state,</c><00:00:53.240><c> and</c><00:00:53.400><c> how</c><00:00:53.560><c> to</c><00:00:53.760><c> run</c>
+
+00:00:54.030 --> 00:00:54.040 align:start position:0%
+track with task state, and how to run
+ 
+
+00:00:54.040 --> 00:00:55.910 align:start position:0%
+track with task state, and how to run
+more<00:00:54.240><c> post</c><00:00:54.480><c> sessions</c><00:00:54.920><c> without</c><00:00:55.320><c> creating</c><00:00:55.840><c> a</c>
+
+00:00:55.910 --> 00:00:55.920 align:start position:0%
+more post sessions without creating a
+ 
+
+00:00:55.920 --> 00:00:57.910 align:start position:0%
+more post sessions without creating a
+complete<00:00:56.440><c> mess.</c><00:00:57.120><c> If</c><00:00:57.320><c> you</c><00:00:57.400><c> want</c><00:00:57.520><c> to</c><00:00:57.600><c> be</c><00:00:57.720><c> on</c><00:00:57.800><c> the</c>
+
+00:00:57.910 --> 00:00:57.920 align:start position:0%
+complete mess. If you want to be on the
+ 
+
+00:00:57.920 --> 00:00:59.870 align:start position:0%
+complete mess. If you want to be on the
+right<00:00:58.160><c> side</c><00:00:58.320><c> of</c><00:00:58.440><c> gap,</c><00:00:58.840><c> then</c><00:00:59.000><c> this</c><00:00:59.200><c> free</c><00:00:59.520><c> Cloud</c>
+
+00:00:59.870 --> 00:00:59.880 align:start position:0%
+right side of gap, then this free Cloud
+ 
+
+00:00:59.880 --> 00:01:01.470 align:start position:0%
+right side of gap, then this free Cloud
+Code<00:01:00.040><c> Playbook</c><00:01:00.600><c> I</c><00:01:00.720><c> put</c><00:01:00.880><c> together</c><00:01:01.280><c> with</c>
+
+00:01:01.470 --> 00:01:01.480 align:start position:0%
+Code Playbook I put together with
+ 
+
+00:01:01.480 --> 00:01:03.150 align:start position:0%
+Code Playbook I put together with
+HubSpot<00:01:02.160><c> will</c><00:01:02.320><c> get</c><00:01:02.520><c> you</c><00:01:02.600><c> there.</c><00:01:02.920><c> This</c><00:01:03.040><c> is</c><00:01:03.120><c> a</c>
+
+00:01:03.150 --> 00:01:03.160 align:start position:0%
+HubSpot will get you there. This is a
+ 
+
+00:01:03.160 --> 00:01:04.790 align:start position:0%
+HubSpot will get you there. This is a
+playbook<00:01:03.600><c> I</c><00:01:03.680><c> wish</c><00:01:03.920><c> I</c><00:01:04.000><c> had</c><00:01:04.239><c> when</c><00:01:04.440><c> I</c><00:01:04.519><c> was</c>
+
+00:01:04.790 --> 00:01:04.800 align:start position:0%
+playbook I wish I had when I was
+ 
+
+00:01:04.800 --> 00:01:06.510 align:start position:0%
+playbook I wish I had when I was
+figuring<00:01:05.160><c> all</c><00:01:05.360><c> this</c><00:01:05.640><c> out</c><00:01:05.920><c> the</c><00:01:06.040><c> hard</c><00:01:06.240><c> way.</c><00:01:06.480><c> It</c>
+
+00:01:06.510 --> 00:01:06.520 align:start position:0%
+figuring all this out the hard way. It
+ 
+
+00:01:06.520 --> 00:01:08.430 align:start position:0%
+figuring all this out the hard way. It
+covers<00:01:06.840><c> my</c><00:01:07.040><c> prompting</c><00:01:07.520><c> patterns,</c><00:01:08.080><c> how</c><00:01:08.240><c> I</c><00:01:08.280><c> set</c>
+
+00:01:08.430 --> 00:01:08.440 align:start position:0%
+covers my prompting patterns, how I set
+ 
+
+00:01:08.440 --> 00:01:10.270 align:start position:0%
+covers my prompting patterns, how I set
+up<00:01:08.520><c> my</c><00:01:08.640><c> Cloud</c><00:01:08.920><c> or</c><00:01:09.000><c> MD</c><00:01:09.280><c> and</c><00:01:09.440><c> project</c><00:01:09.760><c> context,</c>
+
+00:01:10.270 --> 00:01:10.280 align:start position:0%
+up my Cloud or MD and project context,
+ 
+
+00:01:10.280 --> 00:01:12.150 align:start position:0%
+up my Cloud or MD and project context,
+which<00:01:10.520><c> hooks</c><00:01:10.840><c> and</c><00:01:11.040><c> guardrails</c><00:01:11.560><c> I</c><00:01:11.640><c> use,</c><00:01:12.000><c> and</c>
+
+00:01:12.150 --> 00:01:12.160 align:start position:0%
+which hooks and guardrails I use, and
+ 
+
+00:01:12.160 --> 00:01:14.270 align:start position:0%
+which hooks and guardrails I use, and
+how<00:01:12.320><c> I</c><00:01:12.400><c> manage</c><00:01:12.760><c> the</c><00:01:12.840><c> task</c><00:01:13.240><c> state</c><00:01:13.760><c> for</c><00:01:13.920><c> longer</c>
+
+00:01:14.270 --> 00:01:14.280 align:start position:0%
+how I manage the task state for longer
+ 
+
+00:01:14.280 --> 00:01:15.990 align:start position:0%
+how I manage the task state for longer
+work.<00:01:14.640><c> My</c><00:01:14.760><c> favorite</c><00:01:15.080><c> part</c><00:01:15.280><c> is</c><00:01:15.400><c> probably</c><00:01:15.880><c> the</c>
+
+00:01:15.990 --> 00:01:16.000 align:start position:0%
+work. My favorite part is probably the
+ 
+
+00:01:16.000 --> 00:01:17.870 align:start position:0%
+work. My favorite part is probably the
+parallel<00:01:16.440><c> sessions</c><00:01:16.880><c> setup</c><00:01:17.200><c> that</c><00:01:17.360><c> enable</c><00:01:17.760><c> you</c>
+
+00:01:17.870 --> 00:01:17.880 align:start position:0%
+parallel sessions setup that enable you
+ 
+
+00:01:17.880 --> 00:01:20.070 align:start position:0%
+parallel sessions setup that enable you
+to<00:01:18.240><c> run</c><00:01:18.480><c> not</c><00:01:18.720><c> just</c><00:01:19.040><c> one</c><00:01:19.240><c> or</c><00:01:19.280><c> two</c><00:01:19.480><c> sessions,</c><00:01:19.840><c> but</c>
+
+00:01:20.070 --> 00:01:20.080 align:start position:0%
+to run not just one or two sessions, but
+ 
+
+00:01:20.080 --> 00:01:22.310 align:start position:0%
+to run not just one or two sessions, but
+10<00:01:20.360><c> to</c><00:01:20.520><c> 15</c><00:01:20.960><c> different</c><00:01:21.240><c> agent</c><00:01:21.400><c> sessions</c><00:01:21.840><c> safely</c>
+
+00:01:22.310 --> 00:01:22.320 align:start position:0%
+10 to 15 different agent sessions safely
+ 
+
+00:01:22.320 --> 00:01:23.950 align:start position:0%
+10 to 15 different agent sessions safely
+at<00:01:22.440><c> the</c><00:01:22.480><c> same</c><00:01:22.720><c> time.</c><00:01:23.080><c> Although</c><00:01:23.360><c> it</c><00:01:23.480><c> is</c><00:01:23.640><c> called</c>
+
+00:01:23.950 --> 00:01:23.960 align:start position:0%
+at the same time. Although it is called
+ 
+
+00:01:23.960 --> 00:01:25.750 align:start position:0%
+at the same time. Although it is called
+the<00:01:24.040><c> Cloud</c><00:01:24.360><c> Code</c><00:01:24.600><c> Playbook,</c><00:01:25.120><c> the</c><00:01:25.240><c> principles</c>
+
+00:01:25.750 --> 00:01:25.760 align:start position:0%
+the Cloud Code Playbook, the principles
+ 
+
+00:01:25.760 --> 00:01:27.510 align:start position:0%
+the Cloud Code Playbook, the principles
+actually<00:01:26.000><c> apply</c><00:01:26.400><c> to</c><00:01:26.600><c> Pi</c><00:01:26.880><c> as</c><00:01:27.080><c> well.</c><00:01:27.360><c> Because</c>
+
+00:01:27.510 --> 00:01:27.520 align:start position:0%
+actually apply to Pi as well. Because
+ 
+
+00:01:27.520 --> 00:01:28.910 align:start position:0%
+actually apply to Pi as well. Because
+for<00:01:27.680><c> every</c><00:01:27.880><c> Cloud</c><00:01:28.120><c> Code</c><00:01:28.240><c> feature,</c><00:01:28.600><c> there's</c>
+
+00:01:28.910 --> 00:01:28.920 align:start position:0%
+for every Cloud Code feature, there's
+ 
+
+00:01:28.920 --> 00:01:31.350 align:start position:0%
+for every Cloud Code feature, there's
+almost<00:01:29.480><c> a</c><00:01:29.760><c> equivalent</c><00:01:30.400><c> package</c><00:01:30.880><c> that</c><00:01:31.040><c> you</c><00:01:31.160><c> can</c>
+
+00:01:31.350 --> 00:01:31.360 align:start position:0%
+almost a equivalent package that you can
+ 
+
+00:01:31.360 --> 00:01:33.030 align:start position:0%
+almost a equivalent package that you can
+plug<00:01:31.720><c> into</c><00:01:31.920><c> your</c><00:01:32.080><c> Pi</c><00:01:32.320><c> agent,</c><00:01:32.600><c> which</c><00:01:32.840><c> we</c><00:01:32.920><c> will</c>
+
+00:01:33.030 --> 00:01:33.040 align:start position:0%
+plug into your Pi agent, which we will
+ 
+
+00:01:33.040 --> 00:01:34.390 align:start position:0%
+plug into your Pi agent, which we will
+talk<00:01:33.280><c> about</c><00:01:33.560><c> soon.</c><00:01:33.880><c> So</c><00:01:33.960><c> most</c><00:01:34.200><c> of</c><00:01:34.280><c> the</c>
+
+00:01:34.390 --> 00:01:34.400 align:start position:0%
+talk about soon. So most of the
+ 
+
+00:01:34.400 --> 00:01:36.590 align:start position:0%
+talk about soon. So most of the
+principles<00:01:35.000><c> here</c><00:01:35.320><c> are</c><00:01:35.520><c> harness</c><00:01:36.040><c> agnostic,</c>
+
+00:01:36.590 --> 00:01:36.600 align:start position:0%
+principles here are harness agnostic,
+ 
+
+00:01:36.600 --> 00:01:37.830 align:start position:0%
+principles here are harness agnostic,
+which<00:01:36.760><c> means</c><00:01:36.960><c> no</c><00:01:37.080><c> matter</c><00:01:37.320><c> which</c><00:01:37.520><c> agent</c><00:01:37.760><c> you</c>
+
+00:01:37.830 --> 00:01:37.840 align:start position:0%
+which means no matter which agent you
+ 
+
+00:01:37.840 --> 00:01:39.830 align:start position:0%
+which means no matter which agent you
+use,<00:01:38.200><c> you</c><00:01:38.320><c> can</c><00:01:38.440><c> adopt</c><00:01:38.760><c> it.</c><00:01:39.040><c> I</c><00:01:39.080><c> put</c><00:01:39.280><c> a</c><00:01:39.320><c> link</c><00:01:39.680><c> in</c>
+
+00:01:39.830 --> 00:01:39.840 align:start position:0%
+use, you can adopt it. I put a link in
+ 
+
+00:01:39.840 --> 00:01:41.110 align:start position:0%
+use, you can adopt it. I put a link in
+the<00:01:39.920><c> description</c><00:01:40.280><c> below</c><00:01:40.560><c> so</c><00:01:40.760><c> you</c><00:01:40.920><c> can</c>
+
+00:01:41.110 --> 00:01:41.120 align:start position:0%
+the description below so you can
+ 
+
+00:01:41.120 --> 00:01:42.790 align:start position:0%
+the description below so you can
+download<00:01:41.440><c> for</c><00:01:41.560><c> free.</c><00:01:41.840><c> And</c><00:01:42.080><c> thanks</c><00:01:42.360><c> HubSpot</c>
+
+00:01:42.790 --> 00:01:42.800 align:start position:0%
+download for free. And thanks HubSpot
+ 
+
+00:01:42.800 --> 00:01:44.270 align:start position:0%
+download for free. And thanks HubSpot
+for<00:01:42.920><c> sponsoring</c><00:01:43.400><c> this</c><00:01:43.560><c> video.</c><00:01:43.920><c> Now,</c><00:01:44.080><c> let's</c>
+
+00:01:44.270 --> 00:01:44.280 align:start position:0%
+for sponsoring this video. Now, let's
+ 
+
+00:01:44.280 --> 00:01:45.590 align:start position:0%
+for sponsoring this video. Now, let's
+get<00:01:44.400><c> back</c><00:01:44.560><c> to</c><00:01:44.800><c> the</c><00:01:44.960><c> Pi</c><00:01:45.200><c> agent.</c><00:01:45.480><c> So</c>
+
+00:01:45.590 --> 00:01:45.600 align:start position:0%
+get back to the Pi agent. So
+ 
+
+00:01:45.600 --> 00:01:47.230 align:start position:0%
+get back to the Pi agent. So
+fundamentally,<00:01:46.160><c> Pi</c><00:01:46.400><c> agent</c><00:01:46.760><c> is</c><00:01:46.880><c> a</c><00:01:46.920><c> coding</c>
+
+00:01:47.230 --> 00:01:47.240 align:start position:0%
+fundamentally, Pi agent is a coding
+ 
+
+00:01:47.240 --> 00:01:48.590 align:start position:0%
+fundamentally, Pi agent is a coding
+agent.<00:01:47.480><c> And</c><00:01:47.600><c> every</c><00:01:47.800><c> time</c><00:01:48.000><c> when</c><00:01:48.120><c> people</c><00:01:48.360><c> ask</c>
+
+00:01:48.590 --> 00:01:48.600 align:start position:0%
+agent. And every time when people ask
+ 
+
+00:01:48.600 --> 00:01:50.630 align:start position:0%
+agent. And every time when people ask
+me,<00:01:48.920><c> "Hey,</c><00:01:49.120><c> is</c><00:01:49.320><c> Cloud</c><00:01:49.600><c> Code</c><00:01:49.760><c> better</c><00:01:50.120><c> or</c><00:01:50.240><c> Codec</c>
+
+00:01:50.630 --> 00:01:50.640 align:start position:0%
+me, "Hey, is Cloud Code better or Codec
+ 
+
+00:01:50.640 --> 00:01:52.270 align:start position:0%
+me, "Hey, is Cloud Code better or Codec
+better?"<00:01:51.080><c> My</c><00:01:51.280><c> answer</c><00:01:51.640><c> for</c><00:01:51.760><c> the</c><00:01:51.840><c> past</c><00:01:52.120><c> few</c>
+
+00:01:52.270 --> 00:01:52.280 align:start position:0%
+better?" My answer for the past few
+ 
+
+00:01:52.280 --> 00:01:54.110 align:start position:0%
+better?" My answer for the past few
+weeks<00:01:52.520><c> just</c><00:01:52.880><c> they</c><00:01:53.040><c> are</c><00:01:53.160><c> same.</c><00:01:53.520><c> There's</c><00:01:53.760><c> no</c>
+
+00:01:54.110 --> 00:01:54.120 align:start position:0%
+weeks just they are same. There's no
+ 
+
+00:01:54.120 --> 00:01:55.390 align:start position:0%
+weeks just they are same. There's no
+real<00:01:54.320><c> difference</c><00:01:54.680><c> between</c><00:01:54.920><c> those</c><00:01:55.080><c> coding</c>
+
+00:01:55.390 --> 00:01:55.400 align:start position:0%
+real difference between those coding
+ 
+
+00:01:55.400 --> 00:01:57.190 align:start position:0%
+real difference between those coding
+agents<00:01:55.680><c> anymore.</c><00:01:56.200><c> But</c><00:01:56.360><c> why</c><00:01:56.480><c> did</c><00:01:56.640><c> Open</c><00:01:56.880><c> Claw</c>
+
+00:01:57.190 --> 00:01:57.200 align:start position:0%
+agents anymore. But why did Open Claw
+ 
+
+00:01:57.200 --> 00:01:59.190 align:start position:0%
+agents anymore. But why did Open Claw
+choose<00:01:57.640><c> Pi</c><00:01:57.920><c> Agent</c><00:01:58.360><c> as</c><00:01:58.520><c> the</c><00:01:58.600><c> base</c><00:01:58.880><c> to</c><00:01:59.000><c> build</c>
+
+00:01:59.190 --> 00:01:59.200 align:start position:0%
+choose Pi Agent as the base to build
+ 
+
+00:01:59.200 --> 00:02:00.750 align:start position:0%
+choose Pi Agent as the base to build
+upon?<00:01:59.560><c> Because</c><00:01:59.760><c> CloudCode,</c><00:02:00.280><c> CodeX,</c>
+
+00:02:00.750 --> 00:02:00.760 align:start position:0%
+upon? Because CloudCode, CodeX,
+ 
+
+00:02:00.760 --> 00:02:02.750 align:start position:0%
+upon? Because CloudCode, CodeX,
+OpenCode,<00:02:01.360><c> they</c><00:02:01.520><c> all</c><00:02:01.600><c> have</c><00:02:01.760><c> their</c><00:02:01.960><c> own</c><00:02:02.200><c> SDK</c>
+
+00:02:02.750 --> 00:02:02.760 align:start position:0%
+OpenCode, they all have their own SDK
+ 
+
+00:02:02.760 --> 00:02:04.550 align:start position:0%
+OpenCode, they all have their own SDK
+and<00:02:02.920><c> CLI</c><00:02:03.360><c> that</c><00:02:03.800><c> allow</c><00:02:04.040><c> you</c><00:02:04.120><c> building</c><00:02:04.400><c> new</c>
+
+00:02:04.550 --> 00:02:04.560 align:start position:0%
+and CLI that allow you building new
+ 
+
+00:02:04.560 --> 00:02:06.190 align:start position:0%
+and CLI that allow you building new
+agent<00:02:04.800><c> system</c><00:02:05.160><c> by</c><00:02:05.360><c> wrapping</c><00:02:05.720><c> it.</c><00:02:06.000><c> Well,</c><00:02:06.120><c> the</c>
+
+00:02:06.190 --> 00:02:06.200 align:start position:0%
+agent system by wrapping it. Well, the
+ 
+
+00:02:06.200 --> 00:02:07.950 align:start position:0%
+agent system by wrapping it. Well, the
+core<00:02:06.440><c> difference</c><00:02:06.800><c> is</c><00:02:07.160><c> all</c><00:02:07.320><c> the</c><00:02:07.479><c> other</c><00:02:07.640><c> coding</c>
+
+00:02:07.950 --> 00:02:07.960 align:start position:0%
+core difference is all the other coding
+ 
+
+00:02:07.960 --> 00:02:09.830 align:start position:0%
+core difference is all the other coding
+agents<00:02:08.440><c> harness,</c><00:02:09.039><c> even</c><00:02:09.320><c> though</c><00:02:09.440><c> it's</c><00:02:09.600><c> really</c>
+
+00:02:09.830 --> 00:02:09.840 align:start position:0%
+agents harness, even though it's really
+ 
+
+00:02:09.840 --> 00:02:11.630 align:start position:0%
+agents harness, even though it's really
+powerful,<00:02:10.720><c> you</c><00:02:10.800><c> can't</c><00:02:11.000><c> really</c><00:02:11.160><c> modify</c><00:02:11.560><c> or</c>
+
+00:02:11.630 --> 00:02:11.640 align:start position:0%
+powerful, you can't really modify or
+ 
+
+00:02:11.640 --> 00:02:14.270 align:start position:0%
+powerful, you can't really modify or
+change<00:02:12.040><c> how</c><00:02:12.200><c> the</c><00:02:12.440><c> harness</c><00:02:12.920><c> inside</c><00:02:13.440><c> it</c><00:02:13.640><c> works.</c>
+
+00:02:14.270 --> 00:02:14.280 align:start position:0%
+change how the harness inside it works.
+ 
+
+00:02:14.280 --> 00:02:16.270 align:start position:0%
+change how the harness inside it works.
+Even<00:02:14.560><c> CloudCode</c><00:02:15.080><c> and</c><00:02:15.200><c> CodeX</c><00:02:15.680><c> is</c><00:02:15.840><c> becoming</c>
+
+00:02:16.270 --> 00:02:16.280 align:start position:0%
+Even CloudCode and CodeX is becoming
+ 
+
+00:02:16.280 --> 00:02:18.190 align:start position:0%
+Even CloudCode and CodeX is becoming
+increasingly<00:02:16.959><c> similar</c><00:02:17.240><c> to</c><00:02:17.320><c> each</c><00:02:17.480><c> other,</c><00:02:18.120><c> but</c>
+
+00:02:18.190 --> 00:02:18.200 align:start position:0%
+increasingly similar to each other, but
+ 
+
+00:02:18.200 --> 00:02:19.590 align:start position:0%
+increasingly similar to each other, but
+each<00:02:18.360><c> one</c><00:02:18.480><c> still</c><00:02:18.680><c> have</c><00:02:18.840><c> their</c><00:02:19.080><c> own</c><00:02:19.280><c> unique</c>
+
+00:02:19.590 --> 00:02:19.600 align:start position:0%
+each one still have their own unique
+ 
+
+00:02:19.600 --> 00:02:21.110 align:start position:0%
+each one still have their own unique
+features.<00:02:20.080><c> Like</c><00:02:20.240><c> CloudCode</c><00:02:20.600><c> has</c><00:02:20.720><c> dynamic</c>
+
+00:02:21.110 --> 00:02:21.120 align:start position:0%
+features. Like CloudCode has dynamic
+ 
+
+00:02:21.120 --> 00:02:23.470 align:start position:0%
+features. Like CloudCode has dynamic
+workflow,<00:02:21.840><c> but</c><00:02:21.959><c> if</c><00:02:22.120><c> you're</c><00:02:22.280><c> user</c><00:02:22.640><c> of</c><00:02:22.800><c> CodeX,</c>
+
+00:02:23.470 --> 00:02:23.480 align:start position:0%
+workflow, but if you're user of CodeX,
+ 
+
+00:02:23.480 --> 00:02:25.670 align:start position:0%
+workflow, but if you're user of CodeX,
+you<00:02:23.600><c> can't</c><00:02:23.800><c> just</c><00:02:24.000><c> tell</c><00:02:24.320><c> CodeX</c><00:02:24.800><c> to</c><00:02:25.320><c> say,</c><00:02:25.400><c> "Hey,</c>
+
+00:02:25.670 --> 00:02:25.680 align:start position:0%
+you can't just tell CodeX to say, "Hey,
+ 
+
+00:02:25.680 --> 00:02:27.470 align:start position:0%
+you can't just tell CodeX to say, "Hey,
+implement<00:02:26.120><c> this</c><00:02:26.280><c> dynamic</c><00:02:26.640><c> workflow</c><00:02:27.040><c> as</c><00:02:27.280><c> part</c>
+
+00:02:27.470 --> 00:02:27.480 align:start position:0%
+implement this dynamic workflow as part
+ 
+
+00:02:27.480 --> 00:02:29.630 align:start position:0%
+implement this dynamic workflow as part
+of<00:02:27.560><c> your</c><00:02:27.640><c> harness."</c><00:02:28.360><c> And</c><00:02:28.520><c> vice</c><00:02:28.720><c> versa.</c><00:02:29.400><c> Even</c>
+
+00:02:29.630 --> 00:02:29.640 align:start position:0%
+of your harness." And vice versa. Even
+ 
+
+00:02:29.640 --> 00:02:31.270 align:start position:0%
+of your harness." And vice versa. Even
+though<00:02:29.720><c> they</c><00:02:29.840><c> already</c><00:02:30.120><c> tried</c><00:02:30.480><c> to</c><00:02:30.800><c> open</c><00:02:31.120><c> up</c>
+
+00:02:31.270 --> 00:02:31.280 align:start position:0%
+though they already tried to open up
+ 
+
+00:02:31.280 --> 00:02:33.750 align:start position:0%
+though they already tried to open up
+more<00:02:31.600><c> customizability</c><00:02:32.840><c> by</c><00:02:33.040><c> exposing</c><00:02:33.560><c> hook</c>
+
+00:02:33.750 --> 00:02:33.760 align:start position:0%
+more customizability by exposing hook
+ 
+
+00:02:33.760 --> 00:02:35.510 align:start position:0%
+more customizability by exposing hook
+system<00:02:34.120><c> to</c><00:02:34.320><c> the</c><00:02:34.400><c> user.</c><00:02:35.080><c> And</c><00:02:35.160><c> if</c><00:02:35.280><c> you</c><00:02:35.360><c> don't</c>
+
+00:02:35.510 --> 00:02:35.520 align:start position:0%
+system to the user. And if you don't
+ 
+
+00:02:35.520 --> 00:02:36.910 align:start position:0%
+system to the user. And if you don't
+know<00:02:35.600><c> hook,</c><00:02:36.040><c> they</c><00:02:36.160><c> normally</c><00:02:36.440><c> allow</c><00:02:36.680><c> you</c><00:02:36.760><c> to</c>
+
+00:02:36.910 --> 00:02:36.920 align:start position:0%
+know hook, they normally allow you to
+ 
+
+00:02:36.920 --> 00:02:38.750 align:start position:0%
+know hook, they normally allow you to
+define<00:02:37.240><c> some</c><00:02:37.440><c> programmatic</c><00:02:37.920><c> behavior</c><00:02:38.560><c> when</c>
+
+00:02:38.750 --> 00:02:38.760 align:start position:0%
+define some programmatic behavior when
+ 
+
+00:02:38.760 --> 00:02:40.190 align:start position:0%
+define some programmatic behavior when
+certain<00:02:39.040><c> things</c><00:02:39.240><c> happen,</c><00:02:39.600><c> like</c><00:02:39.959><c> when</c><00:02:40.120><c> a</c>
+
+00:02:40.190 --> 00:02:40.200 align:start position:0%
+certain things happen, like when a
+ 
+
+00:02:40.200 --> 00:02:42.230 align:start position:0%
+certain things happen, like when a
+session<00:02:40.480><c> start</c><00:02:40.880><c> or</c><00:02:41.000><c> before</c><00:02:41.280><c> the</c><00:02:41.360><c> agent</c><00:02:41.920><c> try</c><00:02:42.080><c> to</c>
+
+00:02:42.230 --> 00:02:42.240 align:start position:0%
+session start or before the agent try to
+ 
+
+00:02:42.240 --> 00:02:43.830 align:start position:0%
+session start or before the agent try to
+call<00:02:42.400><c> a</c><00:02:42.440><c> tool.</c><00:02:42.959><c> So,</c><00:02:43.120><c> you</c><00:02:43.240><c> can</c><00:02:43.360><c> achieve</c><00:02:43.680><c> some</c>
+
+00:02:43.830 --> 00:02:43.840 align:start position:0%
+call a tool. So, you can achieve some
+ 
+
+00:02:43.840 --> 00:02:45.870 align:start position:0%
+call a tool. So, you can achieve some
+sort<00:02:44.000><c> of</c><00:02:44.080><c> harness</c><00:02:44.520><c> modifications</c><00:02:45.480><c> by</c><00:02:45.640><c> doing</c>
+
+00:02:45.870 --> 00:02:45.880 align:start position:0%
+sort of harness modifications by doing
+ 
+
+00:02:45.880 --> 00:02:47.550 align:start position:0%
+sort of harness modifications by doing
+things<00:02:46.080><c> like</c><00:02:46.480><c> every</c><00:02:46.680><c> time</c><00:02:46.959><c> when</c><00:02:47.080><c> CloudCode</c>
+
+00:02:47.550 --> 00:02:47.560 align:start position:0%
+things like every time when CloudCode
+ 
+
+00:02:47.560 --> 00:02:49.390 align:start position:0%
+things like every time when CloudCode
+try<00:02:47.800><c> to</c><00:02:48.040><c> call</c><00:02:48.200><c> a</c><00:02:48.280><c> tool,</c><00:02:48.880><c> it</c><00:02:48.959><c> automatically</c>
+
+00:02:49.390 --> 00:02:49.400 align:start position:0%
+try to call a tool, it automatically
+ 
+
+00:02:49.400 --> 00:02:51.150 align:start position:0%
+try to call a tool, it automatically
+check<00:02:49.720><c> a</c><00:02:49.800><c> permission</c><00:02:50.240><c> rules</c><00:02:50.480><c> that</c><00:02:50.600><c> you</c><00:02:50.760><c> write</c>
+
+00:02:51.150 --> 00:02:51.160 align:start position:0%
+check a permission rules that you write
+ 
+
+00:02:51.160 --> 00:02:52.750 align:start position:0%
+check a permission rules that you write
+and<00:02:51.240><c> then</c><00:02:51.360><c> return</c><00:02:51.600><c> back</c><00:02:51.800><c> true</c><00:02:52.000><c> or</c><00:02:52.080><c> false</c><00:02:52.560><c> based</c>
+
+00:02:52.750 --> 00:02:52.760 align:start position:0%
+and then return back true or false based
+ 
+
+00:02:52.760 --> 00:02:54.150 align:start position:0%
+and then return back true or false based
+on<00:02:52.880><c> permission</c><00:02:53.240><c> rules</c><00:02:53.440><c> that</c><00:02:53.560><c> you</c><00:02:53.640><c> want.</c><00:02:54.000><c> It's</c>
+
+00:02:54.150 --> 00:02:54.160 align:start position:0%
+on permission rules that you want. It's
+ 
+
+00:02:54.160 --> 00:02:55.830 align:start position:0%
+on permission rules that you want. It's
+pretty<00:02:54.360><c> powerful,</c><00:02:55.160><c> but</c><00:02:55.240><c> still</c><00:02:55.600><c> a</c><00:02:55.680><c> bit</c>
+
+00:02:55.830 --> 00:02:55.840 align:start position:0%
+pretty powerful, but still a bit
+ 
+
+00:02:55.840 --> 00:02:57.830 align:start position:0%
+pretty powerful, but still a bit
+limited.<00:02:56.520><c> Like,</c><00:02:56.800><c> if</c><00:02:56.920><c> you</c><00:02:57.000><c> look</c><00:02:57.200><c> at</c><00:02:57.320><c> the</c><00:02:57.360><c> GitHub</c>
+
+00:02:57.830 --> 00:02:57.840 align:start position:0%
+limited. Like, if you look at the GitHub
+ 
+
+00:02:57.840 --> 00:02:59.910 align:start position:0%
+limited. Like, if you look at the GitHub
+issues,<00:02:58.600><c> there</c><00:02:58.720><c> are</c><00:02:58.800><c> a</c><00:02:58.840><c> lot</c><00:02:59.040><c> more</c><00:02:59.280><c> scenarios</c>
+
+00:02:59.910 --> 00:02:59.920 align:start position:0%
+issues, there are a lot more scenarios
+ 
+
+00:02:59.920 --> 00:03:02.350 align:start position:0%
+issues, there are a lot more scenarios
+of<00:03:00.080><c> the</c><00:03:00.200><c> hooks</c><00:03:00.519><c> that</c><00:03:01.040><c> users</c><00:03:01.560><c> want</c><00:03:01.800><c> to</c><00:03:01.880><c> modify,</c>
+
+00:03:02.350 --> 00:03:02.360 align:start position:0%
+of the hooks that users want to modify,
+ 
+
+00:03:02.360 --> 00:03:05.030 align:start position:0%
+of the hooks that users want to modify,
+but<00:03:02.640><c> couldn't.</c><00:03:03.400><c> And</c><00:03:03.560><c> this</c><00:03:03.760><c> is</c><00:03:03.959><c> where</c><00:03:04.239><c> Pi</c><00:03:04.600><c> Agent</c>
+
+00:03:05.030 --> 00:03:05.040 align:start position:0%
+but couldn't. And this is where Pi Agent
+ 
+
+00:03:05.040 --> 00:03:06.470 align:start position:0%
+but couldn't. And this is where Pi Agent
+really<00:03:05.239><c> shine.</c><00:03:05.880><c> So,</c><00:03:06.000><c> the</c><00:03:06.040><c> whole</c><00:03:06.239><c> design</c>
+
+00:03:06.470 --> 00:03:06.480 align:start position:0%
+really shine. So, the whole design
+ 
+
+00:03:06.480 --> 00:03:08.550 align:start position:0%
+really shine. So, the whole design
+philosophy<00:03:06.920><c> of</c><00:03:07.080><c> Pi</c><00:03:07.280><c> Agent</c><00:03:07.680><c> is</c><00:03:07.840><c> that</c><00:03:08.040><c> harness</c>
+
+00:03:08.550 --> 00:03:08.560 align:start position:0%
+philosophy of Pi Agent is that harness
+ 
+
+00:03:08.560 --> 00:03:10.670 align:start position:0%
+philosophy of Pi Agent is that harness
+should<00:03:08.760><c> actually</c><00:03:09.040><c> adapt</c><00:03:09.519><c> to</c><00:03:09.600><c> the</c><00:03:09.760><c> user</c><00:03:10.400><c> rather</c>
+
+00:03:10.670 --> 00:03:10.680 align:start position:0%
+should actually adapt to the user rather
+ 
+
+00:03:10.680 --> 00:03:12.070 align:start position:0%
+should actually adapt to the user rather
+than<00:03:10.840><c> the</c><00:03:11.000><c> other</c><00:03:11.160><c> way</c><00:03:11.239><c> around.</c><00:03:11.800><c> So,</c><00:03:11.959><c> at</c>
+
+00:03:12.070 --> 00:03:12.080 align:start position:0%
+than the other way around. So, at
+ 
+
+00:03:12.080 --> 00:03:14.310 align:start position:0%
+than the other way around. So, at
+default,<00:03:12.519><c> Pi</c><00:03:12.760><c> comes</c><00:03:13.080><c> with</c><00:03:13.320><c> a</c><00:03:13.440><c> minimum</c><00:03:13.959><c> version</c>
+
+00:03:14.310 --> 00:03:14.320 align:start position:0%
+default, Pi comes with a minimum version
+ 
+
+00:03:14.320 --> 00:03:16.390 align:start position:0%
+default, Pi comes with a minimum version
+of<00:03:14.480><c> coding</c><00:03:14.800><c> agent.</c><00:03:15.519><c> It</c><00:03:15.640><c> only</c><00:03:15.840><c> has</c><00:03:16.080><c> four</c>
+
+00:03:16.390 --> 00:03:16.400 align:start position:0%
+of coding agent. It only has four
+ 
+
+00:03:16.400 --> 00:03:18.910 align:start position:0%
+of coding agent. It only has four
+critical<00:03:16.800><c> tools:</c><00:03:17.480><c> run</c><00:03:17.680><c> bash</c><00:03:17.920><c> command,</c><00:03:18.519><c> write,</c>
+
+00:03:18.910 --> 00:03:18.920 align:start position:0%
+critical tools: run bash command, write,
+ 
+
+00:03:18.920 --> 00:03:20.910 align:start position:0%
+critical tools: run bash command, write,
+read,<00:03:19.160><c> and</c><00:03:19.360><c> edit</c><00:03:19.600><c> files.</c><00:03:20.280><c> There's</c><00:03:20.480><c> no</c><00:03:20.720><c> sub</c>
+
+00:03:20.910 --> 00:03:20.920 align:start position:0%
+read, and edit files. There's no sub
+ 
+
+00:03:20.920 --> 00:03:23.070 align:start position:0%
+read, and edit files. There's no sub
+agents,<00:03:21.440><c> no</c><00:03:21.640><c> agent</c><00:03:21.920><c> teams,</c><00:03:22.320><c> and</c><00:03:22.519><c> don't</c><00:03:22.800><c> even</c>
+
+00:03:23.070 --> 00:03:23.080 align:start position:0%
+agents, no agent teams, and don't even
+ 
+
+00:03:23.080 --> 00:03:25.470 align:start position:0%
+agents, no agent teams, and don't even
+have<00:03:23.320><c> MCP</c><00:03:23.880><c> comes</c><00:03:24.160><c> with</c><00:03:24.360><c> it.</c><00:03:24.640><c> It's</c><00:03:24.800><c> very</c><00:03:25.160><c> bare</c>
+
+00:03:25.470 --> 00:03:25.480 align:start position:0%
+have MCP comes with it. It's very bare
+ 
+
+00:03:25.480 --> 00:03:27.310 align:start position:0%
+have MCP comes with it. It's very bare
+minimum.<00:03:26.080><c> But,</c><00:03:26.239><c> meanwhile,</c><00:03:26.840><c> it</c><00:03:27.000><c> can</c><00:03:27.160><c> be</c>
+
+00:03:27.310 --> 00:03:27.320 align:start position:0%
+minimum. But, meanwhile, it can be
+ 
+
+00:03:27.320 --> 00:03:29.270 align:start position:0%
+minimum. But, meanwhile, it can be
+easily<00:03:27.560><c> extended</c><00:03:28.000><c> with</c><00:03:28.320><c> any</c><00:03:28.600><c> other</c><00:03:28.880><c> features</c>
+
+00:03:29.270 --> 00:03:29.280 align:start position:0%
+easily extended with any other features
+ 
+
+00:03:29.280 --> 00:03:30.910 align:start position:0%
+easily extended with any other features
+that<00:03:29.400><c> you</c><00:03:29.519><c> want.</c><00:03:30.000><c> They</c><00:03:30.120><c> have</c><00:03:30.239><c> this</c><00:03:30.400><c> concept</c>
+
+00:03:30.910 --> 00:03:30.920 align:start position:0%
+that you want. They have this concept
+ 
+
+00:03:30.920 --> 00:03:33.150 align:start position:0%
+that you want. They have this concept
+called<00:03:31.160><c> extension.</c><00:03:31.880><c> So,</c><00:03:32.080><c> users</c><00:03:32.519><c> and</c><00:03:32.760><c> agents</c>
+
+00:03:33.150 --> 00:03:33.160 align:start position:0%
+called extension. So, users and agents
+ 
+
+00:03:33.160 --> 00:03:35.190 align:start position:0%
+called extension. So, users and agents
+can<00:03:33.360><c> just</c><00:03:33.680><c> write</c><00:03:34.040><c> new</c><00:03:34.239><c> extension</c><00:03:34.720><c> file</c><00:03:35.120><c> to</c>
+
+00:03:35.190 --> 00:03:35.200 align:start position:0%
+can just write new extension file to
+ 
+
+00:03:35.200 --> 00:03:37.030 align:start position:0%
+can just write new extension file to
+extend<00:03:35.519><c> the</c><00:03:35.600><c> Pi</c><00:03:35.920><c> coding</c><00:03:36.280><c> harness.</c><00:03:36.920><c> They</c>
+
+00:03:37.030 --> 00:03:37.040 align:start position:0%
+extend the Pi coding harness. They
+ 
+
+00:03:37.040 --> 00:03:38.790 align:start position:0%
+extend the Pi coding harness. They
+expose<00:03:37.440><c> a</c><00:03:37.519><c> whole</c><00:03:37.720><c> bunch</c><00:03:37.880><c> of</c><00:03:38.000><c> things</c><00:03:38.320><c> to</c><00:03:38.440><c> allow</c>
+
+00:03:38.790 --> 00:03:38.800 align:start position:0%
+expose a whole bunch of things to allow
+ 
+
+00:03:38.800 --> 00:03:40.430 align:start position:0%
+expose a whole bunch of things to allow
+you<00:03:38.880><c> to</c><00:03:38.959><c> make</c><00:03:39.160><c> modifications</c><00:03:39.959><c> across</c><00:03:40.320><c> the</c>
+
+00:03:40.430 --> 00:03:40.440 align:start position:0%
+you to make modifications across the
+ 
+
+00:03:40.440 --> 00:03:42.350 align:start position:0%
+you to make modifications across the
+tools,<00:03:41.040><c> contexts,</c><00:03:41.720><c> hooks,</c><00:03:42.040><c> session</c>
+
+00:03:42.350 --> 00:03:42.360 align:start position:0%
+tools, contexts, hooks, session
+ 
+
+00:03:42.360 --> 00:03:44.350 align:start position:0%
+tools, contexts, hooks, session
+management,<00:03:42.880><c> command</c><00:03:43.440><c> UI,</c><00:03:44.000><c> almost</c>
+
+00:03:44.350 --> 00:03:44.360 align:start position:0%
+management, command UI, almost
+ 
+
+00:03:44.360 --> 00:03:45.710 align:start position:0%
+management, command UI, almost
+everything<00:03:44.760><c> that</c><00:03:44.880><c> you</c><00:03:44.959><c> can</c><00:03:45.120><c> think</c><00:03:45.360><c> of.</c><00:03:45.640><c> So,</c>
+
+00:03:45.710 --> 00:03:45.720 align:start position:0%
+everything that you can think of. So,
+ 
+
+00:03:45.720 --> 00:03:46.910 align:start position:0%
+everything that you can think of. So,
+you<00:03:45.760><c> can</c><00:03:45.920><c> add</c><00:03:46.000><c> in</c><00:03:46.080><c> new</c><00:03:46.239><c> tools,</c><00:03:46.519><c> command</c>
+
+00:03:46.910 --> 00:03:46.920 align:start position:0%
+you can add in new tools, command
+ 
+
+00:03:46.920 --> 00:03:48.910 align:start position:0%
+you can add in new tools, command
+shortcut<00:03:47.440><c> providers,</c><00:03:48.320><c> large</c><00:03:48.519><c> language</c><00:03:48.720><c> model</c>
+
+00:03:48.910 --> 00:03:48.920 align:start position:0%
+shortcut providers, large language model
+ 
+
+00:03:48.920 --> 00:03:51.110 align:start position:0%
+shortcut providers, large language model
+providers,<00:03:49.800><c> and</c><00:03:49.920><c> they</c><00:03:50.000><c> They</c><00:03:50.440><c> almost</c><00:03:50.840><c> every</c>
+
+00:03:51.110 --> 00:03:51.120 align:start position:0%
+providers, and they They almost every
+ 
+
+00:03:51.120 --> 00:03:53.030 align:start position:0%
+providers, and they They almost every
+single<00:03:51.440><c> hooks</c><00:03:51.760><c> that</c><00:03:52.120><c> you</c><00:03:52.239><c> will</c><00:03:52.480><c> ever</c><00:03:52.680><c> need.</c>
+
+00:03:53.030 --> 00:03:53.040 align:start position:0%
+single hooks that you will ever need.
+ 
+
+00:03:53.040 --> 00:03:54.790 align:start position:0%
+single hooks that you will ever need.
+So,<00:03:53.160><c> you</c><00:03:53.240><c> can</c><00:03:53.480><c> write</c><00:03:53.760><c> programmatic</c><00:03:54.280><c> behavior</c>
+
+00:03:54.790 --> 00:03:54.800 align:start position:0%
+So, you can write programmatic behavior
+ 
+
+00:03:54.800 --> 00:03:56.390 align:start position:0%
+So, you can write programmatic behavior
+to<00:03:55.000><c> change</c><00:03:55.280><c> and</c><00:03:55.400><c> improve</c><00:03:55.640><c> the</c><00:03:55.720><c> harness.</c><00:03:56.240><c> They</c>
+
+00:03:56.390 --> 00:03:56.400 align:start position:0%
+to change and improve the harness. They
+ 
+
+00:03:56.400 --> 00:03:58.670 align:start position:0%
+to change and improve the harness. They
+even<00:03:56.600><c> expose</c><00:03:56.960><c> the</c><00:03:57.040><c> UI</c><00:03:57.360><c> itself</c><00:03:57.760><c> as</c><00:03:57.920><c> well.</c><00:03:58.600><c> For</c>
+
+00:03:58.670 --> 00:03:58.680 align:start position:0%
+even expose the UI itself as well. For
+ 
+
+00:03:58.680 --> 00:04:00.470 align:start position:0%
+even expose the UI itself as well. For
+example,<00:03:59.000><c> I</c><00:03:59.080><c> can</c><00:03:59.240><c> just</c><00:03:59.400><c> customize</c><00:04:00.040><c> my</c><00:04:00.200><c> Pi</c>
+
+00:04:00.470 --> 00:04:00.480 align:start position:0%
+example, I can just customize my Pi
+ 
+
+00:04:00.480 --> 00:04:02.670 align:start position:0%
+example, I can just customize my Pi
+Agent<00:04:00.920><c> UI</c><00:04:01.280><c> to</c><00:04:01.480><c> whatever</c><00:04:01.800><c> I</c><00:04:01.880><c> want,</c><00:04:02.320><c> like</c><00:04:02.440><c> this</c>
+
+00:04:02.670 --> 00:04:02.680 align:start position:0%
+Agent UI to whatever I want, like this
+ 
+
+00:04:02.680 --> 00:04:04.510 align:start position:0%
+Agent UI to whatever I want, like this
+random<00:04:03.040><c> character.</c><00:04:03.840><c> And</c><00:04:04.000><c> the</c><00:04:04.040><c> cool</c><00:04:04.200><c> thing</c><00:04:04.400><c> is</c>
+
+00:04:04.510 --> 00:04:04.520 align:start position:0%
+random character. And the cool thing is
+ 
+
+00:04:04.520 --> 00:04:06.750 align:start position:0%
+random character. And the cool thing is
+that<00:04:04.880><c> this</c><00:04:05.040><c> extension</c><00:04:05.480><c> can</c><00:04:05.600><c> be</c><00:04:05.760><c> written</c><00:04:06.120><c> by</c>
+
+00:04:06.750 --> 00:04:06.760 align:start position:0%
+that this extension can be written by
+ 
+
+00:04:06.760 --> 00:04:09.830 align:start position:0%
+that this extension can be written by
+you<00:04:07.360><c> as</c><00:04:07.520><c> human</c><00:04:08.200><c> or</c><00:04:08.360><c> by</c><00:04:08.520><c> the</c><00:04:08.600><c> agent</c><00:04:08.920><c> itself.</c><00:04:09.680><c> Pi</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+you as human or by the agent itself. Pi
+ 
+
+00:04:09.840 --> 00:04:11.510 align:start position:0%
+you as human or by the agent itself. Pi
+Agent<00:04:10.120><c> has</c><00:04:10.240><c> its</c><00:04:10.400><c> knowledge</c><00:04:10.720><c> baking</c><00:04:11.080><c> already</c>
+
+00:04:11.510 --> 00:04:11.520 align:start position:0%
+Agent has its knowledge baking already
+ 
+
+00:04:11.520 --> 00:04:13.470 align:start position:0%
+Agent has its knowledge baking already
+and<00:04:11.720><c> has</c><00:04:11.959><c> full</c><00:04:12.240><c> awareness</c><00:04:12.800><c> of</c><00:04:13.080><c> what</c><00:04:13.280><c> kind</c><00:04:13.400><c> of</c>
+
+00:04:13.470 --> 00:04:13.480 align:start position:0%
+and has full awareness of what kind of
+ 
+
+00:04:13.480 --> 00:04:15.350 align:start position:0%
+and has full awareness of what kind of
+extension<00:04:14.160><c> already</c><00:04:14.480><c> loaded</c><00:04:14.800><c> and</c><00:04:14.959><c> how</c><00:04:15.160><c> to</c>
+
+00:04:15.350 --> 00:04:15.360 align:start position:0%
+extension already loaded and how to
+ 
+
+00:04:15.360 --> 00:04:17.310 align:start position:0%
+extension already loaded and how to
+write<00:04:15.600><c> the</c><00:04:15.680><c> extension.</c><00:04:16.440><c> You</c><00:04:16.560><c> can</c><00:04:16.680><c> just</c><00:04:16.840><c> modify</c>
+
+00:04:17.310 --> 00:04:17.320 align:start position:0%
+write the extension. You can just modify
+ 
+
+00:04:17.320 --> 00:04:19.030 align:start position:0%
+write the extension. You can just modify
+itself<00:04:17.799><c> on</c><00:04:17.920><c> the</c><00:04:18.040><c> fly.</c><00:04:18.560><c> For</c><00:04:18.640><c> example,</c><00:04:18.880><c> I</c><00:04:18.920><c> can</c>
+
+00:04:19.030 --> 00:04:19.040 align:start position:0%
+itself on the fly. For example, I can
+ 
+
+00:04:19.040 --> 00:04:20.470 align:start position:0%
+itself on the fly. For example, I can
+just<00:04:19.200><c> tell</c><00:04:19.400><c> it,</c><00:04:19.600><c> "Hey,</c><00:04:19.799><c> I</c><00:04:19.880><c> want</c><00:04:20.079><c> to</c><00:04:20.160><c> see</c><00:04:20.359><c> the</c>
+
+00:04:20.470 --> 00:04:20.480 align:start position:0%
+just tell it, "Hey, I want to see the
+ 
+
+00:04:20.480 --> 00:04:22.430 align:start position:0%
+just tell it, "Hey, I want to see the
+weather<00:04:20.799><c> info</c><00:04:21.120><c> in</c><00:04:21.239><c> the</c><00:04:21.359><c> prompt</c><00:04:21.680><c> input.</c><00:04:22.280><c> Help</c>
+
+00:04:22.430 --> 00:04:22.440 align:start position:0%
+weather info in the prompt input. Help
+ 
+
+00:04:22.440 --> 00:04:23.990 align:start position:0%
+weather info in the prompt input. Help
+me<00:04:22.560><c> customize</c><00:04:23.040><c> your</c><00:04:23.160><c> UI."</c><00:04:23.800><c> It</c><00:04:23.919><c> will</c>
+
+00:04:23.990 --> 00:04:24.000 align:start position:0%
+me customize your UI." It will
+ 
+
+00:04:24.000 --> 00:04:26.030 align:start position:0%
+me customize your UI." It will
+automatically<00:04:24.560><c> read</c><00:04:24.800><c> the</c><00:04:24.880><c> extension</c><00:04:25.440><c> doc,</c>
+
+00:04:26.030 --> 00:04:26.040 align:start position:0%
+automatically read the extension doc,
+ 
+
+00:04:26.040 --> 00:04:27.510 align:start position:0%
+automatically read the extension doc,
+then<00:04:26.320><c> write</c><00:04:26.480><c> a</c><00:04:26.560><c> new</c><00:04:26.760><c> extension</c><00:04:27.240><c> for</c><00:04:27.400><c> the</c>
+
+00:04:27.510 --> 00:04:27.520 align:start position:0%
+then write a new extension for the
+ 
+
+00:04:27.520 --> 00:04:29.110 align:start position:0%
+then write a new extension for the
+weather<00:04:27.880><c> widget.</c><00:04:28.440><c> Once</c><00:04:28.640><c> it's</c><00:04:28.760><c> done,</c><00:04:28.919><c> you</c><00:04:29.000><c> can</c>
+
+00:04:29.110 --> 00:04:29.120 align:start position:0%
+weather widget. Once it's done, you can
+ 
+
+00:04:29.120 --> 00:04:31.270 align:start position:0%
+weather widget. Once it's done, you can
+just<00:04:29.280><c> do</c><00:04:29.440><c> {slash}</c><00:04:30.200><c> reload.</c><00:04:31.080><c> It</c><00:04:31.160><c> will</c>
+
+00:04:31.270 --> 00:04:31.280 align:start position:0%
+just do {slash} reload. It will
+ 
+
+00:04:31.280 --> 00:04:32.990 align:start position:0%
+just do {slash} reload. It will
+immediately<00:04:31.720><c> reload</c><00:04:32.080><c> the</c><00:04:32.160><c> latest</c><00:04:32.520><c> version</c><00:04:32.880><c> of</c>
+
+00:04:32.990 --> 00:04:33.000 align:start position:0%
+immediately reload the latest version of
+ 
+
+00:04:33.000 --> 00:04:34.630 align:start position:0%
+immediately reload the latest version of
+the<00:04:33.120><c> harness</c><00:04:33.520><c> that</c><00:04:33.680><c> it</c><00:04:33.760><c> just</c><00:04:34.000><c> created</c><00:04:34.480><c> with</c>
+
+00:04:34.630 --> 00:04:34.640 align:start position:0%
+the harness that it just created with
+ 
+
+00:04:34.640 --> 00:04:36.230 align:start position:0%
+the harness that it just created with
+those<00:04:34.800><c> extensions.</c><00:04:35.680><c> And</c><00:04:35.760><c> now</c><00:04:35.880><c> you</c><00:04:35.960><c> can</c><00:04:36.080><c> see</c>
+
+00:04:36.230 --> 00:04:36.240 align:start position:0%
+those extensions. And now you can see
+ 
+
+00:04:36.240 --> 00:04:37.710 align:start position:0%
+those extensions. And now you can see
+the<00:04:36.360><c> weather</c><00:04:36.560><c> information</c><00:04:37.080><c> is</c><00:04:37.280><c> showing</c><00:04:37.560><c> up</c>
+
+00:04:37.710 --> 00:04:37.720 align:start position:0%
+the weather information is showing up
+ 
+
+00:04:37.720 --> 00:04:40.110 align:start position:0%
+the weather information is showing up
+here,<00:04:38.360><c> just</c><00:04:38.600><c> above</c><00:04:38.919><c> my</c><00:04:39.080><c> prompt</c><00:04:39.440><c> input.</c><00:04:40.000><c> And</c>
+
+00:04:40.110 --> 00:04:40.120 align:start position:0%
+here, just above my prompt input. And
+ 
+
+00:04:40.120 --> 00:04:41.590 align:start position:0%
+here, just above my prompt input. And
+this<00:04:40.200><c> type</c><00:04:40.320><c> of</c><00:04:40.400><c> UI</c><00:04:40.640><c> customization</c><00:04:41.200><c> is</c><00:04:41.280><c> just</c>
+
+00:04:41.590 --> 00:04:41.600 align:start position:0%
+this type of UI customization is just
+ 
+
+00:04:41.600 --> 00:04:43.190 align:start position:0%
+this type of UI customization is just
+really<00:04:41.919><c> small</c><00:04:42.200><c> part</c><00:04:42.520><c> of</c><00:04:42.919><c> all</c><00:04:43.080><c> the</c>
+
+00:04:43.190 --> 00:04:43.200 align:start position:0%
+really small part of all the
+ 
+
+00:04:43.200 --> 00:04:45.270 align:start position:0%
+really small part of all the
+possibilities.<00:04:44.040><c> You</c><00:04:44.160><c> can</c><00:04:44.320><c> almost</c><00:04:44.760><c> ask</c><00:04:45.040><c> it</c><00:04:45.120><c> to</c>
+
+00:04:45.270 --> 00:04:45.280 align:start position:0%
+possibilities. You can almost ask it to
+ 
+
+00:04:45.280 --> 00:04:47.390 align:start position:0%
+possibilities. You can almost ask it to
+update<00:04:45.640><c> things</c><00:04:45.960><c> on</c><00:04:46.120><c> the</c><00:04:46.200><c> fly</c><00:04:46.560><c> for</c><00:04:46.840><c> any</c><00:04:47.040><c> part</c><00:04:47.280><c> of</c>
+
+00:04:47.390 --> 00:04:47.400 align:start position:0%
+update things on the fly for any part of
+ 
+
+00:04:47.400 --> 00:04:49.550 align:start position:0%
+update things on the fly for any part of
+harness.<00:04:48.040><c> And</c><00:04:48.120><c> there's</c><00:04:48.280><c> a</c><00:04:48.360><c> Pi</c><00:04:48.640><c> Agent</c><00:04:49.040><c> package</c>
+
+00:04:49.550 --> 00:04:49.560 align:start position:0%
+harness. And there's a Pi Agent package
+ 
+
+00:04:49.560 --> 00:04:51.390 align:start position:0%
+harness. And there's a Pi Agent package
+catalog.<00:04:50.320><c> So,</c><00:04:50.440><c> you</c><00:04:50.480><c> can</c><00:04:50.600><c> install</c><00:04:50.840><c> extensions</c>
+
+00:04:51.390 --> 00:04:51.400 align:start position:0%
+catalog. So, you can install extensions
+ 
+
+00:04:51.400 --> 00:04:53.350 align:start position:0%
+catalog. So, you can install extensions
+built<00:04:52.040><c> by</c><00:04:52.160><c> others.</c><00:04:52.560><c> So,</c><00:04:52.720><c> even</c><00:04:52.919><c> though</c><00:04:53.000><c> default</c>
+
+00:04:53.350 --> 00:04:53.360 align:start position:0%
+built by others. So, even though default
+ 
+
+00:04:53.360 --> 00:04:54.909 align:start position:0%
+built by others. So, even though default
+Pi<00:04:53.600><c> Agent</c><00:04:54.000><c> don't</c><00:04:54.200><c> have</c><00:04:54.440><c> any</c><00:04:54.680><c> of</c><00:04:54.760><c> those</c>
+
+00:04:54.909 --> 00:04:54.919 align:start position:0%
+Pi Agent don't have any of those
+ 
+
+00:04:54.919 --> 00:04:56.710 align:start position:0%
+Pi Agent don't have any of those
+features,<00:04:55.680><c> we</c><00:04:55.760><c> can</c><00:04:55.919><c> find</c><00:04:56.120><c> almost</c><00:04:56.440><c> every</c>
+
+00:04:56.710 --> 00:04:56.720 align:start position:0%
+features, we can find almost every
+ 
+
+00:04:56.720 --> 00:04:59.350 align:start position:0%
+features, we can find almost every
+popular<00:04:57.560><c> Cloud</c><00:04:57.840><c> Code</c><00:04:58.080><c> Codex</c><00:04:58.480><c> feature</c><00:04:59.000><c> already</c>
+
+00:04:59.350 --> 00:04:59.360 align:start position:0%
+popular Cloud Code Codex feature already
+ 
+
+00:04:59.360 --> 00:05:00.990 align:start position:0%
+popular Cloud Code Codex feature already
+implemented<00:04:59.760><c> by</c><00:04:59.880><c> someone</c><00:05:00.400><c> that</c><00:05:00.400><c> you</c><00:05:00.480><c> can</c><00:05:00.680><c> plug</c>
+
+00:05:00.990 --> 00:05:01.000 align:start position:0%
+implemented by someone that you can plug
+ 
+
+00:05:01.000 --> 00:05:03.190 align:start position:0%
+implemented by someone that you can plug
+into<00:05:01.160><c> your</c><00:05:01.320><c> Pi</c><00:05:01.560><c> Agent,</c><00:05:02.160><c> like</c><00:05:02.320><c> the</c><00:05:02.480><c> Go</c><00:05:02.680><c> feature,</c>
+
+00:05:03.190 --> 00:05:03.200 align:start position:0%
+into your Pi Agent, like the Go feature,
+ 
+
+00:05:03.200 --> 00:05:05.150 align:start position:0%
+into your Pi Agent, like the Go feature,
+the<00:05:03.360><c> MCP</c><00:05:03.840><c> adapter,</c><00:05:04.480><c> the</c><00:05:04.600><c> Chrome</c><00:05:04.880><c> browser</c>
+
+00:05:05.150 --> 00:05:05.160 align:start position:0%
+the MCP adapter, the Chrome browser
+ 
+
+00:05:05.160 --> 00:05:07.110 align:start position:0%
+the MCP adapter, the Chrome browser
+access,<00:05:05.560><c> the</c><00:05:05.800><c> ask</c><00:05:06.040><c> user</c><00:05:06.240><c> question</c><00:05:06.600><c> tool,</c><00:05:06.880><c> sub</c>
+
+00:05:07.110 --> 00:05:07.120 align:start position:0%
+access, the ask user question tool, sub
+ 
+
+00:05:07.120 --> 00:05:09.310 align:start position:0%
+access, the ask user question tool, sub
+agents,<00:05:07.680><c> plan</c><00:05:07.960><c> mode,</c><00:05:08.480><c> and</c><00:05:08.640><c> even</c><00:05:08.880><c> dynamic</c>
+
+00:05:09.310 --> 00:05:09.320 align:start position:0%
+agents, plan mode, and even dynamic
+ 
+
+00:05:09.320 --> 00:05:11.150 align:start position:0%
+agents, plan mode, and even dynamic
+workflow<00:05:09.680><c> and</c><00:05:09.800><c> computer</c><00:05:10.160><c> use.</c><00:05:10.520><c> If</c><00:05:10.760><c> you</c><00:05:10.919><c> want</c>
+
+00:05:11.150 --> 00:05:11.160 align:start position:0%
+workflow and computer use. If you want
+ 
+
+00:05:11.160 --> 00:05:13.230 align:start position:0%
+workflow and computer use. If you want
+to<00:05:11.240><c> enable</c><00:05:11.640><c> dynamic</c><00:05:12.040><c> workflow,</c><00:05:12.760><c> you</c><00:05:12.880><c> simply</c>
+
+00:05:13.230 --> 00:05:13.240 align:start position:0%
+to enable dynamic workflow, you simply
+ 
+
+00:05:13.240 --> 00:05:15.590 align:start position:0%
+to enable dynamic workflow, you simply
+copy<00:05:13.680><c> this</c><00:05:14.040><c> package</c><00:05:14.680><c> of</c><00:05:14.919><c> dynamic</c><00:05:15.280><c> workflow,</c>
+
+00:05:15.590 --> 00:05:15.600 align:start position:0%
+copy this package of dynamic workflow,
+ 
+
+00:05:15.600 --> 00:05:17.870 align:start position:0%
+copy this package of dynamic workflow,
+run<00:05:15.840><c> this</c><00:05:15.960><c> command,</c><00:05:16.560><c> then</c><00:05:16.880><c> reload.</c><00:05:17.560><c> Now</c><00:05:17.720><c> I</c><00:05:17.760><c> can</c>
+
+00:05:17.870 --> 00:05:17.880 align:start position:0%
+run this command, then reload. Now I can
+ 
+
+00:05:17.880 --> 00:05:19.430 align:start position:0%
+run this command, then reload. Now I can
+just<00:05:18.080><c> give</c><00:05:18.240><c> a</c><00:05:18.280><c> prompt</c><00:05:18.640><c> including</c><00:05:19.040><c> keywords</c>
+
+00:05:19.430 --> 00:05:19.440 align:start position:0%
+just give a prompt including keywords
+ 
+
+00:05:19.440 --> 00:05:21.670 align:start position:0%
+just give a prompt including keywords
+like<00:05:19.600><c> workflow,</c><00:05:20.440><c> then</c><00:05:20.680><c> works</c><00:05:21.080><c> almost</c><00:05:21.480><c> like</c>
+
+00:05:21.670 --> 00:05:21.680 align:start position:0%
+like workflow, then works almost like
+ 
+
+00:05:21.680 --> 00:05:23.750 align:start position:0%
+like workflow, then works almost like
+Cloud<00:05:21.960><c> Code's</c><00:05:22.360><c> dynamic</c><00:05:22.800><c> workflow</c><00:05:23.080><c> feature.</c>
+
+00:05:23.750 --> 00:05:23.760 align:start position:0%
+Cloud Code's dynamic workflow feature.
+ 
+
+00:05:23.760 --> 00:05:25.390 align:start position:0%
+Cloud Code's dynamic workflow feature.
+It<00:05:23.880><c> will</c><00:05:23.960><c> trigger</c><00:05:24.240><c> workflow,</c><00:05:24.880><c> and</c><00:05:24.960><c> I</c><00:05:25.040><c> can</c><00:05:25.160><c> also</c>
+
+00:05:25.390 --> 00:05:25.400 align:start position:0%
+It will trigger workflow, and I can also
+ 
+
+00:05:25.400 --> 00:05:27.230 align:start position:0%
+It will trigger workflow, and I can also
+do<00:05:26.000><c> {slash}</c><00:05:26.360><c> workflow,</c><00:05:26.640><c> which</c><00:05:26.800><c> will</c><00:05:26.880><c> pop</c><00:05:27.120><c> up</c>
+
+00:05:27.230 --> 00:05:27.240 align:start position:0%
+do {slash} workflow, which will pop up
+ 
+
+00:05:27.240 --> 00:05:28.950 align:start position:0%
+do {slash} workflow, which will pop up
+this<00:05:27.400><c> workflow</c><00:05:27.720><c> UI,</c><00:05:28.440><c> and</c><00:05:28.520><c> you</c><00:05:28.600><c> just</c><00:05:28.760><c> get</c><00:05:28.919><c> a</c>
+
+00:05:28.950 --> 00:05:28.960 align:start position:0%
+this workflow UI, and you just get a
+ 
+
+00:05:28.960 --> 00:05:30.710 align:start position:0%
+this workflow UI, and you just get a
+very<00:05:29.120><c> similar,</c><00:05:29.480><c> almost</c><00:05:29.800><c> identical</c>
+
+00:05:30.710 --> 00:05:30.720 align:start position:0%
+very similar, almost identical
+ 
+
+00:05:30.720 --> 00:05:32.390 align:start position:0%
+very similar, almost identical
+experience<00:05:31.520><c> from</c><00:05:31.680><c> the</c><00:05:31.760><c> Cloud</c><00:05:31.960><c> Code.</c><00:05:32.240><c> There</c>
+
+00:05:32.390 --> 00:05:32.400 align:start position:0%
+experience from the Cloud Code. There
+ 
+
+00:05:32.400 --> 00:05:34.790 align:start position:0%
+experience from the Cloud Code. There
+even<00:05:32.680><c> package</c><00:05:33.200><c> that</c><00:05:33.480><c> will</c><00:05:33.640><c> just</c><00:05:33.960><c> turn</c><00:05:34.240><c> your</c><00:05:34.480><c> Pi</c>
+
+00:05:34.790 --> 00:05:34.800 align:start position:0%
+even package that will just turn your Pi
+ 
+
+00:05:34.800 --> 00:05:37.830 align:start position:0%
+even package that will just turn your Pi
+Agent<00:05:35.480><c> into</c><00:05:35.919><c> a</c><00:05:36.000><c> Cloud</c><00:05:36.280><c> Code</c><00:05:36.720><c> or</c><00:05:36.880><c> Codex.</c><00:05:37.720><c> The</c>
+
+00:05:37.830 --> 00:05:37.840 align:start position:0%
+Agent into a Cloud Code or Codex. The
+ 
+
+00:05:37.840 --> 00:05:39.550 align:start position:0%
+Agent into a Cloud Code or Codex. The
+package<00:05:38.120><c> all</c><00:05:38.240><c> special</c><00:05:38.600><c> tooling</c><00:05:39.040><c> those</c><00:05:39.320><c> other</c>
+
+00:05:39.550 --> 00:05:39.560 align:start position:0%
+package all special tooling those other
+ 
+
+00:05:39.560 --> 00:05:41.510 align:start position:0%
+package all special tooling those other
+harness<00:05:39.960><c> has,</c><00:05:40.640><c> so</c><00:05:40.760><c> you</c><00:05:40.840><c> can</c><00:05:40.960><c> install</c><00:05:41.280><c> and</c><00:05:41.400><c> use</c>
+
+00:05:41.510 --> 00:05:41.520 align:start position:0%
+harness has, so you can install and use
+ 
+
+00:05:41.520 --> 00:05:43.470 align:start position:0%
+harness has, so you can install and use
+that<00:05:41.680><c> artifact.</c><00:05:42.000><c> There</c><00:05:42.160><c> even</c><00:05:42.360><c> extension</c><00:05:42.880><c> that</c>
+
+00:05:43.470 --> 00:05:43.480 align:start position:0%
+that artifact. There even extension that
+ 
+
+00:05:43.480 --> 00:05:45.430 align:start position:0%
+that artifact. There even extension that
+allow<00:05:43.680><c> you</c><00:05:43.760><c> to</c><00:05:43.840><c> play</c><00:05:44.080><c> DOM</c><00:05:44.720><c> while</c><00:05:44.919><c> the</c><00:05:45.040><c> agent</c><00:05:45.320><c> is</c>
+
+00:05:45.430 --> 00:05:45.440 align:start position:0%
+allow you to play DOM while the agent is
+ 
+
+00:05:45.440 --> 00:05:46.710 align:start position:0%
+allow you to play DOM while the agent is
+running.<00:05:45.960><c> And</c><00:05:46.080><c> some</c><00:05:46.240><c> of</c><00:05:46.320><c> the</c><00:05:46.360><c> extensions</c>
+
+00:05:46.710 --> 00:05:46.720 align:start position:0%
+running. And some of the extensions
+ 
+
+00:05:46.720 --> 00:05:48.550 align:start position:0%
+running. And some of the extensions
+might<00:05:46.840><c> not</c><00:05:47.040><c> be</c><00:05:47.200><c> well-built,</c><00:05:48.080><c> but</c><00:05:48.200><c> technically</c>
+
+00:05:48.550 --> 00:05:48.560 align:start position:0%
+might not be well-built, but technically
+ 
+
+00:05:48.560 --> 00:05:50.350 align:start position:0%
+might not be well-built, but technically
+you<00:05:48.640><c> can</c><00:05:48.800><c> actually</c><00:05:49.120><c> ask</c><00:05:49.440><c> agent</c><00:05:49.920><c> update</c><00:05:50.240><c> and</c>
+
+00:05:50.350 --> 00:05:50.360 align:start position:0%
+you can actually ask agent update and
+ 
+
+00:05:50.360 --> 00:05:51.470 align:start position:0%
+you can actually ask agent update and
+build<00:05:50.560><c> for</c><00:05:50.720><c> you.</c><00:05:51.120><c> And</c><00:05:51.200><c> with</c><00:05:51.320><c> this</c>
+
+00:05:51.470 --> 00:05:51.480 align:start position:0%
+build for you. And with this
+ 
+
+00:05:51.480 --> 00:05:53.390 align:start position:0%
+build for you. And with this
+flexibility,<00:05:52.200><c> I</c><00:05:52.320><c> can</c><00:05:52.480><c> already</c><00:05:52.800><c> see</c><00:05:53.040><c> some</c>
+
+00:05:53.390 --> 00:05:53.400 align:start position:0%
+flexibility, I can already see some
+ 
+
+00:05:53.400 --> 00:05:54.710 align:start position:0%
+flexibility, I can already see some
+really<00:05:53.560><c> interesting</c><00:05:54.000><c> things</c><00:05:54.280><c> that</c><00:05:54.440><c> only</c>
+
+00:05:54.710 --> 00:05:54.720 align:start position:0%
+really interesting things that only
+ 
+
+00:05:54.720 --> 00:05:56.510 align:start position:0%
+really interesting things that only
+possible<00:05:55.400><c> to</c><00:05:55.520><c> be</c><00:05:55.600><c> built</c><00:05:55.800><c> with</c><00:05:55.960><c> pipe.</c><00:05:56.400><c> For</c>
+
+00:05:56.510 --> 00:05:56.520 align:start position:0%
+possible to be built with pipe. For
+ 
+
+00:05:56.520 --> 00:05:58.390 align:start position:0%
+possible to be built with pipe. For
+example,<00:05:56.840><c> this</c><00:05:57.000><c> one</c><00:05:57.160><c> package</c><00:05:57.760><c> called</c><00:05:58.120><c> Pi</c>
+
+00:05:58.390 --> 00:05:58.400 align:start position:0%
+example, this one package called Pi
+ 
+
+00:05:58.400 --> 00:05:59.790 align:start position:0%
+example, this one package called Pi
+hyper.<00:05:58.880><c> What</c><00:05:59.000><c> it</c><00:05:59.080><c> does</c><00:05:59.280><c> is</c><00:05:59.400><c> that</c><00:05:59.560><c> it</c><00:05:59.680><c> will</c>
+
+00:05:59.790 --> 00:05:59.800 align:start position:0%
+hyper. What it does is that it will
+ 
+
+00:05:59.800 --> 00:06:01.790 align:start position:0%
+hyper. What it does is that it will
+capture<00:06:00.480><c> every</c><00:06:00.680><c> tool</c><00:06:00.840><c> call</c><00:06:01.000><c> hook</c><00:06:01.480><c> for</c><00:06:01.600><c> things</c>
+
+00:06:01.790 --> 00:06:01.800 align:start position:0%
+capture every tool call hook for things
+ 
+
+00:06:01.800 --> 00:06:03.790 align:start position:0%
+capture every tool call hook for things
+like<00:06:01.960><c> bash</c><00:06:02.240><c> command</c><00:06:02.920><c> to</c><00:06:03.040><c> actually</c><00:06:03.440><c> making</c>
+
+00:06:03.790 --> 00:06:03.800 align:start position:0%
+like bash command to actually making
+ 
+
+00:06:03.800 --> 00:06:06.030 align:start position:0%
+like bash command to actually making
+sure<00:06:04.080><c> it</c><00:06:04.320><c> pre-processing</c><00:06:05.160><c> the</c><00:06:05.360><c> bash</c><00:06:05.680><c> command</c>
+
+00:06:06.030 --> 00:06:06.040 align:start position:0%
+sure it pre-processing the bash command
+ 
+
+00:06:06.040 --> 00:06:08.150 align:start position:0%
+sure it pre-processing the bash command
+result<00:06:06.640><c> and</c><00:06:06.800><c> only</c><00:06:07.040><c> return</c><00:06:07.560><c> relevant</c><00:06:08.000><c> and</c>
+
+00:06:08.150 --> 00:06:08.160 align:start position:0%
+result and only return relevant and
+ 
+
+00:06:08.160 --> 00:06:09.990 align:start position:0%
+result and only return relevant and
+minimum<00:06:08.520><c> information</c><00:06:09.080><c> back</c><00:06:09.320><c> to</c><00:06:09.400><c> the</c><00:06:09.480><c> agent.</c>
+
+00:06:09.990 --> 00:06:10.000 align:start position:0%
+minimum information back to the agent.
+ 
+
+00:06:10.000 --> 00:06:11.630 align:start position:0%
+minimum information back to the agent.
+For<00:06:10.120><c> example,</c><00:06:10.440><c> previously,</c><00:06:11.000><c> if</c><00:06:11.280><c> agent</c><00:06:11.520><c> is</c>
+
+00:06:11.630 --> 00:06:11.640 align:start position:0%
+For example, previously, if agent is
+ 
+
+00:06:11.640 --> 00:06:13.150 align:start position:0%
+For example, previously, if agent is
+running<00:06:11.880><c> Git</c><00:06:12.080><c> log</c><00:06:12.400><c> to</c><00:06:12.520><c> see</c><00:06:12.640><c> what</c><00:06:12.800><c> are</c><00:06:12.840><c> recent</c>
+
+00:06:13.150 --> 00:06:13.160 align:start position:0%
+running Git log to see what are recent
+ 
+
+00:06:13.160 --> 00:06:14.990 align:start position:0%
+running Git log to see what are recent
+commits,<00:06:13.880><c> command</c><00:06:14.200><c> will</c><00:06:14.280><c> include</c><00:06:14.560><c> a</c><00:06:14.600><c> lot</c><00:06:14.800><c> of</c>
+
+00:06:14.990 --> 00:06:15.000 align:start position:0%
+commits, command will include a lot of
+ 
+
+00:06:15.000 --> 00:06:16.830 align:start position:0%
+commits, command will include a lot of
+information<00:06:15.480><c> for</c><00:06:15.680><c> each</c><00:06:15.800><c> commit</c><00:06:16.200><c> like</c><00:06:16.440><c> hash,</c>
+
+00:06:16.830 --> 00:06:16.840 align:start position:0%
+information for each commit like hash,
+ 
+
+00:06:16.840 --> 00:06:19.470 align:start position:0%
+information for each commit like hash,
+author,<00:06:17.240><c> date,</c><00:06:17.520><c> body,</c><00:06:18.240><c> and</c><00:06:18.400><c> diff</c><00:06:18.640><c> blocks.</c><00:06:19.360><c> But</c>
+
+00:06:19.470 --> 00:06:19.480 align:start position:0%
+author, date, body, and diff blocks. But
+ 
+
+00:06:19.480 --> 00:06:20.710 align:start position:0%
+author, date, body, and diff blocks. But
+with<00:06:19.560><c> this</c><00:06:19.720><c> package,</c><00:06:20.160><c> it</c><00:06:20.280><c> will</c><00:06:20.440><c> actually</c>
+
+00:06:20.710 --> 00:06:20.720 align:start position:0%
+with this package, it will actually
+ 
+
+00:06:20.720 --> 00:06:22.470 align:start position:0%
+with this package, it will actually
+clean<00:06:21.000><c> things</c><00:06:21.240><c> up</c><00:06:21.720><c> to</c><00:06:21.840><c> show</c><00:06:22.040><c> only</c><00:06:22.320><c> what</c>
+
+00:06:22.470 --> 00:06:22.480 align:start position:0%
+clean things up to show only what
+ 
+
+00:06:22.480 --> 00:06:24.030 align:start position:0%
+clean things up to show only what
+matter.<00:06:22.919><c> And</c><00:06:23.000><c> just</c><00:06:23.160><c> by</c><00:06:23.240><c> doing</c><00:06:23.520><c> this,</c><00:06:23.760><c> it</c><00:06:23.880><c> can</c>
+
+00:06:24.030 --> 00:06:24.040 align:start position:0%
+matter. And just by doing this, it can
+ 
+
+00:06:24.040 --> 00:06:26.510 align:start position:0%
+matter. And just by doing this, it can
+probably<00:06:24.280><c> reduce</c><00:06:24.720><c> 96%</c><00:06:25.840><c> of</c><00:06:26.160><c> those</c><00:06:26.320><c> type</c><00:06:26.440><c> of</c>
+
+00:06:26.510 --> 00:06:26.520 align:start position:0%
+probably reduce 96% of those type of
+ 
+
+00:06:26.520 --> 00:06:28.230 align:start position:0%
+probably reduce 96% of those type of
+commits.<00:06:27.120><c> And</c><00:06:27.240><c> in</c><00:06:27.360><c> some</c><00:06:27.600><c> other</c><00:06:27.840><c> testing</c>
+
+00:06:28.230 --> 00:06:28.240 align:start position:0%
+commits. And in some other testing
+ 
+
+00:06:28.240 --> 00:06:30.350 align:start position:0%
+commits. And in some other testing
+commits,<00:06:28.840><c> it</c><00:06:28.919><c> will</c><00:06:29.000><c> all</c><00:06:29.080><c> cut</c><00:06:29.360><c> token</c><00:06:29.720><c> by</c><00:06:30.040><c> like</c>
+
+00:06:30.350 --> 00:06:30.360 align:start position:0%
+commits, it will all cut token by like
+ 
+
+00:06:30.360 --> 00:06:32.230 align:start position:0%
+commits, it will all cut token by like
+80<00:06:30.640><c> to</c><00:06:30.840><c> even</c><00:06:31.080><c> 90%.</c><00:06:31.760><c> And</c><00:06:31.880><c> this</c><00:06:32.000><c> is</c><00:06:32.040><c> a</c><00:06:32.080><c> good</c>
+
+00:06:32.230 --> 00:06:32.240 align:start position:0%
+80 to even 90%. And this is a good
+ 
+
+00:06:32.240 --> 00:06:33.950 align:start position:0%
+80 to even 90%. And this is a good
+example<00:06:32.720><c> where</c><00:06:33.160><c> things</c><00:06:33.360><c> like</c><00:06:33.480><c> that</c><00:06:33.720><c> is</c><00:06:33.760><c> just</c>
+
+00:06:33.950 --> 00:06:33.960 align:start position:0%
+example where things like that is just
+ 
+
+00:06:33.960 --> 00:06:35.630 align:start position:0%
+example where things like that is just
+difficult<00:06:34.360><c> to</c><00:06:34.440><c> implement</c><00:06:34.880><c> with</c><00:06:35.200><c> cloud</c><00:06:35.440><c> code</c>
+
+00:06:35.630 --> 00:06:35.640 align:start position:0%
+difficult to implement with cloud code
+ 
+
+00:06:35.640 --> 00:06:38.870 align:start position:0%
+difficult to implement with cloud code
+or<00:06:35.720><c> codex</c><00:06:36.440><c> because</c><00:06:37.120><c> their</c><00:06:37.320><c> pre-tool</c><00:06:37.840><c> use</c><00:06:38.240><c> cook</c>
+
+00:06:38.870 --> 00:06:38.880 align:start position:0%
+or codex because their pre-tool use cook
+ 
+
+00:06:38.880 --> 00:06:40.750 align:start position:0%
+or codex because their pre-tool use cook
+only<00:06:39.120><c> allow</c><00:06:39.360><c> you</c><00:06:39.440><c> to</c><00:06:39.600><c> append</c><00:06:40.080><c> new</c><00:06:40.240><c> information</c>
+
+00:06:40.750 --> 00:06:40.760 align:start position:0%
+only allow you to append new information
+ 
+
+00:06:40.760 --> 00:06:42.590 align:start position:0%
+only allow you to append new information
+to<00:06:40.919><c> the</c><00:06:40.960><c> tool</c><00:06:41.160><c> call</c><00:06:41.680><c> rather</c><00:06:41.919><c> than</c><00:06:42.200><c> directly</c>
+
+00:06:42.590 --> 00:06:42.600 align:start position:0%
+to the tool call rather than directly
+ 
+
+00:06:42.600 --> 00:06:44.550 align:start position:0%
+to the tool call rather than directly
+modify<00:06:43.120><c> the</c><00:06:43.240><c> tool</c><00:06:43.440><c> call</c><00:06:43.600><c> result.</c><00:06:44.120><c> So,</c><00:06:44.200><c> this</c><00:06:44.400><c> is</c>
+
+00:06:44.550 --> 00:06:44.560 align:start position:0%
+modify the tool call result. So, this is
+ 
+
+00:06:44.560 --> 00:06:46.430 align:start position:0%
+modify the tool call result. So, this is
+rich<00:06:44.840><c> extension</c><00:06:45.320><c> system</c><00:06:45.800><c> is</c><00:06:45.919><c> a</c><00:06:46.000><c> core</c><00:06:46.240><c> that</c>
+
+00:06:46.430 --> 00:06:46.440 align:start position:0%
+rich extension system is a core that
+ 
+
+00:06:46.440 --> 00:06:48.750 align:start position:0%
+rich extension system is a core that
+making<00:06:46.800><c> Pi</c><00:06:47.040><c> agent</c><00:06:47.560><c> a</c><00:06:47.640><c> super</c><00:06:48.040><c> useful</c><00:06:48.480><c> and</c><00:06:48.600><c> this</c>
+
+00:06:48.750 --> 00:06:48.760 align:start position:0%
+making Pi agent a super useful and this
+ 
+
+00:06:48.760 --> 00:06:50.990 align:start position:0%
+making Pi agent a super useful and this
+exactly<00:06:49.200><c> how</c><00:06:49.400><c> Open</c><00:06:49.640><c> Claw</c><00:06:49.840><c> started.</c><00:06:50.560><c> So,</c><00:06:50.680><c> first</c>
+
+00:06:50.990 --> 00:06:51.000 align:start position:0%
+exactly how Open Claw started. So, first
+ 
+
+00:06:51.000 --> 00:06:52.230 align:start position:0%
+exactly how Open Claw started. So, first
+what<00:06:51.120><c> they</c><00:06:51.240><c> were</c><00:06:51.320><c> building</c><00:06:51.680><c> is</c><00:06:51.840><c> mainly</c><00:06:52.120><c> the</c>
+
+00:06:52.230 --> 00:06:52.240 align:start position:0%
+what they were building is mainly the
+ 
+
+00:06:52.240 --> 00:06:54.510 align:start position:0%
+what they were building is mainly the
+gateway<00:06:52.720><c> to</c><00:06:52.880><c> connect</c><00:06:53.160><c> with</c><00:06:53.400><c> app</c><00:06:53.640><c> Slack</c><00:06:54.400><c> and</c>
+
+00:06:54.510 --> 00:06:54.520 align:start position:0%
+gateway to connect with app Slack and
+ 
+
+00:06:54.520 --> 00:06:56.230 align:start position:0%
+gateway to connect with app Slack and
+the<00:06:54.560><c> web</c><00:06:54.720><c> interface</c><00:06:55.440><c> while</c><00:06:55.680><c> using</c><00:06:55.880><c> the</c><00:06:55.960><c> Pi</c>
+
+00:06:56.230 --> 00:06:56.240 align:start position:0%
+the web interface while using the Pi
+ 
+
+00:06:56.240 --> 00:06:58.430 align:start position:0%
+the web interface while using the Pi
+agent<00:06:56.680><c> as</c><00:06:56.840><c> the</c><00:06:56.960><c> main</c><00:06:57.280><c> agent</c><00:06:57.640><c> runtime.</c><00:06:58.280><c> So,</c><00:06:58.400><c> you</c>
+
+00:06:58.430 --> 00:06:58.440 align:start position:0%
+agent as the main agent runtime. So, you
+ 
+
+00:06:58.440 --> 00:07:00.030 align:start position:0%
+agent as the main agent runtime. So, you
+can<00:06:58.600><c> utilize</c><00:06:58.960><c> agent</c><00:06:59.280><c> loops,</c><00:06:59.600><c> large</c><00:06:59.840><c> language</c>
+
+00:07:00.030 --> 00:07:00.040 align:start position:0%
+can utilize agent loops, large language
+ 
+
+00:07:00.040 --> 00:07:02.070 align:start position:0%
+can utilize agent loops, large language
+model<00:07:00.320><c> OS,</c><00:07:00.680><c> and</c><00:07:00.800><c> the</c><00:07:00.880><c> session</c><00:07:01.200><c> management,</c>
+
+00:07:02.070 --> 00:07:02.080 align:start position:0%
+model OS, and the session management,
+ 
+
+00:07:02.080 --> 00:07:04.550 align:start position:0%
+model OS, and the session management,
+but<00:07:02.200><c> also</c><00:07:02.440><c> extend</c><00:07:02.800><c> it</c><00:07:02.960><c> with</c><00:07:03.200><c> MCP,</c><00:07:03.840><c> memory</c><00:07:04.360><c> sub</c>
+
+00:07:04.550 --> 00:07:04.560 align:start position:0%
+but also extend it with MCP, memory sub
+ 
+
+00:07:04.560 --> 00:07:06.710 align:start position:0%
+but also extend it with MCP, memory sub
+agent,<00:07:04.960><c> ACP,</c><00:07:05.480><c> and</c><00:07:05.640><c> many</c><00:07:05.880><c> other</c><00:07:06.000><c> things.</c><00:07:06.600><c> And</c>
+
+00:07:06.710 --> 00:07:06.720 align:start position:0%
+agent, ACP, and many other things. And
+ 
+
+00:07:06.720 --> 00:07:08.550 align:start position:0%
+agent, ACP, and many other things. And
+those<00:07:06.840><c> type</c><00:07:07.040><c> of</c><00:07:07.120><c> customizability</c><00:07:08.280><c> would</c><00:07:08.400><c> be</c>
+
+00:07:08.550 --> 00:07:08.560 align:start position:0%
+those type of customizability would be
+ 
+
+00:07:08.560 --> 00:07:10.390 align:start position:0%
+those type of customizability would be
+otherwise<00:07:09.000><c> very</c><00:07:09.200><c> difficult</c><00:07:09.560><c> to</c><00:07:09.640><c> achieve</c><00:07:10.240><c> if</c>
+
+00:07:10.390 --> 00:07:10.400 align:start position:0%
+otherwise very difficult to achieve if
+ 
+
+00:07:10.400 --> 00:07:12.550 align:start position:0%
+otherwise very difficult to achieve if
+Open<00:07:10.640><c> Claw</c><00:07:10.840><c> were</c><00:07:11.000><c> using</c><00:07:11.520><c> cloud</c><00:07:11.720><c> code</c><00:07:11.919><c> SDK</c><00:07:12.440><c> or</c>
+
+00:07:12.550 --> 00:07:12.560 align:start position:0%
+Open Claw were using cloud code SDK or
+ 
+
+00:07:12.560 --> 00:07:14.390 align:start position:0%
+Open Claw were using cloud code SDK or
+codex<00:07:13.000><c> CLI.</c><00:07:13.440><c> And</c><00:07:13.520><c> it's</c><00:07:13.640><c> actually</c><00:07:13.880><c> pretty</c><00:07:14.160><c> easy</c>
+
+00:07:14.390 --> 00:07:14.400 align:start position:0%
+codex CLI. And it's actually pretty easy
+ 
+
+00:07:14.400 --> 00:07:16.030 align:start position:0%
+codex CLI. And it's actually pretty easy
+to<00:07:14.520><c> build</c><00:07:14.720><c> those</c><00:07:14.880><c> extensions.</c><00:07:15.600><c> I'm</c><00:07:15.720><c> going</c><00:07:15.960><c> to</c>
+
+00:07:16.030 --> 00:07:16.040 align:start position:0%
+to build those extensions. I'm going to
+ 
+
+00:07:16.040 --> 00:07:18.070 align:start position:0%
+to build those extensions. I'm going to
+show<00:07:16.240><c> you</c><00:07:16.440><c> a</c><00:07:16.520><c> few</c><00:07:16.800><c> quick</c><00:07:17.040><c> examples.</c><00:07:17.880><c> So,</c><00:07:18.000><c> to</c>
+
+00:07:18.070 --> 00:07:18.080 align:start position:0%
+show you a few quick examples. So, to
+ 
+
+00:07:18.080 --> 00:07:19.470 align:start position:0%
+show you a few quick examples. So, to
+build<00:07:18.280><c> extension,</c><00:07:18.800><c> you</c><00:07:18.880><c> can</c><00:07:19.000><c> just</c><00:07:19.160><c> create</c><00:07:19.400><c> a</c>
+
+00:07:19.470 --> 00:07:19.480 align:start position:0%
+build extension, you can just create a
+ 
+
+00:07:19.480 --> 00:07:21.830 align:start position:0%
+build extension, you can just create a
+dot<00:07:19.800><c> pi</c><00:07:20.000><c> folder</c><00:07:20.760><c> in</c><00:07:20.960><c> any</c><00:07:21.120><c> project</c><00:07:21.440><c> folder</c><00:07:21.720><c> or</c>
+
+00:07:21.830 --> 00:07:21.840 align:start position:0%
+dot pi folder in any project folder or
+ 
+
+00:07:21.840 --> 00:07:23.670 align:start position:0%
+dot pi folder in any project folder or
+in<00:07:21.960><c> your</c><00:07:22.080><c> root</c><00:07:22.680><c> and</c><00:07:22.800><c> then</c><00:07:22.960><c> add</c><00:07:23.080><c> an</c><00:07:23.160><c> extensions</c>
+
+00:07:23.670 --> 00:07:23.680 align:start position:0%
+in your root and then add an extensions
+ 
+
+00:07:23.680 --> 00:07:25.390 align:start position:0%
+in your root and then add an extensions
+folder<00:07:24.080><c> inside</c><00:07:24.400><c> it.</c><00:07:24.680><c> And</c><00:07:24.760><c> here</c><00:07:24.919><c> is</c><00:07:25.040><c> a</c><00:07:25.120><c> few</c>
+
+00:07:25.390 --> 00:07:25.400 align:start position:0%
+folder inside it. And here is a few
+ 
+
+00:07:25.400 --> 00:07:26.830 align:start position:0%
+folder inside it. And here is a few
+examples.<00:07:26.240><c> So,</c><00:07:26.360><c> let's</c><00:07:26.520><c> say</c><00:07:26.600><c> you</c><00:07:26.640><c> want</c><00:07:26.800><c> to</c>
+
+00:07:26.830 --> 00:07:26.840 align:start position:0%
+examples. So, let's say you want to
+ 
+
+00:07:26.840 --> 00:07:28.830 align:start position:0%
+examples. So, let's say you want to
+modify<00:07:27.360><c> agent's</c><00:07:27.720><c> context</c><00:07:28.200><c> to</c><00:07:28.320><c> always</c><00:07:28.680><c> be</c>
+
+00:07:28.830 --> 00:07:28.840 align:start position:0%
+modify agent's context to always be
+ 
+
+00:07:28.840 --> 00:07:31.070 align:start position:0%
+modify agent's context to always be
+aware<00:07:29.600><c> of</c><00:07:29.720><c> the</c><00:07:29.760><c> current</c><00:07:30.040><c> Git</c><00:07:30.240><c> repo</c><00:07:30.640><c> like</c><00:07:30.919><c> which</c>
+
+00:07:31.070 --> 00:07:31.080 align:start position:0%
+aware of the current Git repo like which
+ 
+
+00:07:31.080 --> 00:07:32.710 align:start position:0%
+aware of the current Git repo like which
+branch<00:07:31.320><c> it</c><00:07:31.440><c> is</c><00:07:31.600><c> on,</c><00:07:31.880><c> what</c><00:07:32.040><c> are</c><00:07:32.120><c> the</c><00:07:32.240><c> available</c>
+
+00:07:32.710 --> 00:07:32.720 align:start position:0%
+branch it is on, what are the available
+ 
+
+00:07:32.720 --> 00:07:34.310 align:start position:0%
+branch it is on, what are the available
+work<00:07:32.919><c> trees,</c><00:07:33.480><c> un-staged</c><00:07:33.840><c> changes,</c><00:07:34.200><c> and</c>
+
+00:07:34.310 --> 00:07:34.320 align:start position:0%
+work trees, un-staged changes, and
+ 
+
+00:07:34.320 --> 00:07:35.990 align:start position:0%
+work trees, un-staged changes, and
+recent<00:07:34.600><c> commits.</c><00:07:35.240><c> We</c><00:07:35.360><c> can</c><00:07:35.480><c> simply</c><00:07:35.720><c> create</c>
+
+00:07:35.990 --> 00:07:36.000 align:start position:0%
+recent commits. We can simply create
+ 
+
+00:07:36.000 --> 00:07:37.550 align:start position:0%
+recent commits. We can simply create
+extension<00:07:36.400><c> like</c><00:07:36.560><c> this,</c><00:07:37.160><c> which</c><00:07:37.320><c> is</c><00:07:37.440><c> in</c>
+
+00:07:37.550 --> 00:07:37.560 align:start position:0%
+extension like this, which is in
+ 
+
+00:07:37.560 --> 00:07:39.550 align:start position:0%
+extension like this, which is in
+TypeScript,<00:07:38.320><c> and</c><00:07:38.520><c> adding</c><00:07:38.800><c> a</c><00:07:38.880><c> Git</c><00:07:39.160><c> function</c>
+
+00:07:39.550 --> 00:07:39.560 align:start position:0%
+TypeScript, and adding a Git function
+ 
+
+00:07:39.560 --> 00:07:41.270 align:start position:0%
+TypeScript, and adding a Git function
+which<00:07:39.800><c> will</c><00:07:39.919><c> run</c><00:07:40.120><c> the</c><00:07:40.200><c> Git</c><00:07:40.400><c> command</c><00:07:40.800><c> get</c><00:07:41.160><c> all</c>
+
+00:07:41.270 --> 00:07:41.280 align:start position:0%
+which will run the Git command get all
+ 
+
+00:07:41.280 --> 00:07:43.150 align:start position:0%
+which will run the Git command get all
+those<00:07:41.480><c> Git</c><00:07:41.760><c> related</c><00:07:42.040><c> information</c><00:07:42.480><c> back,</c>
+
+00:07:43.150 --> 00:07:43.160 align:start position:0%
+those Git related information back,
+ 
+
+00:07:43.160 --> 00:07:45.230 align:start position:0%
+those Git related information back,
+extract<00:07:43.640><c> and</c><00:07:43.800><c> generate</c><00:07:44.160><c> a</c><00:07:44.280><c> Git</c><00:07:44.520><c> summary.</c><00:07:45.160><c> And</c>
+
+00:07:45.230 --> 00:07:45.240 align:start position:0%
+extract and generate a Git summary. And
+ 
+
+00:07:45.240 --> 00:07:46.270 align:start position:0%
+extract and generate a Git summary. And
+then<00:07:45.440><c> just</c><00:07:45.600><c> simply</c><00:07:45.920><c> do</c><00:07:46.080><c> this</c>
+
+00:07:46.270 --> 00:07:46.280 align:start position:0%
+then just simply do this
+ 
+
+00:07:46.280 --> 00:07:48.550 align:start position:0%
+then just simply do this
+pi.on_before_agent_start
+
+00:07:48.550 --> 00:07:48.560 align:start position:0%
+pi.on_before_agent_start
+ 
+
+00:07:48.560 --> 00:07:50.310 align:start position:0%
+pi.on_before_agent_start
+and<00:07:48.720><c> modify</c><00:07:49.080><c> the</c><00:07:49.200><c> system</c><00:07:49.560><c> prompt,</c><00:07:49.880><c> append</c>
+
+00:07:50.310 --> 00:07:50.320 align:start position:0%
+and modify the system prompt, append
+ 
+
+00:07:50.320 --> 00:07:52.310 align:start position:0%
+and modify the system prompt, append
+additional<00:07:50.760><c> Git</c><00:07:51.000><c> context</c><00:07:51.800><c> after</c><00:07:52.160><c> the</c>
+
+00:07:52.310 --> 00:07:52.320 align:start position:0%
+additional Git context after the
+ 
+
+00:07:52.320 --> 00:07:54.590 align:start position:0%
+additional Git context after the
+predefined<00:07:52.880><c> system</c><00:07:53.240><c> prompt.</c><00:07:54.000><c> And</c><00:07:54.120><c> this</c><00:07:54.280><c> is</c><00:07:54.400><c> as</c>
+
+00:07:54.590 --> 00:07:54.600 align:start position:0%
+predefined system prompt. And this is as
+ 
+
+00:07:54.600 --> 00:07:56.110 align:start position:0%
+predefined system prompt. And this is as
+simple<00:07:54.840><c> as</c><00:07:54.960><c> it</c><00:07:55.040><c> get.</c><00:07:55.640><c> Once</c><00:07:55.800><c> you</c><00:07:55.880><c> put</c><00:07:56.000><c> this</c>
+
+00:07:56.110 --> 00:07:56.120 align:start position:0%
+simple as it get. Once you put this
+ 
+
+00:07:56.120 --> 00:07:58.070 align:start position:0%
+simple as it get. Once you put this
+extension<00:07:56.520><c> file</c><00:07:56.760><c> here,</c><00:07:57.440><c> the</c><00:07:57.560><c> next</c><00:07:57.800><c> time</c><00:07:57.960><c> you</c>
+
+00:07:58.070 --> 00:07:58.080 align:start position:0%
+extension file here, the next time you
+ 
+
+00:07:58.080 --> 00:07:59.830 align:start position:0%
+extension file here, the next time you
+load<00:07:58.320><c> the</c><00:07:58.400><c> pi</c><00:07:58.680><c> agent,</c><00:07:59.040><c> it</c><00:07:59.160><c> will</c><00:07:59.280><c> automatically</c>
+
+00:07:59.830 --> 00:07:59.840 align:start position:0%
+load the pi agent, it will automatically
+ 
+
+00:07:59.840 --> 00:08:01.750 align:start position:0%
+load the pi agent, it will automatically
+have<00:08:00.040><c> those</c><00:08:00.200><c> contexts.</c><00:08:01.040><c> I</c><00:08:01.120><c> can</c><00:08:01.280><c> simply</c><00:08:01.600><c> ask</c>
+
+00:08:01.750 --> 00:08:01.760 align:start position:0%
+have those contexts. I can simply ask
+ 
+
+00:08:01.760 --> 00:08:03.230 align:start position:0%
+have those contexts. I can simply ask
+it,<00:08:01.880><c> "What's</c><00:08:02.080><c> the</c><00:08:02.200><c> Git</c><00:08:02.440><c> information</c><00:08:02.920><c> here?</c>
+
+00:08:03.230 --> 00:08:03.240 align:start position:0%
+it, "What's the Git information here?
+ 
+
+00:08:03.240 --> 00:08:05.110 align:start position:0%
+it, "What's the Git information here?
+Use<00:08:03.480><c> no</c><00:08:03.680><c> tools</c><00:08:03.920><c> to</c><00:08:04.000><c> answer</c><00:08:04.240><c> me."</c><00:08:04.760><c> And</c><00:08:04.880><c> it</c><00:08:04.960><c> will</c>
+
+00:08:05.110 --> 00:08:05.120 align:start position:0%
+Use no tools to answer me." And it will
+ 
+
+00:08:05.120 --> 00:08:06.630 align:start position:0%
+Use no tools to answer me." And it will
+return<00:08:05.480><c> back</c><00:08:05.680><c> the</c><00:08:05.760><c> information.</c><00:08:06.560><c> And</c>
+
+00:08:06.630 --> 00:08:06.640 align:start position:0%
+return back the information. And
+ 
+
+00:08:06.640 --> 00:08:07.910 align:start position:0%
+return back the information. And
+meanwhile,<00:08:06.880><c> you</c><00:08:06.960><c> can</c><00:08:07.120><c> also</c><00:08:07.360><c> easily</c><00:08:07.720><c> add</c>
+
+00:08:07.910 --> 00:08:07.920 align:start position:0%
+meanwhile, you can also easily add
+ 
+
+00:08:07.920 --> 00:08:09.670 align:start position:0%
+meanwhile, you can also easily add
+custom<00:08:08.280><c> tools.</c><00:08:09.000><c> Like,</c><00:08:09.200><c> what</c><00:08:09.360><c> if</c><00:08:09.440><c> you</c><00:08:09.520><c> want</c>
+
+00:08:09.670 --> 00:08:09.680 align:start position:0%
+custom tools. Like, what if you want
+ 
+
+00:08:09.680 --> 00:08:11.750 align:start position:0%
+custom tools. Like, what if you want
+your<00:08:09.880><c> pi</c><00:08:10.160><c> agent</c><00:08:10.480><c> to</c><00:08:10.560><c> be</c><00:08:10.680><c> able</c><00:08:10.880><c> to</c><00:08:11.120><c> read</c><00:08:11.600><c> what's</c>
+
+00:08:11.750 --> 00:08:11.760 align:start position:0%
+your pi agent to be able to read what's
+ 
+
+00:08:11.760 --> 00:08:13.390 align:start position:0%
+your pi agent to be able to read what's
+in<00:08:11.880><c> your</c><00:08:12.040><c> clipboard?</c><00:08:12.760><c> You</c><00:08:12.840><c> can</c><00:08:12.960><c> simply</c><00:08:13.240><c> do</c>
+
+00:08:13.390 --> 00:08:13.400 align:start position:0%
+in your clipboard? You can simply do
+ 
+
+00:08:13.400 --> 00:08:15.550 align:start position:0%
+in your clipboard? You can simply do
+this<00:08:13.919><c> pi.register_tool,</c>
+
+00:08:15.550 --> 00:08:15.560 align:start position:0%
+this pi.register_tool,
+ 
+
+00:08:15.560 --> 00:08:17.190 align:start position:0%
+this pi.register_tool,
+give<00:08:15.760><c> it</c><00:08:15.840><c> a</c><00:08:15.880><c> name,</c><00:08:16.160><c> label,</c><00:08:16.520><c> description,</c><00:08:17.080><c> and</c>
+
+00:08:17.190 --> 00:08:17.200 align:start position:0%
+give it a name, label, description, and
+ 
+
+00:08:17.200 --> 00:08:19.070 align:start position:0%
+give it a name, label, description, and
+param,<00:08:17.800><c> then</c><00:08:18.000><c> define</c><00:08:18.360><c> the</c><00:08:18.440><c> actual</c><00:08:18.760><c> function</c>
+
+00:08:19.070 --> 00:08:19.080 align:start position:0%
+param, then define the actual function
+ 
+
+00:08:19.080 --> 00:08:21.430 align:start position:0%
+param, then define the actual function
+here.<00:08:19.560><c> With</c><00:08:19.720><c> this,</c><00:08:20.000><c> if</c><00:08:20.280><c> I</c><00:08:20.840><c> go</c><00:08:21.000><c> copy</c><00:08:21.320><c> the</c>
+
+00:08:21.430 --> 00:08:21.440 align:start position:0%
+here. With this, if I go copy the
+ 
+
+00:08:21.440 --> 00:08:23.750 align:start position:0%
+here. With this, if I go copy the
+previous<00:08:21.880><c> Git</c><00:08:22.080><c> context</c><00:08:22.880><c> extension</c><00:08:23.240><c> file,</c><00:08:23.680><c> and</c>
+
+00:08:23.750 --> 00:08:23.760 align:start position:0%
+previous Git context extension file, and
+ 
+
+00:08:23.760 --> 00:08:24.750 align:start position:0%
+previous Git context extension file, and
+I<00:08:23.800><c> will</c><00:08:23.880><c> just</c><00:08:24.040><c> ask</c><00:08:24.240><c> it,</c><00:08:24.360><c> "What's</c><00:08:24.520><c> in</c><00:08:24.640><c> my</c>
+
+00:08:24.750 --> 00:08:24.760 align:start position:0%
+I will just ask it, "What's in my
+ 
+
+00:08:24.760 --> 00:08:26.190 align:start position:0%
+I will just ask it, "What's in my
+clipboard?"<00:08:25.360><c> It</c><00:08:25.400><c> will</c><00:08:25.520><c> use</c><00:08:25.680><c> the</c><00:08:25.760><c> tool</c><00:08:25.919><c> that</c><00:08:26.040><c> we</c>
+
+00:08:26.190 --> 00:08:26.200 align:start position:0%
+clipboard?" It will use the tool that we
+ 
+
+00:08:26.200 --> 00:08:28.030 align:start position:0%
+clipboard?" It will use the tool that we
+write<00:08:26.480><c> to</c><00:08:26.520><c> get</c><00:08:26.720><c> clipboard</c><00:08:27.160><c> information.</c><00:08:27.960><c> And</c>
+
+00:08:28.030 --> 00:08:28.040 align:start position:0%
+write to get clipboard information. And
+ 
+
+00:08:28.040 --> 00:08:29.190 align:start position:0%
+write to get clipboard information. And
+we<00:08:28.120><c> can</c><00:08:28.240><c> even</c><00:08:28.440><c> build</c><00:08:28.600><c> something</c><00:08:29.040><c> more</c>
+
+00:08:29.190 --> 00:08:29.200 align:start position:0%
+we can even build something more
+ 
+
+00:08:29.200 --> 00:08:31.230 align:start position:0%
+we can even build something more
+interesting,<00:08:30.000><c> like</c><00:08:30.160><c> this</c><00:08:30.400><c> permission</c><00:08:30.919><c> gate.</c>
+
+00:08:31.230 --> 00:08:31.240 align:start position:0%
+interesting, like this permission gate.
+ 
+
+00:08:31.240 --> 00:08:32.830 align:start position:0%
+interesting, like this permission gate.
+So,<00:08:31.360><c> the</c><00:08:31.400><c> idea</c><00:08:31.640><c> is</c><00:08:31.760><c> that</c><00:08:32.200><c> what</c><00:08:32.360><c> if</c><00:08:32.479><c> you</c><00:08:32.599><c> want</c>
+
+00:08:32.830 --> 00:08:32.840 align:start position:0%
+So, the idea is that what if you want
+ 
+
+00:08:32.840 --> 00:08:34.630 align:start position:0%
+So, the idea is that what if you want
+this<00:08:33.080><c> agent</c><00:08:33.400><c> to</c><00:08:33.479><c> be</c><00:08:33.640><c> used</c><00:08:33.919><c> by</c><00:08:34.120><c> your</c><00:08:34.280><c> team,</c>
+
+00:08:34.630 --> 00:08:34.640 align:start position:0%
+this agent to be used by your team,
+ 
+
+00:08:34.640 --> 00:08:35.909 align:start position:0%
+this agent to be used by your team,
+where<00:08:34.919><c> each</c><00:08:35.159><c> one</c><00:08:35.320><c> might</c><00:08:35.520><c> have</c><00:08:35.680><c> different</c>
+
+00:08:35.909 --> 00:08:35.919 align:start position:0%
+where each one might have different
+ 
+
+00:08:35.919 --> 00:08:37.670 align:start position:0%
+where each one might have different
+permission<00:08:36.280><c> access</c><00:08:36.880><c> to</c><00:08:37.039><c> different</c><00:08:37.320><c> level</c><00:08:37.560><c> of</c>
+
+00:08:37.670 --> 00:08:37.680 align:start position:0%
+permission access to different level of
+ 
+
+00:08:37.680 --> 00:08:39.830 align:start position:0%
+permission access to different level of
+information?<00:08:38.479><c> Instead</c><00:08:38.840><c> of</c><00:08:38.960><c> message</c><00:08:39.320><c> sent</c>
+
+00:08:39.830 --> 00:08:39.840 align:start position:0%
+information? Instead of message sent
+ 
+
+00:08:39.840 --> 00:08:41.790 align:start position:0%
+information? Instead of message sent
+directly<00:08:40.280><c> to</c><00:08:40.440><c> agent,</c><00:08:40.919><c> or</c><00:08:41.120><c> let</c><00:08:41.360><c> the</c><00:08:41.440><c> agent</c>
+
+00:08:41.790 --> 00:08:41.800 align:start position:0%
+directly to agent, or let the agent
+ 
+
+00:08:41.800 --> 00:08:43.149 align:start position:0%
+directly to agent, or let the agent
+decide<00:08:42.240><c> whether</c><00:08:42.479><c> the</c><00:08:42.520><c> user</c><00:08:42.760><c> has</c><00:08:42.919><c> right</c>
+
+00:08:43.149 --> 00:08:43.159 align:start position:0%
+decide whether the user has right
+ 
+
+00:08:43.159 --> 00:08:45.070 align:start position:0%
+decide whether the user has right
+permission,<00:08:43.919><c> what</c><00:08:44.120><c> if</c><00:08:44.240><c> we</c><00:08:44.360><c> add</c><00:08:44.520><c> a</c><00:08:44.560><c> permission</c>
+
+00:08:45.070 --> 00:08:45.080 align:start position:0%
+permission, what if we add a permission
+ 
+
+00:08:45.080 --> 00:08:46.950 align:start position:0%
+permission, what if we add a permission
+check<00:08:45.520><c> using</c><00:08:45.760><c> a</c><00:08:45.800><c> cheap</c><00:08:46.120><c> and</c><00:08:46.320><c> fast</c><00:08:46.680><c> small</c>
+
+00:08:46.950 --> 00:08:46.960 align:start position:0%
+check using a cheap and fast small
+ 
+
+00:08:46.960 --> 00:08:48.990 align:start position:0%
+check using a cheap and fast small
+model?<00:08:47.480><c> If</c><00:08:47.760><c> it's</c><00:08:47.880><c> all</c><00:08:48.040><c> good,</c><00:08:48.440><c> then</c><00:08:48.560><c> continue</c>
+
+00:08:48.990 --> 00:08:49.000 align:start position:0%
+model? If it's all good, then continue
+ 
+
+00:08:49.000 --> 00:08:50.990 align:start position:0%
+model? If it's all good, then continue
+with<00:08:49.160><c> agent</c><00:08:49.520><c> as</c><00:08:49.680><c> normal.</c><00:08:50.280><c> But</c><00:08:50.400><c> if</c><00:08:50.520><c> it</c><00:08:50.640><c> is</c><00:08:50.760><c> some</c>
+
+00:08:50.990 --> 00:08:51.000 align:start position:0%
+with agent as normal. But if it is some
+ 
+
+00:08:51.000 --> 00:08:52.790 align:start position:0%
+with agent as normal. But if it is some
+dangerous<00:08:51.400><c> information,</c><00:08:52.240><c> you</c><00:08:52.320><c> can</c><00:08:52.440><c> just</c><00:08:52.600><c> stop</c>
+
+00:08:52.790 --> 00:08:52.800 align:start position:0%
+dangerous information, you can just stop
+ 
+
+00:08:52.800 --> 00:08:54.270 align:start position:0%
+dangerous information, you can just stop
+the<00:08:52.880><c> session</c><00:08:53.280><c> right</c><00:08:53.440><c> away.</c><00:08:53.839><c> And</c><00:08:53.960><c> here,</c><00:08:54.200><c> we</c>
+
+00:08:54.270 --> 00:08:54.280 align:start position:0%
+the session right away. And here, we
+ 
+
+00:08:54.280 --> 00:08:55.630 align:start position:0%
+the session right away. And here, we
+just<00:08:54.440><c> write</c><00:08:54.600><c> another</c><00:08:54.839><c> extension.</c><00:08:55.440><c> We</c><00:08:55.520><c> are</c>
+
+00:08:55.630 --> 00:08:55.640 align:start position:0%
+just write another extension. We are
+ 
+
+00:08:55.640 --> 00:08:57.150 align:start position:0%
+just write another extension. We are
+using<00:08:55.960><c> two</c><00:08:56.120><c> different</c><00:08:56.360><c> package,</c><00:08:56.880><c> which</c><00:08:57.120><c> I</c>
+
+00:08:57.150 --> 00:08:57.160 align:start position:0%
+using two different package, which I
+ 
+
+00:08:57.160 --> 00:08:59.070 align:start position:0%
+using two different package, which I
+will<00:08:57.320><c> dive</c><00:08:57.520><c> a</c><00:08:57.560><c> bit</c><00:08:57.760><c> deeper.</c><00:08:58.440><c> One</c><00:08:58.600><c> is</c><00:08:58.720><c> a</c><00:08:58.760><c> pi</c>
+
+00:08:59.070 --> 00:08:59.080 align:start position:0%
+will dive a bit deeper. One is a pi
+ 
+
+00:08:59.080 --> 00:09:00.829 align:start position:0%
+will dive a bit deeper. One is a pi
+coding<00:08:59.480><c> agent</c><00:08:59.920><c> that</c><00:09:00.040><c> allow</c><00:09:00.280><c> you</c><00:09:00.400><c> to</c><00:09:00.600><c> write</c>
+
+00:09:00.829 --> 00:09:00.839 align:start position:0%
+coding agent that allow you to write
+ 
+
+00:09:00.839 --> 00:09:03.990 align:start position:0%
+coding agent that allow you to write
+extension<00:09:01.520><c> API,</c><00:09:02.320><c> but</c><00:09:02.440><c> also</c><00:09:02.680><c> this</c><00:09:02.839><c> pi</c><00:09:03.200><c> AI</c>
+
+00:09:03.990 --> 00:09:04.000 align:start position:0%
+extension API, but also this pi AI
+ 
+
+00:09:04.000 --> 00:09:05.750 align:start position:0%
+extension API, but also this pi AI
+package,<00:09:04.560><c> which</c><00:09:04.720><c> is</c><00:09:04.839><c> some</c><00:09:05.000><c> package</c><00:09:05.360><c> from</c><00:09:05.520><c> pi</c>
+
+00:09:05.750 --> 00:09:05.760 align:start position:0%
+package, which is some package from pi
+ 
+
+00:09:05.760 --> 00:09:07.110 align:start position:0%
+package, which is some package from pi
+agent<00:09:06.160><c> that</c><00:09:06.320><c> allow</c><00:09:06.560><c> you</c><00:09:06.640><c> to</c><00:09:06.760><c> do</c><00:09:06.880><c> large</c>
+
+00:09:07.110 --> 00:09:07.120 align:start position:0%
+agent that allow you to do large
+ 
+
+00:09:07.120 --> 00:09:08.670 align:start position:0%
+agent that allow you to do large
+language<00:09:07.280><c> model</c><00:09:07.520><c> call</c><00:09:07.800><c> with</c><00:09:08.000><c> any</c><00:09:08.200><c> model</c><00:09:08.440><c> very</c>
+
+00:09:08.670 --> 00:09:08.680 align:start position:0%
+language model call with any model very
+ 
+
+00:09:08.680 --> 00:09:11.110 align:start position:0%
+language model call with any model very
+easily.<00:09:09.240><c> So,</c><00:09:09.360><c> we</c><00:09:09.440><c> define</c><00:09:09.720><c> a</c><00:09:09.760><c> small</c><00:09:10.240><c> gate</c><00:09:10.520><c> model</c>
+
+00:09:11.110 --> 00:09:11.120 align:start position:0%
+easily. So, we define a small gate model
+ 
+
+00:09:11.120 --> 00:09:13.230 align:start position:0%
+easily. So, we define a small gate model
+to<00:09:11.240><c> use</c><00:09:11.400><c> Haiku</c><00:09:12.120><c> and</c><00:09:12.240><c> output</c><00:09:12.600><c> decision</c><00:09:13.000><c> whether</c>
+
+00:09:13.230 --> 00:09:13.240 align:start position:0%
+to use Haiku and output decision whether
+ 
+
+00:09:13.240 --> 00:09:15.070 align:start position:0%
+to use Haiku and output decision whether
+it's<00:09:13.440><c> allowed</c><00:09:13.839><c> or</c><00:09:13.960><c> denied,</c><00:09:14.680><c> plus</c><00:09:14.960><c> a</c>
+
+00:09:15.070 --> 00:09:15.080 align:start position:0%
+it's allowed or denied, plus a
+ 
+
+00:09:15.080 --> 00:09:16.829 align:start position:0%
+it's allowed or denied, plus a
+reasoning.<00:09:15.720><c> Then</c><00:09:15.880><c> we</c><00:09:15.960><c> package</c><00:09:16.280><c> this</c><00:09:16.400><c> as</c><00:09:16.560><c> small</c>
+
+00:09:16.829 --> 00:09:16.839 align:start position:0%
+reasoning. Then we package this as small
+ 
+
+00:09:16.839 --> 00:09:18.990 align:start position:0%
+reasoning. Then we package this as small
+decide<00:09:17.160><c> tool,</c><00:09:17.640><c> the</c><00:09:17.760><c> system</c><00:09:18.120><c> prompt,</c><00:09:18.680><c> as</c><00:09:18.880><c> well</c>
+
+00:09:18.990 --> 00:09:19.000 align:start position:0%
+decide tool, the system prompt, as well
+ 
+
+00:09:19.000 --> 00:09:21.310 align:start position:0%
+decide tool, the system prompt, as well
+as<00:09:19.160><c> the</c><00:09:19.280><c> user</c><00:09:19.600><c> message,</c><00:09:20.160><c> which</c><00:09:20.720><c> load</c><00:09:20.960><c> up</c><00:09:21.080><c> both</c>
+
+00:09:21.310 --> 00:09:21.320 align:start position:0%
+as the user message, which load up both
+ 
+
+00:09:21.320 --> 00:09:23.270 align:start position:0%
+as the user message, which load up both
+the<00:09:21.400><c> policy,</c><00:09:22.000><c> which</c><00:09:22.160><c> is</c><00:09:22.240><c> permission.md</c><00:09:23.000><c> file</c>
+
+00:09:23.270 --> 00:09:23.280 align:start position:0%
+the policy, which is permission.md file
+ 
+
+00:09:23.280 --> 00:09:25.310 align:start position:0%
+the policy, which is permission.md file
+that<00:09:23.440><c> user</c><00:09:23.720><c> can</c><00:09:23.880><c> define</c><00:09:24.240><c> on</c><00:09:24.360><c> the</c><00:09:24.440><c> root,</c><00:09:25.040><c> plus</c>
+
+00:09:25.310 --> 00:09:25.320 align:start position:0%
+that user can define on the root, plus
+ 
+
+00:09:25.320 --> 00:09:26.910 align:start position:0%
+that user can define on the root, plus
+the<00:09:25.400><c> user</c><00:09:25.680><c> request.</c><00:09:26.480><c> And</c><00:09:26.560><c> we</c><00:09:26.640><c> use</c><00:09:26.800><c> this</c>
+
+00:09:26.910 --> 00:09:26.920 align:start position:0%
+the user request. And we use this
+ 
+
+00:09:26.920 --> 00:09:29.950 align:start position:0%
+the user request. And we use this
+function<00:09:27.240><c> provided</c><00:09:27.680><c> by</c><00:09:27.839><c> the</c><00:09:28.440><c> pi</c><00:09:28.760><c> AI</c><00:09:29.040><c> package</c>
+
+00:09:29.950 --> 00:09:29.960 align:start position:0%
+function provided by the pi AI package
+ 
+
+00:09:29.960 --> 00:09:31.670 align:start position:0%
+function provided by the pi AI package
+to<00:09:30.080><c> direct</c><00:09:30.440><c> call</c><00:09:30.600><c> the</c><00:09:30.680><c> large</c><00:09:30.880><c> language</c><00:09:31.080><c> model</c>
+
+00:09:31.670 --> 00:09:31.680 align:start position:0%
+to direct call the large language model
+ 
+
+00:09:31.680 --> 00:09:33.750 align:start position:0%
+to direct call the large language model
+and<00:09:31.920><c> output</c><00:09:32.200><c> result.</c><00:09:32.880><c> All</c><00:09:33.000><c> we</c><00:09:33.080><c> need</c><00:09:33.200><c> to</c><00:09:33.280><c> do</c><00:09:33.560><c> is</c>
+
+00:09:33.750 --> 00:09:33.760 align:start position:0%
+and output result. All we need to do is
+ 
+
+00:09:33.760 --> 00:09:35.470 align:start position:0%
+and output result. All we need to do is
+just<00:09:34.320><c> when</c><00:09:34.480><c> the</c><00:09:34.520><c> session</c><00:09:34.839><c> start,</c><00:09:35.200><c> we</c><00:09:35.280><c> will</c>
+
+00:09:35.470 --> 00:09:35.480 align:start position:0%
+just when the session start, we will
+ 
+
+00:09:35.480 --> 00:09:37.590 align:start position:0%
+just when the session start, we will
+load<00:09:35.720><c> up</c><00:09:35.920><c> the</c><00:09:36.040><c> policy</c><00:09:36.520><c> information</c><00:09:37.160><c> in</c><00:09:37.440><c> the</c>
+
+00:09:37.590 --> 00:09:37.600 align:start position:0%
+load up the policy information in the
+ 
+
+00:09:37.600 --> 00:09:39.350 align:start position:0%
+load up the policy information in the
+prompt.<00:09:38.160><c> And</c><00:09:38.280><c> then</c><00:09:38.400><c> after</c><00:09:38.680><c> every</c><00:09:38.920><c> time</c><00:09:39.120><c> user</c>
+
+00:09:39.350 --> 00:09:39.360 align:start position:0%
+prompt. And then after every time user
+ 
+
+00:09:39.360 --> 00:09:41.270 align:start position:0%
+prompt. And then after every time user
+send<00:09:39.520><c> a</c><00:09:39.560><c> message,</c><00:09:40.320><c> we're</c><00:09:40.480><c> showing</c><00:09:40.760><c> message</c><00:09:41.160><c> on</c>
+
+00:09:41.270 --> 00:09:41.280 align:start position:0%
+send a message, we're showing message on
+ 
+
+00:09:41.280 --> 00:09:43.630 align:start position:0%
+send a message, we're showing message on
+the<00:09:41.440><c> UI</c><00:09:41.920><c> saying</c><00:09:42.320><c> permission</c><00:09:42.720><c> checking,</c><00:09:43.440><c> wait</c>
+
+00:09:43.630 --> 00:09:43.640 align:start position:0%
+the UI saying permission checking, wait
+ 
+
+00:09:43.640 --> 00:09:45.310 align:start position:0%
+the UI saying permission checking, wait
+for<00:09:43.800><c> the</c><00:09:43.880><c> large</c><00:09:44.040><c> language</c><00:09:44.200><c> model</c><00:09:44.440><c> result.</c><00:09:45.120><c> If</c>
+
+00:09:45.310 --> 00:09:45.320 align:start position:0%
+for the large language model result. If
+ 
+
+00:09:45.320 --> 00:09:47.190 align:start position:0%
+for the large language model result. If
+it<00:09:45.440><c> is</c><00:09:45.560><c> denied,</c><00:09:46.120><c> then</c><00:09:46.280><c> on</c><00:09:46.400><c> the</c><00:09:46.520><c> UI</c><00:09:46.920><c> we</c><00:09:47.000><c> will</c>
+
+00:09:47.190 --> 00:09:47.200 align:start position:0%
+it is denied, then on the UI we will
+ 
+
+00:09:47.200 --> 00:09:49.150 align:start position:0%
+it is denied, then on the UI we will
+show<00:09:47.360><c> this</c><00:09:47.560><c> block</c><00:09:47.840><c> information</c><00:09:48.640><c> and</c><00:09:48.800><c> skips</c>
+
+00:09:49.150 --> 00:09:49.160 align:start position:0%
+show this block information and skips
+ 
+
+00:09:49.160 --> 00:09:51.310 align:start position:0%
+show this block information and skips
+agent<00:09:49.520><c> entirely.</c><00:09:50.280><c> Otherwise,</c><00:09:50.680><c> continue</c><00:09:51.120><c> like</c>
+
+00:09:51.310 --> 00:09:51.320 align:start position:0%
+agent entirely. Otherwise, continue like
+ 
+
+00:09:51.320 --> 00:09:53.030 align:start position:0%
+agent entirely. Otherwise, continue like
+normal.<00:09:51.800><c> To</c><00:09:51.920><c> test</c><00:09:52.160><c> it,</c><00:09:52.360><c> you</c><00:09:52.440><c> can</c><00:09:52.560><c> just</c><00:09:52.720><c> define</c>
+
+00:09:53.030 --> 00:09:53.040 align:start position:0%
+normal. To test it, you can just define
+ 
+
+00:09:53.040 --> 00:09:54.830 align:start position:0%
+normal. To test it, you can just define
+a<00:09:53.120><c> permission.md</c><00:09:54.080><c> file</c><00:09:54.360><c> to</c><00:09:54.480><c> define</c><00:09:54.800><c> a</c>
+
+00:09:54.830 --> 00:09:54.840 align:start position:0%
+a permission.md file to define a
+ 
+
+00:09:54.840 --> 00:09:56.630 align:start position:0%
+a permission.md file to define a
+specific<00:09:55.200><c> permission.</c><00:09:55.960><c> Like</c><00:09:56.120><c> here</c><00:09:56.320><c> I</c><00:09:56.400><c> said</c>
+
+00:09:56.630 --> 00:09:56.640 align:start position:0%
+specific permission. Like here I said
+ 
+
+00:09:56.640 --> 00:09:59.230 align:start position:0%
+specific permission. Like here I said
+only<00:09:56.880><c> Jason</c><00:09:57.640><c> can</c><00:09:57.800><c> get</c><00:09:58.000><c> revenue</c><00:09:58.280><c> data.</c><00:09:58.880><c> So</c><00:09:59.000><c> if</c><00:09:59.160><c> I</c>
+
+00:09:59.230 --> 00:09:59.240 align:start position:0%
+only Jason can get revenue data. So if I
+ 
+
+00:09:59.240 --> 00:10:01.070 align:start position:0%
+only Jason can get revenue data. So if I
+go<00:09:59.400><c> to</c><00:09:59.560><c> my</c><00:09:59.720><c> Pi</c><00:10:00.120><c> agent,</c><00:10:00.600><c> ask</c><00:10:00.880><c> what's</c><00:10:01.000><c> the</c>
+
+00:10:01.070 --> 00:10:01.080 align:start position:0%
+go to my Pi agent, ask what's the
+ 
+
+00:10:01.080 --> 00:10:02.710 align:start position:0%
+go to my Pi agent, ask what's the
+revenue<00:10:01.440><c> for</c><00:10:01.640><c> June,</c><00:10:02.360><c> it</c><00:10:02.440><c> will</c><00:10:02.520><c> trigger</c>
+
+00:10:02.710 --> 00:10:02.720 align:start position:0%
+revenue for June, it will trigger
+ 
+
+00:10:02.720 --> 00:10:04.190 align:start position:0%
+revenue for June, it will trigger
+permission<00:10:03.240><c> and</c><00:10:03.400><c> show</c><00:10:03.600><c> me</c><00:10:03.800><c> back</c><00:10:04.040><c> this</c>
+
+00:10:04.190 --> 00:10:04.200 align:start position:0%
+permission and show me back this
+ 
+
+00:10:04.200 --> 00:10:06.070 align:start position:0%
+permission and show me back this
+information<00:10:04.720><c> that</c><00:10:05.040><c> is</c><00:10:05.200><c> blocked.</c><00:10:05.760><c> That</c><00:10:05.960><c> you</c>
+
+00:10:06.070 --> 00:10:06.080 align:start position:0%
+information that is blocked. That you
+ 
+
+00:10:06.080 --> 00:10:07.550 align:start position:0%
+information that is blocked. That you
+don't<00:10:06.280><c> have</c><00:10:06.440><c> permission</c><00:10:06.800><c> to</c><00:10:06.880><c> access</c><00:10:07.240><c> revenue</c>
+
+00:10:07.550 --> 00:10:07.560 align:start position:0%
+don't have permission to access revenue
+ 
+
+00:10:07.560 --> 00:10:09.590 align:start position:0%
+don't have permission to access revenue
+information.<00:10:08.320><c> So</c><00:10:08.440><c> this</c><00:10:08.560><c> is</c><00:10:08.640><c> one</c><00:10:08.840><c> example</c><00:10:09.320><c> of</c>
+
+00:10:09.590 --> 00:10:09.600 align:start position:0%
+information. So this is one example of
+ 
+
+00:10:09.600 --> 00:10:12.110 align:start position:0%
+information. So this is one example of
+how<00:10:09.720><c> you</c><00:10:09.840><c> can</c><00:10:10.080><c> update</c><00:10:10.520><c> Pi</c><00:10:10.800><c> agent's</c><00:10:11.200><c> harness</c><00:10:11.960><c> by</c>
+
+00:10:12.110 --> 00:10:12.120 align:start position:0%
+how you can update Pi agent's harness by
+ 
+
+00:10:12.120 --> 00:10:13.830 align:start position:0%
+how you can update Pi agent's harness by
+writing<00:10:12.480><c> those</c><00:10:12.640><c> extension.</c><00:10:13.400><c> And</c><00:10:13.560><c> most</c><00:10:13.720><c> of</c><00:10:13.800><c> the</c>
+
+00:10:13.830 --> 00:10:13.840 align:start position:0%
+writing those extension. And most of the
+ 
+
+00:10:13.840 --> 00:10:15.510 align:start position:0%
+writing those extension. And most of the
+time<00:10:14.080><c> you</c><00:10:14.160><c> actually</c><00:10:14.400><c> don't</c><00:10:14.600><c> need</c><00:10:14.760><c> to</c><00:10:14.880><c> learn</c>
+
+00:10:15.510 --> 00:10:15.520 align:start position:0%
+time you actually don't need to learn
+ 
+
+00:10:15.520 --> 00:10:17.150 align:start position:0%
+time you actually don't need to learn
+building<00:10:15.760><c> those</c><00:10:15.880><c> extension</c><00:10:16.320><c> yourself,</c><00:10:16.840><c> cuz</c>
+
+00:10:17.150 --> 00:10:17.160 align:start position:0%
+building those extension yourself, cuz
+ 
+
+00:10:17.160 --> 00:10:18.710 align:start position:0%
+building those extension yourself, cuz
+you<00:10:17.280><c> can</c><00:10:17.400><c> just</c><00:10:17.560><c> talk</c><00:10:17.760><c> to</c><00:10:17.880><c> the</c><00:10:17.960><c> Pi</c><00:10:18.160><c> agent,</c><00:10:18.560><c> it</c>
+
+00:10:18.710 --> 00:10:18.720 align:start position:0%
+you can just talk to the Pi agent, it
+ 
+
+00:10:18.720 --> 00:10:20.910 align:start position:0%
+you can just talk to the Pi agent, it
+will<00:10:18.880><c> self-evolve.</c><00:10:19.920><c> However,</c><00:10:20.440><c> the</c><00:10:20.680><c> real</c>
+
+00:10:20.910 --> 00:10:20.920 align:start position:0%
+will self-evolve. However, the real
+ 
+
+00:10:20.920 --> 00:10:23.070 align:start position:0%
+will self-evolve. However, the real
+power<00:10:21.280><c> of</c><00:10:21.440><c> Pi,</c><00:10:21.960><c> from</c><00:10:22.080><c> my</c><00:10:22.240><c> point</c><00:10:22.400><c> of</c><00:10:22.480><c> view,</c><00:10:22.960><c> is</c>
+
+00:10:23.070 --> 00:10:23.080 align:start position:0%
+power of Pi, from my point of view, is
+ 
+
+00:10:23.080 --> 00:10:25.110 align:start position:0%
+power of Pi, from my point of view, is
+actually<00:10:23.360><c> not</c><00:10:23.720><c> just</c><00:10:24.080><c> use</c><00:10:24.360><c> it</c><00:10:24.520><c> as</c><00:10:24.680><c> a</c><00:10:24.760><c> coding</c>
+
+00:10:25.110 --> 00:10:25.120 align:start position:0%
+actually not just use it as a coding
+ 
+
+00:10:25.120 --> 00:10:27.230 align:start position:0%
+actually not just use it as a coding
+agent,<00:10:25.680><c> but</c><00:10:26.040><c> actually</c><00:10:26.240><c> build</c><00:10:26.480><c> on</c><00:10:26.640><c> top</c><00:10:26.920><c> of</c><00:10:27.040><c> Pi</c>
+
+00:10:27.230 --> 00:10:27.240 align:start position:0%
+agent, but actually build on top of Pi
+ 
+
+00:10:27.240 --> 00:10:29.790 align:start position:0%
+agent, but actually build on top of Pi
+agent<00:10:27.760><c> to</c><00:10:27.880><c> powering</c><00:10:28.200><c> your</c><00:10:28.440><c> AI</c><00:10:28.680><c> products.</c><00:10:29.640><c> If</c>
+
+00:10:29.790 --> 00:10:29.800 align:start position:0%
+agent to powering your AI products. If
+ 
+
+00:10:29.800 --> 00:10:31.550 align:start position:0%
+agent to powering your AI products. If
+you<00:10:29.880><c> can</c><00:10:29.960><c> look</c><00:10:30.120><c> at</c><00:10:30.240><c> Pi</c><00:10:30.480><c> agent</c><00:10:30.760><c> repo,</c><00:10:31.440><c> it</c>
+
+00:10:31.550 --> 00:10:31.560 align:start position:0%
+you can look at Pi agent repo, it
+ 
+
+00:10:31.560 --> 00:10:32.790 align:start position:0%
+you can look at Pi agent repo, it
+actually<00:10:31.760><c> comes</c><00:10:32.000><c> with</c><00:10:32.200><c> five</c><00:10:32.440><c> different</c>
+
+00:10:32.790 --> 00:10:32.800 align:start position:0%
+actually comes with five different
+ 
+
+00:10:32.800 --> 00:10:34.710 align:start position:0%
+actually comes with five different
+package.<00:10:33.560><c> The</c><00:10:33.640><c> first</c><00:10:33.840><c> one</c><00:10:34.000><c> is</c><00:10:34.120><c> this</c><00:10:34.400><c> AI</c>
+
+00:10:34.710 --> 00:10:34.720 align:start position:0%
+package. The first one is this AI
+ 
+
+00:10:34.720 --> 00:10:37.230 align:start position:0%
+package. The first one is this AI
+package.<00:10:35.640><c> This</c><00:10:35.800><c> is</c><00:10:36.000><c> almost</c><00:10:36.360><c> like</c><00:10:36.560><c> a</c><00:10:36.600><c> Vercel</c><00:10:37.040><c> AI</c>
+
+00:10:37.230 --> 00:10:37.240 align:start position:0%
+package. This is almost like a Vercel AI
+ 
+
+00:10:37.240 --> 00:10:39.390 align:start position:0%
+package. This is almost like a Vercel AI
+SDK<00:10:38.080><c> that</c><00:10:38.200><c> allow</c><00:10:38.440><c> you</c><00:10:38.520><c> to</c><00:10:38.760><c> call</c><00:10:39.080><c> different</c>
+
+00:10:39.390 --> 00:10:39.400 align:start position:0%
+SDK that allow you to call different
+ 
+
+00:10:39.400 --> 00:10:41.270 align:start position:0%
+SDK that allow you to call different
+large<00:10:39.560><c> language</c><00:10:39.800><c> models.</c><00:10:40.560><c> It</c><00:10:40.680><c> comes</c><00:10:40.920><c> with</c><00:10:41.160><c> all</c>
+
+00:10:41.270 --> 00:10:41.280 align:start position:0%
+large language models. It comes with all
+ 
+
+00:10:41.280 --> 00:10:43.390 align:start position:0%
+large language models. It comes with all
+the<00:10:41.400><c> OAuth</c><00:10:41.800><c> function</c><00:10:42.280><c> to</c><00:10:42.440><c> allow</c><00:10:42.680><c> your</c><00:10:42.880><c> user</c><00:10:43.280><c> to</c>
+
+00:10:43.390 --> 00:10:43.400 align:start position:0%
+the OAuth function to allow your user to
+ 
+
+00:10:43.400 --> 00:10:45.030 align:start position:0%
+the OAuth function to allow your user to
+connect<00:10:43.760><c> cloud</c><00:10:44.000><c> code</c><00:10:44.200><c> subscription,</c><00:10:44.800><c> code</c>
+
+00:10:45.030 --> 00:10:45.040 align:start position:0%
+connect cloud code subscription, code
+ 
+
+00:10:45.040 --> 00:10:46.590 align:start position:0%
+connect cloud code subscription, code
+act<00:10:45.160><c> subscription.</c><00:10:46.080><c> So</c><00:10:46.160><c> you</c><00:10:46.240><c> can</c><00:10:46.360><c> actually</c>
+
+00:10:46.590 --> 00:10:46.600 align:start position:0%
+act subscription. So you can actually
+ 
+
+00:10:46.600 --> 00:10:49.030 align:start position:0%
+act subscription. So you can actually
+use<00:10:46.800><c> this</c><00:10:47.080><c> as</c><00:10:47.280><c> standalone</c><00:10:47.960><c> function</c><00:10:48.720><c> to</c><00:10:48.839><c> just</c>
+
+00:10:49.030 --> 00:10:49.040 align:start position:0%
+use this as standalone function to just
+ 
+
+00:10:49.040 --> 00:10:50.150 align:start position:0%
+use this as standalone function to just
+do<00:10:49.120><c> large</c><00:10:49.320><c> language</c><00:10:49.480><c> model</c><00:10:49.720><c> call</c><00:10:49.960><c> in</c><00:10:50.080><c> the</c>
+
+00:10:50.150 --> 00:10:50.160 align:start position:0%
+do large language model call in the
+ 
+
+00:10:50.160 --> 00:10:51.710 align:start position:0%
+do large language model call in the
+application<00:10:50.600><c> you're</c><00:10:50.680><c> building.</c><00:10:51.360><c> The</c><00:10:51.440><c> second</c>
+
+00:10:51.710 --> 00:10:51.720 align:start position:0%
+application you're building. The second
+ 
+
+00:10:51.720 --> 00:10:54.030 align:start position:0%
+application you're building. The second
+package<00:10:52.160><c> is</c><00:10:52.280><c> this</c><00:10:52.480><c> agent</c><00:10:52.960><c> package.</c><00:10:53.720><c> This</c><00:10:53.920><c> is</c>
+
+00:10:54.030 --> 00:10:54.040 align:start position:0%
+package is this agent package. This is
+ 
+
+00:10:54.040 --> 00:10:55.870 align:start position:0%
+package is this agent package. This is
+basically<00:10:54.440><c> the</c><00:10:54.640><c> agent</c><00:10:55.040><c> loop.</c><00:10:55.680><c> You</c><00:10:55.760><c> can</c>
+
+00:10:55.870 --> 00:10:55.880 align:start position:0%
+basically the agent loop. You can
+ 
+
+00:10:55.880 --> 00:10:57.950 align:start position:0%
+basically the agent loop. You can
+consider<00:10:56.280><c> almost</c><00:10:56.640><c> this</c><00:10:56.839><c> like</c><00:10:57.120><c> a</c><00:10:57.440><c> Vercel</c><00:10:57.800><c> AI</c>
+
+00:10:57.950 --> 00:10:57.960 align:start position:0%
+consider almost this like a Vercel AI
+ 
+
+00:10:57.960 --> 00:11:00.470 align:start position:0%
+consider almost this like a Vercel AI
+SDK<00:10:58.440><c> stream</c><00:10:58.760><c> text</c><00:10:59.120><c> function</c><00:10:59.800><c> that</c><00:11:00.000><c> has</c><00:11:00.160><c> this</c>
+
+00:11:00.470 --> 00:11:00.480 align:start position:0%
+SDK stream text function that has this
+ 
+
+00:11:00.480 --> 00:11:02.670 align:start position:0%
+SDK stream text function that has this
+small<00:11:00.800><c> agent</c><00:11:01.120><c> loop</c><00:11:01.360><c> built</c><00:11:01.600><c> in.</c><00:11:02.120><c> The</c><00:11:02.200><c> third</c><00:11:02.480><c> one</c>
+
+00:11:02.670 --> 00:11:02.680 align:start position:0%
+small agent loop built in. The third one
+ 
+
+00:11:02.680 --> 00:11:04.750 align:start position:0%
+small agent loop built in. The third one
+is<00:11:02.800><c> this</c><00:11:02.920><c> coding</c><00:11:03.360><c> agent.</c><00:11:04.000><c> So</c><00:11:04.160><c> coding</c><00:11:04.440><c> agent</c>
+
+00:11:04.750 --> 00:11:04.760 align:start position:0%
+is this coding agent. So coding agent
+ 
+
+00:11:04.760 --> 00:11:07.270 align:start position:0%
+is this coding agent. So coding agent
+you<00:11:04.839><c> can</c><00:11:05.000><c> use</c><00:11:05.400><c> agent</c><00:11:05.760><c> core</c><00:11:06.120><c> loop</c><00:11:06.640><c> as</c><00:11:06.839><c> well</c><00:11:07.000><c> as</c>
+
+00:11:07.270 --> 00:11:07.280 align:start position:0%
+you can use agent core loop as well as
+ 
+
+00:11:07.280 --> 00:11:09.310 align:start position:0%
+you can use agent core loop as well as
+AI<00:11:07.600><c> package,</c><00:11:08.480><c> but</c><00:11:08.680><c> comes</c><00:11:08.880><c> with</c><00:11:09.000><c> this</c>
+
+00:11:09.310 --> 00:11:09.320 align:start position:0%
+AI package, but comes with this
+ 
+
+00:11:09.320 --> 00:11:11.350 align:start position:0%
+AI package, but comes with this
+essential<00:11:09.680><c> tooling</c><00:11:10.000><c> like</c><00:11:10.280><c> read,</c><00:11:10.600><c> write,</c><00:11:11.160><c> add,</c>
+
+00:11:11.350 --> 00:11:11.360 align:start position:0%
+essential tooling like read, write, add,
+ 
+
+00:11:11.360 --> 00:11:13.670 align:start position:0%
+essential tooling like read, write, add,
+and<00:11:11.480><c> bash,</c><00:11:12.080><c> as</c><00:11:12.280><c> well</c><00:11:12.400><c> as</c><00:11:12.560><c> session</c><00:11:12.839><c> management,</c>
+
+00:11:13.670 --> 00:11:13.680 align:start position:0%
+and bash, as well as session management,
+ 
+
+00:11:13.680 --> 00:11:15.430 align:start position:0%
+and bash, as well as session management,
+compassionate<00:11:14.240><c> context</c><00:11:14.720><c> window,</c><00:11:15.360><c> the</c>
+
+00:11:15.430 --> 00:11:15.440 align:start position:0%
+compassionate context window, the
+ 
+
+00:11:15.440 --> 00:11:17.950 align:start position:0%
+compassionate context window, the
+extension<00:11:15.880><c> system,</c><00:11:16.560><c> as</c><00:11:16.760><c> well</c><00:11:16.880><c> as</c><00:11:17.280><c> SDK.</c><00:11:17.880><c> And</c>
+
+00:11:17.950 --> 00:11:17.960 align:start position:0%
+extension system, as well as SDK. And
+ 
+
+00:11:17.960 --> 00:11:20.110 align:start position:0%
+extension system, as well as SDK. And
+this<00:11:18.120><c> package,</c><00:11:18.920><c> you</c><00:11:19.000><c> can</c><00:11:19.160><c> almost</c><00:11:19.440><c> consider</c><00:11:19.920><c> as</c>
+
+00:11:20.110 --> 00:11:20.120 align:start position:0%
+this package, you can almost consider as
+ 
+
+00:11:20.120 --> 00:11:23.030 align:start position:0%
+this package, you can almost consider as
+equivalent<00:11:21.160><c> to</c><00:11:21.280><c> the</c><00:11:21.400><c> cloud</c><00:11:21.680><c> code</c><00:11:21.960><c> agent</c><00:11:22.280><c> SDK,</c>
+
+00:11:23.030 --> 00:11:23.040 align:start position:0%
+equivalent to the cloud code agent SDK,
+ 
+
+00:11:23.040 --> 00:11:25.190 align:start position:0%
+equivalent to the cloud code agent SDK,
+but<00:11:23.280><c> it</c><00:11:23.400><c> is</c><00:11:23.560><c> fully</c><00:11:23.920><c> customizable</c><00:11:24.880><c> and</c><00:11:25.000><c> you</c><00:11:25.080><c> can</c>
+
+00:11:25.190 --> 00:11:25.200 align:start position:0%
+but it is fully customizable and you can
+ 
+
+00:11:25.200 --> 00:11:26.870 align:start position:0%
+but it is fully customizable and you can
+connect<00:11:25.520><c> to</c><00:11:25.640><c> any</c><00:11:25.839><c> model</c><00:11:26.120><c> you</c><00:11:26.200><c> want.</c><00:11:26.640><c> And</c><00:11:26.760><c> in</c>
+
+00:11:26.870 --> 00:11:26.880 align:start position:0%
+connect to any model you want. And in
+ 
+
+00:11:26.880 --> 00:11:28.310 align:start position:0%
+connect to any model you want. And in
+the<00:11:27.000><c> end</c><00:11:27.120><c> it</c><00:11:27.200><c> also</c><00:11:27.400><c> comes</c><00:11:27.600><c> with</c><00:11:27.720><c> this</c><00:11:27.880><c> TUI</c>
+
+00:11:28.310 --> 00:11:28.320 align:start position:0%
+the end it also comes with this TUI
+ 
+
+00:11:28.320 --> 00:11:30.590 align:start position:0%
+the end it also comes with this TUI
+package<00:11:28.839><c> that</c><00:11:29.320><c> wraps</c><00:11:29.640><c> the</c><00:11:29.720><c> coding</c><00:11:30.080><c> agent</c><00:11:30.440><c> in</c>
+
+00:11:30.590 --> 00:11:30.600 align:start position:0%
+package that wraps the coding agent in
+ 
+
+00:11:30.600 --> 00:11:32.990 align:start position:0%
+package that wraps the coding agent in
+this<00:11:30.760><c> terminal</c><00:11:31.120><c> UI.</c><00:11:31.800><c> And</c><00:11:32.080><c> also</c><00:11:32.360><c> a</c><00:11:32.520><c> up</c><00:11:32.720><c> trader</c>
+
+00:11:32.990 --> 00:11:33.000 align:start position:0%
+this terminal UI. And also a up trader
+ 
+
+00:11:33.000 --> 00:11:34.910 align:start position:0%
+this terminal UI. And also a up trader
+package.<00:11:33.640><c> So</c><00:11:33.760><c> this</c><00:11:33.920><c> up</c><00:11:34.080><c> trader</c><00:11:34.320><c> package</c><00:11:34.680><c> allow</c>
+
+00:11:34.910 --> 00:11:34.920 align:start position:0%
+package. So this up trader package allow
+ 
+
+00:11:34.920 --> 00:11:36.510 align:start position:0%
+package. So this up trader package allow
+you<00:11:34.960><c> to</c><00:11:35.120><c> build</c><00:11:35.400><c> like</c><00:11:35.600><c> schedule</c><00:11:36.040><c> job</c><00:11:36.360><c> or</c>
+
+00:11:36.510 --> 00:11:36.520 align:start position:0%
+you to build like schedule job or
+ 
+
+00:11:36.520 --> 00:11:38.230 align:start position:0%
+you to build like schedule job or
+delegate<00:11:36.960><c> task</c><00:11:37.280><c> to</c><00:11:37.400><c> different</c><00:11:37.720><c> Pi</c><00:11:37.960><c> agent</c>
+
+00:11:38.230 --> 00:11:38.240 align:start position:0%
+delegate task to different Pi agent
+ 
+
+00:11:38.240 --> 00:11:39.790 align:start position:0%
+delegate task to different Pi agent
+process.<00:11:39.000><c> And</c><00:11:39.120><c> this</c><00:11:39.280><c> is</c><00:11:39.480><c> been</c><00:11:39.640><c> more</c>
+
+00:11:39.790 --> 00:11:39.800 align:start position:0%
+process. And this is been more
+ 
+
+00:11:39.800 --> 00:11:41.990 align:start position:0%
+process. And this is been more
+experimental.<00:11:40.800><c> But</c><00:11:40.920><c> you</c><00:11:40.960><c> can</c><00:11:41.120><c> see</c><00:11:41.280><c> that</c><00:11:41.800><c> based</c>
+
+00:11:41.990 --> 00:11:42.000 align:start position:0%
+experimental. But you can see that based
+ 
+
+00:11:42.000 --> 00:11:43.070 align:start position:0%
+experimental. But you can see that based
+on<00:11:42.080><c> the</c><00:11:42.160><c> type</c><00:11:42.400><c> of</c><00:11:42.640><c> a</c><00:11:42.680><c> product</c><00:11:42.960><c> you're</c>
+
+00:11:43.070 --> 00:11:43.080 align:start position:0%
+on the type of a product you're
+ 
+
+00:11:43.080 --> 00:11:44.630 align:start position:0%
+on the type of a product you're
+building,<00:11:43.520><c> you</c><00:11:43.640><c> can</c><00:11:43.760><c> actually</c><00:11:44.000><c> utilize</c><00:11:44.520><c> the</c>
+
+00:11:44.630 --> 00:11:44.640 align:start position:0%
+building, you can actually utilize the
+ 
+
+00:11:44.640 --> 00:11:47.390 align:start position:0%
+building, you can actually utilize the
+Pi<00:11:44.960><c> agent's</c><00:11:45.600><c> ecosystem</c><00:11:46.600><c> to</c><00:11:46.720><c> scaffolding</c><00:11:47.320><c> the</c>
+
+00:11:47.390 --> 00:11:47.400 align:start position:0%
+Pi agent's ecosystem to scaffolding the
+ 
+
+00:11:47.400 --> 00:11:49.070 align:start position:0%
+Pi agent's ecosystem to scaffolding the
+agent<00:11:47.760><c> products.</c><00:11:48.320><c> And</c><00:11:48.440><c> I</c><00:11:48.480><c> actually</c><00:11:48.720><c> utilize</c>
+
+00:11:49.070 --> 00:11:49.080 align:start position:0%
+agent products. And I actually utilize
+ 
+
+00:11:49.080 --> 00:11:52.110 align:start position:0%
+agent products. And I actually utilize
+this<00:11:49.320><c> coding</c><00:11:49.760><c> agent</c><00:11:50.480><c> SDK</c><00:11:51.400><c> to</c><00:11:51.520><c> build</c><00:11:51.720><c> a</c><00:11:51.800><c> product</c>
+
+00:11:52.110 --> 00:11:52.120 align:start position:0%
+this coding agent SDK to build a product
+ 
+
+00:11:52.120 --> 00:11:54.590 align:start position:0%
+this coding agent SDK to build a product
+like<00:11:52.360><c> Posia,</c><00:11:52.880><c> which</c><00:11:53.160><c> is</c><00:11:53.440><c> a</c><00:11:53.840><c> a</c><00:11:53.880><c> times</c><00:11:54.200><c> agent</c>
+
+00:11:54.590 --> 00:11:54.600 align:start position:0%
+like Posia, which is a a times agent
+ 
+
+00:11:54.600 --> 00:11:55.950 align:start position:0%
+like Posia, which is a a times agent
+that<00:11:54.680><c> can</c><00:11:54.880><c> launch</c><00:11:55.120><c> and</c><00:11:55.320><c> run</c><00:11:55.480><c> business</c><00:11:55.800><c> to</c>
+
+00:11:55.950 --> 00:11:55.960 align:start position:0%
+that can launch and run business to
+ 
+
+00:11:55.960 --> 00:11:57.310 align:start position:0%
+that can launch and run business to
+showcase<00:11:56.320><c> the</c><00:11:56.400><c> real</c><00:11:56.560><c> power.</c><00:11:57.040><c> And</c><00:11:57.120><c> I'm</c><00:11:57.160><c> going</c>
+
+00:11:57.310 --> 00:11:57.320 align:start position:0%
+showcase the real power. And I'm going
+ 
+
+00:11:57.320 --> 00:11:59.230 align:start position:0%
+showcase the real power. And I'm going
+to<00:11:57.440><c> show</c><00:11:57.600><c> you</c><00:11:57.720><c> very</c><00:11:57.920><c> quickly</c><00:11:58.240><c> how</c><00:11:58.400><c> I</c><00:11:58.480><c> build</c><00:11:58.680><c> it</c>
+
+00:11:59.230 --> 00:11:59.240 align:start position:0%
+to show you very quickly how I build it
+ 
+
+00:11:59.240 --> 00:12:01.070 align:start position:0%
+to show you very quickly how I build it
+to<00:11:59.320><c> help</c><00:11:59.560><c> you</c><00:11:59.720><c> draw</c><00:12:00.040><c> a</c><00:12:00.120><c> picture.</c><00:12:00.760><c> So</c><00:12:00.880><c> as</c><00:12:01.040><c> I</c>
+
+00:12:01.070 --> 00:12:01.080 align:start position:0%
+to help you draw a picture. So as I
+ 
+
+00:12:01.080 --> 00:12:02.590 align:start position:0%
+to help you draw a picture. So as I
+mentioned,<00:12:01.560><c> I'm</c><00:12:01.600><c> using</c><00:12:01.840><c> this</c><00:12:02.000><c> coding</c><00:12:02.360><c> agent</c>
+
+00:12:02.590 --> 00:12:02.600 align:start position:0%
+mentioned, I'm using this coding agent
+ 
+
+00:12:02.600 --> 00:12:05.510 align:start position:0%
+mentioned, I'm using this coding agent
+package<00:12:03.160><c> because</c><00:12:03.440><c> it</c><00:12:03.560><c> comes</c><00:12:03.920><c> with</c><00:12:04.200><c> a</c><00:12:04.680><c> SDK</c><00:12:05.400><c> that</c>
+
+00:12:05.510 --> 00:12:05.520 align:start position:0%
+package because it comes with a SDK that
+ 
+
+00:12:05.520 --> 00:12:07.270 align:start position:0%
+package because it comes with a SDK that
+you<00:12:05.600><c> can</c><00:12:05.760><c> use.</c><00:12:06.200><c> If</c><00:12:06.360><c> you</c><00:12:06.440><c> are</c><00:12:06.480><c> trying</c><00:12:06.720><c> to</c><00:12:06.960><c> build</c>
+
+00:12:07.270 --> 00:12:07.280 align:start position:0%
+you can use. If you are trying to build
+ 
+
+00:12:07.280 --> 00:12:09.070 align:start position:0%
+you can use. If you are trying to build
+a<00:12:07.440><c> local</c><00:12:07.880><c> agent,</c><00:12:08.440><c> which</c><00:12:08.560><c> means</c><00:12:08.760><c> the</c><00:12:08.840><c> agent</c>
+
+00:12:09.070 --> 00:12:09.080 align:start position:0%
+a local agent, which means the agent
+ 
+
+00:12:09.080 --> 00:12:10.990 align:start position:0%
+a local agent, which means the agent
+system<00:12:09.440><c> that</c><00:12:09.680><c> lives</c><00:12:10.080><c> on</c><00:12:10.320><c> user's</c><00:12:10.840><c> own</c>
+
+00:12:10.990 --> 00:12:11.000 align:start position:0%
+system that lives on user's own
+ 
+
+00:12:11.000 --> 00:12:12.950 align:start position:0%
+system that lives on user's own
+computer,<00:12:11.840><c> then</c><00:12:12.040><c> this</c><00:12:12.200><c> package</c><00:12:12.640><c> basically</c>
+
+00:12:12.950 --> 00:12:12.960 align:start position:0%
+computer, then this package basically
+ 
+
+00:12:12.960 --> 00:12:14.710 align:start position:0%
+computer, then this package basically
+give<00:12:13.160><c> you</c><00:12:13.280><c> most</c><00:12:13.600><c> of</c><00:12:13.680><c> stuff</c><00:12:13.920><c> that</c><00:12:14.080><c> you</c><00:12:14.160><c> need.</c>
+
+00:12:14.710 --> 00:12:14.720 align:start position:0%
+give you most of stuff that you need.
+ 
+
+00:12:14.720 --> 00:12:15.670 align:start position:0%
+give you most of stuff that you need.
+And<00:12:14.840><c> you</c><00:12:14.920><c> can</c><00:12:15.000><c> just</c><00:12:15.160><c> easily</c><00:12:15.360><c> extend</c>
+
+00:12:15.670 --> 00:12:15.680 align:start position:0%
+And you can just easily extend
+ 
+
+00:12:15.680 --> 00:12:17.430 align:start position:0%
+And you can just easily extend
+functionality<00:12:16.240><c> by</c><00:12:16.400><c> building</c><00:12:16.800><c> extension</c>
+
+00:12:17.430 --> 00:12:17.440 align:start position:0%
+functionality by building extension
+ 
+
+00:12:17.440 --> 00:12:20.110 align:start position:0%
+functionality by building extension
+system,<00:12:17.920><c> custom</c><00:12:18.280><c> UI,</c><00:12:19.000><c> and</c><00:12:19.160><c> task</c><00:12:19.440><c> triggers.</c>
+
+00:12:20.110 --> 00:12:20.120 align:start position:0%
+system, custom UI, and task triggers.
+ 
+
+00:12:20.120 --> 00:12:22.190 align:start position:0%
+system, custom UI, and task triggers.
+One<00:12:20.280><c> good</c><00:12:20.440><c> example</c><00:12:20.920><c> is</c><00:12:21.040><c> this</c><00:12:21.280><c> all</c><00:12:21.440><c> my</c><00:12:21.640><c> Pi</c>
+
+00:12:22.190 --> 00:12:22.200 align:start position:0%
+One good example is this all my Pi
+ 
+
+00:12:22.200 --> 00:12:24.150 align:start position:0%
+One good example is this all my Pi
+coding<00:12:22.600><c> agent.</c><00:12:23.280><c> This</c><00:12:23.440><c> is</c><00:12:23.520><c> coding</c><00:12:23.800><c> agent</c><00:12:24.040><c> that</c>
+
+00:12:24.150 --> 00:12:24.160 align:start position:0%
+coding agent. This is coding agent that
+ 
+
+00:12:24.160 --> 00:12:26.510 align:start position:0%
+coding agent. This is coding agent that
+build<00:12:24.400><c> on</c><00:12:24.560><c> top</c><00:12:24.800><c> of</c><00:12:24.920><c> Pi</c><00:12:25.240><c> package.</c><00:12:26.040><c> But</c><00:12:26.200><c> it</c><00:12:26.280><c> comes</c>
+
+00:12:26.510 --> 00:12:26.520 align:start position:0%
+build on top of Pi package. But it comes
+ 
+
+00:12:26.520 --> 00:12:28.150 align:start position:0%
+build on top of Pi package. But it comes
+with<00:12:26.680><c> a</c><00:12:26.760><c> lot</c><00:12:27.000><c> of</c><00:12:27.080><c> new</c><00:12:27.280><c> tools</c><00:12:27.680><c> that</c><00:12:27.840><c> brings</c>
+
+00:12:28.150 --> 00:12:28.160 align:start position:0%
+with a lot of new tools that brings
+ 
+
+00:12:28.160 --> 00:12:30.070 align:start position:0%
+with a lot of new tools that brings
+performance<00:12:28.680><c> closer</c><00:12:29.160><c> to</c><00:12:29.320><c> the</c><00:12:29.400><c> cloud</c><00:12:29.680><c> code</c>
+
+00:12:30.070 --> 00:12:30.080 align:start position:0%
+performance closer to the cloud code
+ 
+
+00:12:30.080 --> 00:12:33.150 align:start position:0%
+performance closer to the cloud code
+Codex.<00:12:30.760><c> It</c><00:12:31.280><c> comes</c><00:12:31.480><c> with</c><00:12:31.960><c> editor</c><00:12:32.520><c> type</c><00:12:32.760><c> of</c><00:12:32.960><c> user</c>
+
+00:12:33.150 --> 00:12:33.160 align:start position:0%
+Codex. It comes with editor type of user
+ 
+
+00:12:33.160 --> 00:12:35.030 align:start position:0%
+Codex. It comes with editor type of user
+interface<00:12:33.680><c> inside</c><00:12:34.080><c> terminal.</c><00:12:34.480><c> It</c><00:12:34.680><c> even</c><00:12:34.920><c> have</c>
+
+00:12:35.030 --> 00:12:35.040 align:start position:0%
+interface inside terminal. It even have
+ 
+
+00:12:35.040 --> 00:12:37.270 align:start position:0%
+interface inside terminal. It even have
+features<00:12:35.440><c> that</c><00:12:35.640><c> allow</c><00:12:35.960><c> you</c><00:12:36.040><c> to</c><00:12:36.160><c> just</c><00:12:36.760><c> publish</c>
+
+00:12:37.270 --> 00:12:37.280 align:start position:0%
+features that allow you to just publish
+ 
+
+00:12:37.280 --> 00:12:39.510 align:start position:0%
+features that allow you to just publish
+a<00:12:37.360><c> specific</c><00:12:37.880><c> conversation</c><00:12:38.440><c> session</c><00:12:38.760><c> you</c><00:12:38.880><c> have</c>
+
+00:12:39.510 --> 00:12:39.520 align:start position:0%
+a specific conversation session you have
+ 
+
+00:12:39.520 --> 00:12:41.510 align:start position:0%
+a specific conversation session you have
+with<00:12:39.680><c> someone</c><00:12:39.920><c> else.</c><00:12:40.480><c> It</c><00:12:40.600><c> has</c><00:12:40.839><c> a</c><00:12:40.920><c> QR</c><00:12:41.240><c> code</c><00:12:41.440><c> that</c>
+
+00:12:41.510 --> 00:12:41.520 align:start position:0%
+with someone else. It has a QR code that
+ 
+
+00:12:41.520 --> 00:12:43.550 align:start position:0%
+with someone else. It has a QR code that
+people<00:12:41.720><c> can</c><00:12:41.880><c> scan</c><00:12:42.400><c> or</c><00:12:42.600><c> a</c><00:12:42.640><c> URL</c><00:12:43.120><c> you</c><00:12:43.200><c> can</c><00:12:43.320><c> share</c>
+
+00:12:43.550 --> 00:12:43.560 align:start position:0%
+people can scan or a URL you can share
+ 
+
+00:12:43.560 --> 00:12:45.030 align:start position:0%
+people can scan or a URL you can share
+with<00:12:43.720><c> others.</c><00:12:44.360><c> So</c><00:12:44.440><c> you</c><00:12:44.520><c> can</c><00:12:44.640><c> actually</c><00:12:44.839><c> build</c>
+
+00:12:45.030 --> 00:12:45.040 align:start position:0%
+with others. So you can actually build
+ 
+
+00:12:45.040 --> 00:12:47.670 align:start position:0%
+with others. So you can actually build
+very<00:12:45.240><c> sophisticated</c><00:12:45.960><c> local</c><00:12:46.280><c> agent</c><00:12:46.880><c> products</c>
+
+00:12:47.670 --> 00:12:47.680 align:start position:0%
+very sophisticated local agent products
+ 
+
+00:12:47.680 --> 00:12:49.670 align:start position:0%
+very sophisticated local agent products
+on<00:12:47.880><c> top</c><00:12:48.160><c> of</c><00:12:48.280><c> Pi</c><00:12:48.520><c> agent.</c><00:12:49.120><c> But</c><00:12:49.240><c> meanwhile,</c><00:12:49.600><c> you</c>
+
+00:12:49.670 --> 00:12:49.680 align:start position:0%
+on top of Pi agent. But meanwhile, you
+ 
+
+00:12:49.680 --> 00:12:52.550 align:start position:0%
+on top of Pi agent. But meanwhile, you
+can<00:12:49.839><c> also</c><00:12:50.440><c> use</c><00:12:50.720><c> Pi</c><00:12:50.960><c> agent</c><00:12:51.200><c> package</c><00:12:51.800><c> to</c><00:12:51.960><c> build</c>
+
+00:12:52.550 --> 00:12:52.560 align:start position:0%
+can also use Pi agent package to build
+ 
+
+00:12:52.560 --> 00:12:54.510 align:start position:0%
+can also use Pi agent package to build
+web<00:12:52.720><c> hosted</c><00:12:53.080><c> agent</c><00:12:53.400><c> product</c><00:12:53.760><c> like</c><00:12:53.880><c> this</c><00:12:54.080><c> Posia</c>
+
+00:12:54.510 --> 00:12:54.520 align:start position:0%
+web hosted agent product like this Posia
+ 
+
+00:12:54.520 --> 00:12:56.710 align:start position:0%
+web hosted agent product like this Posia
+replica<00:12:55.040><c> I</c><00:12:55.200><c> did.</c><00:12:55.839><c> But</c><00:12:55.960><c> there</c><00:12:56.080><c> are</c><00:12:56.160><c> some</c><00:12:56.400><c> nuance</c>
+
+00:12:56.710 --> 00:12:56.720 align:start position:0%
+replica I did. But there are some nuance
+ 
+
+00:12:56.720 --> 00:12:58.829 align:start position:0%
+replica I did. But there are some nuance
+you<00:12:56.839><c> need</c><00:12:56.960><c> to</c><00:12:57.040><c> handle</c><00:12:57.400><c> because</c><00:12:58.160><c> the</c><00:12:58.240><c> Pi</c>
+
+00:12:58.829 --> 00:12:58.839 align:start position:0%
+you need to handle because the Pi
+ 
+
+00:12:58.839 --> 00:13:01.230 align:start position:0%
+you need to handle because the Pi
+e-coding<00:12:59.240><c> agent</c><00:12:59.520><c> SDK</c><00:13:00.160><c> at</c><00:13:00.320><c> default</c><00:13:00.880><c> is</c>
+
+00:13:01.230 --> 00:13:01.240 align:start position:0%
+e-coding agent SDK at default is
+ 
+
+00:13:01.240 --> 00:13:02.950 align:start position:0%
+e-coding agent SDK at default is
+designed<00:13:01.560><c> quite</c><00:13:01.839><c> tied</c><00:13:02.120><c> to</c><00:13:02.240><c> the</c><00:13:02.400><c> local</c><00:13:02.760><c> file</c>
+
+00:13:02.950 --> 00:13:02.960 align:start position:0%
+designed quite tied to the local file
+ 
+
+00:13:02.960 --> 00:13:04.390 align:start position:0%
+designed quite tied to the local file
+system.<00:13:03.600><c> But</c><00:13:03.760><c> when</c><00:13:03.880><c> you</c><00:13:03.920><c> have</c><00:13:04.040><c> this</c><00:13:04.200><c> web</c>
+
+00:13:04.390 --> 00:13:04.400 align:start position:0%
+system. But when you have this web
+ 
+
+00:13:04.400 --> 00:13:06.310 align:start position:0%
+system. But when you have this web
+deployed<00:13:04.920><c> agent,</c><00:13:05.480><c> which</c><00:13:05.640><c> means</c><00:13:05.920><c> agent</c><00:13:06.160><c> run</c>
+
+00:13:06.310 --> 00:13:06.320 align:start position:0%
+deployed agent, which means agent run
+ 
+
+00:13:06.320 --> 00:13:07.670 align:start position:0%
+deployed agent, which means agent run
+actually<00:13:06.560><c> lives</c><00:13:06.800><c> on</c><00:13:06.920><c> your</c><00:13:07.040><c> shared</c><00:13:07.440><c> backing</c>
+
+00:13:07.670 --> 00:13:07.680 align:start position:0%
+actually lives on your shared backing
+ 
+
+00:13:07.680 --> 00:13:09.150 align:start position:0%
+actually lives on your shared backing
+infrastructure.<00:13:08.560><c> But</c><00:13:08.720><c> when</c><00:13:08.839><c> you</c><00:13:08.880><c> try</c><00:13:09.040><c> to</c>
+
+00:13:09.150 --> 00:13:09.160 align:start position:0%
+infrastructure. But when you try to
+ 
+
+00:13:09.160 --> 00:13:11.270 align:start position:0%
+infrastructure. But when you try to
+write<00:13:09.360><c> file,</c><00:13:09.680><c> run</c><00:13:10.080><c> bash</c><00:13:10.320><c> command,</c><00:13:10.880><c> then</c><00:13:11.040><c> each</c>
+
+00:13:11.270 --> 00:13:11.280 align:start position:0%
+write file, run bash command, then each
+ 
+
+00:13:11.280 --> 00:13:13.310 align:start position:0%
+write file, run bash command, then each
+user<00:13:11.640><c> has</c><00:13:11.880><c> their</c><00:13:12.080><c> own</c><00:13:12.280><c> sandbox.</c><00:13:13.000><c> With</c><00:13:13.160><c> this</c>
+
+00:13:13.310 --> 00:13:13.320 align:start position:0%
+user has their own sandbox. With this
+ 
+
+00:13:13.320 --> 00:13:14.790 align:start position:0%
+user has their own sandbox. With this
+type<00:13:13.520><c> structure,</c><00:13:14.280><c> you</c><00:13:14.360><c> will</c><00:13:14.440><c> need</c><00:13:14.600><c> to</c><00:13:14.680><c> make</c>
+
+00:13:14.790 --> 00:13:14.800 align:start position:0%
+type structure, you will need to make
+ 
+
+00:13:14.800 --> 00:13:16.350 align:start position:0%
+type structure, you will need to make
+some<00:13:14.960><c> modifications.</c><00:13:15.800><c> Like</c><00:13:16.000><c> instead</c><00:13:16.280><c> of</c>
+
+00:13:16.350 --> 00:13:16.360 align:start position:0%
+some modifications. Like instead of
+ 
+
+00:13:16.360 --> 00:13:18.310 align:start position:0%
+some modifications. Like instead of
+using<00:13:16.680><c> Pi</c><00:13:16.880><c> coding</c><00:13:17.200><c> agent</c><00:13:17.520><c> default</c><00:13:18.040><c> session</c>
+
+00:13:18.310 --> 00:13:18.320 align:start position:0%
+using Pi coding agent default session
+ 
+
+00:13:18.320 --> 00:13:19.990 align:start position:0%
+using Pi coding agent default session
+manager<00:13:18.640><c> system,</c><00:13:19.040><c> which</c><00:13:19.200><c> is</c><00:13:19.280><c> directly</c><00:13:19.680><c> tied</c>
+
+00:13:19.990 --> 00:13:20.000 align:start position:0%
+manager system, which is directly tied
+ 
+
+00:13:20.000 --> 00:13:22.790 align:start position:0%
+manager system, which is directly tied
+to<00:13:20.240><c> the</c><00:13:20.400><c> general</c><00:13:20.880><c> file</c><00:13:21.480><c> on</c><00:13:21.680><c> the</c><00:13:21.800><c> computer,</c><00:13:22.720><c> you</c>
+
+00:13:22.790 --> 00:13:22.800 align:start position:0%
+to the general file on the computer, you
+ 
+
+00:13:22.800 --> 00:13:24.150 align:start position:0%
+to the general file on the computer, you
+probably<00:13:23.120><c> want</c><00:13:23.360><c> to</c><00:13:23.480><c> store</c><00:13:23.720><c> the</c><00:13:23.800><c> session</c>
+
+00:13:24.150 --> 00:13:24.160 align:start position:0%
+probably want to store the session
+ 
+
+00:13:24.160 --> 00:13:25.829 align:start position:0%
+probably want to store the session
+information<00:13:24.720><c> in</c><00:13:24.800><c> your</c><00:13:24.920><c> DB</c><00:13:25.360><c> and</c><00:13:25.520><c> manage</c>
+
+00:13:25.829 --> 00:13:25.839 align:start position:0%
+information in your DB and manage
+ 
+
+00:13:25.839 --> 00:13:27.550 align:start position:0%
+information in your DB and manage
+compassion<00:13:26.240><c> yourself.</c><00:13:26.920><c> And</c><00:13:27.000><c> also</c><00:13:27.240><c> for</c><00:13:27.440><c> the</c>
+
+00:13:27.550 --> 00:13:27.560 align:start position:0%
+compassion yourself. And also for the
+ 
+
+00:13:27.560 --> 00:13:29.870 align:start position:0%
+compassion yourself. And also for the
+default<00:13:28.000><c> bash</c><00:13:28.360><c> added</c><00:13:28.680><c> read</c><00:13:28.920><c> write</c><00:13:29.160><c> tools,</c><00:13:29.760><c> you</c>
+
+00:13:29.870 --> 00:13:29.880 align:start position:0%
+default bash added read write tools, you
+ 
+
+00:13:29.880 --> 00:13:31.590 align:start position:0%
+default bash added read write tools, you
+probably<00:13:30.160><c> want</c><00:13:30.320><c> to</c><00:13:30.400><c> wrap</c><00:13:30.640><c> a</c><00:13:30.680><c> layer</c><00:13:31.240><c> so</c><00:13:31.360><c> that</c><00:13:31.480><c> it</c>
+
+00:13:31.590 --> 00:13:31.600 align:start position:0%
+probably want to wrap a layer so that it
+ 
+
+00:13:31.600 --> 00:13:33.510 align:start position:0%
+probably want to wrap a layer so that it
+will<00:13:31.720><c> do</c><00:13:31.880><c> those</c><00:13:32.080><c> operations</c><00:13:32.720><c> in</c><00:13:32.880><c> the</c><00:13:33.000><c> sandbox</c>
+
+00:13:33.510 --> 00:13:33.520 align:start position:0%
+will do those operations in the sandbox
+ 
+
+00:13:33.520 --> 00:13:35.350 align:start position:0%
+will do those operations in the sandbox
+that<00:13:33.640><c> user</c><00:13:33.920><c> is</c><00:13:34.080><c> owning.</c><00:13:34.720><c> But,</c><00:13:34.960><c> it</c><00:13:35.080><c> is</c><00:13:35.160><c> same</c>
+
+00:13:35.350 --> 00:13:35.360 align:start position:0%
+that user is owning. But, it is same
+ 
+
+00:13:35.360 --> 00:13:37.470 align:start position:0%
+that user is owning. But, it is same
+situation<00:13:35.840><c> we</c><00:13:35.960><c> need</c><00:13:36.120><c> to</c><00:13:36.240><c> handle</c><00:13:37.080><c> even</c><00:13:37.320><c> though</c>
+
+00:13:37.470 --> 00:13:37.480 align:start position:0%
+situation we need to handle even though
+ 
+
+00:13:37.480 --> 00:13:39.630 align:start position:0%
+situation we need to handle even though
+you<00:13:37.600><c> are</c><00:13:37.720><c> using</c><00:13:38.000><c> cloud</c><00:13:38.280><c> code</c><00:13:38.520><c> agent</c><00:13:38.840><c> SDK.</c><00:13:39.560><c> And</c>
+
+00:13:39.630 --> 00:13:39.640 align:start position:0%
+you are using cloud code agent SDK. And
+ 
+
+00:13:39.640 --> 00:13:41.110 align:start position:0%
+you are using cloud code agent SDK. And
+with<00:13:39.760><c> this,</c><00:13:40.000><c> you</c><00:13:40.120><c> can</c><00:13:40.240><c> also</c><00:13:40.440><c> build</c><00:13:40.800><c> a</c><00:13:40.920><c> web</c>
+
+00:13:41.110 --> 00:13:41.120 align:start position:0%
+with this, you can also build a web
+ 
+
+00:13:41.120 --> 00:13:43.030 align:start position:0%
+with this, you can also build a web
+application<00:13:41.520><c> like</c><00:13:41.680><c> this,</c><00:13:42.000><c> which</c><00:13:42.360><c> is</c><00:13:42.560><c> a</c><00:13:42.680><c> chat</c>
+
+00:13:43.030 --> 00:13:43.040 align:start position:0%
+application like this, which is a chat
+ 
+
+00:13:43.040 --> 00:13:45.470 align:start position:0%
+application like this, which is a chat
+agent.<00:13:43.680><c> User</c><00:13:43.920><c> can</c><00:13:44.080><c> chat</c><00:13:44.320><c> to</c><00:13:44.440><c> it.</c><00:13:44.960><c> To</c><00:13:45.200><c> implement</c>
+
+00:13:45.470 --> 00:13:45.480 align:start position:0%
+agent. User can chat to it. To implement
+ 
+
+00:13:45.480 --> 00:13:47.190 align:start position:0%
+agent. User can chat to it. To implement
+such<00:13:45.760><c> experience,</c><00:13:46.440><c> we</c><00:13:46.520><c> pretty</c><00:13:46.720><c> much</c><00:13:46.960><c> still</c>
+
+00:13:47.190 --> 00:13:47.200 align:start position:0%
+such experience, we pretty much still
+ 
+
+00:13:47.200 --> 00:13:49.270 align:start position:0%
+such experience, we pretty much still
+using<00:13:47.440><c> the</c><00:13:47.560><c> pi</c><00:13:47.800><c> coding</c><00:13:48.160><c> agent</c><00:13:48.400><c> package.</c><00:13:49.160><c> But</c>
+
+00:13:49.270 --> 00:13:49.280 align:start position:0%
+using the pi coding agent package. But
+ 
+
+00:13:49.280 --> 00:13:50.750 align:start position:0%
+using the pi coding agent package. But
+this<00:13:49.400><c> time</c><00:13:49.600><c> we</c><00:13:49.760><c> use</c><00:13:49.920><c> the</c><00:13:50.000><c> default</c><00:13:50.360><c> resource</c>
+
+00:13:50.750 --> 00:13:50.760 align:start position:0%
+this time we use the default resource
+ 
+
+00:13:50.760 --> 00:13:52.590 align:start position:0%
+this time we use the default resource
+loader.<00:13:51.480><c> So,</c><00:13:51.640><c> this</c><00:13:51.800><c> is</c><00:13:51.880><c> how</c><00:13:52.000><c> you</c><00:13:52.080><c> can</c><00:13:52.240><c> pass</c>
+
+00:13:52.590 --> 00:13:52.600 align:start position:0%
+loader. So, this is how you can pass
+ 
+
+00:13:52.600 --> 00:13:54.470 align:start position:0%
+loader. So, this is how you can pass
+additional<00:13:53.000><c> extension</c><00:13:53.600><c> skill</c><00:13:54.000><c> to</c><00:13:54.120><c> the</c><00:13:54.200><c> coding</c>
+
+00:13:54.470 --> 00:13:54.480 align:start position:0%
+additional extension skill to the coding
+ 
+
+00:13:54.480 --> 00:13:56.590 align:start position:0%
+additional extension skill to the coding
+agent.<00:13:55.080><c> For</c><00:13:55.160><c> example,</c><00:13:55.480><c> here</c><00:13:55.720><c> we</c><00:13:55.920><c> define</c><00:13:56.480><c> a</c>
+
+00:13:56.590 --> 00:13:56.600 align:start position:0%
+agent. For example, here we define a
+ 
+
+00:13:56.600 --> 00:13:58.550 align:start position:0%
+agent. For example, here we define a
+extension<00:13:57.160><c> for</c><00:13:57.360><c> guardrail</c><00:13:58.160><c> that</c><00:13:58.360><c> it</c><00:13:58.440><c> will</c>
+
+00:13:58.550 --> 00:13:58.560 align:start position:0%
+extension for guardrail that it will
+ 
+
+00:13:58.560 --> 00:14:00.990 align:start position:0%
+extension for guardrail that it will
+block<00:13:58.880><c> by</c><00:13:59.120><c> running</c><00:13:59.440><c> certain</c><00:13:59.960><c> bash</c><00:14:00.240><c> commands.</c>
+
+00:14:00.990 --> 00:14:01.000 align:start position:0%
+block by running certain bash commands.
+ 
+
+00:14:01.000 --> 00:14:03.710 align:start position:0%
+block by running certain bash commands.
+And<00:14:01.200><c> also</c><00:14:01.400><c> define</c><00:14:01.840><c> a</c><00:14:02.160><c> tool</c><00:14:02.400><c> to</c><00:14:02.520><c> get</c><00:14:02.760><c> MRR</c><00:14:03.560><c> with</c>
+
+00:14:03.710 --> 00:14:03.720 align:start position:0%
+And also define a tool to get MRR with
+ 
+
+00:14:03.720 --> 00:14:05.590 align:start position:0%
+And also define a tool to get MRR with
+some<00:14:03.920><c> mock</c><00:14:04.160><c> result.</c><00:14:04.840><c> Then</c><00:14:05.000><c> we</c><00:14:05.120><c> define</c><00:14:05.400><c> this</c>
+
+00:14:05.590 --> 00:14:05.600 align:start position:0%
+some mock result. Then we define this
+ 
+
+00:14:05.600 --> 00:14:08.230 align:start position:0%
+some mock result. Then we define this
+resource<00:14:06.080><c> loader.</c><00:14:06.920><c> So,</c><00:14:07.040><c> we</c><00:14:07.120><c> can</c><00:14:07.280><c> pass</c><00:14:07.640><c> on</c><00:14:08.040><c> the</c>
+
+00:14:08.230 --> 00:14:08.240 align:start position:0%
+resource loader. So, we can pass on the
+ 
+
+00:14:08.240 --> 00:14:10.230 align:start position:0%
+resource loader. So, we can pass on the
+directory<00:14:08.800><c> the</c><00:14:08.920><c> agent</c><00:14:09.160><c> should</c><00:14:09.320><c> be</c><00:14:09.400><c> working</c><00:14:09.720><c> in</c>
+
+00:14:10.230 --> 00:14:10.240 align:start position:0%
+directory the agent should be working in
+ 
+
+00:14:10.240 --> 00:14:11.790 align:start position:0%
+directory the agent should be working in
+and<00:14:10.440><c> in</c><00:14:10.520><c> the</c><00:14:10.600><c> directory</c><00:14:11.000><c> where</c><00:14:11.320><c> agent</c><00:14:11.520><c> should</c>
+
+00:14:11.790 --> 00:14:11.800 align:start position:0%
+and in the directory where agent should
+ 
+
+00:14:11.800 --> 00:14:14.150 align:start position:0%
+and in the directory where agent should
+load<00:14:12.160><c> extension</c><00:14:12.720><c> file</c><00:14:13.000><c> like</c><00:14:13.240><c> OS</c><00:14:13.400><c> key.</c><00:14:14.040><c> And</c><00:14:14.120><c> you</c>
+
+00:14:14.150 --> 00:14:14.160 align:start position:0%
+load extension file like OS key. And you
+ 
+
+00:14:14.160 --> 00:14:16.270 align:start position:0%
+load extension file like OS key. And you
+can<00:14:14.280><c> also</c><00:14:14.480><c> define</c><00:14:14.920><c> whether</c><00:14:15.320><c> the</c><00:14:15.440><c> agent</c><00:14:15.840><c> should</c>
+
+00:14:16.270 --> 00:14:16.280 align:start position:0%
+can also define whether the agent should
+ 
+
+00:14:16.280 --> 00:14:18.470 align:start position:0%
+can also define whether the agent should
+just<00:14:16.480><c> load</c><00:14:16.720><c> up</c><00:14:16.880><c> extension</c><00:14:17.440><c> skills</c><00:14:17.960><c> from</c><00:14:18.240><c> the</c>
+
+00:14:18.470 --> 00:14:18.480 align:start position:0%
+just load up extension skills from the
+ 
+
+00:14:18.480 --> 00:14:20.630 align:start position:0%
+just load up extension skills from the
+door<00:14:18.720><c> pi</c><00:14:19.000><c> folder.</c><00:14:19.720><c> We</c><00:14:19.800><c> can</c><00:14:19.960><c> also</c><00:14:20.160><c> passing</c>
+
+00:14:20.630 --> 00:14:20.640 align:start position:0%
+door pi folder. We can also passing
+ 
+
+00:14:20.640 --> 00:14:22.870 align:start position:0%
+door pi folder. We can also passing
+customized<00:14:21.480><c> extensions.</c><00:14:22.200><c> Like</c><00:14:22.360><c> here,</c><00:14:22.640><c> we</c><00:14:22.800><c> are</c>
+
+00:14:22.870 --> 00:14:22.880 align:start position:0%
+customized extensions. Like here, we are
+ 
+
+00:14:22.880 --> 00:14:24.670 align:start position:0%
+customized extensions. Like here, we are
+passing<00:14:23.240><c> the</c><00:14:23.360><c> guardrail's</c><00:14:23.960><c> extension</c><00:14:24.520><c> that</c>
+
+00:14:24.670 --> 00:14:24.680 align:start position:0%
+passing the guardrail's extension that
+ 
+
+00:14:24.680 --> 00:14:26.110 align:start position:0%
+passing the guardrail's extension that
+we<00:14:24.760><c> define</c><00:14:25.080><c> in</c><00:14:25.200><c> line</c><00:14:25.320><c> here.</c><00:14:25.720><c> As</c><00:14:25.840><c> well</c><00:14:25.960><c> as</c>
+
+00:14:26.110 --> 00:14:26.120 align:start position:0%
+we define in line here. As well as
+ 
+
+00:14:26.120 --> 00:14:27.910 align:start position:0%
+we define in line here. As well as
+additional<00:14:26.600><c> skills.</c><00:14:27.320><c> So,</c><00:14:27.440><c> this</c><00:14:27.600><c> will</c><00:14:27.720><c> allow</c>
+
+00:14:27.910 --> 00:14:27.920 align:start position:0%
+additional skills. So, this will allow
+ 
+
+00:14:27.920 --> 00:14:29.750 align:start position:0%
+additional skills. So, this will allow
+you<00:14:27.960><c> to</c><00:14:28.240><c> customize</c><00:14:28.760><c> what</c><00:14:28.880><c> type</c><00:14:29.000><c> of</c><00:14:29.120><c> skills</c>
+
+00:14:29.750 --> 00:14:29.760 align:start position:0%
+you to customize what type of skills
+ 
+
+00:14:29.760 --> 00:14:31.270 align:start position:0%
+you to customize what type of skills
+each<00:14:30.040><c> agent</c><00:14:30.320><c> session</c><00:14:30.640><c> should</c><00:14:30.839><c> have</c><00:14:30.960><c> access</c>
+
+00:14:31.270 --> 00:14:31.280 align:start position:0%
+each agent session should have access
+ 
+
+00:14:31.280 --> 00:14:33.390 align:start position:0%
+each agent session should have access
+to.<00:14:31.760><c> Then</c><00:14:32.000><c> use</c><00:14:32.120><c> this</c><00:14:32.320><c> create</c><00:14:32.760><c> agent</c><00:14:33.120><c> session</c>
+
+00:14:33.390 --> 00:14:33.400 align:start position:0%
+to. Then use this create agent session
+ 
+
+00:14:33.400 --> 00:14:35.710 align:start position:0%
+to. Then use this create agent session
+function<00:14:34.000><c> to</c><00:14:34.120><c> passing</c><00:14:34.440><c> the</c><00:14:34.520><c> custom</c><00:14:34.880><c> tools</c><00:14:35.560><c> as</c>
+
+00:14:35.710 --> 00:14:35.720 align:start position:0%
+function to passing the custom tools as
+ 
+
+00:14:35.720 --> 00:14:37.470 align:start position:0%
+function to passing the custom tools as
+well<00:14:35.920><c> as</c><00:14:36.040><c> a</c><00:14:36.120><c> resource</c><00:14:36.520><c> loader.</c><00:14:37.000><c> And</c><00:14:37.120><c> the</c><00:14:37.200><c> rest</c>
+
+00:14:37.470 --> 00:14:37.480 align:start position:0%
+well as a resource loader. And the rest
+ 
+
+00:14:37.480 --> 00:14:39.110 align:start position:0%
+well as a resource loader. And the rest
+will<00:14:37.560><c> be</c><00:14:37.680><c> similar.</c><00:14:38.200><c> Based</c><00:14:38.480><c> on</c><00:14:38.640><c> the</c><00:14:38.760><c> type</c><00:14:39.000><c> of</c>
+
+00:14:39.110 --> 00:14:39.120 align:start position:0%
+will be similar. Based on the type of
+ 
+
+00:14:39.120 --> 00:14:40.710 align:start position:0%
+will be similar. Based on the type of
+events,<00:14:39.800><c> you</c><00:14:39.880><c> can</c><00:14:40.080><c> present</c><00:14:40.440><c> different</c>
+
+00:14:40.710 --> 00:14:40.720 align:start position:0%
+events, you can present different
+ 
+
+00:14:40.720 --> 00:14:42.550 align:start position:0%
+events, you can present different
+information<00:14:41.360><c> on</c><00:14:41.480><c> the</c><00:14:41.600><c> UI.</c><00:14:42.000><c> So,</c><00:14:42.160><c> this</c><00:14:42.360><c> is</c><00:14:42.400><c> how</c>
+
+00:14:42.550 --> 00:14:42.560 align:start position:0%
+information on the UI. So, this is how
+ 
+
+00:14:42.560 --> 00:14:44.190 align:start position:0%
+information on the UI. So, this is how
+you<00:14:42.640><c> can</c><00:14:42.800><c> build</c><00:14:43.000><c> a</c><00:14:43.040><c> wrong</c><00:14:43.240><c> pi</c><00:14:43.480><c> package.</c><00:14:44.160><c> I</c>
+
+00:14:44.190 --> 00:14:44.200 align:start position:0%
+you can build a wrong pi package. I
+ 
+
+00:14:44.200 --> 00:14:46.310 align:start position:0%
+you can build a wrong pi package. I
+actually<00:14:44.520><c> use</c><00:14:44.720><c> the</c><00:14:44.839><c> same</c><00:14:45.120><c> pi</c><00:14:45.400><c> SDK</c><00:14:46.000><c> build</c><00:14:46.240><c> a</c>
+
+00:14:46.310 --> 00:14:46.320 align:start position:0%
+actually use the same pi SDK build a
+ 
+
+00:14:46.320 --> 00:14:47.870 align:start position:0%
+actually use the same pi SDK build a
+replica<00:14:46.680><c> version</c><00:14:47.000><c> of</c><00:14:47.120><c> post</c><00:14:47.400><c> here,</c><00:14:47.640><c> which</c><00:14:47.800><c> is</c>
+
+00:14:47.870 --> 00:14:47.880 align:start position:0%
+replica version of post here, which is
+ 
+
+00:14:47.880 --> 00:14:49.630 align:start position:0%
+replica version of post here, which is
+hosted<00:14:48.280><c> agent</c><00:14:48.520><c> system</c><00:14:48.880><c> that</c><00:14:48.960><c> can</c><00:14:49.160><c> launch</c><00:14:49.440><c> and</c>
+
+00:14:49.630 --> 00:14:49.640 align:start position:0%
+hosted agent system that can launch and
+ 
+
+00:14:49.640 --> 00:14:51.590 align:start position:0%
+hosted agent system that can launch and
+run<00:14:49.880><c> company</c><00:14:50.320><c> autonomously.</c><00:14:51.000><c> It</c><00:14:51.120><c> is</c><00:14:51.280><c> using</c>
+
+00:14:51.590 --> 00:14:51.600 align:start position:0%
+run company autonomously. It is using
+ 
+
+00:14:51.600 --> 00:14:54.630 align:start position:0%
+run company autonomously. It is using
+pi's<00:14:51.920><c> coding</c><00:14:52.280><c> agent</c><00:14:52.640><c> SDK</c><00:14:53.600><c> as</c><00:14:53.760><c> agent</c><00:14:54.000><c> runtime.</c>
+
+00:14:54.630 --> 00:14:54.640 align:start position:0%
+pi's coding agent SDK as agent runtime.
+ 
+
+00:14:54.640 --> 00:14:56.590 align:start position:0%
+pi's coding agent SDK as agent runtime.
+Breaking<00:14:55.000><c> down</c><00:14:55.240><c> into</c><00:14:55.480><c> 11</c><00:14:55.839><c> different</c><00:14:56.200><c> agents</c>
+
+00:14:56.590 --> 00:14:56.600 align:start position:0%
+Breaking down into 11 different agents
+ 
+
+00:14:56.600 --> 00:14:58.070 align:start position:0%
+Breaking down into 11 different agents
+with<00:14:56.760><c> orchestrator</c><00:14:57.280><c> that's</c><00:14:57.560><c> built</c><00:14:57.800><c> around</c>
+
+00:14:58.070 --> 00:14:58.080 align:start position:0%
+with orchestrator that's built around
+ 
+
+00:14:58.080 --> 00:14:59.910 align:start position:0%
+with orchestrator that's built around
+task<00:14:58.360><c> entity</c><00:14:58.880><c> and</c><00:14:59.000><c> persist</c><00:14:59.360><c> the</c><00:14:59.440><c> state</c><00:14:59.760><c> and</c>
+
+00:14:59.910 --> 00:14:59.920 align:start position:0%
+task entity and persist the state and
+ 
+
+00:14:59.920 --> 00:15:01.950 align:start position:0%
+task entity and persist the state and
+context<00:15:00.440><c> as</c><00:15:00.640><c> well</c><00:15:00.760><c> as</c><00:15:00.920><c> tools</c><00:15:01.240><c> proxy.</c><00:15:01.800><c> I'll</c>
+
+00:15:01.950 --> 00:15:01.960 align:start position:0%
+context as well as tools proxy. I'll
+ 
+
+00:15:01.960 --> 00:15:03.829 align:start position:0%
+context as well as tools proxy. I'll
+share<00:15:02.160><c> more</c><00:15:02.320><c> details</c><00:15:02.720><c> step-by-step</c><00:15:03.240><c> tutorial</c>
+
+00:15:03.829 --> 00:15:03.839 align:start position:0%
+share more details step-by-step tutorial
+ 
+
+00:15:03.839 --> 00:15:05.270 align:start position:0%
+share more details step-by-step tutorial
+of<00:15:03.960><c> how</c><00:15:04.080><c> did</c><00:15:04.280><c> I</c><00:15:04.360><c> build</c><00:15:04.560><c> the</c><00:15:04.640><c> system</c><00:15:05.080><c> from</c>
+
+00:15:05.270 --> 00:15:05.280 align:start position:0%
+of how did I build the system from
+ 
+
+00:15:05.280 --> 00:15:06.790 align:start position:0%
+of how did I build the system from
+scratch<00:15:05.720><c> in</c><00:15:05.920><c> a</c><00:15:06.040><c> builder</c><00:15:06.280><c> club.</c><00:15:06.520><c> So,</c><00:15:06.600><c> you</c><00:15:06.640><c> can</c>
+
+00:15:06.790 --> 00:15:06.800 align:start position:0%
+scratch in a builder club. So, you can
+ 
+
+00:15:06.800 --> 00:15:08.190 align:start position:0%
+scratch in a builder club. So, you can
+join<00:15:07.040><c> if</c><00:15:07.160><c> you're</c><00:15:07.240><c> interested.</c><00:15:07.800><c> Meanwhile,</c>
+
+00:15:08.190 --> 00:15:08.200 align:start position:0%
+join if you're interested. Meanwhile,
+ 
+
+00:15:08.200 --> 00:15:09.870 align:start position:0%
+join if you're interested. Meanwhile,
+I'll<00:15:08.400><c> add</c><00:15:08.560><c> some</c><00:15:08.760><c> of</c><00:15:08.880><c> the</c><00:15:08.920><c> extension</c><00:15:09.400><c> I</c><00:15:09.520><c> build</c>
+
+00:15:09.870 --> 00:15:09.880 align:start position:0%
+I'll add some of the extension I build
+ 
+
+00:15:09.880 --> 00:15:12.470 align:start position:0%
+I'll add some of the extension I build
+or<00:15:10.040><c> some</c><00:15:10.280><c> of</c><00:15:10.400><c> my</c><00:15:10.760><c> own</c><00:15:11.080><c> favorite</c><00:15:11.520><c> pi</c><00:15:11.800><c> extensions</c>
+
+00:15:12.470 --> 00:15:12.480 align:start position:0%
+or some of my own favorite pi extensions
+ 
+
+00:15:12.480 --> 00:15:14.350 align:start position:0%
+or some of my own favorite pi extensions
+into<00:15:12.760><c> our</c><00:15:12.920><c> curious</c><00:15:13.400><c> skill</c><00:15:13.680><c> folder.</c><00:15:14.200><c> So,</c><00:15:14.280><c> you</c>
+
+00:15:14.350 --> 00:15:14.360 align:start position:0%
+into our curious skill folder. So, you
+ 
+
+00:15:14.360 --> 00:15:16.030 align:start position:0%
+into our curious skill folder. So, you
+can<00:15:14.480><c> give</c><00:15:14.640><c> it</c><00:15:14.720><c> to</c><00:15:14.800><c> pi</c><00:15:15.040><c> agent</c><00:15:15.440><c> and</c><00:15:15.600><c> have</c><00:15:15.720><c> it</c><00:15:15.839><c> set</c>
+
+00:15:16.030 --> 00:15:16.040 align:start position:0%
+can give it to pi agent and have it set
+ 
+
+00:15:16.040 --> 00:15:17.790 align:start position:0%
+can give it to pi agent and have it set
+up.<00:15:16.400><c> I</c><00:15:16.440><c> hope</c><00:15:16.640><c> this</c><00:15:16.839><c> is</c><00:15:16.920><c> useful.</c><00:15:17.400><c> Thank</c><00:15:17.640><c> you.</c>
+
+00:15:17.790 --> 00:15:17.800 align:start position:0%
+up. I hope this is useful. Thank you.
+ 
+
+00:15:17.800 --> 00:15:20.680 align:start position:0%
+up. I hope this is useful. Thank you.
+And<00:15:17.920><c> I'll</c><00:15:18.000><c> see</c><00:15:18.080><c> you</c><00:15:18.120><c> next</c><00:15:18.320><c> time.</c>
+

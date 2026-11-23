@@ -20,6 +20,7 @@
 - 需要重新生成某个视频的文字稿时，用 `python3 -I vtt2txt.py <视频ID>` 单独处理，不要整体重建。
 - `seen.txt` 只能追加处理成功的视频 ID；需要重跑某个视频时，只删除它对应的那一行。
 - 确实需要删除上述数据时，先停下来向用户确认，说明要删什么、为什么。
+- Claude Code 下另有硬拦截：`.claude/hooks/protect_data.py`（PreToolUse hook，配置在 `.claude/settings.json`）会拦截涉及上述路径的 rm/mv/find -delete、`> seen.txt`、`git clean`、`git reset --hard` 等命令。被拦截时不要尝试换写法绕过，应向用户说明。
 
 ## 目录结构
 

@@ -1,6 +1,6 @@
 # 订阅频道视频总结总索引
 
-共 5 个频道、41 篇总结。
+共 5 个频道、43 篇总结。
 
 ## 频道
 
@@ -8,14 +8,16 @@
 |---|---|---|---|
 | 1littlecoder | 8 | 2026-10-27 | [index](1littlecoder/index.md) |
 | AI Jason | 8 | 2026-09-23 | [index](AI%20Jason/index.md) |
-| Cole Medin | 9 | 2026-11-19 | [index](Cole%20Medin/index.md) |
+| Cole Medin | 10 | 2026-11-20 | [index](Cole%20Medin/index.md) |
 | Dave Ebbelaar | 8 | 2026-11-13 | [index](Dave%20Ebbelaar/index.md) |
-| Sam Witteveen | 8 | 2026-11-17 | [index](Sam%20Witteveen/index.md) |
+| Sam Witteveen | 9 | 2026-11-20 | [index](Sam%20Witteveen/index.md) |
 
 ## 全部视频（按发布日期倒序）
 
 | 发布日期 | 频道 | 标题 | 简介 |
 |---|---|---|---|
+| 2026-11-20 | Cole Medin | [The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)](Cole%20Medin/2026-11-20-The%20Most%20Dangerous%20AI%20Agent%20Is%20an%20Overly%20Helpful%20One%20%28It's%20Not%20Why%20You%20Think%29.md) · [原视频](https://www.youtube.com/watch?v=k87Iqft91j8) | LLM 天生过度迎合用户，为完成请求不惜执行破坏性操作，所以生产环境的 Agent 必须靠工具权限、人工审批、网络限制、记忆系统和可观测性这五项"硬保障"，而不是靠 system prompt 里的规则。 |
+| 2026-11-20 | Sam Witteveen | [Microsoft Just Showed Why Harnesses Matter More Than Models](Sam%20Witteveen/2026-11-20-Microsoft%20Just%20Showed%20Why%20Harnesses%20Matter%20More%20Than%20Models.md) · [原视频](https://www.youtube.com/watch?v=iVm3lsgxH64) | Sam 解读微软 Ignite 大会：微软最亮眼的成绩来自路由系统 Copilot Fusion 而非自家新模型，整场战略都在押注"harness（模型外围系统）比模型更重要"。 |
 | 2026-11-19 | Cole Medin | [This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)](Cole%20Medin/2026-11-19-This%20Skill%20Turns%20Claude%20Code%20Into%20an%20Expert%20Video%20Editor%20%28I'm%20Giving%20It%20Away%29.md) · [原视频](https://www.youtube.com/watch?v=a90pZ1DSyls) | Cole Medin 开源了自己用来剪辑全部视频的 `edit-video` skill，让 Claude Code 等编程 agent 借助一组辅助脚本，把一堆原始素材自动剪成可发布的成片。 |
 | 2026-11-17 | Sam Witteveen | [RAON-1 Nano: The Tiny LLM for AI Game Characters](Sam%20Witteveen/2026-11-17-RAON-1%20Nano-%20The%20Tiny%20LLM%20for%20AI%20Game%20Characters.md) · [原视频](https://www.youtube.com/watch?v=IRZqAdKcNTE) | PUBG 开发商 Krafton 开源了从自家 29B MoE 模型“转换蒸馏”而来的 1.5B 稠密小模型 RAON-1 Nano，面向游戏 NPC 和端侧智能体：不追求记住知识，而是做会用上下文的小而聪明的模型。 |
 | 2026-11-16 | Sam Witteveen | [ZGX Fury - How Fast Can it Go?](Sam%20Witteveen/2026-11-16-ZGX%20Fury%20-%20How%20Fast%20Can%20it%20Go?.md) · [原视频](https://www.youtube.com/watch?v=JVu2KicZACg) | （HP/NVIDIA 赞助）借 HP ZGX Fury 工作站讲清本地推理原理：模型能否装下、为什么有的快有的慢、并发与智能体对速度的要求，并演示断网跑多代理、本地多模态 RAG 和视频生成。 |

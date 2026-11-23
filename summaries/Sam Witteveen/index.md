@@ -1,9 +1,10 @@
 # Sam Witteveen 视频总结索引
 
-共 8 篇，按发布日期倒序。[返回总索引](../index.md)
+共 9 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-11-20 | [Microsoft Just Showed Why Harnesses Matter More Than Models](2026-11-20-Microsoft%20Just%20Showed%20Why%20Harnesses%20Matter%20More%20Than%20Models.md) · [原视频](https://www.youtube.com/watch?v=iVm3lsgxH64) | Sam 解读微软 Ignite 大会：微软最亮眼的成绩来自路由系统 Copilot Fusion 而非自家新模型，整场战略都在押注"harness（模型外围系统）比模型更重要"。 |
 | 2026-11-17 | [RAON-1 Nano: The Tiny LLM for AI Game Characters](2026-11-17-RAON-1%20Nano-%20The%20Tiny%20LLM%20for%20AI%20Game%20Characters.md) · [原视频](https://www.youtube.com/watch?v=IRZqAdKcNTE) | PUBG 开发商 Krafton 开源了从自家 29B MoE 模型“转换蒸馏”而来的 1.5B 稠密小模型 RAON-1 Nano，面向游戏 NPC 和端侧智能体：不追求记住知识，而是做会用上下文的小而聪明的模型。 |
 | 2026-11-16 | [ZGX Fury - How Fast Can it Go?](2026-11-16-ZGX%20Fury%20-%20How%20Fast%20Can%20it%20Go?.md) · [原视频](https://www.youtube.com/watch?v=JVu2KicZACg) | （HP/NVIDIA 赞助）借 HP ZGX Fury 工作站讲清本地推理原理：模型能否装下、为什么有的快有的慢、并发与智能体对速度的要求，并演示断网跑多代理、本地多模态 RAG 和视频生成。 |
 | 2026-11-10 | [Gemini 4 Carbon is Live!](2026-11-10-Gemini%204%20Carbon%20is%20Live!.md) · [原视频](https://www.youtube.com/watch?v=l32KKNKdpIk) | Sam 提前试用 Google DeepMind 的 Gemini 4 Carbon：智能度仅次于刚发布的 Fable 5.2，但每任务成本约其三分之一，在长时间自主工程、前端/3D 和原生应用开发上表现很强。 |

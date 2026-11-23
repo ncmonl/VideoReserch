@@ -1,9 +1,10 @@
 # Cole Medin 视频总结索引
 
-共 8 篇，按发布日期倒序。[返回总索引](../index.md)
+共 9 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-11-19 | [This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)](2026-11-19-This%20Skill%20Turns%20Claude%20Code%20Into%20an%20Expert%20Video%20Editor%20%28I'm%20Giving%20It%20Away%29.md) · [原视频](https://www.youtube.com/watch?v=a90pZ1DSyls) | Cole Medin 开源了自己用来剪辑全部视频的 `edit-video` skill，让 Claude Code 等编程 agent 借助一组辅助脚本，把一堆原始素材自动剪成可发布的成片。 |
 | 2026-11-16 | [5 Types of AI Software Factories Clearly Explained](2026-11-16-5%20Types%20of%20AI%20Software%20Factories%20Clearly%20Explained.md) · [原视频](https://www.youtube.com/watch?v=r5iPi8RL7A8) | Cole Medin 梳理了 5 种 AI 软件工厂（Dark / Fleet / PR / Release / Self-improving），按"人工介入程度"与"测试能否证明结果正确"两个维度比较利弊，并推荐"Release Factory"作为自主性与可控性的最佳平衡。 |
 | 2026-11-12 | [Your Complete Guide to Fable 5.2 (When to Use It, Effort Levels, Prompting)](2026-11-12-Your%20Complete%20Guide%20to%20Fable%205.2%20%28When%20to%20Use%20It,%20Effort%20Levels,%20Prompting%29.md) · [原视频](https://www.youtube.com/watch?v=fLjGgbW0Ki8) | Cole 认为 Fable 5.2 在开放式、大决策类任务上明显强于 Opus 5.5，但价格约为 Opus 的两倍以上，因此应"Fable 规划、Opus 执行"，并给出各自的推荐 effort 等级和 4 条提示词技巧。 |
 | 2026-11-10 | [11 More Tiny Coding Agent Fixes With A Stupid Amount Of Payoff (Learn These Now)](2026-11-10-11%20More%20Tiny%20Coding%20Agent%20Fixes%20With%20A%20Stupid%20Amount%20Of%20Payoff%20%28Learn%20These%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=hMEQ4rdaOLw) | 针对 AI 编码中最常见的 11 个烦恼，给出简单但收益大的解法：基本都是"向 Agent 描述问题，并和它一起修改自己的 AI 层（skills / rules / hooks）"。 |

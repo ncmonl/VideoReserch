@@ -1,6 +1,6 @@
 # 订阅频道视频总结总索引
 
-共 5 个频道、40 篇总结。
+共 5 个频道、41 篇总结。
 
 ## 频道
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1littlecoder | 8 | 2026-10-27 | [index](1littlecoder/index.md) |
 | AI Jason | 8 | 2026-09-23 | [index](AI%20Jason/index.md) |
-| Cole Medin | 8 | 2026-11-16 | [index](Cole%20Medin/index.md) |
+| Cole Medin | 9 | 2026-11-19 | [index](Cole%20Medin/index.md) |
 | Dave Ebbelaar | 8 | 2026-11-13 | [index](Dave%20Ebbelaar/index.md) |
 | Sam Witteveen | 8 | 2026-11-17 | [index](Sam%20Witteveen/index.md) |
 
@@ -16,6 +16,7 @@
 
 | 发布日期 | 频道 | 标题 | 简介 |
 |---|---|---|---|
+| 2026-11-19 | Cole Medin | [This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)](Cole%20Medin/2026-11-19-This%20Skill%20Turns%20Claude%20Code%20Into%20an%20Expert%20Video%20Editor%20%28I'm%20Giving%20It%20Away%29.md) · [原视频](https://www.youtube.com/watch?v=a90pZ1DSyls) | Cole Medin 开源了自己用来剪辑全部视频的 `edit-video` skill，让 Claude Code 等编程 agent 借助一组辅助脚本，把一堆原始素材自动剪成可发布的成片。 |
 | 2026-11-17 | Sam Witteveen | [RAON-1 Nano: The Tiny LLM for AI Game Characters](Sam%20Witteveen/2026-11-17-RAON-1%20Nano-%20The%20Tiny%20LLM%20for%20AI%20Game%20Characters.md) · [原视频](https://www.youtube.com/watch?v=IRZqAdKcNTE) | PUBG 开发商 Krafton 开源了从自家 29B MoE 模型“转换蒸馏”而来的 1.5B 稠密小模型 RAON-1 Nano，面向游戏 NPC 和端侧智能体：不追求记住知识，而是做会用上下文的小而聪明的模型。 |
 | 2026-11-16 | Sam Witteveen | [ZGX Fury - How Fast Can it Go?](Sam%20Witteveen/2026-11-16-ZGX%20Fury%20-%20How%20Fast%20Can%20it%20Go?.md) · [原视频](https://www.youtube.com/watch?v=JVu2KicZACg) | （HP/NVIDIA 赞助）借 HP ZGX Fury 工作站讲清本地推理原理：模型能否装下、为什么有的快有的慢、并发与智能体对速度的要求，并演示断网跑多代理、本地多模态 RAG 和视频生成。 |
 | 2026-11-16 | Cole Medin | [5 Types of AI Software Factories Clearly Explained](Cole%20Medin/2026-11-16-5%20Types%20of%20AI%20Software%20Factories%20Clearly%20Explained.md) · [原视频](https://www.youtube.com/watch?v=r5iPi8RL7A8) | Cole Medin 梳理了 5 种 AI 软件工厂（Dark / Fleet / PR / Release / Self-improving），按"人工介入程度"与"测试能否证明结果正确"两个维度比较利弊，并推荐"Release Factory"作为自主性与可控性的最佳平衡。 |

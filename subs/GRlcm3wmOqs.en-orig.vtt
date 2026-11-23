@@ -1,0 +1,3896 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:01.790 align:start position:0%
+ 
+Welcome<00:00:00.400><c> to</c><00:00:00.500><c> Tiny</c><00:00:00.900><c> Software</c><00:00:01.200><c> Factories</c>
+
+00:00:01.790 --> 00:00:01.800 align:start position:0%
+Welcome to Tiny Software Factories
+ 
+
+00:00:01.800 --> 00:00:03.790 align:start position:0%
+Welcome to Tiny Software Factories
+lesson<00:00:02.200><c> two.</c><00:00:02.600><c> Here,</c><00:00:02.800><c> we</c><00:00:03.000><c> push</c><00:00:03.200><c> your</c><00:00:03.400><c> tiny</c>
+
+00:00:03.790 --> 00:00:03.800 align:start position:0%
+lesson two. Here, we push your tiny
+ 
+
+00:00:03.800 --> 00:00:05.890 align:start position:0%
+lesson two. Here, we push your tiny
+software<00:00:04.200><c> factories</c><00:00:04.800><c> to</c><00:00:04.800><c> the</c><00:00:05.000><c> next</c><00:00:05.400><c> level</c><00:00:05.800><c> by</c>
+
+00:00:05.890 --> 00:00:05.900 align:start position:0%
+software factories to the next level by
+ 
+
+00:00:05.900 --> 00:00:08.390 align:start position:0%
+software factories to the next level by
+understanding<00:00:06.800><c> its</c><00:00:07.000><c> role</c><00:00:07.500><c> as</c><00:00:07.800><c> liquid</c>
+
+00:00:08.390 --> 00:00:08.400 align:start position:0%
+understanding its role as liquid
+ 
+
+00:00:08.400 --> 00:00:10.190 align:start position:0%
+understanding its role as liquid
+software.<00:00:09.100><c> More</c><00:00:09.300><c> on</c><00:00:09.400><c> that</c><00:00:09.600><c> in</c><00:00:09.700><c> a</c><00:00:09.800><c> moment.</c>
+
+00:00:10.190 --> 00:00:10.200 align:start position:0%
+software. More on that in a moment.
+ 
+
+00:00:10.200 --> 00:00:12.690 align:start position:0%
+software. More on that in a moment.
+Let's<00:00:10.500><c> first</c><00:00:10.900><c> talk</c><00:00:11.200><c> about</c><00:00:11.600><c> the</c><00:00:11.700><c> big</c><00:00:12.100><c> picture.</c>
+
+00:00:12.690 --> 00:00:12.700 align:start position:0%
+Let's first talk about the big picture.
+ 
+
+00:00:12.700 --> 00:00:14.990 align:start position:0%
+Let's first talk about the big picture.
+If<00:00:12.900><c> you</c><00:00:13.000><c> want</c><00:00:13.200><c> to</c><00:00:13.300><c> multiply</c><00:00:14.000><c> your</c><00:00:14.200><c> impact</c><00:00:14.800><c> as</c>
+
+00:00:14.990 --> 00:00:15.000 align:start position:0%
+If you want to multiply your impact as
+ 
+
+00:00:15.000 --> 00:00:17.090 align:start position:0%
+If you want to multiply your impact as
+an<00:00:15.100><c> engineer,</c><00:00:15.700><c> you</c><00:00:15.800><c> have</c><00:00:16.100><c> to</c><00:00:16.200><c> move</c><00:00:16.500><c> past</c>
+
+00:00:17.090 --> 00:00:17.100 align:start position:0%
+an engineer, you have to move past
+ 
+
+00:00:17.100 --> 00:00:19.490 align:start position:0%
+an engineer, you have to move past
+fixating<00:00:17.700><c> on</c><00:00:17.800><c> the</c><00:00:17.900><c> primitives</c><00:00:18.600><c> of</c><00:00:18.800><c> agents,</c>
+
+00:00:19.490 --> 00:00:19.500 align:start position:0%
+fixating on the primitives of agents,
+ 
+
+00:00:19.500 --> 00:00:21.190 align:start position:0%
+fixating on the primitives of agents,
+the models,<00:00:20.000><c> the</c><00:00:20.100><c> tools,</c><00:00:20.500><c> the</c><00:00:20.600><c> harnesses.</c>
+
+00:00:21.190 --> 00:00:21.200 align:start position:0%
+the models, the tools, the harnesses.
+ 
+
+00:00:21.200 --> 00:00:22.590 align:start position:0%
+the models, the tools, the harnesses.
+What's<00:00:21.500><c> the</c><00:00:21.600><c> high-leverage</c><00:00:22.100><c> thing</c><00:00:22.500><c> you</c>
+
+00:00:22.590 --> 00:00:22.600 align:start position:0%
+What's the high-leverage thing you
+ 
+
+00:00:22.600 --> 00:00:25.090 align:start position:0%
+What's the high-leverage thing you
+should<00:00:22.800><c> focus</c><00:00:23.200><c> on</c><00:00:23.600><c> instead?</c><00:00:24.200><c> It's</c><00:00:24.400><c> making</c><00:00:25.000><c> a</c>
+
+00:00:25.090 --> 00:00:25.100 align:start position:0%
+should focus on instead? It's making a
+ 
+
+00:00:25.100 --> 00:00:28.090 align:start position:0%
+should focus on instead? It's making a
+meta-optimization<00:00:26.500><c> around</c><00:00:27.100><c> how</c><00:00:27.500><c> you</c><00:00:27.700><c> work.</c>
+
+00:00:28.090 --> 00:00:28.100 align:start position:0%
+meta-optimization around how you work.
+ 
+
+00:00:28.100 --> 00:00:30.490 align:start position:0%
+meta-optimization around how you work.
+The<00:00:28.200><c> biggest</c><00:00:28.700><c> meta-optimization</c><00:00:29.800><c> engineers</c>
+
+00:00:30.490 --> 00:00:30.500 align:start position:0%
+The biggest meta-optimization engineers
+ 
+
+00:00:30.500 --> 00:00:32.990 align:start position:0%
+The biggest meta-optimization engineers
+are<00:00:30.700><c> getting</c><00:00:31.100><c> ahead</c><00:00:31.400><c> on</c><00:00:31.800><c> right</c><00:00:32.200><c> now</c><00:00:32.700><c> is</c><00:00:32.800><c> in</c><00:00:32.900><c> the</c>
+
+00:00:32.990 --> 00:00:33.000 align:start position:0%
+are getting ahead on right now is in the
+ 
+
+00:00:33.000 --> 00:00:35.190 align:start position:0%
+are getting ahead on right now is in the
+shift<00:00:33.500><c> from</c><00:00:33.700><c> human</c><00:00:34.100><c> in</c><00:00:34.200><c> the</c><00:00:34.300><c> loop</c><00:00:34.600><c> to</c><00:00:34.800><c> human</c>
+
+00:00:35.190 --> 00:00:35.200 align:start position:0%
+shift from human in the loop to human
+ 
+
+00:00:35.200 --> 00:00:38.090 align:start position:0%
+shift from human in the loop to human
+near<00:00:35.500><c> the</c><00:00:35.600><c> loop</c><00:00:36.000><c> to</c><00:00:36.100><c> fully</c><00:00:36.800><c> out</c><00:00:37.200><c> the</c><00:00:37.300><c> loop.</c><00:00:37.800><c> Why</c>
+
+00:00:38.090 --> 00:00:38.100 align:start position:0%
+near the loop to fully out the loop. Why
+ 
+
+00:00:38.100 --> 00:00:39.890 align:start position:0%
+near the loop to fully out the loop. Why
+does<00:00:38.300><c> this</c><00:00:38.500><c> optimization</c><00:00:39.300><c> matter?</c><00:00:39.800><c> It's</c>
+
+00:00:39.890 --> 00:00:39.900 align:start position:0%
+does this optimization matter? It's
+ 
+
+00:00:39.900 --> 00:00:42.090 align:start position:0%
+does this optimization matter? It's
+because<00:00:40.200><c> the</c><00:00:40.300><c> scale</c><00:00:40.900><c> of</c><00:00:41.000><c> intelligence</c><00:00:41.900><c> you</c>
+
+00:00:42.090 --> 00:00:42.100 align:start position:0%
+because the scale of intelligence you
+ 
+
+00:00:42.100 --> 00:00:44.390 align:start position:0%
+because the scale of intelligence you
+have<00:00:42.400><c> operating</c><00:00:43.100><c> on</c><00:00:43.500><c> your</c><00:00:43.600><c> behalf</c><00:00:44.200><c> is</c>
+
+00:00:44.390 --> 00:00:44.400 align:start position:0%
+have operating on your behalf is
+ 
+
+00:00:44.400 --> 00:00:47.290 align:start position:0%
+have operating on your behalf is
+directly<00:00:45.200><c> causal</c><00:00:45.800><c> to</c><00:00:45.900><c> the</c><00:00:46.200><c> impact</c><00:00:46.800><c> you</c><00:00:47.100><c> can</c>
+
+00:00:47.290 --> 00:00:47.300 align:start position:0%
+directly causal to the impact you can
+ 
+
+00:00:47.300 --> 00:00:49.790 align:start position:0%
+directly causal to the impact you can
+have<00:00:47.700><c> as</c><00:00:47.900><c> an</c><00:00:48.000><c> agentic</c><00:00:48.900><c> engineer.</c><00:00:49.600><c> When</c><00:00:49.700><c> you're</c>
+
+00:00:49.790 --> 00:00:49.800 align:start position:0%
+have as an agentic engineer. When you're
+ 
+
+00:00:49.800 --> 00:00:51.490 align:start position:0%
+have as an agentic engineer. When you're
+stuck<00:00:50.000><c> in</c><00:00:50.200><c> the</c><00:00:50.300><c> loop,</c><00:00:50.500><c> you</c><00:00:50.600><c> prompt</c><00:00:51.000><c> back</c><00:00:51.300><c> and</c>
+
+00:00:51.490 --> 00:00:51.500 align:start position:0%
+stuck in the loop, you prompt back and
+ 
+
+00:00:51.500 --> 00:00:53.290 align:start position:0%
+stuck in the loop, you prompt back and
+forth<00:00:51.700><c> with</c><00:00:51.800><c> your</c><00:00:52.000><c> agent</c><00:00:52.400><c> and</c><00:00:52.500><c> it</c><00:00:52.600><c> works</c><00:00:52.900><c> until</c>
+
+00:00:53.290 --> 00:00:53.300 align:start position:0%
+forth with your agent and it works until
+ 
+
+00:00:53.300 --> 00:00:56.090 align:start position:0%
+forth with your agent and it works until
+it<00:00:53.400><c> needs</c><00:00:53.700><c> you.</c><00:00:54.000><c> Here,</c><00:00:54.400><c> make</c><00:00:54.600><c> no</c><00:00:55.000><c> mistake,</c><00:00:55.700><c> you</c>
+
+00:00:56.090 --> 00:00:56.100 align:start position:0%
+it needs you. Here, make no mistake, you
+ 
+
+00:00:56.100 --> 00:00:57.590 align:start position:0%
+it needs you. Here, make no mistake, you
+are<00:00:56.400><c> the</c><00:00:56.500><c> bottleneck.</c><00:00:57.200><c> Now,</c><00:00:57.400><c> when</c><00:00:57.500><c> you're</c>
+
+00:00:57.590 --> 00:00:57.600 align:start position:0%
+are the bottleneck. Now, when you're
+ 
+
+00:00:57.600 --> 00:00:59.790 align:start position:0%
+are the bottleneck. Now, when you're
+near<00:00:57.900><c> the</c><00:00:58.000><c> loop,</c><00:00:58.400><c> your</c><00:00:58.600><c> proactive</c><00:00:59.300><c> agents</c>
+
+00:00:59.790 --> 00:00:59.800 align:start position:0%
+near the loop, your proactive agents
+ 
+
+00:00:59.800 --> 00:01:01.790 align:start position:0%
+near the loop, your proactive agents
+operate<00:01:00.200><c> for</c><00:01:00.300><c> you</c><00:01:00.500><c> around</c><00:01:01.000><c> the</c><00:01:01.100><c> clock</c><00:01:01.600><c> and</c>
+
+00:01:01.790 --> 00:01:01.800 align:start position:0%
+operate for you around the clock and
+ 
+
+00:01:01.800 --> 00:01:03.990 align:start position:0%
+operate for you around the clock and
+only<00:01:02.200><c> stop</c><00:01:02.700><c> when</c><00:01:02.800><c> they</c><00:01:03.000><c> reach</c><00:01:03.300><c> a</c><00:01:03.400><c> decision</c>
+
+00:01:03.990 --> 00:01:04.000 align:start position:0%
+only stop when they reach a decision
+ 
+
+00:01:04.000 --> 00:01:06.090 align:start position:0%
+only stop when they reach a decision
+point<00:01:04.400><c> with</c><00:01:04.500><c> a</c><00:01:04.600><c> result</c><00:01:05.100><c> that</c><00:01:05.300><c> needs</c><00:01:05.800><c> your</c>
+
+00:01:06.090 --> 00:01:06.100 align:start position:0%
+point with a result that needs your
+ 
+
+00:01:06.100 --> 00:01:07.590 align:start position:0%
+point with a result that needs your
+attention.<00:01:06.800><c> When</c><00:01:06.900><c> you're</c><00:01:07.100><c> out</c><00:01:07.200><c> the</c><00:01:07.300><c> loop,</c>
+
+00:01:07.590 --> 00:01:07.600 align:start position:0%
+attention. When you're out the loop,
+ 
+
+00:01:07.600 --> 00:01:10.590 align:start position:0%
+attention. When you're out the loop,
+your<00:01:07.800><c> system</c><00:01:08.100><c> works</c><00:01:08.400><c> for</c><00:01:08.600><c> you</c><00:01:08.900><c> 24/7</c><00:01:09.800><c> with</c><00:01:10.100><c> zero</c>
+
+00:01:10.590 --> 00:01:10.600 align:start position:0%
+your system works for you 24/7 with zero
+ 
+
+00:01:10.600 --> 00:01:12.890 align:start position:0%
+your system works for you 24/7 with zero
+expectation<00:01:11.400><c> that</c><00:01:11.600><c> you'll</c><00:01:11.800><c> show</c><00:01:12.100><c> up</c><00:01:12.400><c> at</c><00:01:12.500><c> all.</c>
+
+00:01:12.890 --> 00:01:12.900 align:start position:0%
+expectation that you'll show up at all.
+ 
+
+00:01:12.900 --> 00:01:14.890 align:start position:0%
+expectation that you'll show up at all.
+Here,<00:01:13.300><c> in</c><00:01:13.500><c> tiny</c><00:01:13.800><c> software</c><00:01:14.100><c> factories,</c><00:01:14.800><c> we</c>
+
+00:01:14.890 --> 00:01:14.900 align:start position:0%
+Here, in tiny software factories, we
+ 
+
+00:01:14.900 --> 00:01:16.790 align:start position:0%
+Here, in tiny software factories, we
+focus<00:01:15.400><c> on</c><00:01:15.600><c> the</c><00:01:15.700><c> shift</c><00:01:16.200><c> from</c><00:01:16.400><c> in</c><00:01:16.600><c> the</c><00:01:16.635><c> [music]</c>
+
+00:01:16.790 --> 00:01:16.800 align:start position:0%
+focus on the shift from in the [music]
+ 
+
+00:01:16.800 --> 00:01:18.990 align:start position:0%
+focus on the shift from in the [music]
+loop<00:01:17.100><c> to</c><00:01:17.200><c> near</c><00:01:17.500><c> the</c><00:01:17.600><c> loop.</c><00:01:18.000><c> But</c><00:01:18.200><c> that's</c><00:01:18.600><c> not</c>
+
+00:01:18.990 --> 00:01:19.000 align:start position:0%
+loop to near the loop. But that's not
+ 
+
+00:01:19.000 --> 00:01:20.790 align:start position:0%
+loop to near the loop. But that's not
+all<00:01:19.200><c> tiny</c><00:01:19.500><c> software</c><00:01:19.800><c> factories</c><00:01:20.300><c> is</c><00:01:20.400><c> about.</c>
+
+00:01:20.790 --> 00:01:20.800 align:start position:0%
+all tiny software factories is about.
+ 
+
+00:01:20.800 --> 00:01:22.790 align:start position:0%
+all tiny software factories is about.
+The<00:01:20.900><c> tiny</c><00:01:21.300><c> software</c><00:01:21.600><c> factory</c><00:01:22.000><c> architecture</c>
+
+00:01:22.790 --> 00:01:22.800 align:start position:0%
+The tiny software factory architecture
+ 
+
+00:01:22.800 --> 00:01:25.590 align:start position:0%
+The tiny software factory architecture
+is<00:01:22.900><c> designed</c><00:01:23.500><c> with</c><00:01:23.800><c> two</c><00:01:24.200><c> key</c><00:01:24.600><c> objectives</c><00:01:25.400><c> in</c>
+
+00:01:25.590 --> 00:01:25.600 align:start position:0%
+is designed with two key objectives in
+ 
+
+00:01:25.600 --> 00:01:28.290 align:start position:0%
+is designed with two key objectives in
+mind.<00:01:26.100><c> Be</c><00:01:26.300><c> rapidly</c><00:01:26.900><c> deployable</c><00:01:27.600><c> in</c><00:01:27.800><c> just</c>
+
+00:01:28.290 --> 00:01:28.300 align:start position:0%
+mind. Be rapidly deployable in just
+ 
+
+00:01:28.300 --> 00:01:30.090 align:start position:0%
+mind. Be rapidly deployable in just
+three<00:01:28.600><c> steps,</c><00:01:29.200><c> init,</c><00:01:29.500><c> configure,</c>
+
+00:01:30.090 --> 00:01:30.100 align:start position:0%
+three steps, init, configure,
+ 
+
+00:01:30.100 --> 00:01:32.290 align:start position:0%
+three steps, init, configure,
+specialize,<00:01:31.000><c> and</c><00:01:31.100><c> second,</c><00:01:31.400><c> take</c><00:01:31.700><c> the</c><00:01:31.800><c> shape</c>
+
+00:01:32.290 --> 00:01:32.300 align:start position:0%
+specialize, and second, take the shape
+ 
+
+00:01:32.300 --> 00:01:34.190 align:start position:0%
+specialize, and second, take the shape
+of<00:01:32.400><c> the</c><00:01:32.500><c> problem</c><00:01:33.200><c> you're</c><00:01:33.300><c> solving.</c><00:01:33.900><c> So,</c><00:01:34.000><c> what</c>
+
+00:01:34.190 --> 00:01:34.200 align:start position:0%
+of the problem you're solving. So, what
+ 
+
+00:01:34.200 --> 00:01:36.390 align:start position:0%
+of the problem you're solving. So, what
+does<00:01:34.400><c> it</c><00:01:34.500><c> mean</c><00:01:34.800><c> to</c><00:01:35.000><c> take</c><00:01:35.500><c> the</c><00:01:35.600><c> shape</c><00:01:36.100><c> of</c><00:01:36.300><c> the</c>
+
+00:01:36.390 --> 00:01:36.400 align:start position:0%
+does it mean to take the shape of the
+ 
+
+00:01:36.400 --> 00:01:38.390 align:start position:0%
+does it mean to take the shape of the
+problem<00:01:37.100><c> you're</c><00:01:37.200><c> solving?</c><00:01:37.800><c> With</c><00:01:38.000><c> rising</c>
+
+00:01:38.390 --> 00:01:38.400 align:start position:0%
+problem you're solving? With rising
+ 
+
+00:01:38.400 --> 00:01:41.190 align:start position:0%
+problem you're solving? With rising
+intelligence<00:01:39.200><c> and</c><00:01:39.400><c> decreasing</c><00:01:40.400><c> token</c><00:01:40.700><c> costs,</c>
+
+00:01:41.190 --> 00:01:41.200 align:start position:0%
+intelligence and decreasing token costs,
+ 
+
+00:01:41.200 --> 00:01:43.490 align:start position:0%
+intelligence and decreasing token costs,
+a<00:01:41.300><c> new</c><00:01:41.600><c> type</c><00:01:41.800><c> of</c><00:01:42.000><c> software</c><00:01:42.400><c> is</c><00:01:42.600><c> emerging</c><00:01:43.300><c> that</c>
+
+00:01:43.490 --> 00:01:43.500 align:start position:0%
+a new type of software is emerging that
+ 
+
+00:01:43.500 --> 00:01:45.990 align:start position:0%
+a new type of software is emerging that
+changes<00:01:44.200><c> shape</c><00:01:44.700><c> based</c><00:01:45.000><c> on</c><00:01:45.200><c> the</c><00:01:45.200><c> problem</c><00:01:45.800><c> it's</c>
+
+00:01:45.990 --> 00:01:46.000 align:start position:0%
+changes shape based on the problem it's
+ 
+
+00:01:46.000 --> 00:01:48.190 align:start position:0%
+changes shape based on the problem it's
+meant<00:01:46.300><c> to</c><00:01:46.400><c> solve.</c><00:01:47.000><c> And</c><00:01:47.100><c> the</c><00:01:47.200><c> real</c><00:01:47.500><c> value</c><00:01:47.900><c> here</c>
+
+00:01:48.190 --> 00:01:48.200 align:start position:0%
+meant to solve. And the real value here
+ 
+
+00:01:48.200 --> 00:01:50.690 align:start position:0%
+meant to solve. And the real value here
+is<00:01:48.400><c> this,</c><00:01:48.900><c> it</c><00:01:48.900><c> keeps</c><00:01:49.400><c> changing</c><00:01:49.900><c> shape.</c><00:01:50.400><c> As</c><00:01:50.500><c> you</c>
+
+00:01:50.690 --> 00:01:50.700 align:start position:0%
+is this, it keeps changing shape. As you
+ 
+
+00:01:50.700 --> 00:01:52.390 align:start position:0%
+is this, it keeps changing shape. As you
+learn<00:01:51.000><c> more</c><00:01:51.300><c> about</c><00:01:51.500><c> your</c><00:01:51.700><c> problem,</c><00:01:52.200><c> your</c>
+
+00:01:52.390 --> 00:01:52.400 align:start position:0%
+learn more about your problem, your
+ 
+
+00:01:52.400 --> 00:01:54.590 align:start position:0%
+learn more about your problem, your
+software<00:01:52.900><c> changes</c><00:01:53.400><c> shape</c><00:01:53.700><c> to</c><00:01:53.800><c> solve</c><00:01:54.200><c> it.</c><00:01:54.400><c> This</c>
+
+00:01:54.590 --> 00:01:54.600 align:start position:0%
+software changes shape to solve it. This
+ 
+
+00:01:54.600 --> 00:01:57.090 align:start position:0%
+software changes shape to solve it. This
+new<00:01:55.200><c> liquid</c><00:01:55.700><c> software</c><00:01:56.400><c> has</c><00:01:56.600><c> the</c><00:01:56.800><c> unique</c>
+
+00:01:57.090 --> 00:01:57.100 align:start position:0%
+new liquid software has the unique
+ 
+
+00:01:57.100 --> 00:01:59.890 align:start position:0%
+new liquid software has the unique
+property<00:01:57.800><c> of</c><00:01:57.800><c> being</c><00:01:58.100><c> designed</c><00:01:59.000><c> from</c><00:01:59.300><c> day</c><00:01:59.600><c> one</c>
+
+00:01:59.890 --> 00:01:59.900 align:start position:0%
+property of being designed from day one
+ 
+
+00:01:59.900 --> 00:02:02.682 align:start position:0%
+property of being designed from day one
+to<00:02:00.192><c> customized</c><00:02:00.892><c> by</c><00:02:01.292><c> you.</c><00:02:01.692><c> The</c><00:02:01.792><c> tiny</c><00:02:02.292><c> software</c>
+
+00:02:02.682 --> 00:02:02.692 align:start position:0%
+to customized by you. The tiny software
+ 
+
+00:02:02.692 --> 00:02:05.282 align:start position:0%
+to customized by you. The tiny software
+factory<00:02:03.292><c> is</c><00:02:03.892><c> liquid</c><00:02:04.392><c> software.</c><00:02:05.092><c> It's</c>
+
+00:02:05.282 --> 00:02:05.292 align:start position:0%
+factory is liquid software. It's
+ 
+
+00:02:05.292 --> 00:02:07.682 align:start position:0%
+factory is liquid software. It's
+designed<00:02:05.892><c> to</c><00:02:06.092><c> be</c><00:02:06.192><c> customized</c><00:02:06.892><c> to</c><00:02:06.992><c> adapt</c><00:02:07.492><c> to</c><00:02:07.592><c> a</c>
+
+00:02:07.682 --> 00:02:07.692 align:start position:0%
+designed to be customized to adapt to a
+ 
+
+00:02:07.692 --> 00:02:09.882 align:start position:0%
+designed to be customized to adapt to a
+specific<00:02:08.292><c> problem</c><00:02:08.792><c> you</c><00:02:08.992><c> need</c><00:02:09.192><c> to</c><00:02:09.292><c> solve</c>
+
+00:02:09.882 --> 00:02:09.892 align:start position:0%
+specific problem you need to solve
+ 
+
+00:02:09.892 --> 00:02:12.082 align:start position:0%
+specific problem you need to solve
+around<00:02:10.292><c> the</c><00:02:10.392><c> clock</c><00:02:10.892><c> with</c><00:02:11.092><c> you</c><00:02:11.292><c> near</c><00:02:11.592><c> the</c><00:02:11.792><c> loop</c>
+
+00:02:12.082 --> 00:02:12.092 align:start position:0%
+around the clock with you near the loop
+ 
+
+00:02:12.092 --> 00:02:14.682 align:start position:0%
+around the clock with you near the loop
+instead<00:02:12.892><c> of</c><00:02:13.092><c> in</c><00:02:13.292><c> it.</c><00:02:13.392><c> If</c><00:02:13.692><c> this</c><00:02:13.992><c> new</c><00:02:14.192><c> class</c><00:02:14.592><c> of</c>
+
+00:02:14.682 --> 00:02:14.692 align:start position:0%
+instead of in it. If this new class of
+ 
+
+00:02:14.692 --> 00:02:16.482 align:start position:0%
+instead of in it. If this new class of
+liquid<00:02:14.992><c> software</c><00:02:15.592><c> interests</c><00:02:15.992><c> you,</c><00:02:16.092><c> stick</c>
+
+00:02:16.482 --> 00:02:16.492 align:start position:0%
+liquid software interests you, stick
+ 
+
+00:02:16.492 --> 00:02:18.882 align:start position:0%
+liquid software interests you, stick
+around<00:02:17.092><c> and</c><00:02:17.292><c> let's</c><00:02:17.692><c> init,</c><00:02:18.092><c> config,</c><00:02:18.792><c> and</c>
+
+00:02:18.882 --> 00:02:18.892 align:start position:0%
+around and let's init, config, and
+ 
+
+00:02:18.892 --> 00:02:22.382 align:start position:0%
+around and let's init, config, and
+specialize<00:02:19.992><c> your</c><00:02:20.092><c> powerful</c><00:02:20.992><c> tiny</c><00:02:21.592><c> software</c>
+
+00:02:22.382 --> 00:02:22.392 align:start position:0%
+specialize your powerful tiny software
+ 
+
+00:02:22.392 --> 00:02:28.282 align:start position:0%
+specialize your powerful tiny software
+factories.<00:02:22.791><c> [music]</c>
+
+00:02:28.282 --> 00:02:28.292 align:start position:0%
+ 
+ 
+
+00:02:28.292 --> 00:02:30.282 align:start position:0%
+ 
+In<00:02:28.492><c> lesson</c><00:02:28.692><c> two</c><00:02:29.192><c> and</c><00:02:29.292><c> throughout</c><00:02:29.792><c> tiny</c>
+
+00:02:30.282 --> 00:02:30.292 align:start position:0%
+In lesson two and throughout tiny
+ 
+
+00:02:30.292 --> 00:02:32.382 align:start position:0%
+In lesson two and throughout tiny
+software<00:02:30.592><c> factories,</c><00:02:31.392><c> we'll</c><00:02:31.592><c> use</c><00:02:31.792><c> a</c><00:02:31.892><c> feature</c>
+
+00:02:32.382 --> 00:02:32.392 align:start position:0%
+software factories, we'll use a feature
+ 
+
+00:02:32.392 --> 00:02:34.582 align:start position:0%
+software factories, we'll use a feature
+map<00:02:32.792><c> to</c><00:02:32.992><c> incrementally</c><00:02:33.592><c> reveal</c><00:02:34.092><c> features</c>
+
+00:02:34.582 --> 00:02:34.592 align:start position:0%
+map to incrementally reveal features
+ 
+
+00:02:34.592 --> 00:02:36.582 align:start position:0%
+map to incrementally reveal features
+within<00:02:34.892><c> the</c><00:02:34.992><c> factory.</c><00:02:35.592><c> This</c><00:02:35.692><c> is</c><00:02:35.892><c> level</c><00:02:36.092><c> two</c><00:02:36.492><c> of</c>
+
+00:02:36.582 --> 00:02:36.592 align:start position:0%
+within the factory. This is level two of
+ 
+
+00:02:36.592 --> 00:02:38.082 align:start position:0%
+within the factory. This is level two of
+four<00:02:36.892><c> factories.</c><00:02:37.592><c> We're</c><00:02:37.692><c> going</c><00:02:37.792><c> to</c><00:02:37.892><c> work</c>
+
+00:02:38.082 --> 00:02:38.092 align:start position:0%
+four factories. We're going to work
+ 
+
+00:02:38.092 --> 00:02:40.382 align:start position:0%
+four factories. We're going to work
+through<00:02:38.192><c> 14</c><00:02:38.992><c> features</c><00:02:39.492><c> one</c><00:02:39.792><c> at</c><00:02:39.892><c> a</c><00:02:39.892><c> time</c><00:02:40.292><c> and</c>
+
+00:02:40.382 --> 00:02:40.392 align:start position:0%
+through 14 features one at a time and
+ 
+
+00:02:40.392 --> 00:02:42.582 align:start position:0%
+through 14 features one at a time and
+explain<00:02:40.892><c> why</c><00:02:41.292><c> it's</c><00:02:41.592><c> valuable</c><00:02:42.192><c> for</c><00:02:42.392><c> your</c>
+
+00:02:42.582 --> 00:02:42.592 align:start position:0%
+explain why it's valuable for your
+ 
+
+00:02:42.592 --> 00:02:44.882 align:start position:0%
+explain why it's valuable for your
+engineering.<00:02:43.392><c> Every</c><00:02:43.592><c> feature</c><00:02:44.092><c> sits</c><00:02:44.392><c> on</c><00:02:44.592><c> one</c>
+
+00:02:44.882 --> 00:02:44.892 align:start position:0%
+engineering. Every feature sits on one
+ 
+
+00:02:44.892 --> 00:02:46.782 align:start position:0%
+engineering. Every feature sits on one
+of<00:02:44.992><c> three</c><00:02:45.192><c> dimensions.</c><00:02:45.892><c> We</c><00:02:45.992><c> have</c><00:02:46.292><c> effort,</c><00:02:46.692><c> we</c>
+
+00:02:46.782 --> 00:02:46.792 align:start position:0%
+of three dimensions. We have effort, we
+ 
+
+00:02:46.792 --> 00:02:48.782 align:start position:0%
+of three dimensions. We have effort, we
+have<00:02:46.992><c> value,</c><00:02:47.392><c> and</c><00:02:47.492><c> then</c><00:02:47.592><c> a</c><00:02:47.692><c> third</c><00:02:48.092><c> dimension</c>
+
+00:02:48.782 --> 00:02:48.792 align:start position:0%
+have value, and then a third dimension
+ 
+
+00:02:48.792 --> 00:02:50.782 align:start position:0%
+have value, and then a third dimension
+of<00:02:49.192><c> skill.</c><00:02:49.892><c> Just</c><00:02:50.092><c> like</c><00:02:50.192><c> lesson</c><00:02:50.492><c> one,</c><00:02:50.692><c> we'll</c>
+
+00:02:50.782 --> 00:02:50.792 align:start position:0%
+of skill. Just like lesson one, we'll
+ 
+
+00:02:50.792 --> 00:02:53.282 align:start position:0%
+of skill. Just like lesson one, we'll
+keep<00:02:51.092><c> these</c><00:02:51.292><c> simple</c><00:02:51.892><c> and</c><00:02:51.992><c> focus</c><00:02:52.492><c> on</c><00:02:52.892><c> effort</c>
+
+00:02:53.282 --> 00:02:53.292 align:start position:0%
+keep these simple and focus on effort
+ 
+
+00:02:53.292 --> 00:02:55.482 align:start position:0%
+keep these simple and focus on effort
+and<00:02:53.492><c> value.</c><00:02:53.992><c> If</c><00:02:54.092><c> you</c><00:02:54.292><c> missed</c><00:02:54.692><c> lesson</c><00:02:54.992><c> one,</c>
+
+00:02:55.482 --> 00:02:55.492 align:start position:0%
+and value. If you missed lesson one,
+ 
+
+00:02:55.492 --> 00:02:56.782 align:start position:0%
+and value. If you missed lesson one,
+definitely<00:02:55.792><c> check</c><00:02:55.992><c> that</c><00:02:56.192><c> out.</c><00:02:56.392><c> There</c><00:02:56.692><c> we</c>
+
+00:02:56.782 --> 00:02:56.792 align:start position:0%
+definitely check that out. There we
+ 
+
+00:02:56.792 --> 00:02:58.882 align:start position:0%
+definitely check that out. There we
+cover<00:02:56.992><c> the</c><00:02:57.092><c> foundations</c><00:02:58.292><c> of</c><00:02:58.392><c> the</c><00:02:58.492><c> tiny</c>
+
+00:02:58.882 --> 00:02:58.892 align:start position:0%
+cover the foundations of the tiny
+ 
+
+00:02:58.892 --> 00:03:00.982 align:start position:0%
+cover the foundations of the tiny
+software<00:02:59.292><c> factory</c><00:02:59.892><c> architecture.</c><00:03:00.592><c> Here</c>
+
+00:03:00.982 --> 00:03:00.992 align:start position:0%
+software factory architecture. Here
+ 
+
+00:03:00.992 --> 00:03:03.682 align:start position:0%
+software factory architecture. Here
+we're<00:03:01.092><c> stacking</c><00:03:01.692><c> up</c><00:03:01.892><c> 14</c><00:03:02.592><c> new</c><00:03:02.792><c> features</c><00:03:03.292><c> on</c><00:03:03.392><c> top</c>
+
+00:03:03.682 --> 00:03:03.692 align:start position:0%
+we're stacking up 14 new features on top
+ 
+
+00:03:03.692 --> 00:03:06.082 align:start position:0%
+we're stacking up 14 new features on top
+of<00:03:03.792><c> it</c><00:03:03.992><c> to</c><00:03:04.092><c> expand</c><00:03:04.792><c> the</c><00:03:04.892><c> capabilities</c><00:03:05.792><c> your</c>
+
+00:03:06.082 --> 00:03:06.092 align:start position:0%
+of it to expand the capabilities your
+ 
+
+00:03:06.092 --> 00:03:08.782 align:start position:0%
+of it to expand the capabilities your
+factories<00:03:06.592><c> have</c><00:03:07.092><c> out</c><00:03:07.292><c> of</c><00:03:07.392><c> the</c><00:03:07.492><c> box.</c><00:03:08.192><c> The</c><00:03:08.292><c> first</c>
+
+00:03:08.782 --> 00:03:08.792 align:start position:0%
+factories have out of the box. The first
+ 
+
+00:03:08.792 --> 00:03:10.782 align:start position:0%
+factories have out of the box. The first
+and<00:03:08.992><c> most</c><00:03:09.192><c> important</c><00:03:09.592><c> property</c><00:03:10.092><c> of</c><00:03:10.292><c> every</c>
+
+00:03:10.782 --> 00:03:10.792 align:start position:0%
+and most important property of every
+ 
+
+00:03:10.792 --> 00:03:13.082 align:start position:0%
+and most important property of every
+single<00:03:11.092><c> tiny</c><00:03:11.392><c> software</c><00:03:11.692><c> factory</c><00:03:12.292><c> is</c><00:03:12.792><c> the</c>
+
+00:03:13.082 --> 00:03:13.092 align:start position:0%
+single tiny software factory is the
+ 
+
+00:03:13.092 --> 00:03:15.882 align:start position:0%
+single tiny software factory is the
+empty<00:03:13.792><c> factory.</c><00:03:14.392><c> Your</c><00:03:14.592><c> level</c><00:03:14.892><c> two</c><00:03:15.392><c> factory</c>
+
+00:03:15.882 --> 00:03:15.892 align:start position:0%
+empty factory. Your level two factory
+ 
+
+00:03:15.892 --> 00:03:18.082 align:start position:0%
+empty factory. Your level two factory
+template<00:03:16.392><c> contains</c><00:03:16.892><c> generic</c><00:03:17.492><c> agentic</c>
+
+00:03:18.082 --> 00:03:18.092 align:start position:0%
+template contains generic agentic
+ 
+
+00:03:18.092 --> 00:03:20.482 align:start position:0%
+template contains generic agentic
+tooling<00:03:18.592><c> that</c><00:03:18.692><c> has</c><00:03:19.092><c> no</c><00:03:19.292><c> purpose</c><00:03:19.892><c> until</c><00:03:20.392><c> you</c>
+
+00:03:20.482 --> 00:03:20.492 align:start position:0%
+tooling that has no purpose until you
+ 
+
+00:03:20.492 --> 00:03:22.482 align:start position:0%
+tooling that has no purpose until you
+give<00:03:20.692><c> it</c><00:03:20.892><c> one.</c><00:03:21.092><c> This</c><00:03:21.292><c> is</c><00:03:21.392><c> a</c><00:03:21.492><c> key</c><00:03:21.692><c> property</c><00:03:22.192><c> of</c>
+
+00:03:22.482 --> 00:03:22.492 align:start position:0%
+give it one. This is a key property of
+ 
+
+00:03:22.492 --> 00:03:24.182 align:start position:0%
+give it one. This is a key property of
+software<00:03:22.792><c> factories.</c><00:03:23.392><c> Make</c><00:03:23.592><c> no</c><00:03:23.692><c> mistake,</c>
+
+00:03:24.182 --> 00:03:24.192 align:start position:0%
+software factories. Make no mistake,
+ 
+
+00:03:24.192 --> 00:03:26.582 align:start position:0%
+software factories. Make no mistake,
+having<00:03:24.592><c> a</c><00:03:24.692><c> template</c><00:03:25.392><c> that</c><00:03:25.492><c> you</c><00:03:25.592><c> can</c><00:03:25.792><c> customize</c>
+
+00:03:26.582 --> 00:03:26.592 align:start position:0%
+having a template that you can customize
+ 
+
+00:03:26.592 --> 00:03:28.982 align:start position:0%
+having a template that you can customize
+with<00:03:26.792><c> great</c><00:03:27.292><c> out</c><00:03:27.592><c> of</c><00:03:27.592><c> the</c><00:03:27.692><c> box</c><00:03:28.092><c> defaults</c><00:03:28.692><c> is</c><00:03:28.892><c> a</c>
+
+00:03:28.982 --> 00:03:28.992 align:start position:0%
+with great out of the box defaults is a
+ 
+
+00:03:28.992 --> 00:03:30.582 align:start position:0%
+with great out of the box defaults is a
+massive<00:03:29.492><c> advantage.</c><00:03:30.092><c> You're</c><00:03:30.192><c> going</c><00:03:30.292><c> to</c><00:03:30.392><c> see</c>
+
+00:03:30.582 --> 00:03:30.592 align:start position:0%
+massive advantage. You're going to see
+ 
+
+00:03:30.592 --> 00:03:33.082 align:start position:0%
+massive advantage. You're going to see
+that<00:03:30.792><c> again</c><00:03:31.292><c> here</c><00:03:31.592><c> in</c><00:03:31.692><c> lesson</c><00:03:32.092><c> two.</c><00:03:32.592><c> Here</c><00:03:32.992><c> we</c>
+
+00:03:33.082 --> 00:03:33.092 align:start position:0%
+that again here in lesson two. Here we
+ 
+
+00:03:33.092 --> 00:03:34.882 align:start position:0%
+that again here in lesson two. Here we
+have<00:03:33.292><c> our</c><00:03:33.492><c> empty</c><00:03:33.892><c> factory.</c><00:03:34.592><c> We</c><00:03:34.692><c> have</c><00:03:34.792><c> the</c>
+
+00:03:34.882 --> 00:03:34.892 align:start position:0%
+have our empty factory. We have the
+ 
+
+00:03:34.892 --> 00:03:36.982 align:start position:0%
+have our empty factory. We have the
+focus<00:03:35.292><c> in</c><00:03:35.392><c> the</c><00:03:35.492><c> center,</c><00:03:35.992><c> Asian</c><00:03:36.292><c> on</c><00:03:36.492><c> the</c><00:03:36.592><c> right,</c>
+
+00:03:36.982 --> 00:03:36.992 align:start position:0%
+focus in the center, Asian on the right,
+ 
+
+00:03:36.992 --> 00:03:39.482 align:start position:0%
+focus in the center, Asian on the right,
+list<00:03:37.492><c> on</c><00:03:37.692><c> the</c><00:03:37.792><c> left.</c><00:03:38.292><c> Every</c><00:03:38.692><c> application</c><00:03:39.292><c> is</c><00:03:39.392><c> a</c>
+
+00:03:39.482 --> 00:03:39.492 align:start position:0%
+list on the left. Every application is a
+ 
+
+00:03:39.492 --> 00:03:41.482 align:start position:0%
+list on the left. Every application is a
+list<00:03:39.892><c> of</c><00:03:39.992><c> something.</c><00:03:40.492><c> What's</c><00:03:40.692><c> in</c><00:03:40.792><c> your</c><00:03:40.992><c> list?</c>
+
+00:03:41.482 --> 00:03:41.492 align:start position:0%
+list of something. What's in your list?
+ 
+
+00:03:41.492 --> 00:03:43.082 align:start position:0%
+list of something. What's in your list?
+And<00:03:41.592><c> inside</c><00:03:42.092><c> the</c><00:03:42.192><c> level</c><00:03:42.492><c> two</c><00:03:42.692><c> software</c>
+
+00:03:43.082 --> 00:03:43.092 align:start position:0%
+And inside the level two software
+ 
+
+00:03:43.092 --> 00:03:44.882 align:start position:0%
+And inside the level two software
+factory,<00:03:43.492><c> we</c><00:03:43.592><c> have</c><00:03:43.692><c> a</c><00:03:43.792><c> bunch</c><00:03:44.292><c> of</c><00:03:44.292><c> new</c><00:03:44.492><c> features</c>
+
+00:03:44.882 --> 00:03:44.892 align:start position:0%
+factory, we have a bunch of new features
+ 
+
+00:03:44.892 --> 00:03:46.682 align:start position:0%
+factory, we have a bunch of new features
+to<00:03:44.992><c> cover.</c><00:03:45.492><c> You</c><00:03:45.492><c> can</c><00:03:45.692><c> see</c><00:03:45.892><c> some</c><00:03:46.092><c> of</c><00:03:46.092><c> them</c><00:03:46.292><c> here</c>
+
+00:03:46.682 --> 00:03:46.692 align:start position:0%
+to cover. You can see some of them here
+ 
+
+00:03:46.692 --> 00:03:48.382 align:start position:0%
+to cover. You can see some of them here
+in<00:03:46.892><c> the</c><00:03:46.992><c> settings</c><00:03:47.292><c> menu.</c><00:03:47.792><c> Before</c><00:03:47.992><c> we</c><00:03:48.092><c> cover</c>
+
+00:03:48.382 --> 00:03:48.392 align:start position:0%
+in the settings menu. Before we cover
+ 
+
+00:03:48.392 --> 00:03:50.582 align:start position:0%
+in the settings menu. Before we cover
+our<00:03:48.492><c> new</c><00:03:48.792><c> features,</c><00:03:49.392><c> we</c><00:03:49.492><c> need</c><00:03:49.892><c> to</c><00:03:50.092><c> queue</c><00:03:50.292><c> up</c>
+
+00:03:50.582 --> 00:03:50.592 align:start position:0%
+our new features, we need to queue up
+ 
+
+00:03:50.592 --> 00:03:53.082 align:start position:0%
+our new features, we need to queue up
+the<00:03:50.692><c> three-step</c><00:03:51.492><c> process</c><00:03:52.092><c> that</c><00:03:52.292><c> every</c><00:03:52.692><c> empty</c>
+
+00:03:53.082 --> 00:03:53.092 align:start position:0%
+the three-step process that every empty
+ 
+
+00:03:53.092 --> 00:03:55.582 align:start position:0%
+the three-step process that every empty
+factory<00:03:53.492><c> goes</c><00:03:53.892><c> through</c><00:03:54.292><c> to</c><00:03:54.392><c> become</c><00:03:54.992><c> a</c><00:03:55.192><c> running</c>
+
+00:03:55.582 --> 00:03:55.592 align:start position:0%
+factory goes through to become a running
+ 
+
+00:03:55.592 --> 00:03:57.682 align:start position:0%
+factory goes through to become a running
+factory.<00:03:56.292><c> Initialize,</c><00:03:56.992><c> configure,</c>
+
+00:03:57.682 --> 00:03:57.692 align:start position:0%
+factory. Initialize, configure,
+ 
+
+00:03:57.692 --> 00:03:59.582 align:start position:0%
+factory. Initialize, configure,
+specialize.<00:03:58.492><c> We'll</c><00:03:58.592><c> be</c><00:03:58.692><c> specializing</c><00:03:59.392><c> this</c>
+
+00:03:59.582 --> 00:03:59.592 align:start position:0%
+specialize. We'll be specializing this
+ 
+
+00:03:59.592 --> 00:04:01.884 align:start position:0%
+specialize. We'll be specializing this
+tiny<00:03:59.992><c> software</c><00:04:00.292><c> factory</c><00:04:00.892><c> to</c><00:04:00.992><c> run</c><00:04:01.192><c> as</c><00:04:01.292><c> a</c><00:04:01.492><c> data</c>
+
+00:04:01.884 --> 00:04:01.894 align:start position:0%
+tiny software factory to run as a data
+ 
+
+00:04:01.894 --> 00:04:04.584 align:start position:0%
+tiny software factory to run as a data
+analyst<00:04:02.594><c> for</c><00:04:02.694><c> the</c><00:04:02.794><c> Hughes</c><00:04:03.594><c> image</c><00:04:03.994><c> generation</c>
+
+00:04:04.584 --> 00:04:04.594 align:start position:0%
+analyst for the Hughes image generation
+ 
+
+00:04:04.594 --> 00:04:06.384 align:start position:0%
+analyst for the Hughes image generation
+application<00:04:05.294><c> from</c><00:04:05.394><c> lesson</c><00:04:05.794><c> one.</c><00:04:06.194><c> This</c><00:04:06.294><c> is</c><00:04:06.394><c> a</c>
+
+00:04:06.384 --> 00:04:06.394 align:start position:0%
+application from lesson one. This is a
+ 
+
+00:04:06.394 --> 00:04:07.684 align:start position:0%
+application from lesson one. This is a
+simple<00:04:06.794><c> prompt</c><00:04:06.937><c> [music]</c><00:04:07.294><c> to</c><00:04:07.394><c> image</c>
+
+00:04:07.684 --> 00:04:07.694 align:start position:0%
+simple prompt [music] to image
+ 
+
+00:04:07.694 --> 00:04:09.584 align:start position:0%
+simple prompt [music] to image
+application.<00:04:08.594><c> It's</c><00:04:08.694><c> going</c><00:04:08.794><c> to</c><00:04:08.894><c> serve</c><00:04:09.294><c> as</c><00:04:09.494><c> a</c>
+
+00:04:09.584 --> 00:04:09.594 align:start position:0%
+application. It's going to serve as a
+ 
+
+00:04:09.594 --> 00:04:11.484 align:start position:0%
+application. It's going to serve as a
+mock<00:04:10.094><c> application</c><00:04:10.594><c> for</c><00:04:10.794><c> us</c><00:04:10.894><c> to</c><00:04:11.094><c> learn</c><00:04:11.394><c> the</c>
+
+00:04:11.484 --> 00:04:11.494 align:start position:0%
+mock application for us to learn the
+ 
+
+00:04:11.494 --> 00:04:16.984 align:start position:0%
+mock application for us to learn the
+tiny<00:04:11.894><c> software</c><00:04:12.177><c> [music]</c><00:04:12.294><c> factory.</c>
+
+00:04:16.984 --> 00:04:16.994 align:start position:0%
+ 
+ 
+
+00:04:16.994 --> 00:04:19.684 align:start position:0%
+ 
+In<00:04:17.294><c> this</c><00:04:17.494><c> three-step</c><00:04:17.894><c> process,</c><00:04:18.594><c> step</c><00:04:18.894><c> one</c><00:04:19.294><c> is</c>
+
+00:04:19.684 --> 00:04:19.694 align:start position:0%
+In this three-step process, step one is
+ 
+
+00:04:19.694 --> 00:04:21.984 align:start position:0%
+In this three-step process, step one is
+factory<00:04:20.394><c> initialization.</c><00:04:21.294><c> Phase</c><00:04:21.594><c> one,</c><00:04:21.894><c> we</c>
+
+00:04:21.984 --> 00:04:21.994 align:start position:0%
+factory initialization. Phase one, we
+ 
+
+00:04:21.994 --> 00:04:24.184 align:start position:0%
+factory initialization. Phase one, we
+use<00:04:22.294><c> one</c><00:04:22.494><c> skill,</c><00:04:22.794><c> one</c><00:04:22.994><c> command</c><00:04:23.494><c> with</c><00:04:23.694><c> one</c>
+
+00:04:24.184 --> 00:04:24.194 align:start position:0%
+use one skill, one command with one
+ 
+
+00:04:24.194 --> 00:04:26.084 align:start position:0%
+use one skill, one command with one
+template<00:04:24.594><c> factory,</c><00:04:24.894><c> one</c><00:04:25.094><c> empty</c><00:04:25.394><c> factory,</c><00:04:25.994><c> and</c>
+
+00:04:26.084 --> 00:04:26.094 align:start position:0%
+template factory, one empty factory, and
+ 
+
+00:04:26.094 --> 00:04:28.284 align:start position:0%
+template factory, one empty factory, and
+we move<00:04:26.394><c> our</c><00:04:26.594><c> empty</c><00:04:26.894><c> factory</c><00:04:27.394><c> inside</c><00:04:28.094><c> of</c><00:04:28.194><c> our</c>
+
+00:04:28.284 --> 00:04:28.294 align:start position:0%
+we move our empty factory inside of our
+ 
+
+00:04:28.294 --> 00:04:30.184 align:start position:0%
+we move our empty factory inside of our
+target<00:04:28.794><c> application.</c><00:04:29.494><c> So</c><00:04:29.594><c> we</c><00:04:29.694><c> have</c><00:04:29.794><c> the</c><00:04:29.994><c> empty</c>
+
+00:04:30.184 --> 00:04:30.194 align:start position:0%
+target application. So we have the empty
+ 
+
+00:04:30.194 --> 00:04:32.084 align:start position:0%
+target application. So we have the empty
+factory.<00:04:30.794><c> We're</c><00:04:30.894><c> going</c><00:04:30.994><c> to</c><00:04:31.094><c> move</c><00:04:31.294><c> that</c><00:04:31.494><c> into</c>
+
+00:04:32.084 --> 00:04:32.094 align:start position:0%
+factory. We're going to move that into
+ 
+
+00:04:32.094 --> 00:04:33.884 align:start position:0%
+factory. We're going to move that into
+whatever<00:04:32.594><c> brownfield</c><00:04:33.094><c> or</c><00:04:33.194><c> greenfield</c>
+
+00:04:33.884 --> 00:04:33.894 align:start position:0%
+whatever brownfield or greenfield
+ 
+
+00:04:33.894 --> 00:04:35.684 align:start position:0%
+whatever brownfield or greenfield
+codebase<00:04:34.394><c> you</c><00:04:34.494><c> have.</c><00:04:34.894><c> And</c><00:04:34.994><c> then</c><00:04:35.094><c> after</c><00:04:35.494><c> that,</c>
+
+00:04:35.684 --> 00:04:35.694 align:start position:0%
+codebase you have. And then after that,
+ 
+
+00:04:35.694 --> 00:04:37.084 align:start position:0%
+codebase you have. And then after that,
+we're going<00:04:35.794><c> to</c><00:04:35.894><c> do</c><00:04:36.094><c> step</c><00:04:36.294><c> two,</c><00:04:36.594><c> which</c><00:04:36.894><c> is</c>
+
+00:04:37.084 --> 00:04:37.094 align:start position:0%
+we're going to do step two, which is
+ 
+
+00:04:37.094 --> 00:04:39.184 align:start position:0%
+we're going to do step two, which is
+configure.<00:04:37.594><c> But</c><00:04:37.794><c> step</c><00:04:38.094><c> one</c><00:04:38.294><c> here</c><00:04:38.594><c> is</c><00:04:38.794><c> just</c>
+
+00:04:39.184 --> 00:04:39.194 align:start position:0%
+configure. But step one here is just
+ 
+
+00:04:39.194 --> 00:04:40.484 align:start position:0%
+configure. But step one here is just
+initialize<00:04:39.594><c> the</c><00:04:39.694><c> factory.</c><00:04:40.294><c> We're</c><00:04:40.394><c> going</c><00:04:40.494><c> to</c>
+
+00:04:40.484 --> 00:04:40.494 align:start position:0%
+initialize the factory. We're going to
+ 
+
+00:04:40.494 --> 00:04:42.584 align:start position:0%
+initialize the factory. We're going to
+do<00:04:40.694><c> that</c><00:04:40.894><c> with</c><00:04:41.094><c> a</c><00:04:41.094><c> powerful</c><00:04:41.594><c> in-loop</c><00:04:42.194><c> agent</c>
+
+00:04:42.584 --> 00:04:42.594 align:start position:0%
+do that with a powerful in-loop agent
+ 
+
+00:04:42.594 --> 00:04:45.084 align:start position:0%
+do that with a powerful in-loop agent
+with<00:04:42.894><c> our</c><00:04:43.094><c> single</c><00:04:43.894><c> TSF</c><00:04:44.394><c> skill.</c><00:04:44.994><c> Let's</c>
+
+00:04:45.084 --> 00:04:45.094 align:start position:0%
+with our single TSF skill. Let's
+ 
+
+00:04:45.094 --> 00:04:46.884 align:start position:0%
+with our single TSF skill. Let's
+showcase<00:04:45.494><c> that</c><00:04:45.694><c> right</c><00:04:45.894><c> now.</c><00:04:46.194><c> Inside</c><00:04:46.594><c> of</c><00:04:46.694><c> VS</c>
+
+00:04:46.884 --> 00:04:46.894 align:start position:0%
+showcase that right now. Inside of VS
+ 
+
+00:04:46.894 --> 00:04:49.184 align:start position:0%
+showcase that right now. Inside of VS
+Code,<00:04:47.394><c> you</c><00:04:47.494><c> can</c><00:04:47.594><c> see</c><00:04:47.694><c> we</c><00:04:47.794><c> have</c><00:04:47.894><c> the</c><00:04:48.094><c> TSF</c><00:04:48.894><c> two</c>
+
+00:04:49.184 --> 00:04:49.194 align:start position:0%
+Code, you can see we have the TSF two
+ 
+
+00:04:49.194 --> 00:04:50.984 align:start position:0%
+Code, you can see we have the TSF two
+codebase.<00:04:49.894><c> This</c><00:04:49.994><c> is</c><00:04:50.094><c> the</c><00:04:50.194><c> level</c><00:04:50.494><c> two</c><00:04:50.694><c> tiny</c>
+
+00:04:50.984 --> 00:04:50.994 align:start position:0%
+codebase. This is the level two tiny
+ 
+
+00:04:50.994 --> 00:04:53.184 align:start position:0%
+codebase. This is the level two tiny
+software<00:04:51.294><c> factory,</c><00:04:51.994><c> and</c><00:04:52.094><c> it</c><00:04:52.094><c> has</c><00:04:52.494><c> just</c><00:04:53.094><c> the</c>
+
+00:04:53.184 --> 00:04:53.194 align:start position:0%
+software factory, and it has just the
+ 
+
+00:04:53.194 --> 00:04:55.284 align:start position:0%
+software factory, and it has just the
+essentials.<00:04:53.894><c> We</c><00:04:54.094><c> have</c><00:04:54.294><c> a</c><00:04:54.394><c> skill</c><00:04:54.794><c> directory</c>
+
+00:04:55.284 --> 00:04:55.294 align:start position:0%
+essentials. We have a skill directory
+ 
+
+00:04:55.294 --> 00:04:57.084 align:start position:0%
+essentials. We have a skill directory
+here<00:04:55.694><c> with</c><00:04:55.794><c> the</c><00:04:55.894><c> tiny</c><00:04:56.194><c> software</c><00:04:56.494><c> factory</c>
+
+00:04:57.084 --> 00:04:57.094 align:start position:0%
+here with the tiny software factory
+ 
+
+00:04:57.094 --> 00:04:59.084 align:start position:0%
+here with the tiny software factory
+super<00:04:57.394><c> skill,</c><00:04:57.794><c> which</c><00:04:57.994><c> is</c><00:04:58.094><c> just</c><00:04:58.194><c> a</c><00:04:58.294><c> skill</c><00:04:58.894><c> that</c>
+
+00:04:59.084 --> 00:04:59.094 align:start position:0%
+super skill, which is just a skill that
+ 
+
+00:04:59.094 --> 00:05:01.284 align:start position:0%
+super skill, which is just a skill that
+does<00:04:59.294><c> a</c><00:04:59.494><c> whole</c><00:04:59.994><c> lot</c><00:05:00.194><c> of</c><00:05:00.294><c> stuff.</c><00:05:00.594><c> We</c><00:05:00.694><c> then</c><00:05:00.894><c> have</c>
+
+00:05:01.284 --> 00:05:01.294 align:start position:0%
+does a whole lot of stuff. We then have
+ 
+
+00:05:01.294 --> 00:05:03.284 align:start position:0%
+does a whole lot of stuff. We then have
+the<00:05:01.394><c> tiny</c><00:05:01.694><c> software</c><00:05:01.994><c> factory</c><00:05:02.394><c> application</c><00:05:03.094><c> in</c>
+
+00:05:03.284 --> 00:05:03.294 align:start position:0%
+the tiny software factory application in
+ 
+
+00:05:03.294 --> 00:05:05.684 align:start position:0%
+the tiny software factory application in
+.tsf<00:05:04.194><c> and</c><00:05:04.294><c> a</c><00:05:04.294><c> few</c><00:05:04.494><c> configuration</c><00:05:04.994><c> files</c><00:05:05.394><c> along</c>
+
+00:05:05.684 --> 00:05:05.694 align:start position:0%
+.tsf and a few configuration files along
+ 
+
+00:05:05.694 --> 00:05:07.484 align:start position:0%
+.tsf and a few configuration files along
+with<00:05:05.794><c> the</c><00:05:05.894><c> README.</c><00:05:06.594><c> And</c><00:05:06.694><c> so</c><00:05:06.694><c> we</c><00:05:06.894><c> want</c><00:05:06.994><c> to</c><00:05:07.094><c> mount</c>
+
+00:05:07.484 --> 00:05:07.494 align:start position:0%
+with the README. And so we want to mount
+ 
+
+00:05:07.494 --> 00:05:10.084 align:start position:0%
+with the README. And so we want to mount
+a<00:05:07.594><c> new</c><00:05:08.094><c> tiny</c><00:05:08.394><c> software</c><00:05:08.594><c> factory</c><00:05:09.194><c> inside</c><00:05:09.894><c> our</c>
+
+00:05:10.084 --> 00:05:10.094 align:start position:0%
+a new tiny software factory inside our
+ 
+
+00:05:10.094 --> 00:05:11.784 align:start position:0%
+a new tiny software factory inside our
+analytics<00:05:10.594><c> application</c><00:05:11.094><c> where</c><00:05:11.294><c> you</c><00:05:11.294><c> can</c><00:05:11.494><c> see</c>
+
+00:05:11.784 --> 00:05:11.794 align:start position:0%
+analytics application where you can see
+ 
+
+00:05:11.794 --> 00:05:13.884 align:start position:0%
+analytics application where you can see
+we<00:05:11.894><c> have</c><00:05:12.194><c> our</c><00:05:12.394><c> Hughes</c><00:05:12.894><c> application.</c><00:05:13.794><c> This</c>
+
+00:05:13.884 --> 00:05:13.894 align:start position:0%
+we have our Hughes application. This
+ 
+
+00:05:13.894 --> 00:05:15.484 align:start position:0%
+we have our Hughes application. This
+process<00:05:14.194><c> is</c><00:05:14.294><c> simple.</c><00:05:14.694><c> We</c><00:05:14.894><c> don't</c><00:05:15.094><c> do</c><00:05:15.294><c> any</c><00:05:15.494><c> of</c>
+
+00:05:15.484 --> 00:05:15.494 align:start position:0%
+process is simple. We don't do any of
+ 
+
+00:05:15.494 --> 00:05:17.584 align:start position:0%
+process is simple. We don't do any of
+this<00:05:15.694><c> by</c><00:05:15.894><c> hand</c><00:05:16.194><c> anymore.</c><00:05:16.594><c> We</c><00:05:16.694><c> use</c><00:05:17.094><c> agents</c><00:05:17.494><c> to</c>
+
+00:05:17.584 --> 00:05:17.594 align:start position:0%
+this by hand anymore. We use agents to
+ 
+
+00:05:17.594 --> 00:05:19.584 align:start position:0%
+this by hand anymore. We use agents to
+move<00:05:17.794><c> at</c><00:05:17.894><c> the</c><00:05:18.094><c> agentic</c><00:05:18.594><c> speed.</c><00:05:18.994><c> I'll</c><00:05:19.194><c> open</c><00:05:19.394><c> up</c>
+
+00:05:19.584 --> 00:05:19.594 align:start position:0%
+move at the agentic speed. I'll open up
+ 
+
+00:05:19.594 --> 00:05:22.184 align:start position:0%
+move at the agentic speed. I'll open up
+the<00:05:19.694><c> terminal</c><00:05:20.294><c> and</c><00:05:20.594><c> I'll</c><00:05:20.894><c> run</c><00:05:21.294><c> in-loop.</c><00:05:21.894><c> I've</c>
+
+00:05:22.184 --> 00:05:22.194 align:start position:0%
+the terminal and I'll run in-loop. I've
+ 
+
+00:05:22.194 --> 00:05:24.684 align:start position:0%
+the terminal and I'll run in-loop. I've
+blatantly<00:05:22.894><c> named</c><00:05:23.294><c> this</c><00:05:23.494><c> command</c><00:05:24.094><c> so</c><00:05:24.194><c> I</c><00:05:24.394><c> always</c>
+
+00:05:24.684 --> 00:05:24.694 align:start position:0%
+blatantly named this command so I always
+ 
+
+00:05:24.694 --> 00:05:26.784 align:start position:0%
+blatantly named this command so I always
+realize<00:05:25.194><c> when</c><00:05:25.294><c> I'm</c><00:05:25.394><c> sitting</c><00:05:25.994><c> down,</c><00:05:26.594><c> putting</c>
+
+00:05:26.784 --> 00:05:26.794 align:start position:0%
+realize when I'm sitting down, putting
+ 
+
+00:05:26.794 --> 00:05:28.384 align:start position:0%
+realize when I'm sitting down, putting
+my<00:05:26.994><c> butt</c><00:05:27.194><c> in</c><00:05:27.294><c> the</c><00:05:27.394><c> seat</c><00:05:27.694><c> and</c><00:05:27.794><c> prompting</c><00:05:28.194><c> back</c>
+
+00:05:28.384 --> 00:05:28.394 align:start position:0%
+my butt in the seat and prompting back
+ 
+
+00:05:28.394 --> 00:05:31.584 align:start position:0%
+my butt in the seat and prompting back
+and<00:05:28.594><c> forth,</c><00:05:28.894><c> /tsf</c><00:05:30.294><c> to</c><00:05:30.294><c> activate</c><00:05:30.794><c> our</c><00:05:31.094><c> skill.</c>
+
+00:05:31.584 --> 00:05:31.594 align:start position:0%
+and forth, /tsf to activate our skill.
+ 
+
+00:05:31.594 --> 00:05:32.784 align:start position:0%
+and forth, /tsf to activate our skill.
+And<00:05:31.694><c> we're</c><00:05:31.794><c> going</c><00:05:31.894><c> to</c><00:05:31.894><c> run</c><00:05:32.194><c> init.</c><00:05:32.594><c> And</c><00:05:32.694><c> then</c>
+
+00:05:32.784 --> 00:05:32.794 align:start position:0%
+And we're going to run init. And then
+ 
+
+00:05:32.794 --> 00:05:34.584 align:start position:0%
+And we're going to run init. And then
+we're<00:05:32.894><c> going</c><00:05:32.994><c> to</c><00:05:32.994><c> pass</c><00:05:33.494><c> the</c><00:05:33.594><c> path</c><00:05:34.094><c> to</c><00:05:34.294><c> where</c><00:05:34.494><c> we</c>
+
+00:05:34.584 --> 00:05:34.594 align:start position:0%
+we're going to pass the path to where we
+ 
+
+00:05:34.594 --> 00:05:36.284 align:start position:0%
+we're going to pass the path to where we
+want<00:05:34.794><c> to</c><00:05:34.994><c> mount</c><00:05:35.394><c> our</c><00:05:35.494><c> software</c><00:05:35.794><c> factory.</c><00:05:36.194><c> This</c>
+
+00:05:36.284 --> 00:05:36.294 align:start position:0%
+want to mount our software factory. This
+ 
+
+00:05:36.294 --> 00:05:39.284 align:start position:0%
+want to mount our software factory. This
+will<00:05:36.394><c> be</c><00:05:36.594><c> up</c><00:05:36.794><c> one</c><00:05:36.894><c> directory</c><00:05:37.494><c> inside</c><00:05:38.094><c> TSF</c><00:05:38.894><c> to</c>
+
+00:05:39.284 --> 00:05:39.294 align:start position:0%
+will be up one directory inside TSF to
+ 
+
+00:05:39.294 --> 00:05:40.984 align:start position:0%
+will be up one directory inside TSF to
+analytics.<00:05:40.194><c> All</c><00:05:40.294><c> right?</c><00:05:40.494><c> So</c><00:05:40.594><c> I'll</c><00:05:40.694><c> kick</c><00:05:40.794><c> this</c>
+
+00:05:40.984 --> 00:05:40.994 align:start position:0%
+analytics. All right? So I'll kick this
+ 
+
+00:05:40.994 --> 00:05:42.984 align:start position:0%
+analytics. All right? So I'll kick this
+off.<00:05:41.294><c> And</c><00:05:41.894><c> now</c><00:05:42.094><c> the</c><00:05:42.394><c> in-loop</c>
+
+00:05:42.984 --> 00:05:42.994 align:start position:0%
+off. And now the in-loop
+ 
+
+00:05:42.994 --> 00:05:44.684 align:start position:0%
+off. And now the in-loop
+state-of-the-art<00:05:43.794><c> agent</c><00:05:44.094><c> is</c><00:05:44.194><c> going</c><00:05:44.394><c> to</c><00:05:44.494><c> get</c>
+
+00:05:44.684 --> 00:05:44.694 align:start position:0%
+state-of-the-art agent is going to get
+ 
+
+00:05:44.694 --> 00:05:46.684 align:start position:0%
+state-of-the-art agent is going to get
+to<00:05:44.894><c> work</c><00:05:45.194><c> on</c><00:05:45.294><c> this.</c><00:05:45.694><c> This</c><00:05:45.794><c> is</c><00:05:45.994><c> mostly</c><00:05:46.294><c> just</c><00:05:46.594><c> a</c>
+
+00:05:46.684 --> 00:05:46.694 align:start position:0%
+to work on this. This is mostly just a
+ 
+
+00:05:46.694 --> 00:05:49.084 align:start position:0%
+to work on this. This is mostly just a
+quick<00:05:47.094><c> copy</c><00:05:47.694><c> of</c><00:05:47.894><c> the</c><00:05:48.094><c> relevant</c><00:05:48.594><c> files</c><00:05:48.894><c> for</c><00:05:48.994><c> the</c>
+
+00:05:49.084 --> 00:05:49.094 align:start position:0%
+quick copy of the relevant files for the
+ 
+
+00:05:49.094 --> 00:05:51.084 align:start position:0%
+quick copy of the relevant files for the
+tiny<00:05:49.394><c> software</c><00:05:49.794><c> factory.</c><00:05:50.394><c> You</c><00:05:50.494><c> can</c><00:05:50.594><c> see</c><00:05:50.694><c> here</c>
+
+00:05:51.084 --> 00:05:51.094 align:start position:0%
+tiny software factory. You can see here
+ 
+
+00:05:51.094 --> 00:05:52.584 align:start position:0%
+tiny software factory. You can see here
+these<00:05:51.294><c> files</c><00:05:51.494><c> have</c><00:05:51.594><c> been</c><00:05:51.794><c> copied</c><00:05:52.294><c> over.</c><00:05:52.494><c> We</c>
+
+00:05:52.584 --> 00:05:52.594 align:start position:0%
+these files have been copied over. We
+ 
+
+00:05:52.594 --> 00:05:54.384 align:start position:0%
+these files have been copied over. We
+have<00:05:52.694><c> our</c><00:05:52.894><c> skills</c><00:05:53.294><c> directory</c><00:05:53.794><c> here,</c><00:05:54.094><c> and</c><00:05:54.294><c> we</c>
+
+00:05:54.384 --> 00:05:54.394 align:start position:0%
+have our skills directory here, and we
+ 
+
+00:05:54.394 --> 00:05:57.084 align:start position:0%
+have our skills directory here, and we
+have<00:05:54.694><c> the</c><00:05:54.794><c> tiny</c><00:05:55.094><c> software</c><00:05:55.494><c> factory</c><00:05:56.294><c> codebase</c>
+
+00:05:57.084 --> 00:05:57.094 align:start position:0%
+have the tiny software factory codebase
+ 
+
+00:05:57.094 --> 00:05:59.784 align:start position:0%
+have the tiny software factory codebase
+in<00:05:57.194><c> the</c><00:05:57.294><c> .tsf</c><00:05:58.094><c> directory.</c><00:05:58.794><c> And</c><00:05:59.094><c> TSF</c><00:05:59.494><c> two</c><00:05:59.694><c> is</c>
+
+00:05:59.784 --> 00:05:59.794 align:start position:0%
+in the .tsf directory. And TSF two is
+ 
+
+00:05:59.794 --> 00:06:01.684 align:start position:0%
+in the .tsf directory. And TSF two is
+completely<00:06:00.094><c> untouched.</c><00:06:00.694><c> Remember,</c><00:06:00.994><c> TSF</c><00:06:01.394><c> two</c>
+
+00:06:01.684 --> 00:06:01.694 align:start position:0%
+completely untouched. Remember, TSF two
+ 
+
+00:06:01.694 --> 00:06:03.984 align:start position:0%
+completely untouched. Remember, TSF two
+is<00:06:01.994><c> the</c><00:06:02.294><c> empty</c><00:06:02.594><c> template.</c><00:06:03.194><c> It's</c><00:06:03.394><c> the</c><00:06:03.594><c> empty</c>
+
+00:06:03.984 --> 00:06:03.994 align:start position:0%
+is the empty template. It's the empty
+ 
+
+00:06:03.994 --> 00:06:06.085 align:start position:0%
+is the empty template. It's the empty
+codebase.<00:06:04.694><c> It's</c><00:06:04.794><c> the</c><00:06:04.994><c> empty</c><00:06:05.295><c> factory</c><00:06:05.895><c> that</c>
+
+00:06:06.085 --> 00:06:06.095 align:start position:0%
+codebase. It's the empty factory that
+ 
+
+00:06:06.095 --> 00:06:07.985 align:start position:0%
+codebase. It's the empty factory that
+doesn't<00:06:06.395><c> do</c><00:06:06.595><c> anything</c><00:06:06.995><c> until</c><00:06:07.495><c> you</c><00:06:07.595><c> give</c><00:06:07.795><c> it</c><00:06:07.895><c> a</c>
+
+00:06:07.985 --> 00:06:07.995 align:start position:0%
+doesn't do anything until you give it a
+ 
+
+00:06:07.995 --> 00:06:10.285 align:start position:0%
+doesn't do anything until you give it a
+specific<00:06:08.595><c> purpose.</c><00:06:09.195><c> Fantastic.</c><00:06:09.695><c> You</c><00:06:09.695><c> can</c><00:06:09.895><c> see</c>
+
+00:06:10.285 --> 00:06:10.295 align:start position:0%
+specific purpose. Fantastic. You can see
+ 
+
+00:06:10.295 --> 00:06:11.885 align:start position:0%
+specific purpose. Fantastic. You can see
+our in-loop<00:06:10.695><c> agent</c><00:06:10.995><c> is</c><00:06:10.995><c> reporting</c><00:06:11.495><c> success.</c>
+
+00:06:11.885 --> 00:06:11.895 align:start position:0%
+our in-loop agent is reporting success.
+ 
+
+00:06:11.895 --> 00:06:13.385 align:start position:0%
+our in-loop agent is reporting success.
+It's<00:06:12.095><c> been</c><00:06:12.195><c> successfully</c><00:06:12.695><c> mounted.</c><00:06:13.195><c> Just</c><00:06:13.395><c> a</c>
+
+00:06:13.385 --> 00:06:13.395 align:start position:0%
+It's been successfully mounted. Just a
+ 
+
+00:06:13.395 --> 00:06:15.309 align:start position:0%
+It's been successfully mounted. Just a
+couple<00:06:13.795><c> of</c><00:06:13.895><c> files.</c><00:06:14.495><c> Selected</c><00:06:14.795><c> some</c><00:06:14.895><c> new</c><00:06:15.095><c> ports</c>
+
+00:06:15.309 --> 00:06:15.319 align:start position:0%
+couple of files. Selected some new ports
+ 
+
+00:06:15.319 --> 00:06:17.185 align:start position:0%
+couple of files. Selected some new ports
+[music]<00:06:15.395><c> for</c><00:06:15.595><c> us.</c><00:06:15.795><c> Fantastic.</c><00:06:16.495><c> This</c><00:06:16.695><c> leads</c><00:06:16.895><c> us</c>
+
+00:06:17.185 --> 00:06:17.195 align:start position:0%
+[music] for us. Fantastic. This leads us
+ 
+
+00:06:17.195 --> 00:06:18.985 align:start position:0%
+[music] for us. Fantastic. This leads us
+to<00:06:17.395><c> our</c><00:06:17.495><c> next</c><00:06:17.995><c> step</c><00:06:18.395><c> in</c><00:06:18.495><c> our</c><00:06:18.595><c> factory</c>
+
+00:06:18.985 --> 00:06:18.995 align:start position:0%
+to our next step in our factory
+ 
+
+00:06:18.995 --> 00:06:23.885 align:start position:0%
+to our next step in our factory
+initialization<00:06:19.595><c> process.</c>
+
+00:06:23.885 --> 00:06:23.895 align:start position:0%
+ 
+ 
+
+00:06:23.895 --> 00:06:25.685 align:start position:0%
+ 
+If<00:06:23.995><c> you</c><00:06:24.095><c> want</c><00:06:24.195><c> to</c><00:06:24.295><c> go</c><00:06:24.395><c> from</c><00:06:24.695><c> empty</c><00:06:24.995><c> factory</c><00:06:25.595><c> to</c>
+
+00:06:25.685 --> 00:06:25.695 align:start position:0%
+If you want to go from empty factory to
+ 
+
+00:06:25.695 --> 00:06:27.685 align:start position:0%
+If you want to go from empty factory to
+a<00:06:25.795><c> running</c><00:06:26.095><c> factory,</c><00:06:26.795><c> this</c><00:06:26.995><c> is</c><00:06:27.095><c> the</c><00:06:27.195><c> process.</c>
+
+00:06:27.685 --> 00:06:27.695 align:start position:0%
+a running factory, this is the process.
+ 
+
+00:06:27.695 --> 00:06:29.785 align:start position:0%
+a running factory, this is the process.
+The<00:06:27.795><c> next</c><00:06:28.095><c> step</c><00:06:28.395><c> is</c><00:06:28.595><c> of</c><00:06:28.695><c> course</c><00:06:29.295><c> factory</c>
+
+00:06:29.785 --> 00:06:29.795 align:start position:0%
+The next step is of course factory
+ 
+
+00:06:29.795 --> 00:06:32.085 align:start position:0%
+The next step is of course factory
+config.<00:06:30.495><c> This</c><00:06:30.695><c> is</c><00:06:30.995><c> factory</c><00:06:31.495><c> planning.</c><00:06:31.895><c> This</c>
+
+00:06:32.085 --> 00:06:32.095 align:start position:0%
+config. This is factory planning. This
+ 
+
+00:06:32.095 --> 00:06:33.685 align:start position:0%
+config. This is factory planning. This
+is<00:06:32.195><c> where</c><00:06:32.395><c> you</c><00:06:32.595><c> and</c><00:06:32.695><c> your</c><00:06:32.795><c> agents</c><00:06:33.195><c> sit</c><00:06:33.395><c> down,</c>
+
+00:06:33.685 --> 00:06:33.695 align:start position:0%
+is where you and your agents sit down,
+ 
+
+00:06:33.695 --> 00:06:35.985 align:start position:0%
+is where you and your agents sit down,
+you<00:06:33.795><c> write</c><00:06:33.895><c> a</c><00:06:33.995><c> detailed</c><00:06:34.695><c> large</c><00:06:35.295><c> prompt,</c><00:06:35.795><c> which</c>
+
+00:06:35.985 --> 00:06:35.995 align:start position:0%
+you write a detailed large prompt, which
+ 
+
+00:06:35.995 --> 00:06:37.685 align:start position:0%
+you write a detailed large prompt, which
+is<00:06:36.195><c> to</c><00:06:36.295><c> be</c><00:06:36.495><c> clear,</c><00:06:36.795><c> a</c><00:06:36.895><c> plan,</c><00:06:37.495><c> and</c><00:06:37.495><c> then</c><00:06:37.595><c> you</c>
+
+00:06:37.685 --> 00:06:37.695 align:start position:0%
+is to be clear, a plan, and then you
+ 
+
+00:06:37.695 --> 00:06:40.185 align:start position:0%
+is to be clear, a plan, and then you
+pass<00:06:37.995><c> it</c><00:06:38.095><c> to</c><00:06:38.195><c> the</c><00:06:38.295><c> TSF</c><00:06:38.995><c> configure</c><00:06:39.595><c> skill.</c><00:06:40.095><c> This</c>
+
+00:06:40.185 --> 00:06:40.195 align:start position:0%
+pass it to the TSF configure skill. This
+ 
+
+00:06:40.195 --> 00:06:42.085 align:start position:0%
+pass it to the TSF configure skill. This
+is<00:06:40.295><c> how</c><00:06:40.495><c> you</c><00:06:40.695><c> mount</c><00:06:41.095><c> your</c><00:06:41.195><c> codebase</c><00:06:41.695><c> and</c><00:06:41.895><c> start</c>
+
+00:06:42.085 --> 00:06:42.095 align:start position:0%
+is how you mount your codebase and start
+ 
+
+00:06:42.095 --> 00:06:43.685 align:start position:0%
+is how you mount your codebase and start
+configuring<00:06:42.795><c> it</c><00:06:42.995><c> to</c><00:06:43.095><c> run</c><00:06:43.295><c> against</c><00:06:43.595><c> the</c>
+
+00:06:43.685 --> 00:06:43.695 align:start position:0%
+configuring it to run against the
+ 
+
+00:06:43.695 --> 00:06:45.685 align:start position:0%
+configuring it to run against the
+specific<00:06:44.495><c> problem</c><00:06:44.995><c> set</c><00:06:45.195><c> you're</c><00:06:45.295><c> trying</c><00:06:45.595><c> to</c>
+
+00:06:45.685 --> 00:06:45.695 align:start position:0%
+specific problem set you're trying to
+ 
+
+00:06:45.695 --> 00:06:47.685 align:start position:0%
+specific problem set you're trying to
+solve.<00:06:46.095><c> We're</c><00:06:46.295><c> turning</c><00:06:46.695><c> our</c><00:06:47.095><c> tiny</c><00:06:47.395><c> software</c>
+
+00:06:47.685 --> 00:06:47.695 align:start position:0%
+solve. We're turning our tiny software
+ 
+
+00:06:47.695 --> 00:06:50.385 align:start position:0%
+solve. We're turning our tiny software
+factory<00:06:48.295><c> into</c><00:06:48.495><c> a</c><00:06:48.595><c> data</c><00:06:49.095><c> analytics</c><00:06:49.995><c> software</c>
+
+00:06:50.385 --> 00:06:50.395 align:start position:0%
+factory into a data analytics software
+ 
+
+00:06:50.395 --> 00:06:52.185 align:start position:0%
+factory into a data analytics software
+factory.<00:06:50.995><c> And</c><00:06:51.095><c> we'll</c><00:06:51.195><c> showcase</c><00:06:51.595><c> why</c><00:06:51.895><c> this</c><00:06:52.095><c> is</c>
+
+00:06:52.185 --> 00:06:52.195 align:start position:0%
+factory. And we'll showcase why this is
+ 
+
+00:06:52.195 --> 00:06:53.685 align:start position:0%
+factory. And we'll showcase why this is
+so<00:06:52.395><c> powerful</c><00:06:52.695><c> in</c><00:06:52.795><c> just</c><00:06:52.995><c> a</c><00:06:53.095><c> moment</c><00:06:53.395><c> here.</c><00:06:53.695><c> But</c>
+
+00:06:53.685 --> 00:06:53.695 align:start position:0%
+so powerful in just a moment here. But
+ 
+
+00:06:53.695 --> 00:06:55.185 align:start position:0%
+so powerful in just a moment here. But
+in<00:06:53.795><c> that</c><00:06:53.995><c> same</c><00:06:54.395><c> in-loop</c><00:06:54.695><c> agent,</c><00:06:54.995><c> what</c><00:06:55.095><c> we're</c>
+
+00:06:55.185 --> 00:06:55.195 align:start position:0%
+in that same in-loop agent, what we're
+ 
+
+00:06:55.195 --> 00:06:56.885 align:start position:0%
+in that same in-loop agent, what we're
+going<00:06:55.295><c> to</c><00:06:55.395><c> do</c><00:06:55.495><c> here</c><00:06:55.795><c> is</c><00:06:56.195><c> CD,</c><00:06:56.595><c> so</c><00:06:56.695><c> we're</c><00:06:56.795><c> going</c>
+
+00:06:56.885 --> 00:06:56.895 align:start position:0%
+going to do here is CD, so we're going
+ 
+
+00:06:56.895 --> 00:06:58.285 align:start position:0%
+going to do here is CD, so we're going
+to change<00:06:57.095><c> directories.</c><00:06:57.795><c> We'll</c><00:06:57.895><c> move</c><00:06:58.095><c> into</c>
+
+00:06:58.285 --> 00:06:58.295 align:start position:0%
+to change directories. We'll move into
+ 
+
+00:06:58.295 --> 00:07:01.085 align:start position:0%
+to change directories. We'll move into
+TSF<00:06:58.795><c> 2</c><00:06:59.295><c> analytics</c><00:06:59.795><c> codebase,</c><00:07:00.395><c> fire</c><00:07:00.495><c> that</c><00:07:00.695><c> off,</c>
+
+00:07:01.085 --> 00:07:01.095 align:start position:0%
+TSF 2 analytics codebase, fire that off,
+ 
+
+00:07:01.095 --> 00:07:03.885 align:start position:0%
+TSF 2 analytics codebase, fire that off,
+and<00:07:01.295><c> now</c><00:07:01.595><c> we</c><00:07:01.795><c> will</c><00:07:02.095><c> run</c><00:07:02.495><c> TSF</c><00:07:03.295><c> that</c><00:07:03.495><c> skills</c>
+
+00:07:03.885 --> 00:07:03.895 align:start position:0%
+and now we will run TSF that skills
+ 
+
+00:07:03.895 --> 00:07:05.885 align:start position:0%
+and now we will run TSF that skills
+there,<00:07:04.195><c> and</c><00:07:04.195><c> then</c><00:07:04.295><c> we'll</c><00:07:04.495><c> do</c><00:07:04.695><c> a</c><00:07:04.895><c> configure</c>
+
+00:07:05.885 --> 00:07:05.895 align:start position:0%
+there, and then we'll do a configure
+ 
+
+00:07:05.895 --> 00:07:08.085 align:start position:0%
+there, and then we'll do a configure
+workflow.<00:07:06.495><c> Hop</c><00:07:06.695><c> into</c><00:07:06.895><c> the</c><00:07:07.295><c> empty</c><00:07:07.595><c> factory</c>
+
+00:07:08.085 --> 00:07:08.095 align:start position:0%
+workflow. Hop into the empty factory
+ 
+
+00:07:08.095 --> 00:07:09.485 align:start position:0%
+workflow. Hop into the empty factory
+template.<00:07:08.495><c> I'm</c><00:07:08.595><c> just</c><00:07:08.695><c> going</c><00:07:08.895><c> to</c><00:07:08.995><c> reference</c>
+
+00:07:09.485 --> 00:07:09.495 align:start position:0%
+template. I'm just going to reference
+ 
+
+00:07:09.495 --> 00:07:11.385 align:start position:0%
+template. I'm just going to reference
+this<00:07:09.695><c> prompt</c><00:07:10.195><c> that</c><00:07:10.495><c> myself</c><00:07:10.795><c> and</c><00:07:10.895><c> my</c><00:07:11.095><c> agent</c>
+
+00:07:11.385 --> 00:07:11.395 align:start position:0%
+this prompt that myself and my agent
+ 
+
+00:07:11.395 --> 00:07:13.285 align:start position:0%
+this prompt that myself and my agent
+have<00:07:11.695><c> worked</c><00:07:11.995><c> on.</c><00:07:12.195><c> This</c><00:07:12.395><c> is</c><00:07:12.595><c> whatever</c><00:07:13.195><c> and</c>
+
+00:07:13.285 --> 00:07:13.295 align:start position:0%
+have worked on. This is whatever and
+ 
+
+00:07:13.295 --> 00:07:14.985 align:start position:0%
+have worked on. This is whatever and
+however<00:07:13.695><c> you</c><00:07:13.795><c> want</c><00:07:13.895><c> to</c><00:07:13.995><c> specialize</c><00:07:14.595><c> your</c><00:07:14.695><c> tiny</c>
+
+00:07:14.985 --> 00:07:14.995 align:start position:0%
+however you want to specialize your tiny
+ 
+
+00:07:14.995 --> 00:07:16.585 align:start position:0%
+however you want to specialize your tiny
+software<00:07:15.295><c> factory.</c><00:07:15.695><c> This</c><00:07:15.895><c> is</c><00:07:15.995><c> just</c><00:07:16.195><c> a</c><00:07:16.195><c> plan.</c>
+
+00:07:16.585 --> 00:07:16.595 align:start position:0%
+software factory. This is just a plan.
+ 
+
+00:07:16.595 --> 00:07:18.285 align:start position:0%
+software factory. This is just a plan.
+150<00:07:17.095><c> lines,</c><00:07:17.595><c> and</c><00:07:17.595><c> you</c><00:07:17.695><c> can</c><00:07:17.795><c> see</c><00:07:17.995><c> here</c><00:07:18.195><c> the</c>
+
+00:07:18.285 --> 00:07:18.295 align:start position:0%
+150 lines, and you can see here the
+ 
+
+00:07:18.295 --> 00:07:20.485 align:start position:0%
+150 lines, and you can see here the
+one-liner<00:07:18.895><c> is</c><00:07:19.095><c> to</c><00:07:19.195><c> turn</c><00:07:19.595><c> this</c><00:07:19.895><c> initialized</c>
+
+00:07:20.485 --> 00:07:20.495 align:start position:0%
+one-liner is to turn this initialized
+ 
+
+00:07:20.495 --> 00:07:22.385 align:start position:0%
+one-liner is to turn this initialized
+software<00:07:20.895><c> factory</c><00:07:21.295><c> into</c><00:07:21.595><c> a</c><00:07:21.695><c> product</c>
+
+00:07:22.385 --> 00:07:22.395 align:start position:0%
+software factory into a product
+ 
+
+00:07:22.395 --> 00:07:24.385 align:start position:0%
+software factory into a product
+analytics<00:07:23.195><c> agent.</c><00:07:23.795><c> So</c><00:07:23.895><c> this</c><00:07:24.095><c> is</c><00:07:24.195><c> what</c><00:07:24.295><c> it</c>
+
+00:07:24.385 --> 00:07:24.395 align:start position:0%
+analytics agent. So this is what it
+ 
+
+00:07:24.395 --> 00:07:25.985 align:start position:0%
+analytics agent. So this is what it
+does.<00:07:24.695><c> I'm</c><00:07:24.695><c> just</c><00:07:24.795><c> going</c><00:07:24.895><c> to</c><00:07:24.995><c> get</c><00:07:25.195><c> an</c><00:07:25.395><c> absolute</c>
+
+00:07:25.985 --> 00:07:25.995 align:start position:0%
+does. I'm just going to get an absolute
+ 
+
+00:07:25.995 --> 00:07:27.385 align:start position:0%
+does. I'm just going to get an absolute
+reference<00:07:26.395><c> to</c><00:07:26.495><c> this,</c><00:07:26.795><c> and</c><00:07:26.895><c> we'll</c><00:07:27.095><c> just</c><00:07:27.195><c> fire</c>
+
+00:07:27.385 --> 00:07:27.395 align:start position:0%
+reference to this, and we'll just fire
+ 
+
+00:07:27.395 --> 00:07:28.685 align:start position:0%
+reference to this, and we'll just fire
+that<00:07:27.595><c> off.</c><00:07:27.795><c> So</c><00:07:27.895><c> now</c><00:07:27.995><c> we're</c><00:07:28.095><c> going</c><00:07:28.395><c> to</c>
+
+00:07:28.685 --> 00:07:28.695 align:start position:0%
+that off. So now we're going to
+ 
+
+00:07:28.695 --> 00:07:30.185 align:start position:0%
+that off. So now we're going to
+configure.<00:07:29.295><c> We're</c><00:07:29.295><c> going</c><00:07:29.395><c> to</c><00:07:29.495><c> run</c><00:07:29.795><c> this</c>
+
+00:07:30.185 --> 00:07:30.195 align:start position:0%
+configure. We're going to run this
+ 
+
+00:07:30.195 --> 00:07:32.085 align:start position:0%
+configure. We're going to run this
+prompt<00:07:30.695><c> against</c><00:07:30.995><c> the</c><00:07:31.095><c> system.</c><00:07:31.495><c> Big</c><00:07:31.695><c> build.</c>
+
+00:07:32.085 --> 00:07:32.095 align:start position:0%
+prompt against the system. Big build.
+ 
+
+00:07:32.095 --> 00:07:33.485 align:start position:0%
+prompt against the system. Big build.
+The<00:07:32.295><c> agent</c><00:07:32.495><c> is</c><00:07:32.595><c> getting</c><00:07:32.795><c> to</c><00:07:32.895><c> work.</c><00:07:33.195><c> This</c><00:07:33.395><c> is</c>
+
+00:07:33.485 --> 00:07:33.495 align:start position:0%
+The agent is getting to work. This is
+ 
+
+00:07:33.495 --> 00:07:34.885 align:start position:0%
+The agent is getting to work. This is
+going<00:07:33.595><c> to</c><00:07:33.695><c> take</c><00:07:33.895><c> some</c><00:07:34.095><c> time.</c><00:07:34.495><c> This</c><00:07:34.695><c> is</c><00:07:34.795><c> the</c>
+
+00:07:34.885 --> 00:07:34.895 align:start position:0%
+going to take some time. This is the
+ 
+
+00:07:34.895 --> 00:07:37.185 align:start position:0%
+going to take some time. This is the
+process<00:07:35.695><c> of</c><00:07:36.195><c> using</c><00:07:36.395><c> your</c><00:07:36.695><c> empty</c><00:07:36.895><c> software</c>
+
+00:07:37.185 --> 00:07:37.195 align:start position:0%
+process of using your empty software
+ 
+
+00:07:37.195 --> 00:07:38.785 align:start position:0%
+process of using your empty software
+factory,<00:07:37.695><c> placing</c><00:07:38.095><c> it</c><00:07:38.295><c> next</c><00:07:38.595><c> to</c><00:07:38.695><c> your</c>
+
+00:07:38.785 --> 00:07:38.795 align:start position:0%
+factory, placing it next to your
+ 
+
+00:07:38.795 --> 00:07:40.985 align:start position:0%
+factory, placing it next to your
+greenfield<00:07:39.495><c> or</c><00:07:39.595><c> brownfield</c><00:07:40.095><c> codebase,</c><00:07:40.795><c> and</c>
+
+00:07:40.985 --> 00:07:40.995 align:start position:0%
+greenfield or brownfield codebase, and
+ 
+
+00:07:40.995 --> 00:07:42.985 align:start position:0%
+greenfield or brownfield codebase, and
+now<00:07:41.295><c> letting</c><00:07:41.495><c> your</c><00:07:41.795><c> agent</c><00:07:42.095><c> get</c><00:07:42.295><c> to</c><00:07:42.395><c> work</c><00:07:42.795><c> on</c>
+
+00:07:42.985 --> 00:07:42.995 align:start position:0%
+now letting your agent get to work on
+ 
+
+00:07:42.995 --> 00:07:45.185 align:start position:0%
+now letting your agent get to work on
+actually<00:07:43.495><c> mounting</c><00:07:44.295><c> the</c><00:07:44.395><c> codebase.</c><00:07:44.795><c> So</c><00:07:45.095><c> we're</c>
+
+00:07:45.185 --> 00:07:45.195 align:start position:0%
+actually mounting the codebase. So we're
+ 
+
+00:07:45.195 --> 00:07:46.185 align:start position:0%
+actually mounting the codebase. So we're
+going<00:07:45.295><c> to</c><00:07:45.295><c> let</c><00:07:45.395><c> our</c><00:07:45.495><c> agent</c><00:07:45.695><c> cook.</c><00:07:45.995><c> This</c><00:07:46.195><c> is</c>
+
+00:07:46.185 --> 00:07:46.195 align:start position:0%
+going to let our agent cook. This is
+ 
+
+00:07:46.195 --> 00:07:47.185 align:start position:0%
+going to let our agent cook. This is
+going<00:07:46.295><c> to</c><00:07:46.395><c> take</c><00:07:46.495><c> some</c><00:07:46.595><c> time</c><00:07:46.895><c> while</c><00:07:47.095><c> our</c>
+
+00:07:47.185 --> 00:07:47.195 align:start position:0%
+going to take some time while our
+ 
+
+00:07:47.195 --> 00:07:48.885 align:start position:0%
+going to take some time while our
+in-loop<00:07:47.595><c> agent</c><00:07:47.895><c> heals</c><00:07:48.195><c> the</c><00:07:48.295><c> system,</c><00:07:48.795><c> that</c>
+
+00:07:48.885 --> 00:07:48.895 align:start position:0%
+in-loop agent heals the system, that
+ 
+
+00:07:48.895 --> 00:07:50.485 align:start position:0%
+in-loop agent heals the system, that
+builds<00:07:49.195><c> the</c><00:07:49.295><c> system.</c><00:07:49.595><c> We'll</c><00:07:49.695><c> cover</c><00:07:50.195><c> new</c>
+
+00:07:50.485 --> 00:07:50.495 align:start position:0%
+builds the system. We'll cover new
+ 
+
+00:07:50.495 --> 00:07:52.985 align:start position:0%
+builds the system. We'll cover new
+features<00:07:51.195><c> that</c><00:07:51.395><c> our</c><00:07:51.595><c> empty</c><00:07:51.895><c> factory</c><00:07:52.395><c> has</c><00:07:52.895><c> that</c>
+
+00:07:52.985 --> 00:07:52.995 align:start position:0%
+features that our empty factory has that
+ 
+
+00:07:52.995 --> 00:07:55.185 align:start position:0%
+features that our empty factory has that
+you can<00:07:53.295><c> rapidly</c><00:07:53.895><c> redeploy</c><00:07:54.495><c> as</c><00:07:54.695><c> liquid</c>
+
+00:07:55.185 --> 00:07:55.195 align:start position:0%
+you can rapidly redeploy as liquid
+ 
+
+00:07:55.195 --> 00:07:57.285 align:start position:0%
+you can rapidly redeploy as liquid
+software<00:07:55.895><c> to</c><00:07:55.995><c> solve</c><00:07:56.395><c> any</c><00:07:56.595><c> problem</c><00:07:57.195><c> you're</c>
+
+00:07:57.285 --> 00:07:57.295 align:start position:0%
+software to solve any problem you're
+ 
+
+00:07:57.295 --> 00:07:59.585 align:start position:0%
+software to solve any problem you're
+facing<00:07:57.795><c> on</c><00:07:57.995><c> a</c><00:07:57.995><c> repeat</c><00:07:58.595><c> basis</c><00:07:59.295><c> because</c><00:07:59.465><c> [music]</c>
+
+00:07:59.585 --> 00:07:59.595 align:start position:0%
+facing on a repeat basis because [music]
+ 
+
+00:07:59.595 --> 00:08:01.185 align:start position:0%
+facing on a repeat basis because [music]
+we've<00:07:59.795><c> packed</c><00:08:00.095><c> a</c><00:08:00.195><c> bunch</c><00:08:00.595><c> of</c><00:08:00.595><c> new</c><00:08:00.695><c> features</c>
+
+00:08:01.185 --> 00:08:01.195 align:start position:0%
+we've packed a bunch of new features
+ 
+
+00:08:01.195 --> 00:08:02.885 align:start position:0%
+we've packed a bunch of new features
+into<00:08:01.495><c> the</c><00:08:01.695><c> empty</c><00:08:01.995><c> factory</c><00:08:02.495><c> so</c><00:08:02.595><c> you</c><00:08:02.695><c> can</c>
+
+00:08:02.885 --> 00:08:02.895 align:start position:0%
+into the empty factory so you can
+ 
+
+00:08:02.895 --> 00:08:04.185 align:start position:0%
+into the empty factory so you can
+redeploy<00:08:03.595><c> it.</c><00:08:03.695><c> Let's</c><00:08:03.795><c> work</c><00:08:03.995><c> through</c><00:08:04.095><c> these</c>
+
+00:08:04.185 --> 00:08:04.195 align:start position:0%
+redeploy it. Let's work through these
+ 
+
+00:08:04.195 --> 00:08:05.785 align:start position:0%
+redeploy it. Let's work through these
+powerful<00:08:04.495><c> features</c><00:08:04.795><c> now</c><00:08:04.995><c> because</c><00:08:05.295><c> these</c>
+
+00:08:05.785 --> 00:08:05.795 align:start position:0%
+powerful features now because these
+ 
+
+00:08:05.795 --> 00:08:07.587 align:start position:0%
+powerful features now because these
+really<00:08:06.095><c> scale</c><00:08:06.495><c> up</c><00:08:06.795><c> what</c><00:08:06.897><c> you</c><00:08:06.997><c> can</c><00:08:07.097><c> do</c><00:08:07.397><c> from</c>
+
+00:08:07.587 --> 00:08:07.597 align:start position:0%
+really scale up what you can do from
+ 
+
+00:08:07.597 --> 00:08:12.187 align:start position:0%
+really scale up what you can do from
+lesson<00:08:07.997><c> one.</c>
+
+00:08:12.187 --> 00:08:12.197 align:start position:0%
+ 
+ 
+
+00:08:12.197 --> 00:08:13.487 align:start position:0%
+ 
+So,<00:08:12.297><c> what</c><00:08:12.397><c> new</c><00:08:12.497><c> features</c><00:08:12.797><c> are</c><00:08:12.897><c> in</c><00:08:12.897><c> the</c><00:08:13.097><c> lesson</c>
+
+00:08:13.487 --> 00:08:13.497 align:start position:0%
+So, what new features are in the lesson
+ 
+
+00:08:13.497 --> 00:08:15.887 align:start position:0%
+So, what new features are in the lesson
+two<00:08:13.897><c> empty</c><00:08:14.197><c> codebase?</c><00:08:14.997><c> The</c><00:08:15.097><c> first</c><00:08:15.497><c> net</c><00:08:15.697><c> new</c>
+
+00:08:15.887 --> 00:08:15.897 align:start position:0%
+two empty codebase? The first net new
+ 
+
+00:08:15.897 --> 00:08:18.487 align:start position:0%
+two empty codebase? The first net new
+feature<00:08:16.497><c> is</c><00:08:16.897><c> tool</c><00:08:17.497><c> summary.</c><00:08:18.097><c> This</c><00:08:18.197><c> is</c><00:08:18.297><c> when</c><00:08:18.397><c> a</c>
+
+00:08:18.487 --> 00:08:18.497 align:start position:0%
+feature is tool summary. This is when a
+ 
+
+00:08:18.497 --> 00:08:21.087 align:start position:0%
+feature is tool summary. This is when a
+lightweight<00:08:19.097><c> model</c><00:08:19.497><c> summarizes</c><00:08:20.497><c> the</c><00:08:20.597><c> exact</c>
+
+00:08:21.087 --> 00:08:21.097 align:start position:0%
+lightweight model summarizes the exact
+ 
+
+00:08:21.097 --> 00:08:22.987 align:start position:0%
+lightweight model summarizes the exact
+tool<00:08:21.397><c> calls</c><00:08:21.797><c> your</c><00:08:21.997><c> agents</c><00:08:22.297><c> are</c><00:08:22.397><c> making</c><00:08:22.797><c> as</c>
+
+00:08:22.987 --> 00:08:22.997 align:start position:0%
+tool calls your agents are making as
+ 
+
+00:08:22.997 --> 00:08:24.787 align:start position:0%
+tool calls your agents are making as
+they<00:08:23.097><c> work</c><00:08:23.497><c> so</c><00:08:23.597><c> you</c><00:08:23.697><c> can</c><00:08:23.797><c> quickly</c><00:08:24.097><c> observe</c><00:08:24.597><c> and</c>
+
+00:08:24.787 --> 00:08:24.797 align:start position:0%
+they work so you can quickly observe and
+ 
+
+00:08:24.797 --> 00:08:27.087 align:start position:0%
+they work so you can quickly observe and
+understand<00:08:25.597><c> what's</c><00:08:25.897><c> going</c><00:08:26.297><c> on.</c><00:08:26.697><c> As</c>
+
+00:08:27.087 --> 00:08:27.097 align:start position:0%
+understand what's going on. As
+ 
+
+00:08:27.097 --> 00:08:28.787 align:start position:0%
+understand what's going on. As
+intelligence<00:08:27.597><c> increases,</c><00:08:28.297><c> the</c><00:08:28.397><c> models</c>
+
+00:08:28.787 --> 00:08:28.797 align:start position:0%
+intelligence increases, the models
+ 
+
+00:08:28.797 --> 00:08:30.387 align:start position:0%
+intelligence increases, the models
+powering<00:08:29.497><c> your</c><00:08:29.597><c> software</c><00:08:29.897><c> factories</c><00:08:30.297><c> will</c>
+
+00:08:30.387 --> 00:08:30.397 align:start position:0%
+powering your software factories will
+ 
+
+00:08:30.397 --> 00:08:32.887 align:start position:0%
+powering your software factories will
+become<00:08:30.797><c> increasingly</c><00:08:31.597><c> harder</c><00:08:31.997><c> to</c><00:08:32.197><c> understand</c>
+
+00:08:32.887 --> 00:08:32.897 align:start position:0%
+become increasingly harder to understand
+ 
+
+00:08:32.897 --> 00:08:34.887 align:start position:0%
+become increasingly harder to understand
+because<00:08:33.197><c> each</c><00:08:33.497><c> tool</c><00:08:33.797><c> call</c><00:08:34.197><c> will</c><00:08:34.297><c> be</c><00:08:34.397><c> packed</c>
+
+00:08:34.887 --> 00:08:34.897 align:start position:0%
+because each tool call will be packed
+ 
+
+00:08:34.897 --> 00:08:36.987 align:start position:0%
+because each tool call will be packed
+with<00:08:35.097><c> so</c><00:08:35.597><c> much</c><00:08:35.897><c> information.</c><00:08:36.697><c> You</c><00:08:36.697><c> have</c><00:08:36.797><c> two</c>
+
+00:08:36.987 --> 00:08:36.997 align:start position:0%
+with so much information. You have two
+ 
+
+00:08:36.997 --> 00:08:39.087 align:start position:0%
+with so much information. You have two
+options.<00:08:37.397><c> You</c><00:08:37.497><c> can</c><00:08:37.597><c> look</c><00:08:37.797><c> away</c><00:08:38.197><c> and</c><00:08:38.297><c> pray</c><00:08:38.797><c> or</c>
+
+00:08:39.087 --> 00:08:39.097 align:start position:0%
+options. You can look away and pray or
+ 
+
+00:08:39.097 --> 00:08:40.787 align:start position:0%
+options. You can look away and pray or
+you<00:08:39.197><c> can</c><00:08:39.297><c> engineer</c><00:08:39.997><c> and</c><00:08:40.197><c> measure.</c><00:08:40.597><c> Tool</c>
+
+00:08:40.787 --> 00:08:40.797 align:start position:0%
+you can engineer and measure. Tool
+ 
+
+00:08:40.797 --> 00:08:43.287 align:start position:0%
+you can engineer and measure. Tool
+summaries<00:08:41.297><c> demystify</c><00:08:42.197><c> what</c><00:08:42.497><c> your</c><00:08:42.797><c> alien</c>
+
+00:08:43.287 --> 00:08:43.297 align:start position:0%
+summaries demystify what your alien
+ 
+
+00:08:43.297 --> 00:08:45.587 align:start position:0%
+summaries demystify what your alien
+engineer<00:08:43.997><c> language</c><00:08:44.497><c> model</c><00:08:44.897><c> is</c><00:08:45.097><c> actually</c>
+
+00:08:45.587 --> 00:08:45.597 align:start position:0%
+engineer language model is actually
+ 
+
+00:08:45.597 --> 00:08:47.487 align:start position:0%
+engineer language model is actually
+doing<00:08:45.997><c> and</c><00:08:46.097><c> it</c><00:08:46.197><c> summarizes</c><00:08:46.797><c> the</c><00:08:46.897><c> work</c><00:08:47.197><c> being</c>
+
+00:08:47.487 --> 00:08:47.497 align:start position:0%
+doing and it summarizes the work being
+ 
+
+00:08:47.497 --> 00:08:49.687 align:start position:0%
+doing and it summarizes the work being
+done<00:08:47.797><c> into</c><00:08:48.097><c> sentences</c><00:08:48.697><c> you</c><00:08:48.797><c> can</c><00:08:48.997><c> understand</c>
+
+00:08:49.687 --> 00:08:49.697 align:start position:0%
+done into sentences you can understand
+ 
+
+00:08:49.697 --> 00:08:51.087 align:start position:0%
+done into sentences you can understand
+at<00:08:49.897><c> a</c><00:08:49.897><c> glance.</c><00:08:50.397><c> Let's</c><00:08:50.497><c> take</c><00:08:50.597><c> a</c><00:08:50.697><c> look</c><00:08:50.797><c> at</c><00:08:50.897><c> this</c>
+
+00:08:51.087 --> 00:08:51.097 align:start position:0%
+at a glance. Let's take a look at this
+ 
+
+00:08:51.097 --> 00:08:52.487 align:start position:0%
+at a glance. Let's take a look at this
+exactly<00:08:51.697><c> so</c><00:08:51.797><c> we</c><00:08:51.897><c> can</c><00:08:51.997><c> really</c><00:08:52.197><c> see</c><00:08:52.297><c> what</c><00:08:52.397><c> this</c>
+
+00:08:52.487 --> 00:08:52.497 align:start position:0%
+exactly so we can really see what this
+ 
+
+00:08:52.497 --> 00:08:53.887 align:start position:0%
+exactly so we can really see what this
+looks<00:08:52.697><c> like.</c><00:08:52.897><c> So,</c><00:08:52.997><c> I'll</c><00:08:53.097><c> say</c><00:08:53.297><c> ping</c><00:08:53.697><c> to</c><00:08:53.797><c> make</c>
+
+00:08:53.887 --> 00:08:53.897 align:start position:0%
+looks like. So, I'll say ping to make
+ 
+
+00:08:53.897 --> 00:08:55.387 align:start position:0%
+looks like. So, I'll say ping to make
+sure<00:08:53.997><c> our</c><00:08:54.097><c> agent's</c><00:08:54.397><c> online.</c><00:08:54.697><c> Fantastic.</c><00:08:55.297><c> And</c>
+
+00:08:55.387 --> 00:08:55.397 align:start position:0%
+sure our agent's online. Fantastic. And
+ 
+
+00:08:55.397 --> 00:08:57.187 align:start position:0%
+sure our agent's online. Fantastic. And
+I'll<00:08:55.497><c> do</c><00:08:55.697><c> CWD.</c><00:08:56.397><c> And</c><00:08:56.497><c> remember,</c><00:08:56.697><c> this</c><00:08:56.897><c> is</c><00:08:56.997><c> our</c>
+
+00:08:57.187 --> 00:08:57.197 align:start position:0%
+I'll do CWD. And remember, this is our
+ 
+
+00:08:57.197 --> 00:08:58.487 align:start position:0%
+I'll do CWD. And remember, this is our
+agent<00:08:57.497><c> running</c><00:08:57.597><c> in</c><00:08:57.697><c> our</c><00:08:57.897><c> empty</c><00:08:58.097><c> software</c>
+
+00:08:58.487 --> 00:08:58.497 align:start position:0%
+agent running in our empty software
+ 
+
+00:08:58.497 --> 00:08:59.987 align:start position:0%
+agent running in our empty software
+factory.<00:08:58.997><c> And</c><00:08:59.097><c> you</c><00:08:59.197><c> can</c><00:08:59.297><c> see</c><00:08:59.397><c> here,</c><00:08:59.797><c> you</c><00:08:59.897><c> know,</c>
+
+00:08:59.987 --> 00:08:59.997 align:start position:0%
+factory. And you can see here, you know,
+ 
+
+00:08:59.997 --> 00:09:02.187 align:start position:0%
+factory. And you can see here, you know,
+for<00:09:00.297><c> that</c><00:09:00.597><c> PWD</c><00:09:00.997><c> command,</c><00:09:01.597><c> we</c><00:09:01.697><c> can</c><00:09:01.797><c> always</c>
+
+00:09:02.187 --> 00:09:02.197 align:start position:0%
+for that PWD command, we can always
+ 
+
+00:09:02.197 --> 00:09:04.087 align:start position:0%
+for that PWD command, we can always
+still<00:09:02.497><c> look</c><00:09:02.697><c> in.</c><00:09:03.097><c> It's</c><00:09:03.197><c> wrapped</c><00:09:03.497><c> in</c><00:09:03.597><c> this</c><00:09:03.697><c> nice</c>
+
+00:09:04.087 --> 00:09:04.097 align:start position:0%
+still look in. It's wrapped in this nice
+ 
+
+00:09:04.097 --> 00:09:06.287 align:start position:0%
+still look in. It's wrapped in this nice
+summary<00:09:04.497><c> now.</c><00:09:04.897><c> Let's</c><00:09:05.297><c> customize</c><00:09:05.997><c> this</c>
+
+00:09:06.287 --> 00:09:06.297 align:start position:0%
+summary now. Let's customize this
+ 
+
+00:09:06.297 --> 00:09:07.487 align:start position:0%
+summary now. Let's customize this
+because<00:09:06.497><c> remember,</c><00:09:06.797><c> this</c><00:09:06.897><c> is</c><00:09:07.097><c> liquid</c>
+
+00:09:07.487 --> 00:09:07.497 align:start position:0%
+because remember, this is liquid
+ 
+
+00:09:07.497 --> 00:09:09.287 align:start position:0%
+because remember, this is liquid
+software.<00:09:08.097><c> It's</c><00:09:08.197><c> designed</c><00:09:08.597><c> to</c><00:09:08.697><c> be</c><00:09:08.797><c> changed.</c>
+
+00:09:09.287 --> 00:09:09.297 align:start position:0%
+software. It's designed to be changed.
+ 
+
+00:09:09.297 --> 00:09:10.987 align:start position:0%
+software. It's designed to be changed.
+It's<00:09:09.397><c> designed</c><00:09:09.697><c> to</c><00:09:09.897><c> be</c><00:09:09.997><c> reshaped</c><00:09:10.797><c> at</c><00:09:10.897><c> a</c>
+
+00:09:10.987 --> 00:09:10.997 align:start position:0%
+It's designed to be reshaped at a
+ 
+
+00:09:10.997 --> 00:09:13.087 align:start position:0%
+It's designed to be reshaped at a
+moment's<00:09:11.497><c> notice.</c><00:09:11.997><c> LS.</c><00:09:12.497><c> Let's</c><00:09:12.597><c> just</c><00:09:12.697><c> get</c><00:09:12.897><c> some</c>
+
+00:09:13.087 --> 00:09:13.097 align:start position:0%
+moment's notice. LS. Let's just get some
+ 
+
+00:09:13.097 --> 00:09:14.487 align:start position:0%
+moment's notice. LS. Let's just get some
+more<00:09:13.297><c> runs</c><00:09:13.597><c> here.</c><00:09:13.897><c> There</c><00:09:13.997><c> we</c><00:09:14.097><c> go.</c><00:09:14.197><c> So,</c><00:09:14.297><c> we</c><00:09:14.397><c> got</c>
+
+00:09:14.487 --> 00:09:14.497 align:start position:0%
+more runs here. There we go. So, we got
+ 
+
+00:09:14.497 --> 00:09:16.187 align:start position:0%
+more runs here. There we go. So, we got
+a<00:09:14.597><c> nice</c><00:09:15.097><c> summary</c><00:09:15.397><c> set.</c><00:09:15.797><c> And</c><00:09:15.897><c> then</c><00:09:15.897><c> we'll</c><00:09:16.097><c> do</c>
+
+00:09:16.187 --> 00:09:16.197 align:start position:0%
+a nice summary set. And then we'll do
+ 
+
+00:09:16.197 --> 00:09:18.487 align:start position:0%
+a nice summary set. And then we'll do
+this.<00:09:16.497><c> I'll</c><00:09:16.697><c> say</c><00:09:17.197><c> set</c><00:09:17.497><c> tool</c><00:09:17.697><c> summary</c><00:09:18.097><c> to</c><00:09:18.197><c> every</c>
+
+00:09:18.487 --> 00:09:18.497 align:start position:0%
+this. I'll say set tool summary to every
+ 
+
+00:09:18.497 --> 00:09:20.987 align:start position:0%
+this. I'll say set tool summary to every
+three<00:09:18.797><c> tool</c><00:09:19.097><c> calls</c><00:09:19.497><c> and</c><00:09:19.697><c> set</c><00:09:19.897><c> visible</c><00:09:20.397><c> lines</c>
+
+00:09:20.987 --> 00:09:20.997 align:start position:0%
+three tool calls and set visible lines
+ 
+
+00:09:20.997 --> 00:09:22.787 align:start position:0%
+three tool calls and set visible lines
+to<00:09:21.097><c> two.</c><00:09:21.397><c> As</c><00:09:21.497><c> you</c><00:09:21.597><c> know,</c><00:09:21.897><c> we</c><00:09:21.997><c> are</c><00:09:22.297><c> using</c><00:09:22.597><c> this</c>
+
+00:09:22.787 --> 00:09:22.797 align:start position:0%
+to two. As you know, we are using this
+ 
+
+00:09:22.797 --> 00:09:25.487 align:start position:0%
+to two. As you know, we are using this
+concept<00:09:23.497><c> of</c><00:09:23.797><c> agentic</c><00:09:24.397><c> access</c><00:09:24.797><c> parity</c><00:09:25.397><c> we'll</c>
+
+00:09:25.487 --> 00:09:25.497 align:start position:0%
+concept of agentic access parity we'll
+ 
+
+00:09:25.497 --> 00:09:26.987 align:start position:0%
+concept of agentic access parity we'll
+cover<00:09:25.797><c> again</c><00:09:26.097><c> in</c><00:09:26.197><c> a</c><00:09:26.297><c> moment.</c><00:09:26.697><c> You</c><00:09:26.697><c> can</c><00:09:26.897><c> see</c>
+
+00:09:26.987 --> 00:09:26.997 align:start position:0%
+cover again in a moment. You can see
+ 
+
+00:09:26.997 --> 00:09:29.087 align:start position:0%
+cover again in a moment. You can see
+here<00:09:27.197><c> our</c><00:09:27.397><c> agent</c><00:09:27.697><c> has</c><00:09:28.097><c> modified</c><00:09:28.797><c> its</c><00:09:28.997><c> own</c>
+
+00:09:29.087 --> 00:09:29.097 align:start position:0%
+here our agent has modified its own
+ 
+
+00:09:29.097 --> 00:09:30.487 align:start position:0%
+here our agent has modified its own
+settings.<00:09:29.597><c> Let's</c><00:09:29.697><c> run</c><00:09:29.897><c> another</c><00:09:30.097><c> prompt.</c>
+
+00:09:30.487 --> 00:09:30.497 align:start position:0%
+settings. Let's run another prompt.
+ 
+
+00:09:30.497 --> 00:09:32.787 align:start position:0%
+settings. Let's run another prompt.
+Awesome.<00:09:30.997><c> Summarize</c><00:09:31.797><c> the</c><00:09:31.997><c> architecture</c><00:09:32.597><c> of</c>
+
+00:09:32.787 --> 00:09:32.797 align:start position:0%
+Awesome. Summarize the architecture of
+ 
+
+00:09:32.797 --> 00:09:34.787 align:start position:0%
+Awesome. Summarize the architecture of
+this<00:09:32.997><c> app.</c><00:09:33.297><c> With</c><00:09:33.497><c> every</c><00:09:33.897><c> command,</c><00:09:34.397><c> initially</c>
+
+00:09:34.787 --> 00:09:34.797 align:start position:0%
+this app. With every command, initially
+ 
+
+00:09:34.797 --> 00:09:36.887 align:start position:0%
+this app. With every command, initially
+it<00:09:34.897><c> comes</c><00:09:35.097><c> in</c><00:09:35.497><c> and</c><00:09:35.697><c> now</c><00:09:35.897><c> these</c><00:09:36.097><c> got</c><00:09:36.297><c> summarized</c>
+
+00:09:36.887 --> 00:09:36.897 align:start position:0%
+it comes in and now these got summarized
+ 
+
+00:09:36.897 --> 00:09:38.087 align:start position:0%
+it comes in and now these got summarized
+and<00:09:36.997><c> clumped</c><00:09:37.397><c> together.</c><00:09:37.797><c> You</c><00:09:37.897><c> can</c><00:09:37.997><c> see</c>
+
+00:09:38.087 --> 00:09:38.097 align:start position:0%
+and clumped together. You can see
+ 
+
+00:09:38.097 --> 00:09:40.287 align:start position:0%
+and clumped together. You can see
+there's<00:09:38.297><c> two</c><00:09:38.597><c> calls</c><00:09:38.997><c> there,</c><00:09:39.297><c> one,</c><00:09:39.497><c> two.</c><00:09:39.897><c> And</c>
+
+00:09:40.287 --> 00:09:40.297 align:start position:0%
+there's two calls there, one, two. And
+ 
+
+00:09:40.297 --> 00:09:42.687 align:start position:0%
+there's two calls there, one, two. And
+we<00:09:40.397><c> can</c><00:09:40.497><c> quickly</c><00:09:40.897><c> understand</c><00:09:41.897><c> what</c><00:09:42.297><c> our</c><00:09:42.397><c> agent</c>
+
+00:09:42.687 --> 00:09:42.697 align:start position:0%
+we can quickly understand what our agent
+ 
+
+00:09:42.697 --> 00:09:44.187 align:start position:0%
+we can quickly understand what our agent
+did<00:09:43.097><c> very,</c><00:09:43.297><c> very</c><00:09:43.397><c> quickly.</c><00:09:43.697><c> So,</c><00:09:43.897><c> read</c><00:09:44.097><c> the</c>
+
+00:09:44.187 --> 00:09:44.197 align:start position:0%
+did very, very quickly. So, read the
+ 
+
+00:09:44.197 --> 00:09:45.687 align:start position:0%
+did very, very quickly. So, read the
+README,<00:09:44.797><c> understand</c><00:09:45.097><c> the</c><00:09:45.197><c> directory</c>
+
+00:09:45.687 --> 00:09:45.697 align:start position:0%
+README, understand the directory
+ 
+
+00:09:45.697 --> 00:09:47.387 align:start position:0%
+README, understand the directory
+structure<00:09:46.097><c> and</c><00:09:46.297><c> of</c><00:09:46.297><c> course,</c><00:09:46.597><c> there</c><00:09:46.897><c> is</c><00:09:47.297><c> a</c>
+
+00:09:47.387 --> 00:09:47.397 align:start position:0%
+structure and of course, there is a
+ 
+
+00:09:47.397 --> 00:09:49.187 align:start position:0%
+structure and of course, there is a
+clean<00:09:47.797><c> summary</c><00:09:48.397><c> of</c><00:09:48.497><c> what</c><00:09:48.597><c> our</c><00:09:48.797><c> agent</c><00:09:48.997><c> has</c>
+
+00:09:49.187 --> 00:09:49.197 align:start position:0%
+clean summary of what our agent has
+ 
+
+00:09:49.197 --> 00:09:50.887 align:start position:0%
+clean summary of what our agent has
+done.<00:09:49.497><c> This</c><00:09:49.597><c> is</c><00:09:49.797><c> a</c><00:09:49.897><c> really,</c><00:09:50.397><c> really</c><00:09:50.597><c> powerful</c>
+
+00:09:50.887 --> 00:09:50.897 align:start position:0%
+done. This is a really, really powerful
+ 
+
+00:09:50.897 --> 00:09:52.487 align:start position:0%
+done. This is a really, really powerful
+feature<00:09:51.397><c> as</c><00:09:51.497><c> your</c><00:09:51.597><c> agent</c><00:09:51.897><c> scales</c><00:09:52.297><c> up</c><00:09:52.397><c> and</c>
+
+00:09:52.487 --> 00:09:52.497 align:start position:0%
+feature as your agent scales up and
+ 
+
+00:09:52.497 --> 00:09:53.987 align:start position:0%
+feature as your agent scales up and
+becomes<00:09:52.797><c> more</c><00:09:52.997><c> and</c><00:09:53.097><c> more</c><00:09:53.197><c> complex</c><00:09:53.697><c> and</c><00:09:53.897><c> as</c><00:09:53.997><c> it</c>
+
+00:09:53.987 --> 00:09:53.997 align:start position:0%
+becomes more and more complex and as it
+ 
+
+00:09:53.997 --> 00:09:55.787 align:start position:0%
+becomes more and more complex and as it
+gets<00:09:54.197><c> harder</c><00:09:54.497><c> to</c><00:09:54.597><c> keep</c><00:09:54.897><c> track</c><00:09:55.297><c> of</c><00:09:55.497><c> everything</c>
+
+00:09:55.787 --> 00:09:55.797 align:start position:0%
+gets harder to keep track of everything
+ 
+
+00:09:55.797 --> 00:09:56.887 align:start position:0%
+gets harder to keep track of everything
+your<00:09:55.997><c> agent</c><00:09:56.197><c> is</c><00:09:56.297><c> doing</c><00:09:56.697><c> and</c><00:09:56.717><c> [music]</c><00:09:56.797><c> you'll</c>
+
+00:09:56.887 --> 00:09:56.897 align:start position:0%
+your agent is doing and [music] you'll
+ 
+
+00:09:56.897 --> 00:09:58.487 align:start position:0%
+your agent is doing and [music] you'll
+see<00:09:57.097><c> how</c><00:09:57.197><c> powerful</c><00:09:57.597><c> this</c><00:09:57.797><c> is</c><00:09:58.097><c> throughout</c><00:09:58.297><c> this</c>
+
+00:09:58.487 --> 00:09:58.497 align:start position:0%
+see how powerful this is throughout this
+ 
+
+00:09:58.497 --> 00:10:02.187 align:start position:0%
+see how powerful this is throughout this
+lesson.
+
+00:10:02.187 --> 00:10:02.197 align:start position:0%
+ 
+ 
+
+00:10:02.197 --> 00:10:04.287 align:start position:0%
+ 
+This<00:10:02.397><c> is</c><00:10:02.697><c> a</c><00:10:02.797><c> classic</c><00:10:03.297><c> one,</c><00:10:03.497><c> enhanced</c>
+
+00:10:04.287 --> 00:10:04.297 align:start position:0%
+This is a classic one, enhanced
+ 
+
+00:10:04.297 --> 00:10:06.387 align:start position:0%
+This is a classic one, enhanced
+sub-agent<00:10:04.897><c> delegation.</c><00:10:05.597><c> This</c><00:10:05.797><c> is</c><00:10:06.097><c> one</c><00:10:06.197><c> off</c>
+
+00:10:06.387 --> 00:10:06.397 align:start position:0%
+sub-agent delegation. This is one off
+ 
+
+00:10:06.397 --> 00:10:08.787 align:start position:0%
+sub-agent delegation. This is one off
+agents<00:10:06.897><c> for</c><00:10:07.097><c> one</c><00:10:07.297><c> task.</c><00:10:07.697><c> The</c><00:10:07.797><c> big</c><00:10:08.097><c> key</c><00:10:08.297><c> here</c><00:10:08.597><c> is</c>
+
+00:10:08.787 --> 00:10:08.797 align:start position:0%
+agents for one task. The big key here is
+ 
+
+00:10:08.797 --> 00:10:10.088 align:start position:0%
+agents for one task. The big key here is
+the<00:10:08.897><c> difference</c><00:10:09.497><c> from</c><00:10:09.597><c> sub-agents</c><00:10:09.997><c> you're</c>
+
+00:10:10.088 --> 00:10:10.098 align:start position:0%
+the difference from sub-agents you're
+ 
+
+00:10:10.098 --> 00:10:11.888 align:start position:0%
+the difference from sub-agents you're
+used<00:10:10.298><c> to</c><00:10:10.498><c> is</c><00:10:10.598><c> that</c><00:10:10.798><c> we</c><00:10:10.998><c> can</c><00:10:11.198><c> specialize</c>
+
+00:10:11.888 --> 00:10:11.898 align:start position:0%
+used to is that we can specialize
+ 
+
+00:10:11.898 --> 00:10:13.688 align:start position:0%
+used to is that we can specialize
+aggressively.<00:10:12.798><c> So,</c><00:10:13.098><c> what</c><00:10:13.198><c> does</c><00:10:13.298><c> that</c><00:10:13.398><c> mean?</c>
+
+00:10:13.688 --> 00:10:13.698 align:start position:0%
+aggressively. So, what does that mean?
+ 
+
+00:10:13.698 --> 00:10:15.088 align:start position:0%
+aggressively. So, what does that mean?
+We<00:10:13.798><c> can</c><00:10:13.898><c> give</c><00:10:13.998><c> our</c><00:10:14.098><c> agent</c><00:10:14.398><c> its</c><00:10:14.598><c> own</c><00:10:14.798><c> model</c>
+
+00:10:15.088 --> 00:10:15.098 align:start position:0%
+We can give our agent its own model
+ 
+
+00:10:15.098 --> 00:10:16.588 align:start position:0%
+We can give our agent its own model
+tier,<00:10:15.298><c> its</c><00:10:15.398><c> own</c><00:10:15.698><c> system</c><00:10:15.998><c> prompt,</c><00:10:16.298><c> its</c><00:10:16.398><c> own</c>
+
+00:10:16.588 --> 00:10:16.598 align:start position:0%
+tier, its own system prompt, its own
+ 
+
+00:10:16.598 --> 00:10:18.988 align:start position:0%
+tier, its own system prompt, its own
+tools,<00:10:16.998><c> and</c><00:10:17.298><c> budget.</c><00:10:17.898><c> Specifically,</c><00:10:18.398><c> we</c><00:10:18.598><c> have</c>
+
+00:10:18.988 --> 00:10:18.998 align:start position:0%
+tools, and budget. Specifically, we have
+ 
+
+00:10:18.998 --> 00:10:21.988 align:start position:0%
+tools, and budget. Specifically, we have
+time<00:10:19.298><c> budgets</c><00:10:19.898><c> and</c><00:10:20.198><c> we</c><00:10:20.298><c> have</c><00:10:20.598><c> spend</c><00:10:21.298><c> budgets.</c>
+
+00:10:21.988 --> 00:10:21.998 align:start position:0%
+time budgets and we have spend budgets.
+ 
+
+00:10:21.998 --> 00:10:24.188 align:start position:0%
+time budgets and we have spend budgets.
+So,<00:10:22.098><c> these</c><00:10:22.298><c> are</c><00:10:22.398><c> granular</c><00:10:23.298><c> subagents</c><00:10:23.998><c> with</c>
+
+00:10:24.188 --> 00:10:24.198 align:start position:0%
+So, these are granular subagents with
+ 
+
+00:10:24.198 --> 00:10:26.188 align:start position:0%
+So, these are granular subagents with
+great<00:10:24.498><c> constraints</c><00:10:25.198><c> and</c><00:10:25.298><c> great</c><00:10:25.598><c> defaults.</c>
+
+00:10:26.188 --> 00:10:26.198 align:start position:0%
+great constraints and great defaults.
+ 
+
+00:10:26.198 --> 00:10:28.388 align:start position:0%
+great constraints and great defaults.
+And<00:10:26.298><c> all</c><00:10:26.498><c> this</c><00:10:26.798><c> is</c><00:10:26.998><c> available.</c><00:10:27.598><c> If</c><00:10:27.698><c> we</c><00:10:27.898><c> open</c><00:10:28.198><c> up</c>
+
+00:10:28.388 --> 00:10:28.398 align:start position:0%
+And all this is available. If we open up
+ 
+
+00:10:28.398 --> 00:10:30.188 align:start position:0%
+And all this is available. If we open up
+our<00:10:28.498><c> settings</c><00:10:28.898><c> here,</c><00:10:29.298><c> we</c><00:10:29.398><c> have</c><00:10:29.598><c> our</c><00:10:29.898><c> tool</c>
+
+00:10:30.188 --> 00:10:30.198 align:start position:0%
+our settings here, we have our tool
+ 
+
+00:10:30.198 --> 00:10:32.088 align:start position:0%
+our settings here, we have our tool
+summaries<00:10:30.698><c> which</c><00:10:30.898><c> contain</c><00:10:31.298><c> a</c><00:10:31.398><c> dedicated</c>
+
+00:10:32.088 --> 00:10:32.098 align:start position:0%
+summaries which contain a dedicated
+ 
+
+00:10:32.098 --> 00:10:33.488 align:start position:0%
+summaries which contain a dedicated
+summarization<00:10:32.698><c> prompt</c><00:10:32.998><c> that</c><00:10:33.198><c> you</c><00:10:33.398><c> can</c>
+
+00:10:33.488 --> 00:10:33.498 align:start position:0%
+summarization prompt that you can
+ 
+
+00:10:33.498 --> 00:10:34.788 align:start position:0%
+summarization prompt that you can
+change.<00:10:34.098><c> And</c><00:10:34.198><c> then</c><00:10:34.298><c> of</c><00:10:34.298><c> course,</c><00:10:34.498><c> we</c><00:10:34.598><c> have</c><00:10:34.698><c> the</c>
+
+00:10:34.788 --> 00:10:34.798 align:start position:0%
+change. And then of course, we have the
+ 
+
+00:10:34.798 --> 00:10:36.388 align:start position:0%
+change. And then of course, we have the
+lines,<00:10:35.298><c> we</c><00:10:35.398><c> have</c><00:10:35.498><c> the</c><00:10:35.598><c> tier,</c><00:10:35.998><c> and</c><00:10:36.098><c> we</c><00:10:36.198><c> have</c><00:10:36.298><c> the</c>
+
+00:10:36.388 --> 00:10:36.398 align:start position:0%
+lines, we have the tier, and we have the
+ 
+
+00:10:36.398 --> 00:10:37.988 align:start position:0%
+lines, we have the tier, and we have the
+thinking<00:10:36.998><c> that</c><00:10:37.098><c> our</c><00:10:37.198><c> agents</c><00:10:37.498><c> set,</c><00:10:37.798><c> and</c><00:10:37.898><c> we</c>
+
+00:10:37.988 --> 00:10:37.998 align:start position:0%
+thinking that our agents set, and we
+ 
+
+00:10:37.998 --> 00:10:39.888 align:start position:0%
+thinking that our agents set, and we
+have<00:10:38.198><c> this</c><00:10:38.398><c> summarizing</c><00:10:38.898><c> on</c><00:10:39.198><c> every</c><00:10:39.498><c> three</c>
+
+00:10:39.888 --> 00:10:39.898 align:start position:0%
+have this summarizing on every three
+ 
+
+00:10:39.898 --> 00:10:41.688 align:start position:0%
+have this summarizing on every three
+tool<00:10:40.098><c> calls.</c><00:10:40.498><c> This</c><00:10:40.698><c> is</c><00:10:40.898><c> all</c><00:10:41.098><c> once</c><00:10:41.398><c> again</c>
+
+00:10:41.688 --> 00:10:41.698 align:start position:0%
+tool calls. This is all once again
+ 
+
+00:10:41.698 --> 00:10:43.388 align:start position:0%
+tool calls. This is all once again
+configurable,<00:10:42.298><c> customizable.</c><00:10:43.098><c> But</c><00:10:43.198><c> moving</c>
+
+00:10:43.388 --> 00:10:43.398 align:start position:0%
+configurable, customizable. But moving
+ 
+
+00:10:43.398 --> 00:10:45.288 align:start position:0%
+configurable, customizable. But moving
+on<00:10:43.498><c> to</c><00:10:43.598><c> our</c><00:10:43.698><c> subagents</c><00:10:44.298><c> here,</c><00:10:44.498><c> so</c><00:10:44.598><c> the</c><00:10:44.698><c> model,</c>
+
+00:10:45.288 --> 00:10:45.298 align:start position:0%
+on to our subagents here, so the model,
+ 
+
+00:10:45.298 --> 00:10:47.388 align:start position:0%
+on to our subagents here, so the model,
+thinking,<00:10:45.798><c> the</c><00:10:45.898><c> budget,</c><00:10:46.398><c> it'll</c><00:10:46.598><c> max</c><00:10:46.898><c> out</c><00:10:47.198><c> at</c>
+
+00:10:47.388 --> 00:10:47.398 align:start position:0%
+thinking, the budget, it'll max out at
+ 
+
+00:10:47.398 --> 00:10:49.988 align:start position:0%
+thinking, the budget, it'll max out at
+25<00:10:47.898><c> cents</c><00:10:48.198><c> for</c><00:10:48.398><c> a</c><00:10:48.398><c> run,</c><00:10:48.698><c> and</c><00:10:48.798><c> it'll</c><00:10:48.998><c> run</c><00:10:49.298><c> up</c><00:10:49.498><c> to</c>
+
+00:10:49.988 --> 00:10:49.998 align:start position:0%
+25 cents for a run, and it'll run up to
+ 
+
+00:10:49.998 --> 00:10:51.788 align:start position:0%
+25 cents for a run, and it'll run up to
+10<00:10:50.198><c> minutes</c><00:10:50.498><c> with</c><00:10:50.698><c> up</c><00:10:50.798><c> to</c><00:10:50.998><c> four</c><00:10:51.198><c> agents.</c><00:10:51.598><c> So,</c>
+
+00:10:51.788 --> 00:10:51.798 align:start position:0%
+10 minutes with up to four agents. So,
+ 
+
+00:10:51.798 --> 00:10:53.488 align:start position:0%
+10 minutes with up to four agents. So,
+purely<00:10:52.098><c> customizable,</c><00:10:52.898><c> all</c><00:10:53.098><c> the</c><00:10:53.198><c> agent</c>
+
+00:10:53.488 --> 00:10:53.498 align:start position:0%
+purely customizable, all the agent
+ 
+
+00:10:53.498 --> 00:10:55.288 align:start position:0%
+purely customizable, all the agent
+traces<00:10:54.098><c> and</c><00:10:54.198><c> information</c><00:10:54.698><c> will</c><00:10:54.798><c> be</c><00:10:54.898><c> listed</c>
+
+00:10:55.288 --> 00:10:55.298 align:start position:0%
+traces and information will be listed
+ 
+
+00:10:55.298 --> 00:10:56.888 align:start position:0%
+traces and information will be listed
+here.<00:10:55.598><c> Let's</c><00:10:55.698><c> kick</c><00:10:55.898><c> off</c><00:10:56.198><c> some</c><00:10:56.298><c> subagents.</c>
+
+00:10:56.888 --> 00:10:56.898 align:start position:0%
+here. Let's kick off some subagents.
+ 
+
+00:10:56.898 --> 00:10:59.488 align:start position:0%
+here. Let's kick off some subagents.
+Start<00:10:57.298><c> through</c><00:10:57.498><c> subagents</c><00:10:58.098><c> to</c><00:10:58.198><c> summarize</c><00:10:59.098><c> TSF</c>
+
+00:10:59.488 --> 00:10:59.498 align:start position:0%
+Start through subagents to summarize TSF
+ 
+
+00:10:59.498 --> 00:11:02.088 align:start position:0%
+Start through subagents to summarize TSF
+server,<00:10:59.998><c> client,</c><00:11:00.498><c> and</c><00:11:00.698><c> skill</c><00:11:01.198><c> respectively.</c>
+
+00:11:02.088 --> 00:11:02.098 align:start position:0%
+server, client, and skill respectively.
+ 
+
+00:11:02.098 --> 00:11:04.388 align:start position:0%
+server, client, and skill respectively.
+Use<00:11:02.398><c> a</c><00:11:02.498><c> lightweight,</c><00:11:03.298><c> limit</c><00:11:03.498><c> to</c><00:11:03.698><c> 1</c><00:11:03.998><c> minute</c>
+
+00:11:04.388 --> 00:11:04.398 align:start position:0%
+Use a lightweight, limit to 1 minute
+ 
+
+00:11:04.398 --> 00:11:06.788 align:start position:0%
+Use a lightweight, limit to 1 minute
+execution<00:11:04.898><c> time</c><00:11:05.398><c> with</c><00:11:05.798><c> 15</c><00:11:06.098><c> cent</c><00:11:06.398><c> budget.</c>
+
+00:11:06.788 --> 00:11:06.798 align:start position:0%
+execution time with 15 cent budget.
+ 
+
+00:11:06.798 --> 00:11:09.288 align:start position:0%
+execution time with 15 cent budget.
+Create<00:11:07.298><c> a</c><00:11:07.298><c> page</c><00:11:07.998><c> with</c><00:11:08.198><c> their</c><00:11:08.698><c> results.</c><00:11:09.298><c> So,</c>
+
+00:11:09.288 --> 00:11:09.298 align:start position:0%
+Create a page with their results. So,
+ 
+
+00:11:09.298 --> 00:11:10.588 align:start position:0%
+Create a page with their results. So,
+we'll<00:11:09.398><c> kick</c><00:11:09.498><c> this</c><00:11:09.698><c> off.</c><00:11:09.898><c> And</c><00:11:10.298><c> as</c><00:11:10.498><c> you</c><00:11:10.498><c> can</c>
+
+00:11:10.588 --> 00:11:10.598 align:start position:0%
+we'll kick this off. And as you can
+ 
+
+00:11:10.598 --> 00:11:12.488 align:start position:0%
+we'll kick this off. And as you can
+expect,<00:11:11.198><c> we're</c><00:11:11.298><c> going</c><00:11:11.398><c> to</c><00:11:11.498><c> see</c><00:11:11.998><c> multiple</c>
+
+00:11:12.488 --> 00:11:12.498 align:start position:0%
+expect, we're going to see multiple
+ 
+
+00:11:12.498 --> 00:11:14.888 align:start position:0%
+expect, we're going to see multiple
+async<00:11:13.098><c> subagent</c><00:11:13.498><c> runs.</c><00:11:13.998><c> There's</c><00:11:14.198><c> the</c><00:11:14.398><c> server,</c>
+
+00:11:14.888 --> 00:11:14.898 align:start position:0%
+async subagent runs. There's the server,
+ 
+
+00:11:14.898 --> 00:11:16.188 align:start position:0%
+async subagent runs. There's the server,
+there's<00:11:15.098><c> the</c><00:11:15.198><c> client,</c><00:11:15.598><c> and</c><00:11:15.698><c> there's</c><00:11:15.998><c> the</c>
+
+00:11:16.188 --> 00:11:16.198 align:start position:0%
+there's the client, and there's the
+ 
+
+00:11:16.198 --> 00:11:18.288 align:start position:0%
+there's the client, and there's the
+summarization<00:11:17.298><c> happening.</c><00:11:17.698><c> We</c><00:11:17.798><c> can</c><00:11:17.898><c> always</c>
+
+00:11:18.288 --> 00:11:18.298 align:start position:0%
+summarization happening. We can always
+ 
+
+00:11:18.298 --> 00:11:20.188 align:start position:0%
+summarization happening. We can always
+dive<00:11:18.498><c> back</c><00:11:18.698><c> into</c><00:11:18.898><c> this.</c><00:11:19.398><c> Server,</c><00:11:19.798><c> client,</c>
+
+00:11:20.188 --> 00:11:20.198 align:start position:0%
+dive back into this. Server, client,
+ 
+
+00:11:20.198 --> 00:11:21.888 align:start position:0%
+dive back into this. Server, client,
+skill,<00:11:20.598><c> they</c><00:11:20.698><c> already</c><00:11:21.098><c> returned.</c><00:11:21.698><c> There</c><00:11:21.798><c> we</c>
+
+00:11:21.888 --> 00:11:21.898 align:start position:0%
+skill, they already returned. There we
+ 
+
+00:11:21.898 --> 00:11:23.688 align:start position:0%
+skill, they already returned. There we
+go.<00:11:22.198><c> Finished</c><00:11:22.498><c> results.</c><00:11:22.998><c> And</c><00:11:23.098><c> now</c><00:11:23.298><c> our</c><00:11:23.498><c> agent</c>
+
+00:11:23.688 --> 00:11:23.698 align:start position:0%
+go. Finished results. And now our agent
+ 
+
+00:11:23.698 --> 00:11:25.088 align:start position:0%
+go. Finished results. And now our agent
+is<00:11:23.898><c> creating</c><00:11:24.198><c> a</c><00:11:24.298><c> page</c><00:11:24.698><c> that's</c><00:11:24.898><c> running</c><00:11:25.098><c> a</c>
+
+00:11:25.088 --> 00:11:25.098 align:start position:0%
+is creating a page that's running a
+ 
+
+00:11:25.098 --> 00:11:27.488 align:start position:0%
+is creating a page that's running a
+bunch<00:11:25.498><c> of</c><00:11:25.598><c> agentic</c><00:11:26.298><c> access.</c><00:11:27.098><c> If</c><00:11:27.198><c> you</c><00:11:27.298><c> look</c><00:11:27.398><c> at</c>
+
+00:11:27.488 --> 00:11:27.498 align:start position:0%
+bunch of agentic access. If you look at
+ 
+
+00:11:27.498 --> 00:11:28.688 align:start position:0%
+bunch of agentic access. If you look at
+the focus<00:11:27.798><c> in</c><00:11:27.898><c> the</c><00:11:27.898><c> center</c><00:11:28.298><c> and</c><00:11:28.398><c> our</c><00:11:28.498><c> page</c><00:11:28.698><c> is</c>
+
+00:11:28.688 --> 00:11:28.698 align:start position:0%
+the focus in the center and our page is
+ 
+
+00:11:28.698 --> 00:11:29.888 align:start position:0%
+the focus in the center and our page is
+on<00:11:28.798><c> the</c><00:11:28.898><c> left,</c><00:11:29.198><c> you</c><00:11:29.198><c> can</c><00:11:29.298><c> see</c><00:11:29.498><c> this</c><00:11:29.698><c> was</c>
+
+00:11:29.888 --> 00:11:29.898 align:start position:0%
+on the left, you can see this was
+ 
+
+00:11:29.898 --> 00:11:31.788 align:start position:0%
+on the left, you can see this was
+created.<00:11:30.598><c> This</c><00:11:30.798><c> is</c><00:11:31.098><c> a</c><00:11:31.198><c> great</c><00:11:31.498><c> concise</c>
+
+00:11:31.788 --> 00:11:31.798 align:start position:0%
+created. This is a great concise
+ 
+
+00:11:31.798 --> 00:11:33.888 align:start position:0%
+created. This is a great concise
+breakdown<00:11:32.298><c> of</c><00:11:32.398><c> the</c><00:11:32.698><c> TSF</c><00:11:33.098><c> architecture.</c><00:11:33.798><c> We</c>
+
+00:11:33.888 --> 00:11:33.898 align:start position:0%
+breakdown of the TSF architecture. We
+ 
+
+00:11:33.898 --> 00:11:34.788 align:start position:0%
+breakdown of the TSF architecture. We
+don't<00:11:33.998><c> need</c><00:11:34.098><c> to</c><00:11:34.198><c> go</c><00:11:34.398><c> through</c><00:11:34.498><c> this,</c><00:11:34.698><c> but</c><00:11:34.798><c> you</c>
+
+00:11:34.788 --> 00:11:34.798 align:start position:0%
+don't need to go through this, but you
+ 
+
+00:11:34.798 --> 00:11:36.788 align:start position:0%
+don't need to go through this, but you
+can<00:11:34.898><c> see</c><00:11:34.998><c> our</c><00:11:35.198><c> agent</c><00:11:35.598><c> very,</c><00:11:35.898><c> very</c><00:11:36.198><c> quickly</c><00:11:36.598><c> ran</c>
+
+00:11:36.788 --> 00:11:36.798 align:start position:0%
+can see our agent very, very quickly ran
+ 
+
+00:11:36.798 --> 00:11:38.188 align:start position:0%
+can see our agent very, very quickly ran
+through<00:11:36.998><c> this</c><00:11:37.298><c> and</c><00:11:37.398><c> did</c><00:11:37.498><c> it</c><00:11:37.598><c> in</c><00:11:37.698><c> a</c><00:11:37.798><c> fraction</c><00:11:38.198><c> of</c>
+
+00:11:38.188 --> 00:11:38.198 align:start position:0%
+through this and did it in a fraction of
+ 
+
+00:11:38.198 --> 00:11:39.388 align:start position:0%
+through this and did it in a fraction of
+the<00:11:38.298><c> time</c><00:11:38.598><c> thanks</c><00:11:38.898><c> to</c><00:11:38.998><c> its</c><00:11:39.098><c> powerful</c>
+
+00:11:39.388 --> 00:11:39.398 align:start position:0%
+the time thanks to its powerful
+ 
+
+00:11:39.398 --> 00:11:40.988 align:start position:0%
+the time thanks to its powerful
+subagents.<00:11:40.198><c> The</c><00:11:40.298><c> answer</c><00:11:40.498><c> didn't</c><00:11:40.698><c> need</c><00:11:40.798><c> to</c><00:11:40.898><c> be</c>
+
+00:11:40.988 --> 00:11:40.998 align:start position:0%
+subagents. The answer didn't need to be
+ 
+
+00:11:40.998 --> 00:11:42.888 align:start position:0%
+subagents. The answer didn't need to be
+perfect,<00:11:41.398><c> so</c><00:11:41.498><c> of</c><00:11:41.598><c> course</c><00:11:41.898><c> we</c><00:11:42.098><c> downscaled</c><00:11:42.798><c> our</c>
+
+00:11:42.888 --> 00:11:42.898 align:start position:0%
+perfect, so of course we downscaled our
+ 
+
+00:11:42.898 --> 00:11:44.988 align:start position:0%
+perfect, so of course we downscaled our
+models<00:11:43.498><c> and</c><00:11:43.598><c> our</c><00:11:43.698><c> subagents</c><00:11:44.298><c> to</c><00:11:44.498><c> just</c><00:11:44.698><c> get</c><00:11:44.898><c> the</c>
+
+00:11:44.988 --> 00:11:44.998 align:start position:0%
+models and our subagents to just get the
+ 
+
+00:11:44.998 --> 00:11:46.888 align:start position:0%
+models and our subagents to just get the
+job<00:11:45.298><c> done</c><00:11:45.498><c> quickly.</c><00:11:45.898><c> Again,</c><00:11:46.198><c> if</c><00:11:46.298><c> we</c><00:11:46.498><c> open</c><00:11:46.798><c> back</c>
+
+00:11:46.888 --> 00:11:46.898 align:start position:0%
+job done quickly. Again, if we open back
+ 
+
+00:11:46.898 --> 00:11:48.688 align:start position:0%
+job done quickly. Again, if we open back
+up<00:11:47.098><c> our</c><00:11:47.198><c> settings,</c><00:11:47.698><c> hop</c><00:11:47.898><c> back</c><00:11:48.098><c> to</c><00:11:48.198><c> subagents,</c>
+
+00:11:48.688 --> 00:11:48.698 align:start position:0%
+up our settings, hop back to subagents,
+ 
+
+00:11:48.698 --> 00:11:50.888 align:start position:0%
+up our settings, hop back to subagents,
+we<00:11:48.798><c> can</c><00:11:48.898><c> see</c><00:11:49.198><c> those</c><00:11:49.398><c> exact</c><00:11:50.098><c> runs.</c><00:11:50.698><c> If</c><00:11:50.798><c> you</c>
+
+00:11:50.888 --> 00:11:50.898 align:start position:0%
+we can see those exact runs. If you
+ 
+
+00:11:50.898 --> 00:11:52.288 align:start position:0%
+we can see those exact runs. If you
+don't<00:11:51.098><c> measure,</c><00:11:51.398><c> you</c><00:11:51.498><c> can't</c><00:11:51.698><c> improve.</c><00:11:52.198><c> So,</c>
+
+00:11:52.288 --> 00:11:52.298 align:start position:0%
+don't measure, you can't improve. So,
+ 
+
+00:11:52.298 --> 00:11:53.788 align:start position:0%
+don't measure, you can't improve. So,
+we're<00:11:52.398><c> measuring</c><00:11:52.898><c> everything</c><00:11:53.398><c> down</c><00:11:53.598><c> to</c><00:11:53.698><c> our</c>
+
+00:11:53.788 --> 00:11:53.798 align:start position:0%
+we're measuring everything down to our
+ 
+
+00:11:53.798 --> 00:11:56.088 align:start position:0%
+we're measuring everything down to our
+subagents.<00:11:54.898><c> And</c><00:11:54.998><c> this</c><00:11:55.098><c> re-emphasizes</c><00:11:55.898><c> this</c>
+
+00:11:56.088 --> 00:11:56.098 align:start position:0%
+subagents. And this re-emphasizes this
+ 
+
+00:11:56.098 --> 00:11:57.988 align:start position:0%
+subagents. And this re-emphasizes this
+really<00:11:56.398><c> key</c><00:11:56.698><c> idea</c><00:11:56.998><c> that</c><00:11:57.398><c> with</c><00:11:57.598><c> the</c><00:11:57.698><c> tiny</c>
+
+00:11:57.988 --> 00:11:57.998 align:start position:0%
+really key idea that with the tiny
+ 
+
+00:11:57.998 --> 00:11:59.688 align:start position:0%
+really key idea that with the tiny
+software<00:11:58.298><c> factory,</c><00:11:58.898><c> with</c><00:11:58.998><c> the</c><00:11:59.098><c> system</c><00:11:59.398><c> that</c>
+
+00:11:59.688 --> 00:11:59.698 align:start position:0%
+software factory, with the system that
+ 
+
+00:11:59.698 --> 00:12:01.188 align:start position:0%
+software factory, with the system that
+you<00:11:59.898><c> can</c><00:11:59.998><c> use</c><00:12:00.398><c> so</c><00:12:00.498><c> you</c><00:12:00.598><c> can</c><00:12:00.698><c> move</c><00:12:00.898><c> near</c><00:12:01.098><c> the</c>
+
+00:12:01.188 --> 00:12:01.198 align:start position:0%
+you can use so you can move near the
+ 
+
+00:12:01.198 --> 00:12:02.888 align:start position:0%
+you can use so you can move near the
+loop<00:12:01.498><c> instead</c><00:12:01.698><c> of</c><00:12:01.798><c> in</c><00:12:01.998><c> it,</c><00:12:02.098><c> we</c><00:12:02.298><c> can</c><00:12:02.398><c> see</c>
+
+00:12:02.888 --> 00:12:02.898 align:start position:0%
+loop instead of in it, we can see
+ 
+
+00:12:02.898 --> 00:12:04.188 align:start position:0%
+loop instead of in it, we can see
+everything.<00:12:03.398><c> And</c><00:12:03.498><c> of</c><00:12:03.598><c> course,</c><00:12:03.898><c> we</c><00:12:03.998><c> can</c>
+
+00:12:04.188 --> 00:12:04.198 align:start position:0%
+everything. And of course, we can
+ 
+
+00:12:04.198 --> 00:12:05.688 align:start position:0%
+everything. And of course, we can
+customize<00:12:04.898><c> everything</c><00:12:05.098><c> because</c><00:12:05.398><c> this</c><00:12:05.498><c> is</c>
+
+00:12:05.688 --> 00:12:05.698 align:start position:0%
+customize everything because this is
+ 
+
+00:12:05.698 --> 00:12:07.288 align:start position:0%
+customize everything because this is
+liquid<00:12:05.998><c> software.</c><00:12:06.598><c> So,</c><00:12:06.698><c> you</c><00:12:06.698><c> can</c><00:12:06.798><c> see</c><00:12:06.998><c> there's</c>
+
+00:12:07.288 --> 00:12:07.298 align:start position:0%
+liquid software. So, you can see there's
+ 
+
+00:12:07.298 --> 00:12:09.288 align:start position:0%
+liquid software. So, you can see there's
+the<00:12:07.698><c> responses,</c><00:12:08.298><c> so</c><00:12:08.498><c> all</c><00:12:08.698><c> the</c><00:12:08.698><c> tool</c><00:12:08.898><c> calls.</c>
+
+00:12:09.288 --> 00:12:09.298 align:start position:0%
+the responses, so all the tool calls.
+ 
+
+00:12:09.298 --> 00:12:11.188 align:start position:0%
+the responses, so all the tool calls.
+And<00:12:09.698><c> if</c><00:12:09.698><c> we</c><00:12:09.798><c> scroll</c><00:12:10.198><c> up</c><00:12:10.398><c> here,</c><00:12:10.798><c> you</c><00:12:10.898><c> can</c><00:12:10.998><c> see</c>
+
+00:12:11.188 --> 00:12:11.198 align:start position:0%
+And if we scroll up here, you can see
+ 
+
+00:12:11.198 --> 00:12:13.789 align:start position:0%
+And if we scroll up here, you can see
+the<00:12:11.398><c> exact</c><00:12:11.898><c> task</c><00:12:12.598><c> that</c><00:12:12.698><c> the</c><00:12:12.898><c> agent</c><00:12:13.198><c> was</c><00:12:13.399><c> given.</c>
+
+00:12:13.789 --> 00:12:13.799 align:start position:0%
+the exact task that the agent was given.
+ 
+
+00:12:13.799 --> 00:12:15.189 align:start position:0%
+the exact task that the agent was given.
+So,<00:12:13.999><c> we</c><00:12:14.099><c> can</c><00:12:14.199><c> see</c><00:12:14.299><c> prompt</c><00:12:14.599><c> input,</c><00:12:14.899><c> we</c><00:12:14.999><c> can</c><00:12:15.099><c> see</c>
+
+00:12:15.189 --> 00:12:15.199 align:start position:0%
+So, we can see prompt input, we can see
+ 
+
+00:12:15.199 --> 00:12:17.189 align:start position:0%
+So, we can see prompt input, we can see
+the<00:12:15.399><c> synthesization</c><00:12:16.299><c> of</c><00:12:16.399><c> the</c><00:12:16.499><c> input</c><00:12:16.899><c> and</c><00:12:16.999><c> then</c>
+
+00:12:17.189 --> 00:12:17.199 align:start position:0%
+the synthesization of the input and then
+ 
+
+00:12:17.199 --> 00:12:19.389 align:start position:0%
+the synthesization of the input and then
+the<00:12:17.299><c> output.</c><00:12:17.799><c> We</c><00:12:17.899><c> own</c><00:12:18.399><c> our</c><00:12:18.599><c> agentic</c><00:12:18.999><c> tooling,</c>
+
+00:12:19.389 --> 00:12:19.399 align:start position:0%
+the output. We own our agentic tooling,
+ 
+
+00:12:19.399 --> 00:12:21.089 align:start position:0%
+the output. We own our agentic tooling,
+so<00:12:19.499><c> we</c><00:12:19.699><c> can</c><00:12:19.799><c> customize</c><00:12:20.399><c> this</c><00:12:20.699><c> to</c><00:12:20.799><c> see</c>
+
+00:12:21.089 --> 00:12:21.099 align:start position:0%
+so we can customize this to see
+ 
+
+00:12:21.099 --> 00:12:22.789 align:start position:0%
+so we can customize this to see
+everything<00:12:21.799><c> and</c><00:12:21.899><c> that's</c><00:12:22.099><c> exactly</c><00:12:22.499><c> what</c><00:12:22.599><c> we've</c>
+
+00:12:22.789 --> 00:12:22.799 align:start position:0%
+everything and that's exactly what we've
+ 
+
+00:12:22.799 --> 00:12:24.489 align:start position:0%
+everything and that's exactly what we've
+done<00:12:22.999><c> here.</c><00:12:23.399><c> And</c><00:12:23.499><c> keep</c><00:12:23.599><c> in</c><00:12:23.699><c> mind,</c><00:12:23.999><c> this</c><00:12:24.099><c> is</c><00:12:24.299><c> all</c>
+
+00:12:24.489 --> 00:12:24.499 align:start position:0%
+done here. And keep in mind, this is all
+ 
+
+00:12:24.499 --> 00:12:26.689 align:start position:0%
+done here. And keep in mind, this is all
+just<00:12:25.099><c> the</c><00:12:25.199><c> template</c><00:12:25.899><c> of</c><00:12:25.999><c> the</c><00:12:26.099><c> tiny</c><00:12:26.399><c> software</c>
+
+00:12:26.689 --> 00:12:26.699 align:start position:0%
+just the template of the tiny software
+ 
+
+00:12:26.699 --> 00:12:27.289 align:start position:0%
+just the template of the tiny software
+factory<00:12:26.719><c> [music]</c>
+
+00:12:27.289 --> 00:12:27.299 align:start position:0%
+factory [music]
+ 
+
+00:12:27.299 --> 00:12:31.589 align:start position:0%
+factory [music]
+at<00:12:27.499><c> level</c><00:12:27.799><c> two.</c>
+
+00:12:31.589 --> 00:12:31.599 align:start position:0%
+ 
+ 
+
+00:12:31.599 --> 00:12:33.789 align:start position:0%
+ 
+And<00:12:31.699><c> so</c><00:12:31.799><c> these</c><00:12:31.999><c> capabilities</c><00:12:32.899><c> continuously</c>
+
+00:12:33.789 --> 00:12:33.799 align:start position:0%
+And so these capabilities continuously
+ 
+
+00:12:33.799 --> 00:12:36.089 align:start position:0%
+And so these capabilities continuously
+hint<00:12:34.299><c> at</c><00:12:34.399><c> a</c><00:12:34.499><c> really,</c><00:12:34.899><c> really</c><00:12:35.199><c> key</c><00:12:35.699><c> feature</c><00:12:35.999><c> of</c>
+
+00:12:36.089 --> 00:12:36.099 align:start position:0%
+hint at a really, really key feature of
+ 
+
+00:12:36.099 --> 00:12:38.189 align:start position:0%
+hint at a really, really key feature of
+the<00:12:36.199><c> tiny</c><00:12:36.499><c> software</c><00:12:36.799><c> factories</c><00:12:37.599><c> and</c><00:12:37.699><c> that</c><00:12:37.999><c> is</c>
+
+00:12:38.189 --> 00:12:38.199 align:start position:0%
+the tiny software factories and that is
+ 
+
+00:12:38.199 --> 00:12:40.789 align:start position:0%
+the tiny software factories and that is
+of<00:12:38.299><c> course</c><00:12:38.899><c> agentic</c><00:12:39.499><c> access</c><00:12:40.099><c> parity.</c><00:12:40.499><c> This</c><00:12:40.699><c> is</c>
+
+00:12:40.789 --> 00:12:40.799 align:start position:0%
+of course agentic access parity. This is
+ 
+
+00:12:40.799 --> 00:12:42.489 align:start position:0%
+of course agentic access parity. This is
+still<00:12:41.099><c> true</c><00:12:41.299><c> at</c><00:12:41.399><c> level</c><00:12:41.599><c> two.</c><00:12:41.899><c> We</c><00:12:41.999><c> emphasized</c>
+
+00:12:42.489 --> 00:12:42.499 align:start position:0%
+still true at level two. We emphasized
+ 
+
+00:12:42.499 --> 00:12:44.289 align:start position:0%
+still true at level two. We emphasized
+this<00:12:42.599><c> in</c><00:12:42.799><c> level</c><00:12:42.999><c> one.</c><00:12:43.399><c> Every</c><00:12:43.699><c> button</c><00:12:43.899><c> click,</c>
+
+00:12:44.289 --> 00:12:44.299 align:start position:0%
+this in level one. Every button click,
+ 
+
+00:12:44.299 --> 00:12:46.089 align:start position:0%
+this in level one. Every button click,
+every<00:12:44.499><c> settings</c><00:12:44.999><c> change,</c><00:12:45.399><c> your</c><00:12:45.599><c> agent</c><00:12:45.899><c> can</c>
+
+00:12:46.089 --> 00:12:46.099 align:start position:0%
+every settings change, your agent can
+ 
+
+00:12:46.099 --> 00:12:48.789 align:start position:0%
+every settings change, your agent can
+also<00:12:46.499><c> do</c><00:12:46.899><c> the</c><00:12:47.099><c> equivalent</c><00:12:47.699><c> commands.</c><00:12:48.499><c> And</c><00:12:48.599><c> why</c>
+
+00:12:48.789 --> 00:12:48.799 align:start position:0%
+also do the equivalent commands. And why
+ 
+
+00:12:48.799 --> 00:12:50.589 align:start position:0%
+also do the equivalent commands. And why
+is<00:12:48.899><c> this</c><00:12:49.099><c> so</c><00:12:49.199><c> important?</c><00:12:49.799><c> This</c><00:12:49.999><c> lets</c><00:12:50.199><c> you</c><00:12:50.299><c> move</c>
+
+00:12:50.589 --> 00:12:50.599 align:start position:0%
+is this so important? This lets you move
+ 
+
+00:12:50.599 --> 00:12:52.789 align:start position:0%
+is this so important? This lets you move
+at<00:12:50.799><c> the</c><00:12:50.899><c> speed</c><00:12:51.299><c> of</c><00:12:51.599><c> agents.</c><00:12:52.099><c> You</c><00:12:52.199><c> and</c><00:12:52.399><c> I</c><00:12:52.699><c> are</c>
+
+00:12:52.789 --> 00:12:52.799 align:start position:0%
+at the speed of agents. You and I are
+ 
+
+00:12:52.799 --> 00:12:54.489 align:start position:0%
+at the speed of agents. You and I are
+slow.<00:12:53.199><c> Let's</c><00:12:53.399><c> just</c><00:12:53.599><c> admit</c><00:12:53.899><c> it.</c><00:12:53.999><c> Let's</c><00:12:54.199><c> use</c><00:12:54.399><c> the</c>
+
+00:12:54.489 --> 00:12:54.499 align:start position:0%
+slow. Let's just admit it. Let's use the
+ 
+
+00:12:54.499 --> 00:12:56.389 align:start position:0%
+slow. Let's just admit it. Let's use the
+best<00:12:54.799><c> tool</c><00:12:54.999><c> for</c><00:12:55.099><c> the</c><00:12:55.199><c> job</c><00:12:55.699><c> of</c><00:12:55.799><c> engineering,</c>
+
+00:12:56.389 --> 00:12:56.399 align:start position:0%
+best tool for the job of engineering,
+ 
+
+00:12:56.399 --> 00:12:58.389 align:start position:0%
+best tool for the job of engineering,
+which<00:12:56.599><c> is</c><00:12:56.799><c> agents.</c><00:12:57.499><c> You</c><00:12:57.599><c> and</c><00:12:57.699><c> I</c><00:12:57.899><c> are</c><00:12:57.999><c> not</c><00:12:58.299><c> the</c>
+
+00:12:58.389 --> 00:12:58.399 align:start position:0%
+which is agents. You and I are not the
+ 
+
+00:12:58.399 --> 00:12:59.889 align:start position:0%
+which is agents. You and I are not the
+best<00:12:58.699><c> tool.</c><00:12:58.999><c> This</c><00:12:59.199><c> is</c><00:12:59.299><c> one</c><00:12:59.499><c> of</c><00:12:59.599><c> the</c><00:12:59.699><c> many</c>
+
+00:12:59.889 --> 00:12:59.899 align:start position:0%
+best tool. This is one of the many
+ 
+
+00:12:59.899 --> 00:13:01.489 align:start position:0%
+best tool. This is one of the many
+reasons<00:13:00.299><c> why</c><00:13:00.499><c> it's</c><00:13:00.599><c> so</c><00:13:00.799><c> important</c><00:13:01.199><c> to</c><00:13:01.299><c> move</c>
+
+00:13:01.489 --> 00:13:01.499 align:start position:0%
+reasons why it's so important to move
+ 
+
+00:13:01.499 --> 00:13:03.389 align:start position:0%
+reasons why it's so important to move
+from<00:13:01.799><c> in-loop</c><00:13:02.399><c> to</c><00:13:02.599><c> near-the-loop.</c><00:13:03.299><c> You're</c>
+
+00:13:03.389 --> 00:13:03.399 align:start position:0%
+from in-loop to near-the-loop. You're
+ 
+
+00:13:03.399 --> 00:13:05.189 align:start position:0%
+from in-loop to near-the-loop. You're
+offloading<00:13:03.899><c> more</c><00:13:04.199><c> work</c><00:13:04.399><c> to</c><00:13:04.499><c> your</c><00:13:04.699><c> agents</c><00:13:05.099><c> and</c>
+
+00:13:05.189 --> 00:13:05.199 align:start position:0%
+offloading more work to your agents and
+ 
+
+00:13:05.199 --> 00:13:06.689 align:start position:0%
+offloading more work to your agents and
+you're<00:13:05.299><c> not</c><00:13:05.499><c> doing</c><00:13:05.699><c> it</c><00:13:05.899><c> lazily.</c><00:13:06.499><c> You're</c>
+
+00:13:06.689 --> 00:13:06.699 align:start position:0%
+you're not doing it lazily. You're
+ 
+
+00:13:06.699 --> 00:13:08.489 align:start position:0%
+you're not doing it lazily. You're
+agentic<00:13:07.299><c> engineering</c><00:13:07.899><c> the</c><00:13:08.099><c> outcomes</c><00:13:08.399><c> you're</c>
+
+00:13:08.489 --> 00:13:08.499 align:start position:0%
+agentic engineering the outcomes you're
+ 
+
+00:13:08.499 --> 00:13:10.289 align:start position:0%
+agentic engineering the outcomes you're
+looking<00:13:08.899><c> for.</c><00:13:09.199><c> We'll</c><00:13:09.299><c> showcase</c><00:13:09.699><c> this</c><00:13:10.099><c> key</c>
+
+00:13:10.289 --> 00:13:10.299 align:start position:0%
+looking for. We'll showcase this key
+ 
+
+00:13:10.299 --> 00:13:12.089 align:start position:0%
+looking for. We'll showcase this key
+feature<00:13:10.799><c> throughout.</c><00:13:11.199><c> We</c><00:13:11.299><c> already</c><00:13:11.599><c> have,</c><00:13:11.999><c> but</c>
+
+00:13:12.089 --> 00:13:12.099 align:start position:0%
+feature throughout. We already have, but
+ 
+
+00:13:12.099 --> 00:13:13.389 align:start position:0%
+feature throughout. We already have, but
+let's<00:13:12.199><c> showcase</c><00:13:12.499><c> what</c><00:13:12.599><c> this</c><00:13:12.799><c> looks</c><00:13:12.899><c> like.</c><00:13:13.199><c> So,</c>
+
+00:13:13.389 --> 00:13:13.399 align:start position:0%
+let's showcase what this looks like. So,
+ 
+
+00:13:13.399 --> 00:13:14.589 align:start position:0%
+let's showcase what this looks like. So,
+we'll<00:13:13.499><c> say</c><00:13:13.699><c> something</c><00:13:13.899><c> like</c><00:13:13.999><c> this.</c><00:13:14.299><c> Set</c>
+
+00:13:14.589 --> 00:13:14.599 align:start position:0%
+we'll say something like this. Set
+ 
+
+00:13:14.599 --> 00:13:16.689 align:start position:0%
+we'll say something like this. Set
+sub-agent<00:13:15.099><c> defaults</c><00:13:15.599><c> back</c><00:13:15.899><c> to</c><00:13:15.999><c> lightweight</c>
+
+00:13:16.689 --> 00:13:16.699 align:start position:0%
+sub-agent defaults back to lightweight
+ 
+
+00:13:16.699 --> 00:13:18.889 align:start position:0%
+sub-agent defaults back to lightweight
+30<00:13:16.899><c> cents</c><00:13:17.099><c> each.</c><00:13:17.499><c> Set</c><00:13:17.699><c> tool</c><00:13:17.999><c> summaries</c><00:13:18.699><c> back</c>
+
+00:13:18.889 --> 00:13:18.899 align:start position:0%
+30 cents each. Set tool summaries back
+ 
+
+00:13:18.899 --> 00:13:21.489 align:start position:0%
+30 cents each. Set tool summaries back
+to<00:13:18.999><c> every</c><00:13:19.299><c> call.</c><00:13:19.699><c> Enable</c><00:13:20.299><c> cron</c><00:13:20.599><c> pulse.</c><00:13:21.199><c> Create</c>
+
+00:13:21.489 --> 00:13:21.499 align:start position:0%
+to every call. Enable cron pulse. Create
+ 
+
+00:13:21.499 --> 00:13:24.789 align:start position:0%
+to every call. Enable cron pulse. Create
+a<00:13:21.599><c> new</c><00:13:22.099><c> orange</c><00:13:22.799><c> on</c><00:13:22.999><c> black</c><00:13:23.299><c> theme,</c><00:13:23.699><c> but</c><00:13:23.899><c> go</c><00:13:24.299><c> easy</c>
+
+00:13:24.789 --> 00:13:24.799 align:start position:0%
+a new orange on black theme, but go easy
+ 
+
+00:13:24.799 --> 00:13:27.089 align:start position:0%
+a new orange on black theme, but go easy
+on<00:13:24.899><c> the</c><00:13:25.199><c> eyes.</c><00:13:25.599><c> Set</c><00:13:25.899><c> the</c><00:13:25.999><c> theme</c><00:13:26.599><c> at</c><00:13:26.699><c> agent</c>
+
+00:13:27.089 --> 00:13:27.099 align:start position:0%
+on the eyes. Set the theme at agent
+ 
+
+00:13:27.099 --> 00:13:29.989 align:start position:0%
+on the eyes. Set the theme at agent
+status,<00:13:27.799><c> model</c><00:13:27.999><c> picker,</c><00:13:28.599><c> tool</c><00:13:28.799><c> calls,</c><00:13:29.499><c> input,</c>
+
+00:13:29.989 --> 00:13:29.999 align:start position:0%
+status, model picker, tool calls, input,
+ 
+
+00:13:29.999 --> 00:13:32.689 align:start position:0%
+status, model picker, tool calls, input,
+output,<00:13:30.499><c> total</c><00:13:30.899><c> tokens</c><00:13:31.699><c> to</c><00:13:31.799><c> the</c><00:13:31.899><c> global</c>
+
+00:13:32.689 --> 00:13:32.699 align:start position:0%
+output, total tokens to the global
+ 
+
+00:13:32.699 --> 00:13:35.389 align:start position:0%
+output, total tokens to the global
+navbar<00:13:33.399><c> in</c><00:13:33.499><c> small</c><00:13:33.799><c> mode</c><00:13:34.299><c> on</c><00:13:34.499><c> the</c><00:13:34.599><c> left</c><00:13:34.899><c> side</c>
+
+00:13:35.389 --> 00:13:35.399 align:start position:0%
+navbar in small mode on the left side
+ 
+
+00:13:35.399 --> 00:13:37.889 align:start position:0%
+navbar in small mode on the left side
+and<00:13:35.599><c> open</c><00:13:35.899><c> settings,</c><00:13:36.599><c> tools,</c><00:13:37.199><c> then</c><00:13:37.399><c> list</c>
+
+00:13:37.889 --> 00:13:37.899 align:start position:0%
+and open settings, tools, then list
+ 
+
+00:13:37.899 --> 00:13:40.289 align:start position:0%
+and open settings, tools, then list
+hotkeys<00:13:38.799><c> in</c><00:13:38.999><c> bullet</c><00:13:39.299><c> points</c><00:13:39.699><c> in</c><00:13:39.899><c> logical</c>
+
+00:13:40.289 --> 00:13:40.299 align:start position:0%
+hotkeys in bullet points in logical
+ 
+
+00:13:40.299 --> 00:13:42.089 align:start position:0%
+hotkeys in bullet points in logical
+groups.<00:13:40.799><c> So,</c><00:13:40.799><c> I'm</c><00:13:40.899><c> just</c><00:13:41.199><c> customizing</c><00:13:41.799><c> a</c><00:13:41.799><c> bunch</c>
+
+00:13:42.089 --> 00:13:42.099 align:start position:0%
+groups. So, I'm just customizing a bunch
+ 
+
+00:13:42.099 --> 00:13:43.789 align:start position:0%
+groups. So, I'm just customizing a bunch
+of<00:13:42.299><c> random</c><00:13:42.699><c> stuff.</c><00:13:43.099><c> The</c><00:13:43.199><c> whole</c><00:13:43.399><c> point</c><00:13:43.599><c> here</c><00:13:43.799><c> is</c>
+
+00:13:43.789 --> 00:13:43.799 align:start position:0%
+of random stuff. The whole point here is
+ 
+
+00:13:43.799 --> 00:13:46.389 align:start position:0%
+of random stuff. The whole point here is
+just<00:13:43.999><c> to</c><00:13:44.099><c> showcase</c><00:13:44.899><c> our</c><00:13:45.099><c> agent</c><00:13:45.499><c> has</c><00:13:45.999><c> agent</c>
+
+00:13:46.389 --> 00:13:46.399 align:start position:0%
+just to showcase our agent has agent
+ 
+
+00:13:46.399 --> 00:13:48.489 align:start position:0%
+just to showcase our agent has agent
+access<00:13:46.699><c> parity.</c><00:13:47.199><c> It</c><00:13:47.299><c> can</c><00:13:47.499><c> just</c><00:13:47.699><c> do</c><00:13:47.999><c> all</c><00:13:48.399><c> the</c>
+
+00:13:48.489 --> 00:13:48.499 align:start position:0%
+access parity. It can just do all the
+ 
+
+00:13:48.499 --> 00:13:50.089 align:start position:0%
+access parity. It can just do all the
+things<00:13:48.799><c> that</c><00:13:48.999><c> we</c><00:13:49.199><c> could</c><00:13:49.399><c> do</c><00:13:49.799><c> inside</c><00:13:49.999><c> the</c>
+
+00:13:50.089 --> 00:13:50.099 align:start position:0%
+things that we could do inside the
+ 
+
+00:13:50.099 --> 00:13:51.589 align:start position:0%
+things that we could do inside the
+system.<00:13:50.499><c> So,</c><00:13:50.599><c> you</c><00:13:50.699><c> can</c><00:13:50.799><c> see</c><00:13:51.099><c> again</c><00:13:51.299><c> at</c><00:13:51.399><c> the</c>
+
+00:13:51.589 --> 00:13:51.599 align:start position:0%
+system. So, you can see again at the
+ 
+
+00:13:51.599 --> 00:13:53.389 align:start position:0%
+system. So, you can see again at the
+agentic<00:13:51.999><c> speed,</c><00:13:52.299><c> it</c><00:13:52.399><c> just</c><00:13:52.699><c> updates</c><00:13:53.299><c> the</c>
+
+00:13:53.389 --> 00:13:53.399 align:start position:0%
+agentic speed, it just updates the
+ 
+
+00:13:53.399 --> 00:13:55.189 align:start position:0%
+agentic speed, it just updates the
+entire<00:13:53.699><c> system.</c><00:13:54.199><c> It</c><00:13:54.399><c> opens</c><00:13:54.699><c> the</c><00:13:54.699><c> settings</c><00:13:54.999><c> for</c>
+
+00:13:55.189 --> 00:13:55.199 align:start position:0%
+entire system. It opens the settings for
+ 
+
+00:13:55.199 --> 00:13:57.089 align:start position:0%
+entire system. It opens the settings for
+me.<00:13:55.399><c> It</c><00:13:55.499><c> can</c><00:13:55.699><c> operate</c><00:13:56.099><c> this</c><00:13:56.199><c> UI.</c><00:13:56.799><c> It</c><00:13:56.899><c> can</c>
+
+00:13:57.089 --> 00:13:57.099 align:start position:0%
+me. It can operate this UI. It can
+ 
+
+00:13:57.099 --> 00:13:58.889 align:start position:0%
+me. It can operate this UI. It can
+operate<00:13:57.499><c> on</c><00:13:57.599><c> the</c><00:13:57.699><c> empty</c><00:13:57.899><c> factory</c><00:13:58.399><c> without</c><00:13:58.799><c> me.</c>
+
+00:13:58.889 --> 00:13:58.899 align:start position:0%
+operate on the empty factory without me.
+ 
+
+00:13:58.899 --> 00:14:00.489 align:start position:0%
+operate on the empty factory without me.
+And<00:13:58.999><c> that</c><00:13:59.199><c> means</c><00:13:59.499><c> it</c><00:13:59.599><c> can</c><00:13:59.699><c> do</c><00:13:59.799><c> the</c><00:13:59.899><c> same</c><00:14:00.199><c> thing</c>
+
+00:14:00.489 --> 00:14:00.499 align:start position:0%
+And that means it can do the same thing
+ 
+
+00:14:00.499 --> 00:14:02.689 align:start position:0%
+And that means it can do the same thing
+for<00:14:00.799><c> a</c><00:14:00.799><c> running</c><00:14:01.299><c> factory.</c><00:14:01.899><c> Again,</c><00:14:02.199><c> this</c><00:14:02.299><c> theme</c>
+
+00:14:02.689 --> 00:14:02.699 align:start position:0%
+for a running factory. Again, this theme
+ 
+
+00:14:02.699 --> 00:14:04.989 align:start position:0%
+for a running factory. Again, this theme
+of<00:14:02.899><c> liquid</c><00:14:03.199><c> software</c><00:14:03.699><c> customizing</c><00:14:04.499><c> itself</c>
+
+00:14:04.989 --> 00:14:04.999 align:start position:0%
+of liquid software customizing itself
+ 
+
+00:14:04.999 --> 00:14:06.989 align:start position:0%
+of liquid software customizing itself
+with<00:14:05.199><c> an</c><00:14:05.299><c> agent</c><00:14:05.699><c> inside.</c><00:14:06.299><c> It</c><00:14:06.399><c> opens</c><00:14:06.599><c> the</c><00:14:06.699><c> tools</c>
+
+00:14:06.989 --> 00:14:06.999 align:start position:0%
+with an agent inside. It opens the tools
+ 
+
+00:14:06.999 --> 00:14:08.489 align:start position:0%
+with an agent inside. It opens the tools
+page<00:14:07.199><c> here.</c><00:14:07.299><c> You</c><00:14:07.399><c> can</c><00:14:07.499><c> see</c><00:14:07.699><c> all</c><00:14:07.799><c> these.</c><00:14:08.199><c> We</c><00:14:08.299><c> can</c>
+
+00:14:08.489 --> 00:14:08.499 align:start position:0%
+page here. You can see all these. We can
+ 
+
+00:14:08.499 --> 00:14:10.189 align:start position:0%
+page here. You can see all these. We can
+switch<00:14:08.799><c> to</c><00:14:08.899><c> description</c><00:14:09.299><c> mode</c><00:14:09.599><c> and</c><00:14:09.799><c> param</c>
+
+00:14:10.189 --> 00:14:10.199 align:start position:0%
+switch to description mode and param
+ 
+
+00:14:10.199 --> 00:14:11.889 align:start position:0%
+switch to description mode and param
+mode<00:14:10.499><c> if</c><00:14:10.599><c> we</c><00:14:10.699><c> want.</c><00:14:11.099><c> And</c><00:14:11.199><c> you</c><00:14:11.199><c> can</c><00:14:11.299><c> see</c><00:14:11.599><c> all</c><00:14:11.799><c> of</c>
+
+00:14:11.889 --> 00:14:11.899 align:start position:0%
+mode if we want. And you can see all of
+ 
+
+00:14:11.899 --> 00:14:13.989 align:start position:0%
+mode if we want. And you can see all of
+our<00:14:11.999><c> tools</c><00:14:12.299><c> grouped</c><00:14:12.599><c> by</c><00:14:12.799><c> the</c><00:14:13.199><c> harness</c><00:14:13.699><c> that</c><00:14:13.899><c> we</c>
+
+00:14:13.989 --> 00:14:13.999 align:start position:0%
+our tools grouped by the harness that we
+ 
+
+00:14:13.999 --> 00:14:15.689 align:start position:0%
+our tools grouped by the harness that we
+have<00:14:14.199><c> engineered</c><00:14:14.799><c> into</c><00:14:14.999><c> the</c><00:14:15.099><c> system.</c><00:14:15.599><c> We'll</c>
+
+00:14:15.689 --> 00:14:15.699 align:start position:0%
+have engineered into the system. We'll
+ 
+
+00:14:15.699 --> 00:14:16.891 align:start position:0%
+have engineered into the system. We'll
+showcase<00:14:16.101><c> some</c><00:14:16.301><c> of</c><00:14:16.401><c> these</c><00:14:16.601><c> additional</c>
+
+00:14:16.891 --> 00:14:16.901 align:start position:0%
+showcase some of these additional
+ 
+
+00:14:16.901 --> 00:14:18.291 align:start position:0%
+showcase some of these additional
+features<00:14:17.301><c> in</c><00:14:17.301><c> just</c><00:14:17.501><c> a</c><00:14:17.601><c> moment</c><00:14:17.901><c> here,</c><00:14:18.001><c> but</c><00:14:18.201><c> you</c>
+
+00:14:18.291 --> 00:14:18.301 align:start position:0%
+features in just a moment here, but you
+ 
+
+00:14:18.301 --> 00:14:20.491 align:start position:0%
+features in just a moment here, but you
+can<00:14:18.401><c> see</c><00:14:18.501><c> here</c><00:14:18.801><c> it's</c><00:14:19.001><c> also</c><00:14:19.701><c> outputted</c><00:14:20.101><c> all</c><00:14:20.301><c> the</c>
+
+00:14:20.491 --> 00:14:20.501 align:start position:0%
+can see here it's also outputted all the
+ 
+
+00:14:20.501 --> 00:14:22.691 align:start position:0%
+can see here it's also outputted all the
+hot<00:14:20.801><c> keys</c><00:14:21.401><c> that</c><00:14:21.501><c> we</c><00:14:21.601><c> can</c><00:14:21.701><c> work</c><00:14:22.001><c> with.</c><00:14:22.401><c> This</c><00:14:22.601><c> is</c>
+
+00:14:22.691 --> 00:14:22.701 align:start position:0%
+hot keys that we can work with. This is
+ 
+
+00:14:22.701 --> 00:14:23.991 align:start position:0%
+hot keys that we can work with. This is
+how<00:14:22.901><c> I've</c><00:14:22.901><c> been</c><00:14:23.101><c> very</c><00:14:23.301><c> very</c><00:14:23.501><c> quickly</c><00:14:23.901><c> just</c>
+
+00:14:23.991 --> 00:14:24.001 align:start position:0%
+how I've been very very quickly just
+ 
+
+00:14:24.001 --> 00:14:25.591 align:start position:0%
+how I've been very very quickly just
+kind<00:14:24.101><c> of</c><00:14:24.301><c> updating</c><00:14:24.801><c> and</c><00:14:25.001><c> moving</c><00:14:25.301><c> through</c><00:14:25.401><c> the</c>
+
+00:14:25.591 --> 00:14:25.601 align:start position:0%
+kind of updating and moving through the
+ 
+
+00:14:25.601 --> 00:14:27.191 align:start position:0%
+kind of updating and moving through the
+UI<00:14:25.901><c> very</c><00:14:26.101><c> quickly.</c><00:14:26.501><c> I'm</c><00:14:26.701><c> using</c><00:14:26.901><c> these</c><00:14:27.001><c> hot</c>
+
+00:14:27.191 --> 00:14:27.201 align:start position:0%
+UI very quickly. I'm using these hot
+ 
+
+00:14:27.201 --> 00:14:29.191 align:start position:0%
+UI very quickly. I'm using these hot
+keys.<00:14:27.601><c> I'm</c><00:14:27.901><c> improving</c><00:14:28.601><c> the</c><00:14:28.801><c> developer</c>
+
+00:14:29.191 --> 00:14:29.201 align:start position:0%
+keys. I'm improving the developer
+ 
+
+00:14:29.201 --> 00:14:31.891 align:start position:0%
+keys. I'm improving the developer
+experience<00:14:30.101><c> of</c><00:14:30.301><c> every</c><00:14:30.901><c> software</c><00:14:31.401><c> factory</c><00:14:31.801><c> I</c>
+
+00:14:31.891 --> 00:14:31.901 align:start position:0%
+experience of every software factory I
+ 
+
+00:14:31.901 --> 00:14:33.491 align:start position:0%
+experience of every software factory I
+operate<00:14:32.301><c> in</c><00:14:32.501><c> now.</c><00:14:32.901><c> I'm</c><00:14:32.901><c> moving</c><00:14:33.201><c> at</c><00:14:33.301><c> the</c>
+
+00:14:33.491 --> 00:14:33.501 align:start position:0%
+operate in now. I'm moving at the
+ 
+
+00:14:33.501 --> 00:14:35.991 align:start position:0%
+operate in now. I'm moving at the
+agentic<00:14:34.001><c> speed</c><00:14:34.401><c> and</c><00:14:34.601><c> dynamically</c><00:14:35.401><c> adjusting</c>
+
+00:14:35.991 --> 00:14:36.001 align:start position:0%
+agentic speed and dynamically adjusting
+ 
+
+00:14:36.001 --> 00:14:37.891 align:start position:0%
+agentic speed and dynamically adjusting
+the<00:14:36.101><c> software</c><00:14:36.801><c> to</c><00:14:36.901><c> fit</c><00:14:37.101><c> the</c><00:14:37.201><c> problem</c><00:14:37.701><c> we're</c>
+
+00:14:37.891 --> 00:14:37.901 align:start position:0%
+the software to fit the problem we're
+ 
+
+00:14:37.901 --> 00:14:39.391 align:start position:0%
+the software to fit the problem we're
+solving.<00:14:38.201><c> In</c><00:14:38.301><c> this</c><00:14:38.501><c> case,</c><00:14:38.901><c> we're</c><00:14:39.001><c> not</c><00:14:39.101><c> solving</c>
+
+00:14:39.391 --> 00:14:39.401 align:start position:0%
+solving. In this case, we're not solving
+ 
+
+00:14:39.401 --> 00:14:40.691 align:start position:0%
+solving. In this case, we're not solving
+any<00:14:39.501><c> problem.</c>
+
+00:14:40.691 --> 00:14:40.701 align:start position:0%
+any problem.
+ 
+
+00:14:40.701 --> 00:14:43.091 align:start position:0%
+any problem.
+I'm<00:14:40.901><c> just</c><00:14:41.001><c> showcasing</c><00:14:41.701><c> the</c><00:14:41.801><c> features</c><00:14:42.601><c> of</c><00:14:43.001><c> the</c>
+
+00:14:43.091 --> 00:14:43.101 align:start position:0%
+I'm just showcasing the features of the
+ 
+
+00:14:43.101 --> 00:14:45.391 align:start position:0%
+I'm just showcasing the features of the
+tiny<00:14:43.701><c> software</c><00:14:44.101><c> factory</c><00:14:44.601><c> architecture.</c><00:14:45.301><c> And</c>
+
+00:14:45.391 --> 00:14:45.401 align:start position:0%
+tiny software factory architecture. And
+ 
+
+00:14:45.401 --> 00:14:47.491 align:start position:0%
+tiny software factory architecture. And
+this<00:14:45.601><c> is</c><00:14:46.101><c> the</c><00:14:46.201><c> power</c><00:14:46.601><c> of</c><00:14:46.701><c> liquid</c><00:14:47.101><c> software.</c>
+
+00:14:47.491 --> 00:14:47.501 align:start position:0%
+this is the power of liquid software.
+ 
+
+00:14:47.501 --> 00:14:49.991 align:start position:0%
+this is the power of liquid software.
+It's<00:14:47.701><c> designed</c><00:14:48.301><c> to</c><00:14:48.401><c> be</c><00:14:48.601><c> customized</c><00:14:49.401><c> down</c><00:14:49.901><c> to</c>
+
+00:14:49.991 --> 00:14:50.001 align:start position:0%
+It's designed to be customized down to
+ 
+
+00:14:50.001 --> 00:14:51.491 align:start position:0%
+It's designed to be customized down to
+the<00:14:50.101><c> keystrokes.</c><00:14:51.101><c> So</c><00:14:51.201><c> a</c><00:14:51.201><c> bunch</c><00:14:51.401><c> of</c>
+
+00:14:51.491 --> 00:14:51.501 align:start position:0%
+the keystrokes. So a bunch of
+ 
+
+00:14:51.501 --> 00:14:53.091 align:start position:0%
+the keystrokes. So a bunch of
+information<00:14:51.901><c> there.</c><00:14:52.301><c> Obviously</c><00:14:52.601><c> you</c><00:14:52.701><c> can</c><00:14:52.801><c> see</c>
+
+00:14:53.091 --> 00:14:53.101 align:start position:0%
+information there. Obviously you can see
+ 
+
+00:14:53.101 --> 00:14:54.591 align:start position:0%
+information there. Obviously you can see
+we<00:14:53.201><c> can</c><00:14:53.301><c> adjust</c><00:14:53.501><c> the</c><00:14:53.601><c> model.</c><00:14:54.301><c> We</c><00:14:54.401><c> have</c><00:14:54.501><c> the</c>
+
+00:14:54.591 --> 00:14:54.601 align:start position:0%
+we can adjust the model. We have the
+ 
+
+00:14:54.601 --> 00:14:56.891 align:start position:0%
+we can adjust the model. We have the
+tool<00:14:54.801><c> calls</c><00:14:55.301><c> in</c><00:14:55.601><c> out</c><00:14:55.801><c> tokens,</c><00:14:56.401><c> so</c><00:14:56.601><c> on</c><00:14:56.701><c> and</c><00:14:56.801><c> so</c>
+
+00:14:56.891 --> 00:14:56.901 align:start position:0%
+tool calls in out tokens, so on and so
+ 
+
+00:14:56.901 --> 00:14:58.891 align:start position:0%
+tool calls in out tokens, so on and so
+forth,<00:14:57.201><c> exactly</c><00:14:57.701><c> as</c><00:14:57.901><c> you</c><00:14:58.001><c> would</c><00:14:58.101><c> expect.</c><00:14:58.701><c> Here</c>
+
+00:14:58.891 --> 00:14:58.901 align:start position:0%
+forth, exactly as you would expect. Here
+ 
+
+00:14:58.901 --> 00:15:00.891 align:start position:0%
+forth, exactly as you would expect. Here
+is<00:14:59.201><c> where</c><00:14:59.501><c> the</c><00:14:59.701><c> magic</c><00:15:00.201><c> of</c><00:15:00.301><c> the</c><00:15:00.401><c> tiny</c><00:15:00.601><c> software</c>
+
+00:15:00.891 --> 00:15:00.901 align:start position:0%
+is where the magic of the tiny software
+ 
+
+00:15:00.901 --> 00:15:03.091 align:start position:0%
+is where the magic of the tiny software
+factory<00:15:01.401><c> really</c><00:15:01.901><c> comes</c><00:15:02.201><c> into</c><00:15:02.401><c> play.</c><00:15:02.801><c> It</c><00:15:02.901><c> has</c>
+
+00:15:03.091 --> 00:15:03.101 align:start position:0%
+factory really comes into play. It has
+ 
+
+00:15:03.101 --> 00:15:05.391 align:start position:0%
+factory really comes into play. It has
+completed<00:15:03.801><c> configuring</c><00:15:04.601><c> the</c><00:15:04.801><c> empty</c><00:15:05.101><c> software</c>
+
+00:15:05.391 --> 00:15:05.401 align:start position:0%
+completed configuring the empty software
+ 
+
+00:15:05.401 --> 00:15:06.991 align:start position:0%
+completed configuring the empty software
+factory<00:15:05.875><c> [music]</c><00:15:05.901><c> into</c><00:15:06.101><c> a</c><00:15:06.201><c> running</c><00:15:06.601><c> software</c>
+
+00:15:06.991 --> 00:15:07.001 align:start position:0%
+factory [music] into a running software
+ 
+
+00:15:07.001 --> 00:15:12.691 align:start position:0%
+factory [music] into a running software
+factory.
+
+00:15:12.691 --> 00:15:12.701 align:start position:0%
+ 
+ 
+
+00:15:12.701 --> 00:15:14.891 align:start position:0%
+ 
+Despite<00:15:13.101><c> popular</c><00:15:13.401><c> belief,</c><00:15:14.001><c> one</c><00:15:14.301><c> super</c><00:15:14.601><c> agent</c>
+
+00:15:14.891 --> 00:15:14.901 align:start position:0%
+Despite popular belief, one super agent
+ 
+
+00:15:14.901 --> 00:15:16.591 align:start position:0%
+Despite popular belief, one super agent
+that<00:15:15.001><c> does</c><00:15:15.201><c> everything</c><00:15:15.601><c> for</c><00:15:15.901><c> you</c><00:15:16.201><c> is</c><00:15:16.301><c> not</c><00:15:16.501><c> the</c>
+
+00:15:16.591 --> 00:15:16.601 align:start position:0%
+that does everything for you is not the
+ 
+
+00:15:16.601 --> 00:15:18.791 align:start position:0%
+that does everything for you is not the
+right<00:15:16.801><c> way</c><00:15:17.001><c> to</c><00:15:17.101><c> solve</c><00:15:17.401><c> specialized</c><00:15:18.201><c> problems</c>
+
+00:15:18.791 --> 00:15:18.801 align:start position:0%
+right way to solve specialized problems
+ 
+
+00:15:18.801 --> 00:15:20.891 align:start position:0%
+right way to solve specialized problems
+repeatedly<00:15:19.401><c> around</c><00:15:19.901><c> the</c><00:15:20.001><c> clock.</c><00:15:20.601><c> In</c><00:15:20.701><c> the</c><00:15:20.701><c> age</c>
+
+00:15:20.891 --> 00:15:20.901 align:start position:0%
+repeatedly around the clock. In the age
+ 
+
+00:15:20.901 --> 00:15:22.691 align:start position:0%
+repeatedly around the clock. In the age
+of<00:15:21.001><c> agents,</c><00:15:21.401><c> anyone</c><00:15:21.801><c> can</c><00:15:21.901><c> build</c><00:15:22.301><c> anything</c>
+
+00:15:22.691 --> 00:15:22.701 align:start position:0%
+of agents, anyone can build anything
+ 
+
+00:15:22.701 --> 00:15:25.091 align:start position:0%
+of agents, anyone can build anything
+with<00:15:22.801><c> a</c><00:15:22.801><c> single</c><00:15:23.101><c> prompt.</c><00:15:23.601><c> Specialization</c><00:15:24.801><c> is</c>
+
+00:15:25.091 --> 00:15:25.101 align:start position:0%
+with a single prompt. Specialization is
+ 
+
+00:15:25.101 --> 00:15:27.191 align:start position:0%
+with a single prompt. Specialization is
+your<00:15:25.301><c> advantage</c><00:15:26.101><c> and</c><00:15:26.101><c> moving</c><00:15:26.401><c> near</c><00:15:26.701><c> the</c><00:15:26.801><c> loop</c>
+
+00:15:27.191 --> 00:15:27.201 align:start position:0%
+your advantage and moving near the loop
+ 
+
+00:15:27.201 --> 00:15:29.591 align:start position:0%
+your advantage and moving near the loop
+is<00:15:27.301><c> a</c><00:15:27.401><c> multiplier</c><00:15:28.501><c> on</c><00:15:28.801><c> that</c><00:15:29.001><c> advantage</c>
+
+00:15:29.591 --> 00:15:29.601 align:start position:0%
+is a multiplier on that advantage
+ 
+
+00:15:29.601 --> 00:15:31.291 align:start position:0%
+is a multiplier on that advantage
+because<00:15:29.801><c> now</c><00:15:30.001><c> you</c><00:15:30.201><c> don't</c><00:15:30.601><c> have</c><00:15:30.901><c> to</c><00:15:31.001><c> have</c><00:15:31.201><c> your</c>
+
+00:15:31.291 --> 00:15:31.301 align:start position:0%
+because now you don't have to have your
+ 
+
+00:15:31.301 --> 00:15:32.791 align:start position:0%
+because now you don't have to have your
+butt<00:15:31.420><c> [music]</c><00:15:31.601><c> in</c><00:15:31.801><c> the</c><00:15:31.901><c> seat</c><00:15:32.201><c> to</c><00:15:32.301><c> get</c><00:15:32.501><c> work</c>
+
+00:15:32.791 --> 00:15:32.801 align:start position:0%
+butt [music] in the seat to get work
+ 
+
+00:15:32.801 --> 00:15:34.491 align:start position:0%
+butt [music] in the seat to get work
+done.<00:15:33.101><c> You're</c><00:15:33.201><c> building</c><00:15:33.501><c> systems</c><00:15:34.001><c> that</c><00:15:34.201><c> build</c>
+
+00:15:34.491 --> 00:15:34.501 align:start position:0%
+done. You're building systems that build
+ 
+
+00:15:34.501 --> 00:15:36.191 align:start position:0%
+done. You're building systems that build
+systems<00:15:35.001><c> on</c><00:15:35.201><c> your</c><00:15:35.301><c> behalf.</c><00:15:35.801><c> You're</c><00:15:35.901><c> moving</c>
+
+00:15:36.191 --> 00:15:36.201 align:start position:0%
+systems on your behalf. You're moving
+ 
+
+00:15:36.201 --> 00:15:38.291 align:start position:0%
+systems on your behalf. You're moving
+near<00:15:36.401><c> the</c><00:15:36.501><c> loop</c><00:15:36.801><c> so</c><00:15:36.901><c> you're</c><00:15:37.101><c> not</c><00:15:37.501><c> stuck</c><00:15:37.901><c> in</c><00:15:38.101><c> it.</c>
+
+00:15:38.291 --> 00:15:38.301 align:start position:0%
+near the loop so you're not stuck in it.
+ 
+
+00:15:38.301 --> 00:15:39.991 align:start position:0%
+near the loop so you're not stuck in it.
+In lesson<00:15:38.601><c> three,</c><00:15:38.901><c> we</c><00:15:39.001><c> go</c><00:15:39.201><c> further</c><00:15:39.801><c> by</c>
+
+00:15:39.991 --> 00:15:40.001 align:start position:0%
+In lesson three, we go further by
+ 
+
+00:15:40.001 --> 00:15:42.491 align:start position:0%
+In lesson three, we go further by
+specializing<00:15:41.101><c> the</c><00:15:41.201><c> intelligence</c><00:15:41.801><c> inside</c><00:15:42.401><c> the</c>
+
+00:15:42.491 --> 00:15:42.501 align:start position:0%
+specializing the intelligence inside the
+ 
+
+00:15:42.501 --> 00:15:45.391 align:start position:0%
+specializing the intelligence inside the
+factory<00:15:43.001><c> with</c><00:15:43.201><c> small</c><00:15:44.101><c> agent</c><00:15:44.601><c> teams.</c><00:15:45.301><c> In</c>
+
+00:15:45.391 --> 00:15:45.401 align:start position:0%
+factory with small agent teams. In
+ 
+
+00:15:45.401 --> 00:15:47.791 align:start position:0%
+factory with small agent teams. In
+addition,<00:15:45.901><c> we'll</c><00:15:46.101><c> stack</c><00:15:46.401><c> up</c><00:15:46.601><c> another</c><00:15:47.301><c> set</c><00:15:47.701><c> of</c>
+
+00:15:47.791 --> 00:15:47.801 align:start position:0%
+addition, we'll stack up another set of
+ 
+
+00:15:47.801 --> 00:15:50.291 align:start position:0%
+addition, we'll stack up another set of
+features<00:15:48.401><c> on</c><00:15:48.601><c> top</c><00:15:49.001><c> of</c><00:15:49.201><c> the</c><00:15:49.501><c> level</c><00:15:49.801><c> one</c><00:15:50.101><c> and</c>
+
+00:15:50.291 --> 00:15:50.301 align:start position:0%
+features on top of the level one and
+ 
+
+00:15:50.301 --> 00:15:52.191 align:start position:0%
+features on top of the level one and
+level<00:15:50.601><c> two</c><00:15:50.901><c> software</c><00:15:51.201><c> factory</c><00:15:51.501><c> feature</c><00:15:51.801><c> sets.</c>
+
+00:15:52.191 --> 00:15:52.201 align:start position:0%
+level two software factory feature sets.
+ 
+
+00:15:52.201 --> 00:15:53.891 align:start position:0%
+level two software factory feature sets.
+At<00:15:52.301><c> this</c><00:15:52.501><c> point,</c><00:15:52.801><c> as</c><00:15:53.001><c> a</c><00:15:53.101><c> tiny</c><00:15:53.501><c> software</c>
+
+00:15:53.891 --> 00:15:53.901 align:start position:0%
+At this point, as a tiny software
+ 
+
+00:15:53.901 --> 00:15:55.491 align:start position:0%
+At this point, as a tiny software
+factory<00:15:54.201><c> member,</c><00:15:54.501><c> you</c><00:15:54.601><c> have</c><00:15:54.901><c> more</c><00:15:55.301><c> than</c>
+
+00:15:55.491 --> 00:15:55.501 align:start position:0%
+factory member, you have more than
+ 
+
+00:15:55.501 --> 00:15:57.491 align:start position:0%
+factory member, you have more than
+enough<00:15:55.901><c> to</c><00:15:56.001><c> get</c><00:15:56.201><c> working</c><00:15:56.701><c> on</c><00:15:56.901><c> specific</c>
+
+00:15:57.491 --> 00:15:57.501 align:start position:0%
+enough to get working on specific
+ 
+
+00:15:57.501 --> 00:15:58.991 align:start position:0%
+enough to get working on specific
+problems<00:15:57.901><c> you</c><00:15:57.901><c> want</c><00:15:58.101><c> to</c><00:15:58.201><c> solve</c><00:15:58.501><c> around</c><00:15:58.901><c> the</c>
+
+00:15:58.991 --> 00:15:59.001 align:start position:0%
+problems you want to solve around the
+ 
+
+00:15:59.001 --> 00:16:00.691 align:start position:0%
+problems you want to solve around the
+clock<00:15:59.401><c> so</c><00:15:59.501><c> you</c><00:15:59.701><c> can</c><00:15:59.801><c> move</c><00:16:00.001><c> near</c><00:16:00.401><c> the</c><00:16:00.501><c> loop</c>
+
+00:16:00.691 --> 00:16:00.701 align:start position:0%
+clock so you can move near the loop
+ 
+
+00:16:00.701 --> 00:16:02.391 align:start position:0%
+clock so you can move near the loop
+instead<00:16:01.001><c> of</c><00:16:01.101><c> in</c><00:16:01.301><c> it.</c><00:16:01.401><c> With</c><00:16:01.701><c> every</c><00:16:02.001><c> single</c>
+
+00:16:02.391 --> 00:16:02.401 align:start position:0%
+instead of in it. With every single
+ 
+
+00:16:02.401 --> 00:16:04.891 align:start position:0%
+instead of in it. With every single
+lesson<00:16:03.001><c> you</c><00:16:03.201><c> complete,</c><00:16:03.701><c> ask</c><00:16:03.901><c> yourself</c><00:16:04.601><c> what</c>
+
+00:16:04.891 --> 00:16:04.901 align:start position:0%
+lesson you complete, ask yourself what
+ 
+
+00:16:04.901 --> 00:16:07.191 align:start position:0%
+lesson you complete, ask yourself what
+problems<00:16:05.501><c> can</c><00:16:05.701><c> I</c><00:16:05.801><c> repeatedly</c><00:16:06.501><c> solve</c><00:16:06.901><c> with</c><00:16:07.101><c> a</c>
+
+00:16:07.191 --> 00:16:07.201 align:start position:0%
+problems can I repeatedly solve with a
+ 
+
+00:16:07.201 --> 00:16:09.491 align:start position:0%
+problems can I repeatedly solve with a
+tiny<00:16:07.901><c> software</c><00:16:08.501><c> factory?</c><00:16:09.101><c> I'll</c><00:16:09.201><c> see</c><00:16:09.401><c> you</c><00:16:09.501><c> in</c>
+
+00:16:09.491 --> 00:16:09.501 align:start position:0%
+tiny software factory? I'll see you in
+ 
+
+00:16:09.501 --> 00:16:11.791 align:start position:0%
+tiny software factory? I'll see you in
+lesson<00:16:09.801><c> three</c><00:16:10.301><c> where</c><00:16:10.401><c> we</c><00:16:10.501><c> scale</c><00:16:11.001><c> up</c><00:16:11.301><c> and</c><00:16:11.501><c> build</c>
+
+00:16:11.791 --> 00:16:11.801 align:start position:0%
+lesson three where we scale up and build
+ 
+
+00:16:11.801 --> 00:16:14.291 align:start position:0%
+lesson three where we scale up and build
+small<00:16:12.501><c> agent</c><00:16:12.901><c> teams</c><00:16:13.401><c> that</c><00:16:13.501><c> communicate</c><00:16:14.101><c> with</c>
+
+00:16:14.291 --> 00:16:14.301 align:start position:0%
+small agent teams that communicate with
+ 
+
+00:16:14.301 --> 00:16:15.891 align:start position:0%
+small agent teams that communicate with
+each<00:16:14.501><c> other</c><00:16:14.801><c> to</c><00:16:14.901><c> work</c><00:16:15.101><c> faster</c><00:16:15.701><c> and</c><00:16:15.801><c> more</c>
+
+00:16:15.891 --> 00:16:15.901 align:start position:0%
+each other to work faster and more
+ 
+
+00:16:15.901 --> 00:16:17.491 align:start position:0%
+each other to work faster and more
+effectively<00:16:16.401><c> together</c><00:16:16.901><c> than</c><00:16:17.001><c> they</c><00:16:17.101><c> could</c>
+
+00:16:17.491 --> 00:16:17.501 align:start position:0%
+effectively together than they could
+ 
+
+00:16:17.501 --> 00:16:19.226 align:start position:0%
+effectively together than they could
+alone.<00:16:18.101><c> And</c><00:16:18.201><c> it</c><00:16:18.302><c> all</c><00:16:18.402><c> happens</c><00:16:18.802><c> because</c><00:16:19.102><c> of</c><00:16:19.202><c> the</c>
+
+00:16:19.226 --> 00:16:19.236 align:start position:0%
+alone. And it all happens because of the
+ 
+
+00:16:19.236 --> 00:16:20.692 align:start position:0%
+alone. And it all happens because of the
+[music]<00:16:19.302><c> investment</c><00:16:19.902><c> you</c><00:16:20.002><c> put</c><00:16:20.402><c> into</c><00:16:20.602><c> your</c>
+
+00:16:20.692 --> 00:16:20.702 align:start position:0%
+[music] investment you put into your
+ 
+
+00:16:20.702 --> 00:16:23.092 align:start position:0%
+[music] investment you put into your
+empty<00:16:21.302><c> and</c><00:16:21.602><c> your</c><00:16:21.702><c> running</c><00:16:22.202><c> tiny</c><00:16:22.702><c> software</c>
+
+00:16:23.092 --> 00:16:23.102 align:start position:0%
+empty and your running tiny software
+ 
+
+00:16:23.102 --> 00:16:25.492 align:start position:0%
+empty and your running tiny software
+factories,<00:16:24.002><c> your</c><00:16:24.202><c> liquid</c><00:16:24.702><c> software.</c><00:16:25.402><c> I'll</c>
+
+00:16:25.492 --> 00:16:25.502 align:start position:0%
+factories, your liquid software. I'll
+ 
+
+00:16:25.502 --> 00:16:28.002 align:start position:0%
+factories, your liquid software. I'll
+see<00:16:25.702><c> you</c><00:16:25.702><c> there.</c>
+

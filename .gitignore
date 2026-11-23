@@ -6,3 +6,6 @@ pending.tsv
 
 __pycache__/
 .DS_Store
+
+# precheck 日志（本机运行记录，不入库）
+logs/

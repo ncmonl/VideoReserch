@@ -1,6 +1,6 @@
 # 订阅频道视频总结总索引
 
-共 8 个频道、59 篇总结。
+共 8 个频道、60 篇总结。
 
 ## 频道
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1littlecoder | 8 | 2026-10-27 | [index](1littlecoder/index.md) |
 | AI Jason | 8 | 2026-09-23 | [index](AI%20Jason/index.md) |
-| Claude | 1 | 2026-05-26 | [index](Claude/index.md) |
+| Claude | 2 | 2026-11-24 | [index](Claude/index.md) |
 | Cole Medin | 11 | 2026-11-23 | [index](Cole%20Medin/index.md) |
 | Dave Ebbelaar | 9 | 2026-11-23 | [index](Dave%20Ebbelaar/index.md) |
 | IndyDevDan | 6 | 2026-11-23 | [index](IndyDevDan/index.md) |
@@ -19,6 +19,7 @@
 
 | 发布日期 | 频道 | 标题 | 简介 |
 |---|---|---|---|
+| 2026-11-24 | Claude | [Lessons from building agents on the Claude Platform](Claude/2026-11-24-Lessons%20from%20building%20agents%20on%20the%20Claude%20Platform.md) · [原视频](https://www.youtube.com/watch?v=8Aoq6mJeAXI) | Managed Agents 的 PM Jess Yan、工程师 Michael Cohen 和 Claude Platform 的 Lance Martin 对谈：Anthropic 内部把同一套 Agent 基础设施重建了三次才做成产品。他们讲了跟上模型迭代与控制成本、让 Claude 在运行时自己编排多 Agent 工作流（flows）、"大脑与双手"解耦架构的来由，以及用 dreaming 离线整理 Agent 记忆的做法。 |
 | 2026-11-24 | Sam Witteveen | [GB300 Train Your Own AI - No Cloud Needed](Sam%20Witteveen/2026-11-24-GB300%20Train%20Your%20Own%20AI%20-%20No%20Cloud%20Needed.md) · [原视频](https://www.youtube.com/watch?v=4MVd6DYZGO0) | Sam Witteveen 在 HP ZGX Fury（NVIDIA GB300）上，用一台本地机器演示从 LoRA 微调、多 LoRA 服务、小模型路由、剪枝/蒸馏/NVFP4 量化、GRPO 强化学习，到从零预训练 GPT-2 级模型的完整流程（HP/NVIDIA 赞助）。 |
 | 2026-11-23 | IndyDevDan | [The Meta Software Factory: Advanced Agentic Engineering](IndyDevDan/2026-11-23-The%20Meta%20Software%20Factory-%20Advanced%20Agentic%20Engineering.md) · [原视频](https://www.youtube.com/watch?v=PuHDu3Kn8sQ) | Tiny Software Factories 系列的第四级：构建“元工厂”（Meta Factory）——一个用来创建、修改并跟踪其他软件工厂的系统，让你从“人在循环里”进一步变成“人在循环附近”。 |
 | 2026-11-23 | Sam Witteveen | [Harness Adapters - Train Your Model to Your Harness](Sam%20Witteveen/2026-11-23-Harness%20Adapters%20-%20Train%20Your%20Model%20to%20Your%20Harness.md) · [原视频](https://www.youtube.com/watch?v=4nnFw0TPDKM) | Hugging Face 为 Qwen 3.8 27B 针对 Pi、Hermes agent、Open Code 三个开源 harness 各训练了一个 RL 的 LoRA “harness adapter”，让开源模型也能像闭源实验室那样做到模型与 harness 协同调优。 |

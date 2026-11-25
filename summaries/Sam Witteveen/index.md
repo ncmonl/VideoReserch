@@ -1,9 +1,11 @@
 # Sam Witteveen 视频总结索引
 
-共 9 篇，按发布日期倒序。[返回总索引](../index.md)
+共 11 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-11-24 | [GB300 Train Your Own AI - No Cloud Needed](2026-11-24-GB300%20Train%20Your%20Own%20AI%20-%20No%20Cloud%20Needed.md) · [原视频](https://www.youtube.com/watch?v=4MVd6DYZGO0) | Sam Witteveen 在 HP ZGX Fury（NVIDIA GB300）上，用一台本地机器演示从 LoRA 微调、多 LoRA 服务、小模型路由、剪枝/蒸馏/NVFP4 量化、GRPO 强化学习，到从零预训练 GPT-2 级模型的完整流程（HP/NVIDIA 赞助）。 |
+| 2026-11-23 | [Harness Adapters - Train Your Model to Your Harness](2026-11-23-Harness%20Adapters%20-%20Train%20Your%20Model%20to%20Your%20Harness.md) · [原视频](https://www.youtube.com/watch?v=4nnFw0TPDKM) | Hugging Face 为 Qwen 3.8 27B 针对 Pi、Hermes agent、Open Code 三个开源 harness 各训练了一个 RL 的 LoRA “harness adapter”，让开源模型也能像闭源实验室那样做到模型与 harness 协同调优。 |
 | 2026-11-20 | [Microsoft Just Showed Why Harnesses Matter More Than Models](2026-11-20-Microsoft%20Just%20Showed%20Why%20Harnesses%20Matter%20More%20Than%20Models.md) · [原视频](https://www.youtube.com/watch?v=iVm3lsgxH64) | Sam 解读微软 Ignite 大会：微软最亮眼的成绩来自路由系统 Copilot Fusion 而非自家新模型，整场战略都在押注"harness（模型外围系统）比模型更重要"。 |
 | 2026-11-17 | [RAON-1 Nano: The Tiny LLM for AI Game Characters](2026-11-17-RAON-1%20Nano-%20The%20Tiny%20LLM%20for%20AI%20Game%20Characters.md) · [原视频](https://www.youtube.com/watch?v=IRZqAdKcNTE) | PUBG 开发商 Krafton 开源了从自家 29B MoE 模型“转换蒸馏”而来的 1.5B 稠密小模型 RAON-1 Nano，面向游戏 NPC 和端侧智能体：不追求记住知识，而是做会用上下文的小而聪明的模型。 |
 | 2026-11-16 | [ZGX Fury - How Fast Can it Go?](2026-11-16-ZGX%20Fury%20-%20How%20Fast%20Can%20it%20Go?.md) · [原视频](https://www.youtube.com/watch?v=JVu2KicZACg) | （HP/NVIDIA 赞助）借 HP ZGX Fury 工作站讲清本地推理原理：模型能否装下、为什么有的快有的慢、并发与智能体对速度的要求，并演示断网跑多代理、本地多模态 RAG 和视频生成。 |

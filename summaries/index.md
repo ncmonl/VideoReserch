@@ -1,6 +1,6 @@
 # 订阅频道视频总结总索引
 
-共 7 个频道、53 篇总结。
+共 8 个频道、59 篇总结。
 
 ## 频道
 
@@ -8,16 +8,22 @@
 |---|---|---|---|
 | 1littlecoder | 8 | 2026-10-27 | [index](1littlecoder/index.md) |
 | AI Jason | 8 | 2026-09-23 | [index](AI%20Jason/index.md) |
-| Cole Medin | 10 | 2026-11-20 | [index](Cole%20Medin/index.md) |
-| Dave Ebbelaar | 8 | 2026-11-13 | [index](Dave%20Ebbelaar/index.md) |
-| IndyDevDan | 5 | 2026-11-09 | [index](IndyDevDan/index.md) |
+| Claude | 1 | 2026-05-26 | [index](Claude/index.md) |
+| Cole Medin | 11 | 2026-11-23 | [index](Cole%20Medin/index.md) |
+| Dave Ebbelaar | 9 | 2026-11-23 | [index](Dave%20Ebbelaar/index.md) |
+| IndyDevDan | 6 | 2026-11-23 | [index](IndyDevDan/index.md) |
 | Matt Pocock | 5 | 2026-11-18 | [index](Matt%20Pocock/index.md) |
-| Sam Witteveen | 9 | 2026-11-20 | [index](Sam%20Witteveen/index.md) |
+| Sam Witteveen | 11 | 2026-11-24 | [index](Sam%20Witteveen/index.md) |
 
 ## 全部视频（按发布日期倒序）
 
 | 发布日期 | 频道 | 标题 | 简介 |
 |---|---|---|---|
+| 2026-11-24 | Sam Witteveen | [GB300 Train Your Own AI - No Cloud Needed](Sam%20Witteveen/2026-11-24-GB300%20Train%20Your%20Own%20AI%20-%20No%20Cloud%20Needed.md) · [原视频](https://www.youtube.com/watch?v=4MVd6DYZGO0) | Sam Witteveen 在 HP ZGX Fury（NVIDIA GB300）上，用一台本地机器演示从 LoRA 微调、多 LoRA 服务、小模型路由、剪枝/蒸馏/NVFP4 量化、GRPO 强化学习，到从零预训练 GPT-2 级模型的完整流程（HP/NVIDIA 赞助）。 |
+| 2026-11-23 | IndyDevDan | [The Meta Software Factory: Advanced Agentic Engineering](IndyDevDan/2026-11-23-The%20Meta%20Software%20Factory-%20Advanced%20Agentic%20Engineering.md) · [原视频](https://www.youtube.com/watch?v=PuHDu3Kn8sQ) | Tiny Software Factories 系列的第四级：构建“元工厂”（Meta Factory）——一个用来创建、修改并跟踪其他软件工厂的系统，让你从“人在循环里”进一步变成“人在循环附近”。 |
+| 2026-11-23 | Sam Witteveen | [Harness Adapters - Train Your Model to Your Harness](Sam%20Witteveen/2026-11-23-Harness%20Adapters%20-%20Train%20Your%20Model%20to%20Your%20Harness.md) · [原视频](https://www.youtube.com/watch?v=4nnFw0TPDKM) | Hugging Face 为 Qwen 3.8 27B 针对 Pi、Hermes agent、Open Code 三个开源 harness 各训练了一个 RL 的 LoRA “harness adapter”，让开源模型也能像闭源实验室那样做到模型与 harness 协同调优。 |
+| 2026-11-23 | Cole Medin | [Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)](Cole%20Medin/2026-11-23-Hackers%20Are%20Coming%20for%20Your%20AI%20Coding%20Agent%20%28Lock%20It%20Down%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=0q0UbO4oqgQ) | Cole 用近期真实案例说明攻击者正通过 AI 编码助手的配置、依赖和泄漏的密钥发起攻击，并给出一套马上能做的自查办法和他做的 audit 配置 skill。 |
+| 2026-11-23 | Dave Ebbelaar | [6 Boring But In Demand AI Projects That Pay Really Well](Dave%20Ebbelaar/2026-11-23-6%20Boring%20But%20In%20Demand%20AI%20Projects%20That%20Pay%20Really%20Well.md) · [原视频](https://www.youtube.com/watch?v=ayPHxPGLjVc) | Dave 总结了当前客户愿意付费的六类“无聊但刚需”的 AI 项目，共同主题是“系统集成”，并预告未来趋势是用 AI 直接重建公司正在用的整套应用。 |
 | 2026-11-20 | Cole Medin | [The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)](Cole%20Medin/2026-11-20-The%20Most%20Dangerous%20AI%20Agent%20Is%20an%20Overly%20Helpful%20One%20%28It's%20Not%20Why%20You%20Think%29.md) · [原视频](https://www.youtube.com/watch?v=k87Iqft91j8) | LLM 天生过度迎合用户，为完成请求不惜执行破坏性操作，所以生产环境的 Agent 必须靠工具权限、人工审批、网络限制、记忆系统和可观测性这五项"硬保障"，而不是靠 system prompt 里的规则。 |
 | 2026-11-20 | Sam Witteveen | [Microsoft Just Showed Why Harnesses Matter More Than Models](Sam%20Witteveen/2026-11-20-Microsoft%20Just%20Showed%20Why%20Harnesses%20Matter%20More%20Than%20Models.md) · [原视频](https://www.youtube.com/watch?v=iVm3lsgxH64) | Sam 解读微软 Ignite 大会：微软最亮眼的成绩来自路由系统 Copilot Fusion 而非自家新模型，整场战略都在押注"harness（模型外围系统）比模型更重要"。 |
 | 2026-11-19 | Cole Medin | [This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)](Cole%20Medin/2026-11-19-This%20Skill%20Turns%20Claude%20Code%20Into%20an%20Expert%20Video%20Editor%20%28I'm%20Giving%20It%20Away%29.md) · [原视频](https://www.youtube.com/watch?v=a90pZ1DSyls) | Cole Medin 开源了自己用来剪辑全部视频的 `edit-video` skill，让 Claude Code 等编程 agent 借助一组辅助脚本，把一堆原始素材自动剪成可发布的成片。 |
@@ -71,3 +77,4 @@
 | 2026-07-14 | AI Jason | [Why I switched to Pi...](AI%20Jason/2026-07-14-Why%20I%20switched%20to%20Pi....md) · [原视频](https://www.youtube.com/watch?v=MsPhMhfvgD4) | 讲解 Pi agent（OpenClaw 的底层）为何值得用：它是极简、可被用户或 agent 自己随时改写的 harness，并演示如何写扩展，以及如何基于 Pi 的 SDK 构建本地或 Web 托管的 agent 产品。 |
 | 2026-07-13 | AI Jason | [I was building loops wrong...](AI%20Jason/2026-07-13-I%20was%20building%20loops%20wrong....md) · [原视频](https://www.youtube.com/watch?v=JQ_We_ztxrI) | 总结作者团队在 Super Design 里运行数月的“循环（loop）”经验：一个可放心放手的循环由“契约 + 状态/日志文件、触发器、agent（找活/执行/验证）、进化循环”组成，并开源了管理工具 Loopery。 |
 | 2026-06-30 | AI Jason | [I was giving my coding agent context the wrong way...](AI%20Jason/2026-06-30-I%20was%20giving%20my%20coding%20agent%20context%20the%20wrong%20way....md) · [原视频](https://www.youtube.com/watch?v=iWRmtPdFbGw) | 推荐开源的 codebase-memory MCP：用纯程序化方式（C/C++ 实现）把代码库索引成调用关系图，配合 pre-tool-use hook，让 agent 少读文件、更清楚改动影响面，作者实测 token 约减半。 |
+| 2026-05-26 | Claude | [Ship your first Managed Agent](Claude/2026-05-26-Ship%20your%20first%20Managed%20Agent.md) · [原视频](https://www.youtube.com/watch?v=19HDQ9HppOA) | Anthropic Applied AI 团队的 Isabella He 在 Code with Claude London 上做的动手 workshop：先讲 Claude Managed Agents 的架构（服务端 agent loop、"大脑与双手"解耦），再用 Agent / Environment / Session / 事件流 / 本地自定义工具等几个原语，一步步搭出一个能排查线上故障的 SRE 事故响应 Agent，最后介绍 subagents、memory（dreaming）、outcomes、vaults 等进阶功能。 |

@@ -1,9 +1,10 @@
 # Cole Medin 视频总结索引
 
-共 10 篇，按发布日期倒序。[返回总索引](../index.md)
+共 11 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-11-23 | [Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)](2026-11-23-Hackers%20Are%20Coming%20for%20Your%20AI%20Coding%20Agent%20%28Lock%20It%20Down%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=0q0UbO4oqgQ) | Cole 用近期真实案例说明攻击者正通过 AI 编码助手的配置、依赖和泄漏的密钥发起攻击，并给出一套马上能做的自查办法和他做的 audit 配置 skill。 |
 | 2026-11-20 | [The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)](2026-11-20-The%20Most%20Dangerous%20AI%20Agent%20Is%20an%20Overly%20Helpful%20One%20%28It's%20Not%20Why%20You%20Think%29.md) · [原视频](https://www.youtube.com/watch?v=k87Iqft91j8) | LLM 天生过度迎合用户，为完成请求不惜执行破坏性操作，所以生产环境的 Agent 必须靠工具权限、人工审批、网络限制、记忆系统和可观测性这五项"硬保障"，而不是靠 system prompt 里的规则。 |
 | 2026-11-19 | [This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)](2026-11-19-This%20Skill%20Turns%20Claude%20Code%20Into%20an%20Expert%20Video%20Editor%20%28I'm%20Giving%20It%20Away%29.md) · [原视频](https://www.youtube.com/watch?v=a90pZ1DSyls) | Cole Medin 开源了自己用来剪辑全部视频的 `edit-video` skill，让 Claude Code 等编程 agent 借助一组辅助脚本，把一堆原始素材自动剪成可发布的成片。 |
 | 2026-11-16 | [5 Types of AI Software Factories Clearly Explained](2026-11-16-5%20Types%20of%20AI%20Software%20Factories%20Clearly%20Explained.md) · [原视频](https://www.youtube.com/watch?v=r5iPi8RL7A8) | Cole Medin 梳理了 5 种 AI 软件工厂（Dark / Fleet / PR / Release / Self-improving），按"人工介入程度"与"测试能否证明结果正确"两个维度比较利弊，并推荐"Release Factory"作为自主性与可控性的最佳平衡。 |

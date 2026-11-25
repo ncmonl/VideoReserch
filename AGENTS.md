@@ -25,11 +25,12 @@
 ## 目录结构
 
 ```
-channels.txt     订阅频道列表，每行 "频道名|频道URL"
+channels.txt     订阅频道列表，每行 "频道名|频道URL" 或 "频道名|频道URL|最短分钟数"（短于该时长的视频自动跳过，不填则不限）
 check_new.sh     precheck 入口，实际逻辑在 check_new.py（并发查询、45 秒超时、失败重试）
 check_new.py     查各频道最新 8 个视频，把未见过的写入 pending.tsv。exit 0=有新视频，1=确实没有新视频，2=没发现新视频但有频道查询失败（不可信）
 logs/            check_new.log：每次检查的各频道结果和失败原因（不入库）。排查"为什么没处理"先看这里
 seen.txt         已处理的视频 ID
+skipped.tsv      因过短被 precheck 跳过的视频，每行 "视频ID<TAB>频道<TAB>时长<TAB>跳过日期<TAB>标题"；check_new.py 把它和 seen.txt 一起当作已检查
 pending.tsv      待处理队列，每行 "视频ID<TAB>频道名<TAB>标题"；处理完清空
 vtt2txt.py       subs/ 的 vtt 转成 txt/ 的纯文本；不带参数时补齐所有缺失的 txt
 build_index.py   生成 summaries/<频道>/index.md 和总索引 summaries/index.md
@@ -57,6 +58,7 @@ subs/  txt/  summaries/   见上方"数据保护"
   ## 提到的工具/链接
   ```
 
+- **被跳过的视频**：用户想看 `skipped.tsv` 里的某个视频时，按正常流程手动处理（下载字幕、总结、追加到 `seen.txt`），不需要改 `skipped.tsv`。
 - **索引**：不要手写或手改 `index.md`，修改总结后运行 `python3 -I build_index.py` 重新生成。
 - yt-dlp 路径：`/Library/Frameworks/Python.framework/Versions/3.12/bin/yt-dlp`
 

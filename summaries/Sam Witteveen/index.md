@@ -1,9 +1,13 @@
 # Sam Witteveen 视频总结索引
 
-共 11 篇，按发布日期倒序。[返回总索引](../index.md)
+共 15 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-12-01 | [Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast](2026-12-01-Caveling-2-Mini-%20Half%20the%20Inkling%20Thinking,%20Twice%20as%20Fast.md) · [原视频](https://www.youtube.com/watch?v=awkIEc8nmNs) | Sam 在 NVIDIA GB300 机器上实测 Caveman 团队微调的 Caveling-2-Mini（Inkling 2 Mini 的省 token 版）：输出 token 少约 61%、完成速度约快一倍，但在需要反复检查的谜题类任务上略有退步。 |
+| 2026-11-29 | [SenseNova Loop-9B: The In-Between Looped Model](2026-11-29-SenseNova%20Loop-9B-%20The%20In-Between%20Looped%20Model.md) · [原视频](https://www.youtube.com/watch?v=UauJ9ELI0xQ) | 商汤的 SenseNova Loop-9B 无论体积还是发布时间，都落在 NVIDIA Dori（4B）和 Inkling 2 Mini（26B）之间，4-bit 量化后 8–16GB 显卡就能跑。它其实是在 Qwen 3.5 9B 上"改装"出来的循环模型。Sam 的实测结论是：思考 token 确实少了，但会陷入重复死循环，整体不如三圈的 Inkling 2 Mini，最大的意义在于证明了**可以给现成模型加装循环**。 |
+| 2026-11-28 | [HARU-4B - Live Voice AI You Can Run Locally](2026-11-28-HARU-4B%20-%20Live%20Voice%20AI%20You%20Can%20Run%20Locally.md) · [原视频](https://www.youtube.com/watch?v=rOOG2O3GrpE) | 日本公司 Higurashi 开源的 Haru-4B（Apache 2.0）是一个能边听边说的全双工语音模型，基于 Qwen 3.5 4B 改造，支持多语言和参考音色克隆，本地 12GB 左右显存就能跑。Sam 对比了它和 Kyutai Moshi 在架构上的三处不同，并现场用《西部世界》Ford 的音色做了对话演示。注意它是 base 模型，不是成品助手。 |
+| 2026-11-27 | [Inkling 2 Mini - The Qwen3.8 27B Killer?](2026-11-27-Inkling%202%20Mini%20-%20The%20Qwen3.8%2027B%20Killer.md) · [原视频](https://www.youtube.com/watch?v=W8MYFyGxSas) | Thinking Machines（Mira Murati 创立）发布了第一个本地模型 Inkling 2 Mini：Apache 2.0 许可，26B 总参数的 MoE，激活 3.4B，用循环 Transformer 把中间 12 层跑 3 遍。它在 48 项基准里有 32 项领先 Qwen 3.8 27B。Sam 讲解了循环结构，用研究版跑了 1–5 圈的对比实测，结论是"还不算 Qwen 杀手"：它推理深但不太主动行动，更适合规划、诊断、代码审查。 |
 | 2026-11-24 | [GB300 Train Your Own AI - No Cloud Needed](2026-11-24-GB300%20Train%20Your%20Own%20AI%20-%20No%20Cloud%20Needed.md) · [原视频](https://www.youtube.com/watch?v=4MVd6DYZGO0) | Sam Witteveen 在 HP ZGX Fury（NVIDIA GB300）上，用一台本地机器演示从 LoRA 微调、多 LoRA 服务、小模型路由、剪枝/蒸馏/NVFP4 量化、GRPO 强化学习，到从零预训练 GPT-2 级模型的完整流程（HP/NVIDIA 赞助）。 |
 | 2026-11-23 | [Harness Adapters - Train Your Model to Your Harness](2026-11-23-Harness%20Adapters%20-%20Train%20Your%20Model%20to%20Your%20Harness.md) · [原视频](https://www.youtube.com/watch?v=4nnFw0TPDKM) | Hugging Face 为 Qwen 3.8 27B 针对 Pi、Hermes agent、Open Code 三个开源 harness 各训练了一个 RL 的 LoRA “harness adapter”，让开源模型也能像闭源实验室那样做到模型与 harness 协同调优。 |
 | 2026-11-20 | [Microsoft Just Showed Why Harnesses Matter More Than Models](2026-11-20-Microsoft%20Just%20Showed%20Why%20Harnesses%20Matter%20More%20Than%20Models.md) · [原视频](https://www.youtube.com/watch?v=iVm3lsgxH64) | Sam 解读微软 Ignite 大会：微软最亮眼的成绩来自路由系统 Copilot Fusion 而非自家新模型，整场战略都在押注"harness（模型外围系统）比模型更重要"。 |

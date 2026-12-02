@@ -1,6 +1,6 @@
 # 订阅频道视频总结总索引
 
-共 8 个频道、60 篇总结。
+共 8 个频道、68 篇总结。
 
 ## 频道
 
@@ -8,17 +8,24 @@
 |---|---|---|---|
 | 1littlecoder | 8 | 2026-10-27 | [index](1littlecoder/index.md) |
 | AI Jason | 8 | 2026-09-23 | [index](AI%20Jason/index.md) |
-| Claude | 2 | 2026-11-24 | [index](Claude/index.md) |
-| Cole Medin | 11 | 2026-11-23 | [index](Cole%20Medin/index.md) |
+| Claude | 3 | 2026-11-24 | [index](Claude/index.md) |
+| Cole Medin | 13 | 2026-11-30 | [index](Cole%20Medin/index.md) |
 | Dave Ebbelaar | 9 | 2026-11-23 | [index](Dave%20Ebbelaar/index.md) |
-| IndyDevDan | 6 | 2026-11-23 | [index](IndyDevDan/index.md) |
+| IndyDevDan | 7 | 2026-11-30 | [index](IndyDevDan/index.md) |
 | Matt Pocock | 5 | 2026-11-18 | [index](Matt%20Pocock/index.md) |
-| Sam Witteveen | 11 | 2026-11-24 | [index](Sam%20Witteveen/index.md) |
+| Sam Witteveen | 15 | 2026-12-01 | [index](Sam%20Witteveen/index.md) |
 
 ## 全部视频（按发布日期倒序）
 
 | 发布日期 | 频道 | 标题 | 简介 |
 |---|---|---|---|
+| 2026-12-01 | Sam Witteveen | [Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast](Sam%20Witteveen/2026-12-01-Caveling-2-Mini-%20Half%20the%20Inkling%20Thinking,%20Twice%20as%20Fast.md) · [原视频](https://www.youtube.com/watch?v=awkIEc8nmNs) | Sam 在 NVIDIA GB300 机器上实测 Caveman 团队微调的 Caveling-2-Mini（Inkling 2 Mini 的省 token 版）：输出 token 少约 61%、完成速度约快一倍，但在需要反复检查的谜题类任务上略有退步。 |
+| 2026-11-30 | IndyDevDan | [My 2027 PLAN to Become KING of AGENTIC Engineering](IndyDevDan/2026-11-30-My%202027%20PLAN%20to%20Become%20KING%20of%20AGENTIC%20Engineering.md) · [原视频](https://www.youtube.com/watch?v=qZ2tkItN5Us) | Dan 给出 2027 年“规模之年”的 10 个预测加 1 个彩蛋预测，核心框架是工程师应从 in the loop 走向 near the loop 再到 out the loop，最后推广他的新课程 Infinite Agentic Engineering。 |
+| 2026-11-30 | Cole Medin | [How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)](Cole%20Medin/2026-11-30-How%20Anthropic%20Actually%20Uses%20Claude%20Code%20on%20Their%20Hardest%20Problems%20%28Copy%20This%29.md) · [原视频](https://www.youtube.com/watch?v=I2uKGtp57r8) | Cole 拆解 Anthropic 博客中描述的“AI 软件工厂”——用内循环、外循环和记忆循环把 Messages API 从 Python 迁移到 Rust——并提炼出可用于任何编码 agent 场景的经验。 |
+| 2026-11-29 | Sam Witteveen | [SenseNova Loop-9B: The In-Between Looped Model](Sam%20Witteveen/2026-11-29-SenseNova%20Loop-9B-%20The%20In-Between%20Looped%20Model.md) · [原视频](https://www.youtube.com/watch?v=UauJ9ELI0xQ) | 商汤的 SenseNova Loop-9B 无论体积还是发布时间，都落在 NVIDIA Dori（4B）和 Inkling 2 Mini（26B）之间，4-bit 量化后 8–16GB 显卡就能跑。它其实是在 Qwen 3.5 9B 上"改装"出来的循环模型。Sam 的实测结论是：思考 token 确实少了，但会陷入重复死循环，整体不如三圈的 Inkling 2 Mini，最大的意义在于证明了**可以给现成模型加装循环**。 |
+| 2026-11-28 | Sam Witteveen | [HARU-4B - Live Voice AI You Can Run Locally](Sam%20Witteveen/2026-11-28-HARU-4B%20-%20Live%20Voice%20AI%20You%20Can%20Run%20Locally.md) · [原视频](https://www.youtube.com/watch?v=rOOG2O3GrpE) | 日本公司 Higurashi 开源的 Haru-4B（Apache 2.0）是一个能边听边说的全双工语音模型，基于 Qwen 3.5 4B 改造，支持多语言和参考音色克隆，本地 12GB 左右显存就能跑。Sam 对比了它和 Kyutai Moshi 在架构上的三处不同，并现场用《西部世界》Ford 的音色做了对话演示。注意它是 base 模型，不是成品助手。 |
+| 2026-11-27 | Sam Witteveen | [Inkling 2 Mini - The Qwen3.8 27B Killer?](Sam%20Witteveen/2026-11-27-Inkling%202%20Mini%20-%20The%20Qwen3.8%2027B%20Killer.md) · [原视频](https://www.youtube.com/watch?v=W8MYFyGxSas) | Thinking Machines（Mira Murati 创立）发布了第一个本地模型 Inkling 2 Mini：Apache 2.0 许可，26B 总参数的 MoE，激活 3.4B，用循环 Transformer 把中间 12 层跑 3 遍。它在 48 项基准里有 32 项领先 Qwen 3.8 27B。Sam 讲解了循环结构，用研究版跑了 1–5 圈的对比实测，结论是"还不算 Qwen 杀手"：它推理深但不太主动行动，更适合规划、诊断、代码审查。 |
+| 2026-11-26 | Cole Medin | [The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)](Cole%20Medin/2026-11-26-The%20Best%20Defense%20Against%20This%20Wave%20of%20AI%20Attacks-%20Hack%20Yourself%20First%20%28Try%20This%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=f1gAilgILeI) | 攻击者用 AI 提速，防守也得用 AI 提速：在上线前先用编码 Agent "黑自己的应用"。流程是先让 hunter 广撒网找疑似漏洞，再由独立的 validator 逐条反驳，驳不倒的才去复现和修复。视频演示了 Cloudflare 开源的 security-audit skill 在 Archon 代码库上的真实审计，是 Cole 安全系列的第二期，上一期讲的是保护编码 Agent 本身。 |
 | 2026-11-24 | Claude | [Lessons from building agents on the Claude Platform](Claude/2026-11-24-Lessons%20from%20building%20agents%20on%20the%20Claude%20Platform.md) · [原视频](https://www.youtube.com/watch?v=8Aoq6mJeAXI) | Managed Agents 的 PM Jess Yan、工程师 Michael Cohen 和 Claude Platform 的 Lance Martin 对谈：Anthropic 内部把同一套 Agent 基础设施重建了三次才做成产品。他们讲了跟上模型迭代与控制成本、让 Claude 在运行时自己编排多 Agent 工作流（flows）、"大脑与双手"解耦架构的来由，以及用 dreaming 离线整理 Agent 记忆的做法。 |
 | 2026-11-24 | Sam Witteveen | [GB300 Train Your Own AI - No Cloud Needed](Sam%20Witteveen/2026-11-24-GB300%20Train%20Your%20Own%20AI%20-%20No%20Cloud%20Needed.md) · [原视频](https://www.youtube.com/watch?v=4MVd6DYZGO0) | Sam Witteveen 在 HP ZGX Fury（NVIDIA GB300）上，用一台本地机器演示从 LoRA 微调、多 LoRA 服务、小模型路由、剪枝/蒸馏/NVFP4 量化、GRPO 强化学习，到从零预训练 GPT-2 级模型的完整流程（HP/NVIDIA 赞助）。 |
 | 2026-11-23 | IndyDevDan | [The Meta Software Factory: Advanced Agentic Engineering](IndyDevDan/2026-11-23-The%20Meta%20Software%20Factory-%20Advanced%20Agentic%20Engineering.md) · [原视频](https://www.youtube.com/watch?v=PuHDu3Kn8sQ) | Tiny Software Factories 系列的第四级：构建“元工厂”（Meta Factory）——一个用来创建、修改并跟踪其他软件工厂的系统，让你从“人在循环里”进一步变成“人在循环附近”。 |
@@ -35,6 +42,7 @@
 | 2026-11-13 | Dave Ebbelaar | [Why Most Freelancers in Tech Get Stuck](Dave%20Ebbelaar/2026-11-13-Why%20Most%20Freelancers%20in%20Tech%20Get%20Stuck.md) · [原视频](https://www.youtube.com/watch?v=ijinE_RBmYc) | Dave 基于 7 年科技行业自由职业经验（含辅导 500+ 人），给出 7 条与通用商业建议相反的建议：以长期合同为基础、优先练销售、别急着细分、不需要网站作品集、按场景定价、重视本地市场、构建服务+产品的组合。 |
 | 2026-11-12 | Cole Medin | [Your Complete Guide to Fable 5.2 (When to Use It, Effort Levels, Prompting)](Cole%20Medin/2026-11-12-Your%20Complete%20Guide%20to%20Fable%205.2%20%28When%20to%20Use%20It,%20Effort%20Levels,%20Prompting%29.md) · [原视频](https://www.youtube.com/watch?v=fLjGgbW0Ki8) | Cole 认为 Fable 5.2 在开放式、大决策类任务上明显强于 Opus 5.5，但价格约为 Opus 的两倍以上，因此应"Fable 规划、Opus 执行"，并给出各自的推荐 effort 等级和 4 条提示词技巧。 |
 | 2026-11-12 | Matt Pocock | [The Home Repo: The effortless multi-repo agent setup](Matt%20Pocock/2026-11-12-The%20Home%20Repo%20-%20The%20effortless%20multi-repo%20agent%20setup.md) · [原视频](https://www.youtube.com/watch?v=hWe-j78vNpc) | 提出 "Home Repo" 模式：用一个专门的仓库存放所有 skills、steering 文件、wiki 和工具，agent 总是在这里启动，再去操作其他多个仓库。 |
+| 2026-11-12 | Claude | [Building the Claude API for the frontier](Claude/2026-11-12-Building%20the%20Claude%20API%20for%20the%20frontier.md) · [原视频](https://www.youtube.com/watch?v=p2xvJAbF-i4) | Claude 平台团队的两位成员对谈 Messages API 的设计思路：如何选择暴露哪些“旋钮”、如何在快速迭代中处理版本迁移、为什么 prompt caching 是首要的降本手段，以及安全分级（Mythos 与 Fable）与防蒸馏措施。 |
 | 2026-11-11 | Dave Ebbelaar | [Learn Local AI in 30 Minutes - Run LLMs locally for FREE](Dave%20Ebbelaar/2026-11-11-Learn%20Local%20AI%20in%2030%20Minutes%20-%20Run%20LLMs%20locally%20for%20FREE.md) · [原视频](https://www.youtube.com/watch?v=OSnAd5SuT_k) | Dave 手把手演示本地 AI 全流程：用 Ollama 运行本地模型，借助 AI 编码 Agent 做出 Tauri（Rust + React）桌面聊天应用，再接入 Pi 编码 harness 让本地模型读写文件，并打包成真正安装的 macOS 应用。 |
 | 2026-11-10 | Sam Witteveen | [Gemini 4 Carbon is Live!](Sam%20Witteveen/2026-11-10-Gemini%204%20Carbon%20is%20Live!.md) · [原视频](https://www.youtube.com/watch?v=l32KKNKdpIk) | Sam 提前试用 Google DeepMind 的 Gemini 4 Carbon：智能度仅次于刚发布的 Fable 5.2，但每任务成本约其三分之一，在长时间自主工程、前端/3D 和原生应用开发上表现很强。 |
 | 2026-11-10 | Cole Medin | [11 More Tiny Coding Agent Fixes With A Stupid Amount Of Payoff (Learn These Now)](Cole%20Medin/2026-11-10-11%20More%20Tiny%20Coding%20Agent%20Fixes%20With%20A%20Stupid%20Amount%20Of%20Payoff%20%28Learn%20These%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=hMEQ4rdaOLw) | 针对 AI 编码中最常见的 11 个烦恼，给出简单但收益大的解法：基本都是"向 Agent 描述问题，并和它一起修改自己的 AI 层（skills / rules / hooks）"。 |

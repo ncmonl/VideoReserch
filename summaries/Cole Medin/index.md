@@ -1,9 +1,11 @@
 # Cole Medin 视频总结索引
 
-共 11 篇，按发布日期倒序。[返回总索引](../index.md)
+共 13 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-11-30 | [How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)](2026-11-30-How%20Anthropic%20Actually%20Uses%20Claude%20Code%20on%20Their%20Hardest%20Problems%20%28Copy%20This%29.md) · [原视频](https://www.youtube.com/watch?v=I2uKGtp57r8) | Cole 拆解 Anthropic 博客中描述的“AI 软件工厂”——用内循环、外循环和记忆循环把 Messages API 从 Python 迁移到 Rust——并提炼出可用于任何编码 agent 场景的经验。 |
+| 2026-11-26 | [The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)](2026-11-26-The%20Best%20Defense%20Against%20This%20Wave%20of%20AI%20Attacks-%20Hack%20Yourself%20First%20%28Try%20This%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=f1gAilgILeI) | 攻击者用 AI 提速，防守也得用 AI 提速：在上线前先用编码 Agent "黑自己的应用"。流程是先让 hunter 广撒网找疑似漏洞，再由独立的 validator 逐条反驳，驳不倒的才去复现和修复。视频演示了 Cloudflare 开源的 security-audit skill 在 Archon 代码库上的真实审计，是 Cole 安全系列的第二期，上一期讲的是保护编码 Agent 本身。 |
 | 2026-11-23 | [Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)](2026-11-23-Hackers%20Are%20Coming%20for%20Your%20AI%20Coding%20Agent%20%28Lock%20It%20Down%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=0q0UbO4oqgQ) | Cole 用近期真实案例说明攻击者正通过 AI 编码助手的配置、依赖和泄漏的密钥发起攻击，并给出一套马上能做的自查办法和他做的 audit 配置 skill。 |
 | 2026-11-20 | [The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)](2026-11-20-The%20Most%20Dangerous%20AI%20Agent%20Is%20an%20Overly%20Helpful%20One%20%28It's%20Not%20Why%20You%20Think%29.md) · [原视频](https://www.youtube.com/watch?v=k87Iqft91j8) | LLM 天生过度迎合用户，为完成请求不惜执行破坏性操作，所以生产环境的 Agent 必须靠工具权限、人工审批、网络限制、记忆系统和可观测性这五项"硬保障"，而不是靠 system prompt 里的规则。 |
 | 2026-11-19 | [This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)](2026-11-19-This%20Skill%20Turns%20Claude%20Code%20Into%20an%20Expert%20Video%20Editor%20%28I'm%20Giving%20It%20Away%29.md) · [原视频](https://www.youtube.com/watch?v=a90pZ1DSyls) | Cole Medin 开源了自己用来剪辑全部视频的 `edit-video` skill，让 Claude Code 等编程 agent 借助一组辅助脚本，把一堆原始素材自动剪成可发布的成片。 |

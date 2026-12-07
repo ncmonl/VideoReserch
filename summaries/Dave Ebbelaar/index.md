@@ -1,9 +1,10 @@
 # Dave Ebbelaar 视频总结索引
 
-共 9 篇，按发布日期倒序。[返回总索引](../index.md)
+共 10 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-12-05 | [How to Freelance in Tech Without Quitting Your 9-5](2026-12-05-How%20to%20Freelance%20in%20Tech%20Without%20Quitting%20Your%209-5.md) · [原视频](https://www.youtube.com/watch?v=Vh-PYa86ZBA) | Dave 分享如何在保留全职工作的同时悄悄接技术自由职业项目：遵守三条底线，低调行事，用 LinkedIn 搜索加私信的高频触达方式找客户，并强调 AI 编码 agent 让兼职交付比以往任何时候都更可行。 |
 | 2026-11-23 | [6 Boring But In Demand AI Projects That Pay Really Well](2026-11-23-6%20Boring%20But%20In%20Demand%20AI%20Projects%20That%20Pay%20Really%20Well.md) · [原视频](https://www.youtube.com/watch?v=ayPHxPGLjVc) | Dave 总结了当前客户愿意付费的六类“无聊但刚需”的 AI 项目，共同主题是“系统集成”，并预告未来趋势是用 AI 直接重建公司正在用的整套应用。 |
 | 2026-11-13 | [Why Most Freelancers in Tech Get Stuck](2026-11-13-Why%20Most%20Freelancers%20in%20Tech%20Get%20Stuck.md) · [原视频](https://www.youtube.com/watch?v=ijinE_RBmYc) | Dave 基于 7 年科技行业自由职业经验（含辅导 500+ 人），给出 7 条与通用商业建议相反的建议：以长期合同为基础、优先练销售、别急着细分、不需要网站作品集、按场景定价、重视本地市场、构建服务+产品的组合。 |
 | 2026-11-11 | [Learn Local AI in 30 Minutes - Run LLMs locally for FREE](2026-11-11-Learn%20Local%20AI%20in%2030%20Minutes%20-%20Run%20LLMs%20locally%20for%20FREE.md) · [原视频](https://www.youtube.com/watch?v=OSnAd5SuT_k) | Dave 手把手演示本地 AI 全流程：用 Ollama 运行本地模型，借助 AI 编码 Agent 做出 Tauri（Rust + React）桌面聊天应用，再接入 Pi 编码 harness 让本地模型读写文件，并打包成真正安装的 macOS 应用。 |

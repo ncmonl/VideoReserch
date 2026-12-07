@@ -1,9 +1,11 @@
 # Cole Medin 视频总结索引
 
-共 13 篇，按发布日期倒序。[返回总索引](../index.md)
+共 15 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-12-04 | [Best platform for production RAG across documents, tables, and images](2026-12-04-Best%20platform%20for%20production%20RAG%20across%20documents,%20tables,%20and%20images.md) · [原视频](https://www.youtube.com/watch?v=JyM5PgNwF2o) | Dell 赞助视频：Cole 以自己的 RAG 系统（第二大脑、团队知识库、AI 导师）为例，说明从原型走向生产要解决本地能力、主权与权限控制、token 经济三件事，并推荐 Dell AI Data Platform 与 Dell Pro Precision 工作站的"桌面起步、再扩到服务器"路线。 |
+| 2026-12-03 | [Your AI Prompts Should Feel a Little Delusional (Apparently)](2026-12-03-Your%20AI%20Prompts%20Should%20Feel%20a%20Little%20Delusional%20%28Apparently%29.md) · [原视频](https://www.youtube.com/watch?v=KNaiEGPfzhc) | Cole 评析 Lauren Tan 的爆款推文"你的提示词应该有点妄想"：给 coding agent 一个极端目标是有效的，但前提是有清晰的打分器和可控的爆炸半径，否则只会更快地产出垃圾代码。 |
 | 2026-11-30 | [How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)](2026-11-30-How%20Anthropic%20Actually%20Uses%20Claude%20Code%20on%20Their%20Hardest%20Problems%20%28Copy%20This%29.md) · [原视频](https://www.youtube.com/watch?v=I2uKGtp57r8) | Cole 拆解 Anthropic 博客中描述的“AI 软件工厂”——用内循环、外循环和记忆循环把 Messages API 从 Python 迁移到 Rust——并提炼出可用于任何编码 agent 场景的经验。 |
 | 2026-11-26 | [The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)](2026-11-26-The%20Best%20Defense%20Against%20This%20Wave%20of%20AI%20Attacks-%20Hack%20Yourself%20First%20%28Try%20This%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=f1gAilgILeI) | 攻击者用 AI 提速，防守也得用 AI 提速：在上线前先用编码 Agent "黑自己的应用"。流程是先让 hunter 广撒网找疑似漏洞，再由独立的 validator 逐条反驳，驳不倒的才去复现和修复。视频演示了 Cloudflare 开源的 security-audit skill 在 Archon 代码库上的真实审计，是 Cole 安全系列的第二期，上一期讲的是保护编码 Agent 本身。 |
 | 2026-11-23 | [Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)](2026-11-23-Hackers%20Are%20Coming%20for%20Your%20AI%20Coding%20Agent%20%28Lock%20It%20Down%20Now%29.md) · [原视频](https://www.youtube.com/watch?v=0q0UbO4oqgQ) | Cole 用近期真实案例说明攻击者正通过 AI 编码助手的配置、依赖和泄漏的密钥发起攻击，并给出一套马上能做的自查办法和他做的 audit 配置 skill。 |

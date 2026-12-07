@@ -1,6 +1,6 @@
 # 订阅频道视频总结总索引
 
-共 8 个频道、68 篇总结。
+共 8 个频道、74 篇总结。
 
 ## 频道
 
@@ -9,16 +9,22 @@
 | 1littlecoder | 8 | 2026-10-27 | [index](1littlecoder/index.md) |
 | AI Jason | 8 | 2026-09-23 | [index](AI%20Jason/index.md) |
 | Claude | 3 | 2026-11-24 | [index](Claude/index.md) |
-| Cole Medin | 13 | 2026-11-30 | [index](Cole%20Medin/index.md) |
-| Dave Ebbelaar | 9 | 2026-11-23 | [index](Dave%20Ebbelaar/index.md) |
+| Cole Medin | 15 | 2026-12-04 | [index](Cole%20Medin/index.md) |
+| Dave Ebbelaar | 10 | 2026-12-05 | [index](Dave%20Ebbelaar/index.md) |
 | IndyDevDan | 7 | 2026-11-30 | [index](IndyDevDan/index.md) |
 | Matt Pocock | 5 | 2026-11-18 | [index](Matt%20Pocock/index.md) |
-| Sam Witteveen | 15 | 2026-12-01 | [index](Sam%20Witteveen/index.md) |
+| Sam Witteveen | 18 | 2026-12-06 | [index](Sam%20Witteveen/index.md) |
 
 ## 全部视频（按发布日期倒序）
 
 | 发布日期 | 频道 | 标题 | 简介 |
 |---|---|---|---|
+| 2026-12-06 | Sam Witteveen | [Unlimited SVG - Every Line is Code](Sam%20Witteveen/2026-12-06-Unlimited%20SVG%20-%20Every%20Line%20is%20Code.md) · [原视频](https://www.youtube.com/watch?v=Fz2aDazr-B4) | Sam 介绍百度文心团队的 Unlimited SVG：一个基于 DeepSeek OCR 的小型 OCR 系模型，能把 CAD 图、平面图等图片逐笔重绘成可编辑、分图层的 SVG 代码，而不是像素描摹。 |
+| 2026-12-05 | Dave Ebbelaar | [How to Freelance in Tech Without Quitting Your 9-5](Dave%20Ebbelaar/2026-12-05-How%20to%20Freelance%20in%20Tech%20Without%20Quitting%20Your%209-5.md) · [原视频](https://www.youtube.com/watch?v=Vh-PYa86ZBA) | Dave 分享如何在保留全职工作的同时悄悄接技术自由职业项目：遵守三条底线，低调行事，用 LinkedIn 搜索加私信的高频触达方式找客户，并强调 AI 编码 agent 让兼职交付比以往任何时候都更可行。 |
+| 2026-12-04 | Sam Witteveen | [The Latency Budget - 3 Agent Patterns](Sam%20Witteveen/2026-12-04-The%20Latency%20Budget%20-%203%20Agent%20Patterns.md) · [原视频](https://www.youtube.com/watch?v=ggIiousIwMo) | SambaNova 赞助视频：Sam 提出"延迟预算"思路——用户愿意等的时间是固定的，推理速度决定你能在预算内花多少 token 在推理、步骤和采样上——并用 SambaCloud 演示三种越来越"烧 token"的 agent 模式。 |
+| 2026-12-04 | Cole Medin | [Best platform for production RAG across documents, tables, and images](Cole%20Medin/2026-12-04-Best%20platform%20for%20production%20RAG%20across%20documents,%20tables,%20and%20images.md) · [原视频](https://www.youtube.com/watch?v=JyM5PgNwF2o) | Dell 赞助视频：Cole 以自己的 RAG 系统（第二大脑、团队知识库、AI 导师）为例，说明从原型走向生产要解决本地能力、主权与权限控制、token 经济三件事，并推荐 Dell AI Data Platform 与 Dell Pro Precision 工作站的"桌面起步、再扩到服务器"路线。 |
+| 2026-12-03 | Cole Medin | [Your AI Prompts Should Feel a Little Delusional (Apparently)](Cole%20Medin/2026-12-03-Your%20AI%20Prompts%20Should%20Feel%20a%20Little%20Delusional%20%28Apparently%29.md) · [原视频](https://www.youtube.com/watch?v=KNaiEGPfzhc) | Cole 评析 Lauren Tan 的爆款推文"你的提示词应该有点妄想"：给 coding agent 一个极端目标是有效的，但前提是有清晰的打分器和可控的爆炸半径，否则只会更快地产出垃圾代码。 |
+| 2026-12-02 | Sam Witteveen | [Nemotron Labs Image: An LLM That Draws Token by Token](Sam%20Witteveen/2026-12-02-Nemotron%20Labs%20Image-%20An%20LLM%20That%20Draws%20Token%20by%20Token.md) · [原视频](https://www.youtube.com/watch?v=P2icDBMbn2g) | Sam 解析 NVIDIA 的研究模型 Nemotron Labs Image：把 Nemotron 3 Nano 的词表换成约 196,560 个"图块 token"，让 LLM 像写文字一样自回归地逐块"写"出图像，没有扩散过程。 |
 | 2026-12-01 | Sam Witteveen | [Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast](Sam%20Witteveen/2026-12-01-Caveling-2-Mini-%20Half%20the%20Inkling%20Thinking,%20Twice%20as%20Fast.md) · [原视频](https://www.youtube.com/watch?v=awkIEc8nmNs) | Sam 在 NVIDIA GB300 机器上实测 Caveman 团队微调的 Caveling-2-Mini（Inkling 2 Mini 的省 token 版）：输出 token 少约 61%、完成速度约快一倍，但在需要反复检查的谜题类任务上略有退步。 |
 | 2026-11-30 | IndyDevDan | [My 2027 PLAN to Become KING of AGENTIC Engineering](IndyDevDan/2026-11-30-My%202027%20PLAN%20to%20Become%20KING%20of%20AGENTIC%20Engineering.md) · [原视频](https://www.youtube.com/watch?v=qZ2tkItN5Us) | Dan 给出 2027 年“规模之年”的 10 个预测加 1 个彩蛋预测，核心框架是工程师应从 in the loop 走向 near the loop 再到 out the loop，最后推广他的新课程 Infinite Agentic Engineering。 |
 | 2026-11-30 | Cole Medin | [How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)](Cole%20Medin/2026-11-30-How%20Anthropic%20Actually%20Uses%20Claude%20Code%20on%20Their%20Hardest%20Problems%20%28Copy%20This%29.md) · [原视频](https://www.youtube.com/watch?v=I2uKGtp57r8) | Cole 拆解 Anthropic 博客中描述的“AI 软件工厂”——用内循环、外循环和记忆循环把 Messages API 从 Python 迁移到 Rust——并提炼出可用于任何编码 agent 场景的经验。 |

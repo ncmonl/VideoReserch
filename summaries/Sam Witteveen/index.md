@@ -1,9 +1,12 @@
 # Sam Witteveen 视频总结索引
 
-共 15 篇，按发布日期倒序。[返回总索引](../index.md)
+共 18 篇，按发布日期倒序。[返回总索引](../index.md)
 
 | 发布日期 | 标题 | 简介 |
 |---|---|---|
+| 2026-12-06 | [Unlimited SVG - Every Line is Code](2026-12-06-Unlimited%20SVG%20-%20Every%20Line%20is%20Code.md) · [原视频](https://www.youtube.com/watch?v=Fz2aDazr-B4) | Sam 介绍百度文心团队的 Unlimited SVG：一个基于 DeepSeek OCR 的小型 OCR 系模型，能把 CAD 图、平面图等图片逐笔重绘成可编辑、分图层的 SVG 代码，而不是像素描摹。 |
+| 2026-12-04 | [The Latency Budget - 3 Agent Patterns](2026-12-04-The%20Latency%20Budget%20-%203%20Agent%20Patterns.md) · [原视频](https://www.youtube.com/watch?v=ggIiousIwMo) | SambaNova 赞助视频：Sam 提出"延迟预算"思路——用户愿意等的时间是固定的，推理速度决定你能在预算内花多少 token 在推理、步骤和采样上——并用 SambaCloud 演示三种越来越"烧 token"的 agent 模式。 |
+| 2026-12-02 | [Nemotron Labs Image: An LLM That Draws Token by Token](2026-12-02-Nemotron%20Labs%20Image-%20An%20LLM%20That%20Draws%20Token%20by%20Token.md) · [原视频](https://www.youtube.com/watch?v=P2icDBMbn2g) | Sam 解析 NVIDIA 的研究模型 Nemotron Labs Image：把 Nemotron 3 Nano 的词表换成约 196,560 个"图块 token"，让 LLM 像写文字一样自回归地逐块"写"出图像，没有扩散过程。 |
 | 2026-12-01 | [Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast](2026-12-01-Caveling-2-Mini-%20Half%20the%20Inkling%20Thinking,%20Twice%20as%20Fast.md) · [原视频](https://www.youtube.com/watch?v=awkIEc8nmNs) | Sam 在 NVIDIA GB300 机器上实测 Caveman 团队微调的 Caveling-2-Mini（Inkling 2 Mini 的省 token 版）：输出 token 少约 61%、完成速度约快一倍，但在需要反复检查的谜题类任务上略有退步。 |
 | 2026-11-29 | [SenseNova Loop-9B: The In-Between Looped Model](2026-11-29-SenseNova%20Loop-9B-%20The%20In-Between%20Looped%20Model.md) · [原视频](https://www.youtube.com/watch?v=UauJ9ELI0xQ) | 商汤的 SenseNova Loop-9B 无论体积还是发布时间，都落在 NVIDIA Dori（4B）和 Inkling 2 Mini（26B）之间，4-bit 量化后 8–16GB 显卡就能跑。它其实是在 Qwen 3.5 9B 上"改装"出来的循环模型。Sam 的实测结论是：思考 token 确实少了，但会陷入重复死循环，整体不如三圈的 Inkling 2 Mini，最大的意义在于证明了**可以给现成模型加装循环**。 |
 | 2026-11-28 | [HARU-4B - Live Voice AI You Can Run Locally](2026-11-28-HARU-4B%20-%20Live%20Voice%20AI%20You%20Can%20Run%20Locally.md) · [原视频](https://www.youtube.com/watch?v=rOOG2O3GrpE) | 日本公司 Higurashi 开源的 Haru-4B（Apache 2.0）是一个能边听边说的全双工语音模型，基于 Qwen 3.5 4B 改造，支持多语言和参考音色克隆，本地 12GB 左右显存就能跑。Sam 对比了它和 Kyutai Moshi 在架构上的三处不同，并现场用《西部世界》Ford 的音色做了对话演示。注意它是 base 模型，不是成品助手。 |
